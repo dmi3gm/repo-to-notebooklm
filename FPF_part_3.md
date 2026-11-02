@@ -1,4 +1,777 @@
-. No rule using only that pair can distinguish the cases. The earlier mean-equivalence remains valid; the new question needs another retained quantity or a return to the measurements. The method decision must not treat the old summary as a substitute for all uses of the records.
+## MMP.18 - Couple Models with Compatible Exchanges and Scales
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Normative within the stated use
+
+### MMP.18:1 - Problem frame
+
+Use this pattern when the required answer combines models whose shared quantities, representations or scales differ. One model may return an average while another needs a distribution. Two simulations may exchange a flow at different times. Two statistical analyses may reuse the same prior or observations.
+
+Begin at one exchange that affects the answer. Identify what the supplying model returns, what the receiving model uses it to mean, and the relation needed to connect them. A matching variable name or software interface leaves that relation to be constructed.
+
+The result is a joint formulation: component models with their shared quantities, interface relations and the assumptions needed to use their combined answer. It may expose a missing closure, incompatible conditions or a dependency that an available simulator cannot realize. The first useful result can be that obstruction, or a restricted coupled answer sufficient for the work.
+
+This is mathematical coupling across models. A.3.3.TR supplies joint relations and change rules; MMP.10 supplies their constraint formulation. The additional work here constructs exchanges between representations, preserves the quantities the use depends on, and accounts for shared information. Subject methods supply the meaning and applicability of those exchanges.
+
+The reader needs the mathematics used by the components and their connection. Algebra suffices for the first coupling steps; time-dependent, spatial or probabilistic branches require the corresponding integration, mapping or probability knowledge. A collaborator can construct the mathematics from supplied models and a recoverable subject question.
+
+Use an already adequate joint model directly. Merely keeping several alternative models in a portfolio does not require coupling them into one model. Use portfolio and improvement methods when the alternatives serve complementary questions without exchanging modeled quantities or information.
+
+### MMP.18:2 - Problem
+
+Locally useful models can give an unusable combination. An exchange may be counted twice or disappear between different time steps. Components may share an unknown while their combined calculation treats its values as independent. An average may conceal a variation needed by a nonlinear response. A sequential software call may insert a delay into relations intended to hold together.
+
+The difficulty is to construct the joint model without silently changing what the components mean or the answer they are meant to support. Compatibility at the interface and adequacy in the subject remain separate questions.
+
+### MMP.18:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Reuse and joint meaning | Existing components save work but may describe their common quantity differently. |
+| Local accuracy and combined behavior | Accurate component calculations can lose a balance or destabilize feedback through their exchange. |
+| Different scales and required detail | A coarse result can omit the variation, timing or dependence another component needs. |
+| Separate uncertainty and common information | Independent treatment can count shared evidence twice or remove correlation. |
+| One joint solve and separate execution | Separate solvers retain existing tools but introduce exchange approximations and synchronization work. |
+| More coupling and sufficient use | Recovering every interaction can cost more than the question warrants. |
+
+### MMP.18:4 - Solution
+
+Choose the combined answer. Recover the meaning and conditions of each consequential exchange. Construct interface relations that preserve what the receiving use needs, then impose them with the component models. Obtain and interpret a joint result, distinguishing a formulation defect from an approximation in its computation. Reopen only the exchange or component whose changed assumption affects that result.
+
+#### MMP.18:4.1 - Identify what the models share and what they exchange
+
+Start from the required result and trace which component supplies each quantity it uses. Recover the quantity's referent, unit and reference point, as well as any time interval, spatial region or probability conditioning that changes its meaning.
+
+Distinguish a shared quantity from a transferred result. If both models describe the same unknown offset, retain one common offset or a justified relation between their coordinates. If one supplies an estimated offset to the other, specify whether the receiving calculation uses its uncertainty or only an approximation by a point value.
+
+Locate overlapping subject effects. If both component laws already include the same interaction, composing them may count it twice. Decide from the subject model which contribution is being retained and which is a second description of it. A.3.3.TR and C.29.BB supply the resulting joint change and balance relations.
+
+Also recover the operating conditions. A component calibrated for one boundary condition may cease to apply when connected to a responsive neighbor. Replacing a supplied input by another model's output can therefore require a changed component law, even when the variable types match.
+
+#### MMP.18:4.2 - Construct the interface relation
+
+Express the exchange as a relation between the component descriptions. A deterministic map is appropriate when the supplied result determines the needed input. Use a broader relation or conditional law when several inputs remain possible.
+
+For a conversion, translate the quantity and its reference point. For an aggregate, state the operation over the specified region or interval. For example, an amount over [t0,t1] is the integral of a rate over that interval; a rate at t0 alone determines that amount only under an additional evolution assumption.
+
+Let x range over values expressed by the supplying model and y over those used by the receiving model. A relation H(x,y) states the compatible pairs. A.3.3.TR supplies composition with other relations, and MMP.10 expresses the joint possibilities. MATH.18 helps determine which operations and consequences the interpretation preserves. Equality of numerical values is one possible relation, not the default.
+
+Derive the property the map must preserve. For amounts at locations, a linear map b=W\*a preserves their total for every a when every column of W sums to one. For values of an intensive field, a map preserving a constant field instead has every row sum to one. If amounts must remain nonnegative, nonnegative weights are an additional sufficient condition. The needed property chooses the map; a convenient interpolation routine does not choose the property.
+
+The two conditions solve different problems. A common field value should remain that value on another discretization. The total amount distributed among cells should remain the same total. When both requirements matter, construct a map with the appropriate geometry or integration weights rather than substituting one condition for the other.
+
+#### MMP.18:4.3 - Restore what the receiving scale needs
+
+Apply the receiving operation to the proposed supplied description. If the result still depends on discarded detail, identify that dependency before choosing a closure.
+
+For example, a component supplies only the mean of x over a region, while a neighboring response requires the mean of x^2. The missing contribution is the variance:
+
+~~~
+mean(x^2) = mean(x)^2 + variance(x).
+~~~
+
+Two fields with the same mean can therefore yield different received responses. Supplying the squared mean silently sets the variance to zero. Retain the needed statistic, obtain it from the finer model, supply a justified closure or return bounds sufficient for the question. MMP.9 derives reduced evolution and closures; MMP.17 constructs a surrogate when that is the chosen supplier.
+
+A time-scale change can create memory. An interval average need not determine a response at an intermediate instant. A rapidly changing component can also leave an accumulated effect after its local state has relaxed. Recover the information needed by the receiving answer instead of assuming that a small or fast component has no relevant contribution.
+
+Use a coupled approximation only within the conditions supporting it. If feedback drives a surrogate or closure into a different regime, revise that contribution or return to a suitable supplier. Good behavior on isolated component inputs does not establish behavior on inputs generated by the coupled system.
+
+#### MMP.18:4.4 - Impose the joint conditions before choosing execution order
+
+Combine the component relations and interface conditions for the same modeled situation. Shared boundary values and initial conditions must satisfy that joint formulation. Redundant equations can express a useful invariant; contradictory equations expose incompatible assumptions or a failed identification of the shared quantities.
+
+Feedback can require a joint solve. Suppose the selected same-instant relations are x=1+y and y=x/2. Substitution gives x=2 and y=1. Starting from y=0 and calling the first model once, then the second, returns x=1 and y=0.5; those values fail x=1+y. That call order is only one unfinished computation of the joint relation.
+
+Choose between a common solve and separate interacting computations from the available capabilities and error needed by the answer. For time-dependent components, specify which inputs are held, interpolated or extrapolated between communication times, how events are synchronized, and whether a proposed step can be repeated. These are computation assumptions unless the actual subject has that delay or sampling behavior.
+
+Compare the obtained exchange against the joint conditions and the required result. A residual can reveal a mismatch. Turning a small residual into an error bound needs the relevant conditioning or stability argument; CMP.8 supplies that approximate-computation work. CMP.14 supplies interaction between computations. More iterations cannot repair an incompatible physical or statistical premise.
+
+#### MMP.18:4.5 - Combine uncertainty without duplicating information
+
+When components are probabilistic, construct a joint law for the common quantities and the component-specific quantities. Marginal distributions alone generally leave dependence unspecified. Obtain the needed dependence from the modeled mechanism, a conditional law or an explicit additional assumption.
+
+For components sharing z, one possible factorization is:
+
+~~~
+p(z,u1,u2) = p(z) * p(u1 | z) * p(u2 | z).
+~~~
+
+It assumes conditional independence of u1 and u2 given z. If that assumption is unavailable, construct their joint conditional law or retain the unresolved dependence. A common random quantity is sampled or integrated once as that same quantity; two independent draws would describe a different model.
+
+For two analyses using the same positive prior pi(z) and conditionally independent data D1,D2, their posteriors satisfy q1(z) proportional to pi(z)\*L1(z) and q2(z) proportional to pi(z)\*L2(z). The combined posterior is proportional to q1(z)\*q2(z)/pi(z) on the common prior support. Multiplication without the division counts the prior twice.
+
+If the analyses use overlapping records, first recover which observations and likelihood factors are shared. Dividing out a prior does not remove a duplicated observation. If component priors disagree, selecting a common prior or a pooling rule changes the model and needs a stated basis. MMP.7 supplies the record law and MMP.13 the resulting inference; a computational sampler obtains values from that law.
+
+Point estimates can still be sufficient for a particular receiving use. To replace a distribution by a point, establish that the omitted uncertainty does not alter the required result at its chosen tolerance. Keep a consequential dependence when a nonlinear operation or tail probability needs it.
+
+#### MMP.18:4.6 - Return the coupled result and localize a failure
+
+Return the combined formulation with the exchanged quantities and assumptions needed to reproduce the required result. The subject recipient must be able to interpret that result, including any approximation or unresolved interface contribution that changes its use.
+
+Check the consequence at the scope actually claimed. An interval balance establishes the amount transferred over that interval, not the time of a threshold crossing within it. A joint posterior accounts for the supplied data under its dependence assumptions; it does not establish that those assumptions describe the subject.
+
+If a result fails, locate whether the problem lies in the quantity identification, map, closure, component law, dependence or computation. Repair that contribution and its affected consumers. For a physical question, B.5.MPC.R coordinates a change crossing the physical, mathematical and computational accounts.
+
+Stop with the sufficient coupled answer or the missing contribution that prevents it. C.11.DUA governs whether obtaining that contribution is preferable to a restricted answer or a different method. More detailed coupling is useful when its difference matters to the work.
+
+### MMP.18:5 - Archetypal Grounding
+
+These constructed cases keep the model assumptions visible so that the reader can change the exchange and recompute its consequence.
+
+#### MMP.18:5.1 - Preserve a transfer across different time resolutions
+
+Two components model stores A and B. Material flows from A to B with the supplied rate q(t)=k\*t, where t is time since the interval's start and k=1 unit per minute squared. The stores have enough material and capacity for the stipulated transfer over T=1 minute. Initially A=10 units and B=0.
+
+The donor computes the interval amount:
+
+~~~
+Q = integral from 0 to T of k*t dt = k*T^2/2 = 0.5 units.
+A(T) = 10 - 0.5 = 9.5 units.
+~~~
+
+The receiving simulator takes the initial rate q(0)=0 and holds it throughout the minute. It obtains B(T)=0. The combined stores now total 9.5 units, although the model contains no external removal.
+
+The error is in the exchange. Both components must use the same transferred amount over the same interval. Sending Q=0.5 units and applying A(T)=10-Q, B(T)=Q gives a total of 10 units. C.29.BB supplies the balance; this construction makes the exchange between the two component representations satisfy it.
+
+Now change the requested result: when does B first reach 0.125 units? Under the supplied continuous rate, B(t)=k\*t\^2/2, so it reaches the threshold at t=0.5 minutes. A receiver that inserts the entire amount only at T=1 minute reports a different crossing time despite preserving the final balance.
+
+For that question, send or reconstruct the cumulative transfer Q(t)=k\*t\^2/2 over the interval, or use a computation with adequate intermediate and event resolution. Exchanging only the interval amount is sufficient for the final stores but insufficient for the crossing. The changed question reopens the temporal representation, not the already correct conservation argument.
+
+A nonlinear receiver can likewise need more than an averaged input. Suppose two equally weighted fine cells supply x values (0,2), and the receiver requires the average of x^2. The mean input is 1, but the required response is (0+4)/2=2. Sending only the mean and squaring it gives 1. Supplying variance 1 restores 1^2+1=2; a justified closure could supply the same missing contribution in a larger model.
+
+#### MMP.18:5.2 - Join two analyses without counting their prior twice
+
+Two analyses concern the same binary condition z. Both start from P(z=1)=0.2 and P(z=0)=0.8. Each has one positive observation with the supplied law:
+
+~~~
+P(positive | z=1) = 0.75
+P(positive | z=0) = 0.25.
+~~~
+
+The two observations are distinct and conditionally independent given z. Each separate posterior gives:
+
+~~~
+P(z=1 | one positive) = (0.2*0.75)/(0.2*0.75 + 0.8*0.25) = 3/7.
+~~~
+
+Multiplying the two posterior mass functions and normalizing gives 9/(9+16)=9/25=0.36. This has counted the shared prior twice.
+
+Construct the joint model from one prior and the two likelihood factors:
+
+~~~
+P(z=1 | two positives)
+ = (0.2*0.75^2)/(0.2*0.75^2 + 0.8*0.25^2)
+ = 9/13, approximately 0.692.
+~~~
+
+The same result is recoverable from the separate posteriors by dividing their product by the common prior before normalizing. That operation preserves their intended contributions under the supplied conditional independence.
+
+Now discover that the two reports contain the same observation, copied into two analyses. There is only one likelihood factor. The correct result under the original observation model is again 3/7; the 9/13 calculation is no longer supported. If there are two dependent observations instead, their joint conditional law is needed.
+
+The exchange therefore includes the identity and dependence of the contributing information, not just two numbers labeled “probability.” In a method assessment, the same problem appears when two models of performance use overlapping case records.
+
+### MMP.18:6 - Bias-Annotation
+
+Coupling is often presented through physical simulations, which can suggest that every interface carries a conserved flow. Statistical components instead require coherent shared distributions and dependence. Both cases need an explicit relation between components; the relation's governing property comes from the modeled quantity.
+
+The examples use small equations with known solutions. A large coupled formulation may be well defined but expensive to compute, or locally accurate but poor for the receiving use. Preserve that distinction when choosing a simpler interface or component.
+
+### MMP.18:7 - Conformance Checklist
+
+The coupled construction supports its stated use when:
+
+- the requested combined result and the component contributions needed for it are recoverable;
+- shared quantities retain their subject meanings and relevant units, reference points and conditions;
+- each consequential exchange has a relation that connects what is supplied to what is used;
+- aggregation or scale change retains, obtains or bounds the information the receiving operation needs;
+- jointly applicable component and interface conditions hold for the claimed solution;
+- computational exchange approximations are distinguished from actual subject delays or events;
+- shared uncertainty and evidence have the dependence and multiplicity asserted by the joint model;
+- the result retains a consequential limit and a usable return to the contribution that failed.
+
+These conditions recognize the coupled model. Establishing its subject applicability or a numerical error guarantee needs the corresponding subject or computational argument when the use requires it.
+
+### MMP.18:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | Failure | Repair |
+| --- | --- | --- |
+| Connect equal names as equal quantities | Different intervals, references or populations become silently identified | Construct the quantity correspondence before exchanging values |
+| Use an interpolation because the tool offers it | A total or constant field may be altered | Derive the preservation condition from the receiving use |
+| Pass an average into an arbitrary nonlinear operation | Lost variation changes the result | Derive and supply the missing statistic or closure |
+| Treat software call order as the subject law | Inserts a delay or leaves same-instant relations unsatisfied | Formulate the joint conditions, then choose their computation |
+| Preserve the final balance and claim the trajectory | Intermediate timing remains unresolved | Retain the temporal information required by the question |
+| Multiply fitted component distributions | Can duplicate a prior or shared records | Recover and combine the actual likelihood and dependence contributions |
+| Reuse an isolated closure under changed feedback | The coupled system can leave the closure's supported regime | Revise its supply conditions or use a suitable richer component |
+
+### MMP.18:9 - Consequences
+
+A component can be replaced without rebuilding the entire model when its replacement supplies the same required exchange under the same conditions. MATH.18 gives the mathematical comparison; the present method identifies what the neighboring models actually require.
+
+Coupling may reveal that a previously useful component is insufficient or incompatible. The resulting repair can add a shared state, a closure or a joint solve. It can also remove unnecessary detail when the receiving answer depends only on an aggregate already preserved.
+
+For working methods, this helps model the interaction of distinct procedures: a scheduling account may consume a resource or duration distribution supplied elsewhere. The coupling explains that mathematical dependence. MMP.22 reconstructs a changed working rule where the mathematics suggests one; C.32.MWA.PP retains its actual execution and provision conditions.
+
+### MMP.18:10 - Architectural Rationale
+
+The general relation-composition method supplies the way to impose conditions together. Model coupling adds the construction needed when those conditions use different representations, scales or overlapping information. It makes the supplier's result usable by the receiver.
+
+A separate interface relation keeps three possible repairs distinguishable: change a component, change how its contribution is represented, or change the computation of their joint conditions. Without that distinction, solver adjustments can conceal a subject-model error, while a harmless numerical approximation can provoke an unnecessary redesign of the subject account.
+
+Conservation and probabilistic coherence are different preservation questions. Their coexistence here reflects a common modeling task, not an assertion that a probability distribution is a physical flow. The appropriate mathematics remains with its governing pattern or specialist method.
+
+### MMP.18:11 - SoTA-Echoing
+
+**Interoperable components still need a coupling construction.** The Modelica Association's *Functional Mock-up Interface* 3.0.2, §§3–4, distinguishes exchanging model equations from co-simulation and leaves the coordinating solver to the importer. This supports :4.4: an interface format does not select the numerical interaction or establish its error. Reusing existing simulators remains valuable when their exchange capabilities support the required result; a joint solve is the alternative when independently advanced components do not. [Specification](https://fmi-standard.org/docs/3.0.2/).
+
+**Choose a map by what it preserves.** The current preCICE documentation, “Mapping configuration,” distinguishes sum-preserving maps, constant-field interpolation and weighted integral preservation. The adopted move in :4.2 is to derive the required map property from the exchanged quantity. The documentation's mesh algorithms are useful specialized realizations, not universal choices for every representation. A cheap nearest-neighbor map can suffice when its error and preserved quantities fit the use. [Source](https://precice.org/configuration-mapping).
+
+**A common unknown needs a coherent joint distribution.** Goudie and colleagues, *Joining and splitting models with Markov melding* (2019; arXiv v3), §3, constructs combinations through shared variables and addresses inconsistent marginal priors. This supplies a serious alternative to informal transfer of fitted summaries. The simple common-prior case in :4.5 and :5.2 is adopted here; more general pooling requires its additional assumptions. [Read version](https://arxiv.org/html/1607.06779v3). Manderson and Goudie, *Combining chains of Bayesian models with Markov melding* (2023), extends the construction to distinct shared quantities along a chain while retaining their dependence. That extension matters when one shared variable cannot represent all interfaces; an arbitrary network or dependent evidence still requires its own joint construction. [Source](https://arxiv.org/html/2111.11566v2).
+
+**Scale interfaces can need learned or derived closures.** Sanderse and colleagues, *Scientific machine learning for closure models in multiscale problems: a review* (2024), §2, locates the missing contribution when reduction and evolution do not commute. That result supports :4.3's return to MMP.9 or a suitable surrogate. A learned closure is one candidate alongside derived memory, retained state and sufficient bounds; its isolated fit does not settle its coupled use. [Source](https://arxiv.org/html/2403.02913v2).
+
+Revisit the coupling when a component, exchange representation, shared data, scale or receiving result changes. A new numerical or learned method is useful when it improves that same coupling under its applicability conditions and available resources.
+
+### MMP.18:12 - Relations
+
+
+- **A.3.3.TR** constructs joint change rules and **A.3.3.PI** tests whether retained information suffices for the needed continuation.
+- **C.29.1** transfers a result between mathematical accounts. **C.29.BB** constructs a balance whose exchange this pattern may need to preserve.
+- **MATH.18** compares mathematical accounts and the consequences their interpretations carry.
+- **MMP.10** formulates constraints on the combined possibilities; **MMP.9** derives reduced evolution and closures.
+- **MMP.7** supplies the observation law and **MMP.13** the inference under the combined probabilistic assumptions. **MMP.14** investigates a failed model prediction.
+- **MMP.17** constructs a surrogate for a needed contribution. Its approximation conditions remain relevant inside the coupling.
+- **[MMP.20](#mmp20---obtain-a-computable-continuation-when-physical-constraints-change)** obtains a consistent continuation when the active constraints of the composed physical model change, including a restart derived from its history and impact law.
+- **CMP.8** controls numerical approximation, while **CMP.14** constructs interactions between computations. These obtain a result from the formulation rather than supplying its subject meaning.
+- **PHY.5** selects effective physical descriptions by scales and couplings; **PHY.6** supplies physical evolution from balances and response laws.
+- **B.5.MPC.R** coordinates repairs across physical, mathematical and computational accounts when the receiving question is physical; **C.11.DUA** compares further coupling work with an adequate restricted answer.
+- **MMP.21** compares arrangements using the coupled model; **MMP.22** constructs a working-rule candidate from a mathematical transformation. **C.32.MWA.PP** receives the practical conditions, and **B.1.5.CM** judges a claimed Method whole.
+
+### MMP.18:End
+
+## MMP.20 - Obtain a Computable Continuation When Physical Constraints Change
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Normative within the stated use
+
+### MMP.20:1 - Problem frame
+
+**Use this when** component equations describe a physical system in several modes, but changing the active constraints leaves the next computation undefined, inconsistent or dependent on an unexplained reset. A diode starts conducting, a loose rope becomes taut, or two rotating shafts engage. The task is to obtain the next admissible state and the equations that can evolve it.
+
+The mathematical object is a physical model whose active differential and algebraic equations change with the mode. A differential-algebraic equation system (DAE) combines evolution laws with constraints that must hold at the same time. Here the working question is how that model can continue through a change of constraints.
+
+The result is a conditional continuation: a processed system for each used mode, a restart relation tied to the preceding state, and the conditions under which integration may resume. A missing impact law or a contradictory switch can instead be the useful result. A model with an already justified reset and suitable numerical realization can be used directly.
+
+The reader needs the component laws, elementary differential equations, differentiation of constraints and linear algebra. The worked cases below need only small systems. Larger models need symbolic structural analysis and suitable numerical solvers. An engineer may obtain those operations from a specialist or tool, while retaining responsibility for the physical assumptions and requested outputs.
+
+### MMP.20:2 - Problem
+
+Joining the component equations can determine motion in each mode while leaving the transition between them undefined. A velocity inherited from free flight can violate the tangency required by a newly taut rope. Finding a point that satisfies the new equations then leaves a further question: is it the state produced by the preceding motion and the specified impact?
+
+A consistent initializer can solve the new constraints while changing quantities that the physical transition must preserve. Conversely, imposing continuity on every stored variable can make an admissible impulse impossible. The missing construction connects the previous trajectory, the active physical laws and the new consistency conditions before numerical evolution resumes.
+
+### MMP.20:3 - Forces
+
+| Force | Consequence for the construction |
+| --- | --- |
+| Component equations are reusable, but their dependencies change with the mode. | Recover constraints and solvable unknowns for the active equation set. |
+| The old trajectory fixes event data; the new mode imposes additional conditions. | Separate inherited values from variables the restart may determine. |
+| A short physical interaction can have a finite integrated effect. | Preserve impulse balance while taking the event-duration limit. |
+| A numerical state must be both determined and physically admissible. | Check the actual equations and mode inequalities as well as their structural matching. |
+| An ideal constraint can admit several impact laws. | State the physical choice or return the missing specification. |
+
+### MMP.20:4 - Solution
+
+Start at one such event. Write the equations active before it, the equations intended to hold afterwards, and the values fixed by the preceding trajectory. Try those values in the new mode's consistency conditions. A failed condition locates the restart problem.
+
+Use an existing justified restart when it supplies the needed continuation. Otherwise perform the following construction on the affected modes. The small cases in :5 show both a continuous restart and an impulse derived from the event equations.
+
+#### MMP.20:4.1 - Compose equations and recover the constraints on a start
+
+Write component laws and connection balances together, retaining their units and sign conventions. Distinguish equations common to the modes from equations activated by a mode. A mode is a selected set of equations and inequalities over an interval. The choice of that set does not choose an order in which to calculate its variables.
+
+For an active DAE, F(z,z_dot,t)=0, identify the highest derivative of each variable appearing in each equation. An equation–variable incidence graph can expose a missing determination or an overconstrained subsystem. When a constraint must hold throughout an interval, differentiate it to obtain the additional relations needed to solve for the leading derivatives and algebraic variables. Keep the undifferentiated and lower derivative constraints as conditions on a consistent start.
+
+For example, a mass m>0 on a taut rope of length L has position q=(x,y) and velocity v. With downward gravitational acceleration g, its equations are
+
+~~~
+q_ddot + lambda*q + (0,g) = 0,
+q·q = L^2.
+~~~
+
+Here lambda is a force coefficient: the tension magnitude is m\*L\*lambda on the circle. Differentiating the circle constraint within the taut mode gives q·v=0, then v·v+q·q_ddot=0. Substitution yields lambda=(v·v-g\*y)/L\^2. The position and tangency conditions constrain initialization; the last equation determines the coefficient used in the acceleration. Require L>0 and lambda≥0 for a rope that can pull but cannot push.
+
+Differentiation applies on the smooth segment. Differentiating a position constraint across an impact while silently assuming continuous velocity would remove the very jump that needs explanation.
+
+For larger DAEs, the Sigma or Pantelides methods organize this index reduction. They use equation–variable incidence and derivative orders to select differentiations and solution blocks. Obtain the transformed equations, consistency conditions and reconstruction of requested outputs from the implementation. An equation count or a perfect matching alone cannot establish solvability at the actual parameter values: the equations a+b=1 and 2a+2b=2 have a perfect structural matching but a singular numerical Jacobian.
+
+A cold initializer chooses values satisfying the initial specification and these constraints. A hot restart additionally has to respect the preceding trajectory and the physical effects concentrated at the event. Replacing a physical initial value is a model change; replacing a numerical starting guess is part of solving the same model.
+
+#### MMP.20:4.2 - Preserve the preceding state while constructing the event
+
+Locate the first enabled event with its specified direction of crossing. At that instant, retain a copy of the preceding values. Recover any equality implied by the event, such as q·q=L^2 when the rope first reaches full extension. A time command to tighten a rope does not imply that equality.
+
+Determine which stored quantities can remain continuous from the governing laws. With finite current a capacitor voltage is continuous; an impulsive current can change it. With finite force a velocity is continuous; a force impulse can change it. Thus continuity is a consequence to justify for the transition, not a universal property of every variable labelled a state.
+
+If the inherited values satisfy the new consistency conditions, solve for the new algebraic variables and derivatives and check the new mode's inequalities. This can produce a continuous restart even when some algebraic readouts jump. If inherited values conflict with a newly imposed constraint, preserve the common physical balances and construct the effect needed at the event. A numerical projection onto the new constraint set is suitable only when that projection follows from the specified physical transition.
+
+#### MMP.20:4.3 - Construct and rescale a mode-change array when an impulse is needed
+
+The method in [Benveniste et al., v1, §§2–7](https://arxiv.org/abs/2512.10580v1) uses a small formal interval epsilon to relate derivatives to successive values, for example v_dot=(v_next-v)/epsilon. Combine finitely many shifted copies of the new mode's equations and their necessary differentiated constraints. Add these Euler identities. This finite system is a mode-change array; it is used to derive an event relation, not to select the eventual integration step size.
+
+Values already determined by the previous mode are data. Event equalities involving only those data can be removed from the unknown solve when their validity follows from the guard and previous smooth trajectory. Record that reason: an inconvenient equation with a small residual is not automatically such a fact.
+
+The array must retain the dynamics common to the two modes and all the new mode's equations at its final instant, including the consistency conditions and the equations for leading derivatives. Some new constraints that conflict with the inherited state may be postponed at earlier instants of the array. This is the constrained construction in the source, not permission to delete whichever equation prevents a solve. Match the dependent variables to equations while retaining all equations required to be active. A structurally underdetermined part identifies values still lacking a determining relation.
+
+Find the orders of the potentially impulsive quantities. If z grows as epsilon\^(-mu), replace it by z_bar=epsilon\^mu\*z and scale its equations accordingly. The source solves conditions that preserve a matched term of maximal order in each equation; for the linear occurrences of impulsive quantities these reduce to difference constraints on the offsets. Its general procedure also chooses bounded array heights and diagnoses underdetermined portions.
+
+A usable result needs finite offsets, finite restart variables, and enough array values to express the scaled quantities without introducing an unavailable later value. A nonlinear function of an impulsive variable can defeat this construction. Failure of that test is a limitation of the proposed restart construction; further physical specification or another mathematical treatment may be needed.
+
+After scaling, set epsilon to zero. Solve the remaining restart equations using the preceding values as inputs. Check existence, local uniqueness and conditioning at the actual data, the new consistency constraints, conserved quantities and the physical inequalities. Reconstruct the new mode's algebraic values and leading derivatives. Resolve further immediate events before advancing time. If a mode requires a negative rope tension or a negative conducting diode current, it is not the admissible continuation.
+
+For automatic processing of a larger array, the cited paper supplies the construction in §5, the rescaling problem and goodness conditions in §6, and the bounded-height and offset results in §7. The derivation below makes the limit construction explicit for one small model. It assumes a genuine outward crossing and a specified following interval. Grazing contact, simultaneous impacts and an accumulating sequence of events require further event semantics and analysis.
+
+#### MMP.20:4.4 - Choose and use a sufficient realization
+
+For the small cases, hand reduction plus event location and the derived restart is sufficient. For a larger composition, obtain a tool that supports the selected mode equations, structural changes, event localization and the chosen restart semantics. Exercise the consequential transition on the actual configuration; a successful single-mode solve does not answer that question.
+
+[Modelica's reinit operator](https://specification.modelica.org/master/equations.html#reinit), as described in its development specification, applies a supplied state reset at an event. [ModelingToolkit's event API](https://docs.sciml.ai/ModelingToolkit/dev/API/model_building/#Event-handling) provides event effects and DAE reinitialization options. These are ways to execute and reconcile a specified update; the cited API descriptions do not establish that they derive the impulse law above from every multimode DAE. When computing a reset in a callback, preserve the pre-event values before updating any component, then solve the new algebraic conditions.
+
+If an instantaneous idealization is unsuitable, model a finite contact duration, compliant rope or nonideal diode. That changes the physical or mathematical model and can introduce stiffness. Compare the answer needed at the receiving time scale as the added parameters vary. Reducing a solver's step alone does not supply the omitted contact law.
+
+Use the checks that bear on the requested continuation: equation and constraint residuals, signs that admit the mode, conserved or dissipated quantities, event location, and numerical sensitivity. Structural regularity and actual numerical solvability answer different questions. A convergence check supports the computed case and horizon; it does not validate the physical idealization.
+
+### MMP.20:5 - Archetypal Grounding
+
+The circuit first shows a change of algebraic readouts with continuous stored energy. The rope then shows why a changed velocity needs a derived impulse and a stated impact law. The executable realization in :5.4 supplies the event and the following short trajectory for both cases.
+
+#### MMP.20:5.1 - A mode change that needs no storage-state jump: RLDC2
+
+Use the RLDC2 balance and component equations below. For each k=1,2, i_k is the diode current, u_k its signed voltage, v_k the capacitor voltage, and j_k the current through the resistor–inductor branch. The diode convention is i_k≥0, u_k≤0, i_k\*u_k=0. Set V=u1+v1=u2+v2, R=(10,15) ohm, L=(1,1.5) H and C=(0.1,0.15) F. The common equations include
+
+~~~
+i1+i2+j1+j2 = 0,
+Lk*j_k_dot = V-Rk*j_k,
+ik = Ck*v_k_dot.
+~~~
+
+A conducting diode imposes u_k=0; a blocking diode imposes i_k=0. The modes require different reductions. When both conduct, v1=v2 and differentiation gives v1_dot=v2_dot. When both block, j1+j2=0 and differentiation supplies the relation used to find V. With only one conducting, only its capacitor voltage is tied to V. Preserve the reduced state's reconstruction of the eliminated voltage or current.
+
+Begin with v1=0.5 V, v2=0.7 V, j1=-0.2 A and j2=-0.3 A, with only the first diode conducting. Then V=v1, i1=-(j1+j2)>0 and u2=v1-v2<0. Because R1/L1=R2/L2=10 s^-1, V satisfies
+
+~~~
+V_ddot + 10*V_dot + (50/3)*V = 0,
+V(0)=0.5, V_dot(0)=5.
+~~~
+
+The two characteristic roots r,s solve r\^2+10\*r+50/3=0. Write V=A\*exp(r\*t)+B\*exp(s\*t), with A=(5-0.5\*s)/(r-s) and B=0.5-A. This derivative stays positive through t=0.1 s, so the bracket [0,0.1] contains the first crossing of V=0.7. To recover the individual currents, set J=-C1\*V_dot and D=L1\*j1-L2\*j2. The component equations give D_dot=-10\*D, hence D=0.25\*exp(-10\*t), j1=(D+L2\*J)/(L1+L2), and j2=(L1\*J-D)/(L1+L2).
+
+The second diode reaches u2=0 while u2 is increasing at t≈0.055317579971 s. At the event, V=v1=v2=0.7 V, j1≈-0.088645906588 A and j2≈-0.154950677682 A. The capacitor voltages and inductor currents are a consistent start for the mode with both diodes conducting. Set
+
+~~~
+V_dot = -(j1+j2)/(C1+C2),
+i1 = C1*V_dot, i2 = C2*V_dot.
+~~~
+
+This yields i1≈0.097438633708 A and i2≈0.146157950562 A, both admissible. Just before the event the currents were approximately (0.243596584270,0) A. Their finite jump changes neither capacitor voltage nor inductor current. Both modes satisfy the energy balance
+
+~~~
+E = (L1*j1^2+L2*j2^2+C1*v1^2+C2*v2^2)/2,
+E_dot = -R1*j1^2-R2*j2^2.
+~~~
+
+One millisecond into the new mode gives V≈0.700967203954 V and j1+j2≈-0.240011099724 A; both diodes still conduct. The implementation below uses the closed form on each of these two segments and locates the event by a bracketed root. Its chosen bracket contains the first crossing for these initial data.
+
+When the R/L ratios change, return to the joint equations for V,j1,j2 and choose a numerical solution or a new reduction. The displayed scalar closed form uses the equal ratios. The mode equations and continuity argument remain available. A changed connection that instantaneously ties unequal capacitor voltages can instead require a charge-transfer impulse or a model of the intervening resistance. Use the equations of that new connection to determine it.
+
+#### MMP.20:5.2 - Construct an impact and continue the motion
+
+Take a unit mass, L=1 m, and g=9.81 m/s^2. During free flight the initial values are q0=(0.4,-0.74905) m and v0=(2,-0.019) m/s. The trajectory
+
+~~~
+q(t) = (0.4+2*t, -0.74905-0.019*t-g*t^2/2),
+v(t) = (2, -0.019-g*t)
+~~~
+
+first reaches the circle at t=0.1 s, with q_minus=(0.6,-0.8) and v_minus=(2,-1). The radial component is outward: q_minus·v_minus=2. The new taut mode requires q_plus·v_plus=0, which continuity of the old velocity would violate.
+
+Specify an inelastic capture into a taut interval. Keep q continuous. To display the event limit, use the inherited limiting position and velocity as the earlier array values and set q_epsilon=q_minus+epsilon\*v_minus. Using the source's past-determined Euler values instead changes these data by O(epsilon) and gives the same limit here. The circle residual at q_epsilon is O(epsilon), owing to the boundary event, and tends to zero. Use the common force equations and the velocity Euler identity, imposing tangency at that next position:
+
+~~~
+a + lambda*q_minus + (0,g) = 0,
+v_epsilon-v_minus = epsilon*a,
+q_epsilon·v_epsilon = 0.
+~~~
+
+These are five scalar equations for a_x,a_y,lambda,v_epsilon_x,v_epsilon_y. This reduced subsystem follows the construction in the source's Figures 2–3: the earlier tangency condition and its acceleration-level consequence are postponed, while the final-instant constraints remain active. The new mode's equations for leading derivatives at the final instant can be solved once this velocity is known; the calculation below reconstructs them through lambda_plus.
+
+Acceleration and lambda can be O(1/epsilon), while both velocities remain finite. Set a_bar=epsilon\*a and alpha=epsilon\*lambda, multiply the force equations by epsilon, and take the limit q_epsilon→q_minus, v_epsilon→v_plus:
+
+~~~
+v_plus-v_minus + alpha*q_minus = 0,
+q_minus·v_plus = 0,
+q_plus = q_minus.
+~~~
+
+The Jacobian of the first three scalar equations with respect to v_plus_x,v_plus_y,alpha has determinant -(x_minus^2+y_minus^2)=-L^2. For L>0 this system has the unique solution
+
+~~~
+alpha = (q_minus·v_minus)/L^2,
+v_plus = v_minus - alpha*q_minus.
+~~~
+
+Here alpha=2 s\^-1 and v_plus=(0.8,0.6) m/s. The impulse is radial; the scalar angular momentum per unit mass x\*v_y-y\*v_x is 1 m\^2/s both before and after. Kinetic energy falls from 2.5 J to 0.5 J. In general, the loss for this inelastic capture is m\*(q_minus·v_minus)\^2/(2\*L\^2). These results follow from the displayed equations.
+
+Now compute the taut-mode coefficient using the new velocity: lambda_plus=8.848 s\^-2. It is positive, so a taut interval is locally admissible. Parameterize q=L\*(sin(theta),-cos(theta)); then theta_dot=omega and omega_dot=-(g/L)\*sin(theta). The restart gives theta=atan2(0.6,0.8), omega=1 s\^-1. Integrating those equations for another 0.1 s gives theta≈0.712977020833 and omega≈0.380685005685 s\^-1. Tension stays positive over that computed segment.
+
+This example has passed through a free trajectory, an event, a derived impulse and a computable new segment. Continue monitoring the tension. A later loss of tension changes the active equations again.
+
+#### MMP.20:5.3 - Change the impact law or event and return to the affected construction
+
+The rope constraint and common force direction do not select an impact law. Add a coefficient of restitution e with 0≤e≤1 and radial relation q_minus·v_plus=-e\*(q_minus·v_minus). The same impulse balance now gives
+
+~~~
+v_plus = v_minus - (1+e)*(q_minus·v_minus)*q_minus/L^2.
+~~~
+
+For e=0.5 the initial event above yields v_plus=(0.2,1.4), radial component -1, and kinetic energy 1 J. The ball moves inward and the next interval is free flight. Imposing the taut interval's tangency condition together with this restitution relation would contradict the nonzero incoming radial velocity. Preserve the free-flight equations and replace the event law and selected next mode.
+
+Without a restitution or capture law, radial impulse balance leaves alpha free. For this case, inward or tangent departure and no energy gain still allow every alpha in [2,4]. The values alpha=2 and alpha=4 give different valid departures under different impact assumptions. Report the missing law instead of choosing an arbitrary nearby consistent state.
+
+Changing the guard can require a different model as well. If a time command imposes the length L=1 when q_minus=(0.5,0), the event no longer supplies q_minus·q_minus=L^2. Position continuity and the new circle constraint cannot both hold. Obtain a law for reeling, finite compliance or another specified physical action. Reusing the boundary-impact reset would silently change the situation.
+
+#### MMP.20:5.4 - Run the two small models
+
+Save the following code as `mode_changes.py` and run `python mode_changes.py` with Python 3. It uses the standard library. The default circuit event is near 0.055317579971 s; its voltage 1 ms later is near 0.700967203954 V. The rope event is at 0.1 s, with inelastic restart velocity (0.8,0.6) m/s. A further 0.1 s of taut motion gives theta near 0.712977020833 rad and omega near 0.380685005685 s^-1.
+
+The code uses the reductions derived above. Its root brackets and horizons belong to these initial data. To change the event or parameters, establish a bracket for the first enabled crossing and follow the relevant return in :5.1 or :5.3. The final calls demonstrate rejection of a missing impact law and an event away from the rope boundary. Residuals, conserved quantities and the step-halving comparison help distinguish an implementation error from a change in the modeled physics.
+
+~~~python
+"""Small-model realization: RLDC2 event and a specified rope impact (SI units)."""
+from math import atan2, cos, exp, sin, sqrt
+
+
+def first_root(f, lo, hi):
+    assert f(lo) < 0 < f(hi)
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        if f(mid) < 0:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
+def voltage(v0, dv0, capacitance, t):
+    # Applies here because R1/L1 = R2/L2 = 10 and L = (1, 1.5).
+    d = sqrt(100 - 4 * (1 + 1 / 1.5) / capacitance)
+    r, s = (-10 + d) / 2, (-10 - d) / 2
+    a = (dv0 - s * v0) / (r - s)
+    b = v0 - a
+    return a * exp(r * t) + b * exp(s * t), r * a * exp(r * t) + s * b * exp(s * t)
+
+
+te = first_root(lambda t: voltage(.5, 5, .1, t)[0] - .7, 0, .1)
+V, dV = voltage(.5, 5, .1, te)
+J = -.1 * dV
+D = .25 * exp(-10 * te)
+j1, j2 = (D + 1.5 * J) / 2.5, (J - D) / 2.5
+assert J < 0 and abs(V - .7) < 1e-14
+di = [(V - 10 * j1), (V - 15 * j2) / 1.5]
+for cap_rates in ([dV, 0], [-J / .25, -J / .25]):
+    i1, i2 = .1 * cap_rates[0], .15 * cap_rates[1]
+    assert i1 >= 0 and i2 >= 0 and abs(i1 + i2 + J) < 1e-14
+    energy_rate = j1 * di[0] + 1.5 * j2 * di[1] + V * (i1 + i2)
+    assert abs(energy_rate + 10 * j1**2 + 15 * j2**2) < 1e-14
+print('RLDC2 event:', te, V, j1, j2, 'diode currents after:', -.1 * J / .25, -.15 * J / .25)
+Vr, dVr = voltage(V, -J / .25, .25, .001)
+assert dVr > 0  # Both diodes continue conducting on this short segment.
+print('RLDC2 1 ms later:', Vr, 'J:', -.25 * dVr)
+
+
+def dot(a, b):
+    return sum(x * y for x, y in zip(a, b))
+
+
+g, length = 9.81, 1.0
+
+
+def flight(t):
+    return (.4 + 2 * t, -.74905 - .019 * t - g * t * t / 2), (2, -.019 - g * t)
+
+
+def impact(q, v, restitution):
+    if restitution is None:
+        raise ValueError('Specify an impact law before computing its reset.')
+    if not 0 <= restitution <= 1 or abs(dot(q, q) - length**2) > 1e-12:
+        raise ValueError('This reset requires a boundary impact and 0 <= e <= 1.')
+    radial = dot(q, v) / length**2
+    if radial <= 0:
+        raise ValueError('This entry requires outward approach to the boundary.')
+    return tuple(v[k] - (1 + restitution) * radial * q[k] for k in range(2))
+
+
+tb = first_root(lambda t: dot(flight(t)[0], flight(t)[0]) - length**2, 0, .2)
+q, vm = flight(tb)
+vp = impact(q, vm, 0)
+assert abs(dot(q, vp)) < 1e-12
+assert abs(q[0] * vm[1] - q[1] * vm[0] - (q[0] * vp[1] - q[1] * vp[0])) < 1e-12
+assert abs((dot(vm, vm) - dot(vp, vp)) / 2 - 2) < 1e-12
+print('ball event:', tb, q, vm, 'inelastic restart:', vp)
+
+
+def taut_segment(h):
+    theta = atan2(q[0], -q[1])
+    omega = (q[0] * vp[1] - q[1] * vp[0]) / length**2
+    initial_energy = .5 * length**2 * omega**2 - g * length * cos(theta)
+    min_tension = float('inf')
+    for _ in range(round(.1 / h)):
+        k1 = omega, -g / length * sin(theta)
+        k2 = omega + h * k1[1] / 2, -g / length * sin(theta + h * k1[0] / 2)
+        k3 = omega + h * k2[1] / 2, -g / length * sin(theta + h * k2[0] / 2)
+        k4 = omega + h * k3[1], -g / length * sin(theta + h * k3[0])
+        theta += h * (k1[0] + 2 * k2[0] + 2 * k3[0] + k4[0]) / 6
+        omega += h * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1]) / 6
+        min_tension = min(min_tension, omega**2 + g / length * cos(theta))
+    assert min_tension > 0
+    energy_error = abs(.5 * length**2 * omega**2 - g * length * cos(theta) - initial_energy)
+    return theta, omega, energy_error
+
+
+coarse, fine = taut_segment(.001), taut_segment(.0005)
+assert max(abs(coarse[k] - fine[k]) for k in (0, 1)) < 1e-10
+print('ball after 0.1 s taut:', fine, 'step-halving difference:', max(abs(coarse[k] - fine[k]) for k in (0, 1)))
+ve = impact(q, vm, .5)
+assert abs(dot(q, ve) + 1) < 1e-12 and abs(dot(ve, ve) / 2 - 1) < 1e-12
+print('changed restitution e=0.5:', ve, 'radial velocity:', dot(q, ve), 'new mode: free')
+for args in [(q, vm, None), ((.5, 0), vm, 0)]:
+    try:
+        impact(*args)
+    except ValueError as exc:
+        print('required model return:', exc)
+    else:
+        raise AssertionError('An unsupported reset was accepted.')
+~~~
+
+### MMP.20:6 - Bias-Annotation
+
+Ideal diodes and an inextensible rope concentrate the question on equation changes. Real switching and contact can involve resistance, compliance and a finite interaction time. Choose that idealization from the physical question and the time scale on which the answer will be used.
+
+A numerically convenient reset can conceal a physical choice. Recover the physical law and admissible signs before accepting it. For a different component, obtain its balances, event and consistency conditions before transferring either derivation.
+
+### MMP.20:7 - Conformance Checklist
+
+Use this checklist when deciding whether the computed continuation can answer the physical question.
+
+| Check | What to establish |
+| --- | --- |
+| CC-MMP.20.1 | The active equations, mode inequalities, sign conventions and quantities inherited from the preceding trajectory are explicit. |
+| CC-MMP.20.2 | The processed mode equations determine the required leading derivatives and algebraic variables. Any differentiated constraints retain their lower conditions at a start; the actual solve is sufficiently determined and conditioned. |
+| CC-MMP.20.3 | The event direction and any equality treated as a fact follow from the guard and preceding trajectory. |
+| CC-MMP.20.4 | Continuity or a jump of each affected stored quantity follows from its governing balance and the specified transition. |
+| CC-MMP.20.5 | An array used to derive an impulse preserves the common dynamics and final constraints, admits finite rescaling, and uses no unavailable later value. |
+| CC-MMP.20.6 | The restart satisfies the new consistency conditions, physical inequalities and relevant conserved or dissipated quantities. Any additional impact law is stated. |
+| CC-MMP.20.7 | The numerical realization resolves the event and next segment at sufficient accuracy; further immediate events are settled before time advances. |
+| CC-MMP.20.8 | A changed law, guard or reduction assumption returns to the affected construction; an absent determining law is reported as a model question. |
+
+### MMP.20:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | Effect | Repair |
+| --- | --- | --- |
+| Keep every stored variable continuous at an impact | Excludes the velocity change required by the new constraint | Derive the jump from the impulse balance and impact law |
+| Project to any nearby consistent state | Can change momentum or energy without a physical cause | Derive which projection, if any, the transition permits |
+| Drop a conflicting equation solely to obtain a square system | Can remove the common balance or a required final constraint | Preserve those equations and use the constrained array construction |
+| Treat a perfect matching as numerical invertibility | Misses parameter-dependent or algebraic singularities | Examine the actual Jacobian and the resulting solve |
+| Treat a time command as a boundary crossing | Introduces a geometric fact the event did not supply | Reconstruct the event or obtain the missing physical action |
+| Reuse a reduction after its parameter relation changes | Evolves a different model | Return to the joint mode equations and derive a suitable reduction |
+| Reduce the integration step to select an impact law | Adds precision without determining the physical continuation | Specify the law or resolve a finite contact model |
+
+### MMP.20:9 - Consequences
+
+The model can supply a next state together with the equations and conditions that make its continuation meaningful. A failure can be localized to the component laws, event, consistency constraints, structural processing or numerical computation.
+
+This changes repair in practice. A different coefficient of restitution reopens the event law and next mode. A changed R/L relation reopens the circuit reduction. A tighter requested numerical tolerance changes the computation while preserving a justified physical restart. An unresolved impact law remains a modeling question even when a solver returns a consistent point.
+
+The construction costs more than executing a supplied reset. Use it where that reset or its admissibility is missing. Large arrays require appropriate symbolic and numerical support, and a singular or unsupported event can require a richer physical model.
+
+### MMP.20:10 - Architectural Rationale
+
+The preceding trajectory and the new mode contribute different information. Treating both as freely adjustable initialization data loses the relation between the event and its physical history. Treating both as simultaneously smooth can suppress a real jump. Keeping inherited values separate from restart unknowns exposes the determining relation.
+
+A mode-change array preserves the time relation long enough to identify the concentrated effect. Scaling before taking the limit retains the finite impulse that would disappear from an unscaled calculation. The final constraints then connect that event result to ordinary evolution in the new mode.
+
+Separate physical specification, mathematical processing and numerical realization so that a change returns to the operation it affects. An improved numerical solver can compute an already determined answer more accurately; choosing a different impact law changes the answer being computed.
+
+### MMP.20:11 - SoTA-Echoing
+
+**Mode-dependent structural processing.** Benveniste, Caillaud and Malandain, *The Mathematical Foundations of Physical Systems Modeling Languages* (2020/2021), §12, uses RLDC2 to show that dependencies and differentiations change with the diode modes. This pattern adopts that structural lesson. The example in :5.1 uses the declared complementarity directly and permits finite jumps of algebraic diode currents. The source's continuous-diode-current assumption would exclude this event. The printed auxiliary convention s=i when conducting, s=−u when blocking, with conduction selected by s≥0, would classify a constant blocking state i=0,u=−1 as conducting. Its fixed initial currents j1=2,j2=1 also require i1+i2=−3 under the displayed balance, contradicting i_k≥0. Use the explicit convention and consistent initial data in :5.1. The source's discussion of particular compiler versions is historical. [Source, §12](https://arxiv.org/abs/2008.05166).
+
+**Derive the restart before integrating it.** Benveniste et al., *Structural Methods for handling mode changes in multimode DAE systems*, v1 (December 2025), §§2–7, develops the array, permitted postponement, rescaling and restart construction used in :4.3 and :5.2. The source supplies general structural procedures and conditions for a well-defined limit. The small derivation here exposes the physical balances and the finite system an engineer can solve directly; automatic treatment of larger arrays needs the source's height, matching and rescaling algorithms. [Source](https://arxiv.org/abs/2512.10580v1).
+
+**An impact choice remains a physical input.** The January 2026 revision adds a restart constraint T and an elastic-impact example in §9. This supports the explicit-law alternative in :5.3: a different restitution can require a different following mode. Adopt that distinction when specifying the transition; a mode declaration alone leaves the impact choice unresolved. [Revision v2, §9](https://arxiv.org/html/2512.10580v2#S9).
+
+**Use the simplest adequate realization.** A supplied, justified reset can be executed with an event update, such as the Modelica or ModelingToolkit facilities cited in :4.4. Deriving a mode-change array is useful when the reset itself is missing. A finite contact or switching model is another choice when its duration or internal behavior matters; it adds parameters and possibly stiffness, while retaining the transient physics the instantaneous idealization removes. Compare those alternatives against the same physical question and required time scale.
+
+### MMP.20:12 - Relations
+
+- **MMP.18** supplies a joint formulation when the component models still need compatible exchanges. This pattern processes an already composed model when its active constraints change.
+- **A.3.3.TR** uses the resulting mode equations, event and restart relation to describe and compose the continuation. Its supplied-reset case can be used directly when that relation is already justified.
+- **C.29.2** connects mathematical equations with an effective computation; **CMP.8** controls the numerical approximation of the answer determined here.
+- **MMP.10** helps revise an inconsistent constraint formulation. The subject practice supplies the component and impact laws whose meaning the formulation must retain.
+- **MMP.9** can reduce a determined evolution and **MMP.17** can replace selected responses when their preservation conditions hold. Neither is a required stage for the small continuations above.
+- **MMP.14** investigates a failed prediction when the discrepancy, rather than an already identified changed premise, is the unresolved question.
+
+### MMP.20:End
+
+# D. Compare and construct ways of working mathematically
+
+## MMP.21 - Compare Interacting Operations through Mathematical Models
+
+> **Status:** Stable
+
+> **Type:** Method pattern
+>
+> **Normativity:** Normative within the stated use
+
+### MMP.21:1 - Problem frame
+
+**Use this when** materially different ways of ordering, combining or allocating method contributions are plausible, and their interaction can change the receiving result. Two checks may compete for the same performer. A parallel summary may discard a distinction needed later. A reordered operation may preserve the final object while changing the answer on which someone acts.
+
+Begin with one consequence that could change the choice, then construct the smallest mathematical account that can distinguish the arrangements. The first useful result is a derived property, feasible construction, bound or counterexample, interpreted back into the method comparison.
+
+This method refines C.32.MWA.PP's comparison of arrangements. Here an arrangement concerns how contributions are connected for the selected work; it need not form one Method whole. The mathematical model represents the relevant operations, observations and shared resources. C.29 supplies the correspondence to the working situation. B.1.5.CM supplies the separate judgment about whether participant Methods and their whole relations actually obtain.
+
+Preparation requires the ability to describe the proposed work and its criteria, elementary algebra, and reasoning about functions, inequalities or finite sequences. A larger concurrent model may require a specialist using CMP.14. The specialist's result must expose the property, assumptions and decisive construction or counterexample needed by the method decision.
+
+Use ordinary C.32.MWA.PP comparison when the consequences are already clear and another model would add nothing. A different diagram of the same arrangement is not a rival. If only the status of a proposed Method whole is at issue, use B.1.5.CM. This method compares arrangements; constructing and introducing a changed way of working requires its own design and realization.
+
+### MMP.21:2 - Problem
+
+Locally adequate contributions can fail together. Their inputs may have incompatible meanings, their conditions may not survive another contribution's operation, or their combined demand may exceed an available resource. Conversely, arrangements that look different can preserve everything the receiver needs.
+
+A mathematical model can resolve these questions only if it retains the distinctions that matter. A proof about a reduced description may otherwise conceal the difference that should have changed the decision.
+
+### MMP.21:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Useful simplification | A small model makes comparison affordable, while omitted observations or shared resources can reverse it. |
+| Local and combined adequacy | Each contribution can satisfy its own conditions while their connection fails. |
+| Result and history | Equal final values can accompany different intermediate answers, delays or failures. |
+| Composition and allocation | Independent operations can overlap in principle while competing for the same equipment or attention. |
+| Mathematical and practical grounds | A derivation establishes what follows from the model; reliance on the work requires the correspondence and assumptions to hold. |
+| Comparison and development | A result can reject or retain an arrangement without constructing a replacement or requiring a new trial. |
+
+### MMP.21:4 - Solution
+
+MMP.10 supplies the mathematical formulation and its answer correspondence. MMP.18 supplies compatible exchanges when component models must first be coupled. This Method uses those contributions for a different choice: which proposed connection, order or allocation of working operations preserves the receiving consequence under shared conditions? Its construction below retains the observations and capacities needed to distinguish the arrangements and derives the conditional comparison. An adequate existing formulation is an input, not a reason to repeat modeling.
+
+Select the consequence, model the competing arrangements and their interactions, derive the difference, and return what it changes in the Method decision.
+
+#### MMP.21:4.1 - Fix the receiving question and the actual alternatives
+
+Take the receiving result and its criteria from C.39.RQ, or reuse an adequate account already available. Take the serious alternatives from C.32.MWA.PP. State how their proposed ordering, result use, allocation or shared resources differ. Keep a feasible incumbent in the comparison when it remains an option.
+
+Choose the property that matters now. Examples include preserving an answer after regrouping work, completing before a deadline with the available capacity, preventing an obsolete result from being used, or ensuring that a required response eventually occurs. Name the inputs, variations and operating conditions over which it is required.
+
+Distinguish an existence question from a guarantee. Finding one schedule establishes that the model admits that schedule; it does not show that every allowed scheduling policy will meet the deadline. Finding one successful sequence does not establish that all allowed interleavings preserve the result.
+
+Retain each alternative's status. A proposed allocation, available tool, performed operation and obtaining Method relation are different facts. Carry a proposed arrangement's unconfirmed conditions into the result.
+
+#### MMP.21:4.2 - Represent the operations and the distinctions the receiver uses
+
+Use C.29 to say what the mathematical objects represent. Define the relevant inputs, state, operations, outputs and conditions. For a sequential contribution, a function or partial function may suffice. For a changing document, state can include its revision and which revision a result concerns. For a shared resource, include its occupancy and availability.
+
+Choose what the receiver can observe. Retain an intermediate answer if another step uses it, even when it disappears from the final store. Retain case identity or version when using the wrong case or version changes the result. If probability, timing or cost matters, represent that quantity and the assumptions supporting it; a plain set of possible outputs does not supply its distribution or duration.
+
+Distinguish what is known from what the model assumes. A measured duration, a proposed upper bound and a convenient constant have different grounds. A human or automated performer can be represented by a transition rule for this calculation, but the rule needs a correspondence to the capability and conditions of that performer.
+
+When alternatives use different representations, interpret both through the selected receiving quantities. MATH.18 supplies preservation and recovery across mathematical accounts. If a summary sends two cases to the same value but their required answers differ, that summary cannot support the comparison without recovering the lost distinction.
+
+#### MMP.21:4.3 - Construct the connection, including shared resources
+
+For sequential functions, form \(g\circ f\), meaning first \(f\), then \(g\). Check that every relevant output of \(f\) is an allowed input of \(g\), including its meaning and conditions. With partial functions, determine the inputs on which the composite is defined. MATH.17 supplies the operation collections and closure argument.
+
+Associativity permits regrouping a fixed sequence. Reordering needs a different property: the two orders must agree in the observations the receiver uses. If the operations return information as well as changing state, retain both in that comparison.
+
+For overlapping work, represent the shared state or resource once. Connecting two models that each contain a private copy of the same bench or performer doubles the modeled capacity. Describe when each operation can begin, what it reads, what it changes or occupies, and when it releases a resource.
+
+For example, let operation \(i\) have start time \(s_i\), fixed duration \(d_i\), and resource demand \(r_{ik}\) on resource \(k\). For nonpreemptive work, a precedence \(i\) before \(j\) requires
+
+\[
+s_j\geq s_i+d_i.
+\]
+
+If the available capacity is \(c_k(t)\), then at every time \(t\),
+
+\[
+\sum_{i:\ s_i\leq t<s_i+d_i}r_{ik}\leq c_k(t).
+\]
+
+Add input-availability and deadline conditions where they matter. These inequalities describe one timing model; interruptions, setup, rework or uncertain durations require the corresponding extension when they can change the answer.
+
+Use CMP.14 when communications or interleaved updates need a computational interaction model. It supplies allowed steps, interference, coordination and progress arguments. For ordinary schedules or algebraic combinations, the simpler construction can be sufficient.
+
+#### MMP.21:4.4 - Derive the property or the separating case
+
+Carry out the mathematical operation that can settle the question. Compose the functions, derive the resource bound, build a schedule, or explore the allowed transitions. A model name or a diagram is not yet that result.
+
+For a preservation claim, state the condition initially and show why each allowed step retains it. For modular reasoning, establish what each contribution guarantees under its assumptions, then check that the connected contributions and environment supply those assumptions. Two contributions that each wait for the other's result can both satisfy a conditional promise while neither starts. Progress requires an enabling basis and any needed scheduling or delivery assumptions.
+
+For a failure claim, give the input or sequence that produces the prohibited consequence. One admitted counterexample defeats a universal assertion. Check whether it represents a possible working case; an over-broad abstraction can introduce a sequence the work cannot realize. Conversely, a model that omitted a real interaction can miss a failure. CMP.14 and the applicable mathematical interpretation supply the needed refinement.
+
+For a finite construction, exhaustive exploration can establish the property over the explored state space. A few simulation runs establish their observed outcomes. A bound may settle the question without enumeration; if even an optimistic capacity bound misses the deadline, searching more schedules under the same conditions cannot repair that alternative.
+
+Keep the scope of equivalence explicit. Equality of final outputs can be sufficient for a final-output question. Equality of histories, distributions or burdens requires those distinctions in the comparison. A later receiving operation may distinguish arrangements that were equivalent for the earlier use.
+
+#### MMP.21:4.5 - Compare the consequences without hiding moved burden
+
+Return the result in the quantities and conditions chosen in :4.1. Explain which alternative preserves the required answer, which fails, which remains unresolved, and why. Where alternatives trade off time, effort, retained information or another criterion, keep the distinct consequences available to C.32.MWA.PP and the applicable C.11 choice.
+
+Include burden moved by the arrangement: a faster central step may require more preparation elsewhere; releasing a checked snapshot may require storage while a newer revision awaits review; independent instruments may still require the same operator. A local improvement is useful only to the extent that the receiving comparison can accept those effects.
+
+Compare the chosen model with a cheaper sufficient argument. A two-step trace can expose an ordering failure without a model checker. A workload lower bound can rule out a schedule without detailed simulation. Use a larger construction when it can change an unresolved consequence or support a broader claim that the decision actually needs.
+
+The outcome may support retaining an incumbent, rejecting one proposal, preserving several alternatives, or selecting a bounded trial. It need not rank every arrangement. Existing FPF choice, Pareto and improvement methods govern those results; no new scoring rule is introduced by drawing a mathematical model.
+
+#### MMP.21:4.6 - Interpret the result and reopen the affected premise
+
+State the mathematical conclusion and the working conclusion it supports. For example: under the stated durations and exclusive-resource rule, no schedule of this arrangement completes by the deadline; if those conditions describe the proposed work, this arrangement cannot meet that criterion.
+
+For reliance on actual work, examine the correspondence where a wrong premise could change the decision. Existing observations or a subject argument may suffice. If the decisive uncertainty concerns setup time, operator availability or a possible edit, obtain the relevant clarification only when its contribution warrants the effort. C.11.DUA governs that choice. A mathematical comparison does not create a requirement for an experiment.
+
+A changed premise returns to its affected operation or constraint. Adding a second bench leaves the operator constraint unchanged. Allowing an intervening update can invalidate a formerly adequate sequence. Changing the requested statistic can invalidate an otherwise correct summary. Preserve conclusions whose conditions remain unchanged.
+
+Use B.1.5.CM when the receiving claim concerns an actual Method whole and its participant relations. Mathematical composition alone establishes neither those relations nor a performed trial. If the comparison reveals a needed change of procedure, return the candidate's required behavior for construction; if it only reveals a different description of the same behavior, say so. A comparison can finish with its conditional decision and return condition.
+
+### MMP.21:5 - Archetypal Grounding
+
+The following constructed cases expose different comparison questions.
+
+#### MMP.21:5.1 - Compare centralized calculation with combined local summaries
+
+Two teams must report the mean of all their measurements. The proposed arrangements are to send every measurement to one calculator, or to compute a summary in each team and combine the summaries. All values have the same meaning and units, and every included measurement has equal weight.
+
+Represent a finite list \(x=(x_1,\ldots,x_n)\) by
+
+\[
+T(x)=\left(\sum_{i=1}^{n}x_i,\ n\right).
+\]
+
+Combine pairs by \((s,n)\oplus(t,m)=(s+t,n+m)\). For concatenation of lists \(x\) and \(y\),
+
+\[
+T(x\,y)=T(x)\oplus T(y).
+\]
+
+Both components follow from adding the sums and counts. Pair addition is associative, so repeated regrouping preserves the summary. For a nonempty combined list, recover the mean as total sum divided by total count. This supplies the composition and recovery needed by the parallel arrangement.
+
+With lists \((0,4)\) and \((10)\), the summaries are \((4,2)\) and \((10,1)\). Their combination is \((14,3)\), giving \(14/3\), the same mean as central calculation. Averaging the two local means instead gives \((2+10)/2=6\), answering a different weighting question.
+
+The mathematical comparison supports using sum-and-count summaries when this mean is the receiving result. Application requires consistent inclusion and weighting rules, with every included record assigned to one team and counted once. The algebra uses exact addition; a rounded implementation needs the relevant numerical error comparison. Whether the two teams use those rules needs grounds from their work.
+
+Now the recipient asks how many measurements exceed \(3\). Replacing \((0,4)\) by \((2,2)\) leaves the local sum-and-count pair unchanged, and leaves the combined pair \((14,3)\) unchanged, but changes the requested count from two to one. No rule using only that pair can distinguish the cases. The earlier mean-equivalence remains valid; the new question needs another retained quantity or a return to the measurements. The method decision must not treat the old summary as a substitute for all uses of the records.
 
 #### MMP.21:5.2 - Compare parallel checks with their shared capacity exposed
 
@@ -456,7 +1229,7 @@ A mathematical result often becomes an input to further work: a construction sup
 
 The two worked connections below start at different places. The first turns a working difficulty into a mathematical question and returns the answer to its subject. The second changes a rule so that independently obtained results can be combined, proves the new rule and revisits it when the requested answer changes. Enter with the results already available; a settled contribution need not be reconstructed.
 
-These examples do not enumerate the language. Use the Table of Contents to find other questions and the actual pattern titles. Each body states its prerequisites, method, examples and limits. A construction can serve mathematics itself or describe another subject; FPF C.29 helps establish what its result says about that subject.
+Use the Table of Contents to find other questions and the actual pattern titles. Each body states its prerequisites, method, examples and limits. A construction can serve mathematics itself or describe another subject; FPF C.29 helps establish what its result says about that subject.
 
 You can ask an assisting agent: “Explain this and comment on my proposal without FPF jargon; use the language of my work.”
 
@@ -5196,7 +5969,7 @@ You can ask an assisting agent: “Explain this and give me your comments in the
 
 ## Practical entries
 
-These selected connections show how results pass between methods. They are examples, not a catalogue or a prescribed sequence. Enter where the difficulty occurs and stop when the needed result is available. The Table of Contents and each pattern's `Use this when` provide direct access for other questions. The [Architectural Reference](#notational-engineering-dpf-architectural-reference) explains the repertoire and develops the first connection in greater detail.
+These selected connections show how results pass between methods. Enter where the difficulty occurs and stop when the needed result is available. The Table of Contents and each pattern's `Use this when` provide direct access for other questions. The [Architectural Reference](#notational-engineering-dpf-architectural-reference) explains the repertoire and develops the first connection in greater detail.
 
 ### NT-CHANGE-TOGETHER - Carry a changed request through several representations
 
@@ -7076,7 +7849,7 @@ To cite this edition: Anatoly Levenchuk, *Physical Thinking DPF*, [FPF Library r
 
 Bring the physical question from your work. A useful answer may need a physical account, a consequence derived from it, and an observation that distinguishes what remains unresolved. The worked connections below show how one method's result becomes another's input, where an existing result lets you enter, and which changed condition sends you back.
 
-These are selected examples, not a catalogue or a prescribed sequence. Use the Table of Contents and each pattern's title and Problem frame for other questions or direct help. The bodies explain their methods, prerequisites, examples and return conditions. The physical theory and mathematics stated for a case belong to that application, not to every method.
+Use the Table of Contents and each pattern's title and Problem frame for other questions or direct help. The bodies explain their methods, prerequisites, examples and return conditions. The physical theory and mathematics stated for a case belong to that application, not to every method.
 
 You can ask an assisting agent: “Explain this and give me your comments in the language of my work, without framework jargon.” Ask it to show what the quantities and operations mean, where the physical premises enter, and what the result lets you do next.
 
@@ -9731,7 +10504,7 @@ Use the Readme when you have a working difficulty but do not yet know the direct
 
 Human Capability Development connects what a person needs to contribute in later work with a feasible way to develop that contribution and evidence of what the person can now do. Tools, AI and providers can support the work; their contribution must remain visible when interpreting the person's performance. Instructional material can also be evaluated and repaired without making a claim about a particular person's development.
 
-The selected examples below show how results from several methods work together. They are not a catalogue, a coverage boundary or stages to complete for every question. If no example matches your question, use the Table of Contents' working questions to enter the smallest relevant pattern. For a question outside human capability development, follow [Framework Boundary and Refresh](#human-capability-development-principles-framework-architectural-reference) to the named domain owner. Use an adequate existing result where it fits; return only to the question left open by a missing input or changed condition. The Table of Contents gives direct access to HCD.1–HCD.28 and nested HCD.6.1 in this twenty-nine-pattern edition.
+The selected examples below show how results from several methods work together. If no example matches your question, use the Table of Contents' working questions to enter the smallest relevant pattern. For a question outside human capability development, follow [Framework Boundary and Refresh](#human-capability-development-principles-framework-architectural-reference) to the named domain owner. Use an adequate existing result where it fits; return only to the question left open by a missing input or changed condition. The Table of Contents gives direct access to HCD.1–HCD.28 and nested HCD.6.1 in this twenty-nine-pattern edition.
 
 You can ask an assisting agent to explain or apply these methods in the language of your work, without framework jargon, while preserving the distinctions needed for the question.
 
@@ -10063,7 +10836,7 @@ FPF supplies System and holder recognition, capability, Method and MethodDescrip
 
 `E.23.CDI` governs the independent-System holder condition and later capability-development evidence under its own entry conditions. `E.23.CAE` supplies an observation-first differential where applicability, access, adaptation, enactment, and actual capability change must be separated. `C.32.MWA` prevents source layouts from becoming profile architecture. `C.11.CRC` governs finite comparison inside HCD.2, while `C.11` governs a bounded current-option choice. Compatible FPF changes leave unaffected HCD results reusable; changed relied-on distinctions reopen only their consumers.
 
-For HCD.18, HCD.19 and the instructional-material profile, this edition selects [FPF `C.2.8 U.ExtractableStructuralInformation`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover) from the September 2026 FPF publication of 9 September 2026. It supplies the structural-recovery characteristic of the expressed episteme, its publication form and the reader or observer under specified comparison conditions. Use its own qualitative comparison or structural scale; the profile's material-use values, learning and burden claims keep their own meanings and evidence. Other FPF dependencies retain the basis above. Reopen this bounded dependency when the supplying definition or the receiving structural question changes.
+For HCD.18, HCD.19 and the instructional-material profile, this edition selects [extractable structural information (FPF C.2.8)](https://github.com/ailev/FPF/blob/f4bad21274b54b57071afb2210a8bdb9f61a1c95/FPF-Spec.md#c28---uextractablestructuralinformation) from the FPF publication of 9 September 2026. It supplies the structural-recovery characteristic of the expressed episteme, its publication form and the reader or observer under specified comparison conditions. Use its own qualitative comparison or structural scale; the profile's material-use values, learning and burden claims keep their own meanings and evidence. Other FPF dependencies retain the basis above. Reopen this bounded dependency when the supplying definition or the receiving structural question changes.
 
 A.19.ECS supplies general evaluation-specification construction to HCD.18. E.22 supplies comparison and E.23 improvement for a material result when those questions are live. General characterization and scale meanings remain with A.17, A.18 and C.16. Material evaluation does not alter the human-evidence or authority boundaries of the other HCD bodies.
 
@@ -14973,7 +15746,7 @@ For each proposed characteristic, try two possible material conditions. If both 
 
 Declare the characteristic's bearer and grain. A false arrow in one diagram, a missing operation across an explanation–exercise chain, and a whole-route omission have different reach. A local defect does not inherit the whole book's grain merely because the evaluator opened the whole book.
 
-When the decision depends on how much selected structure a reader can extract, select [FPF `C.2.8 U.ExtractableStructuralInformation`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover). Identify the material episteme, its expressing publication form and the reader or observer; fix the selected relations and correctness basis, usable preparation, operations, help, access and budget only as precisely as this comparison needs. These conditions qualify the three bearers. A material reference may identify the account and expression without new paperwork. Explanatory sufficiency and overall material adequacy remain different questions.
+When the decision depends on how much selected structure a reader can extract, select [extractable structural information (FPF C.2.8)](https://github.com/ailev/FPF/blob/f4bad21274b54b57071afb2210a8bdb9f61a1c95/FPF-Spec.md#c28---uextractablestructuralinformation). Identify the material episteme, its expressing publication form and the reader or observer; fix the selected relations and correctness basis, usable preparation, operations, help, access and budget only as precisely as this comparison needs. These conditions qualify the three bearers. A material reference may identify the account and expression without new paperwork. Explanatory sufficiency and overall material adequacy remain different questions.
 
 Make the selected set complete for the declared decision. A short diagnostic can legitimately borrow two profile questions, but then its conclusion is a bounded diagnosis, not a complete material evaluation. Do not call an omitted required property “not applicable” merely because it is inconvenient to observe.
 
@@ -15211,7 +15984,7 @@ Separate three support facts:
 
 When source contribution matters, ask the reader to identify what the material supplied and what they brought from prior knowledge. This report can help interpretation but is not by itself causal proof. Check it against the material and the response. The reader may not notice a familiar inference they supplied.
 
-For a selected [FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover) structural-recovery question, keep the correctly recovered relations and their attribution at these conditions. Familiar knowledge may enable decoding; correcting false or absent instruction from memory does not give the material credit for that correction. A response can correctly report what the material asserts without establishing that assertion's subject truth. Compare claims and forms separately when a revised material changes content. One response is a bounded recovery observation, not a maximum extractable amount or a learning result.
+For a selected [FPF C.2.8](https://github.com/ailev/FPF/blob/f4bad21274b54b57071afb2210a8bdb9f61a1c95/FPF-Spec.md#c28---uextractablestructuralinformation) structural-recovery question, keep the correctly recovered relations and their attribution at these conditions. Familiar knowledge may enable decoding; correcting false or absent instruction from memory does not give the material credit for that correction. A response can correctly report what the material asserts without establishing that assertion's subject truth. Compare claims and forms separately when a revised material changes content. One response is a bounded recovery observation, not a maximum extractable amount or a learning result.
 
 After preserving the first response, provide the declared feedback. Record its content and timing relative to the response. Keep a teacher's answer-bearing explanation distinct from a prompt that merely asks the reader to inspect an available criterion. Both may be appropriate support, but they permit different conclusions about independent work.
 
@@ -17423,7 +18196,7 @@ The proposed Q2 unfamiliar-Method instrument remains a distinct design task:
 | 15 | Adaptation to a material changed condition. |
 | 10 | Checking, correction and explanation, with first and helped performance kept separate. |
 
-These sixty minutes replace the existing one-hour task; they do not add an hour to the 340-hour design. The designer must still show that the tasks fit. A proposed C.11.MV task must test its new practical-disposition contribution against current alternatives; a SYSE.23 task must distinguish target-system change from enabling-platform change and test the anticipated future benefit. Familiar cost arithmetic or reused C.11 comparison alone cannot demonstrate acquisition of either whole contribution.
+These sixty minutes replace the existing one-hour task; they do not add an hour to the 340-hour design. The designer must still show that the tasks fit. A proposed C.11.MV task must test its new practical-disposition contribution against current alternatives; a SYSE.23 task must distinguish change to the project's system-of-interest from change to its enabling platform and test the anticipated future benefit. Familiar cost arithmetic or reused C.11 comparison alone cannot demonstrate acquisition of either whole contribution.
 
 Retain recognition, first and corrected performance, new-source contribution, help, time, material errors and unfinished attempts separately. “Faster learning at unchanged correctness” needs actual comparable observations; different Methods at weeks 17 and 34 do not isolate a training effect. The three-to-five-hour instrument-authoring estimate is not the cost of a learner experiment. These specifications supply no Q2 result, pilot extension or actual learner trial.
 
@@ -17677,12 +18450,17 @@ The [Architectural Reference](#human-capability-development-principles-framework
 
 This account explains the [Human Capability Engineering DPF Suite](README.md) to people and capable assisting agents choosing or connecting its Methods. It describes the learning and somatic part supplied by HCD and SOM, the larger engineering subject to which that part contributes, and the boundaries that change a user's next move. A familiar Method can be used directly without reading the account in order.
 
+The Suite contributes to the Library’s [canon for a shared human–AI culture of thinking and acting](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) by developing people’s capabilities for present work and open-ended development. Its receiving result can be a person’s better participation in a team whose AI agents perform other contributions. Specify the capability the person needs and the support that remains available. Human learning and somatic change retain their own methods; developing an AI agent or maintaining its attention and execution requires the appropriate engineering contribution. A successful joint performance and a person’s acquired capability are distinct results.
+
 ## Contents
 
 - [HCE.Reference:1 — What is being changed, and for which result?](#hcereference1---what-is-being-changed-and-for-which-result)
 - [HCE.Reference:2 — Why combine HCD and SOM?](#hcereference2---why-combine-hcd-and-som)
 - [HCE.Reference:3 — How do the contributions meet in a whole action?](#hcereference3---how-do-the-contributions-meet-in-a-whole-action)
 - [HCE.Reference:4 — What changes when a teacher, learner, instrument or listener changes?](#hcereference4---what-changes-when-a-teacher-learner-instrument-or-listener-changes)
+  - [HCE.Reference:4.1 - Distinguish the professional targets in human development](#hcereference41---distinguish-the-professional-targets-in-human-development)
+  - [HCE.Reference:4.2 - Connect subject expertise, learning design and teaching](#hcereference42---connect-subject-expertise-learning-design-and-teaching)
+  - [HCE.Reference:4.3 - Revise the professional arrangement when the learning promise changes](#hcereference43---revise-the-professional-arrangement-when-the-learning-promise-changes)
 - [HCE.Reference:5 — Why a specialized Suite rather than one larger DPF?](#hcereference5---why-a-specialized-suite-rather-than-one-larger-dpf)
 - [HCE.Reference:6 — Which needed contributions remain outside this edition?](#hcereference6---which-needed-contributions-remain-outside-this-edition)
 - [HCE.Reference:7 — What preserves the whole when its Methods change?](#hcereference7---what-preserves-the-whole-when-its-methods-change)
@@ -17699,7 +18477,7 @@ The object being changed and the result sought are separate questions. Current r
 | Target of change | A person's capability, an organization's capability and a robot's capability require different accounts of what changes and how it can change. |
 | Performer of the helping work | A person, AI or organization may provide a contribution. That choice changes the help available and its conditions; it need not change who is learning. |
 | Result and recipient | The person may acquire an ability, a customer may receive a successful service, or a team may obtain a joint result. These results have different bearers and evidence. |
-| Mechanism | Human perception, practice and bodily regulation differ from parameter training, controller design and actuator change. A common description of starting and required capability does not supply those different operations. |
+| Mechanism | Human perception, practice and bodily regulation differ from parameter training, controller design and actuator change. |
 
 For example, a person can produce an adequate report with an expert's help while still lacking the expert's diagnostic ability. The joint arrangement may be sufficient for the job. If personal capability is needed, [HCD.11](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd11--assess-human-performance-in-representative-work) and [HCD.13](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd13--test-human-capability-retention-and-dependence-on-tools-or-other-support) keep performance and support dependence identifiable. Withdrawing useful help is a separate choice, not an automatic improvement.
 
@@ -17743,9 +18521,89 @@ Replacing one participant can leave the target of capability change intact or al
 | The learner is replaced by a robot | A movement criterion may remain useful, but the changed holder needs its own sensing, controller, learning and actuator Methods. SOM's first-person bodily distinctions do not construct that mechanism. The human and robotic results can be compared only on the criteria that actually apply to both. |
 | An acoustic instrument is replaced by a sampler or DJ system | The performing configuration and its control demands change. [MDPE.3](../MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#mdpe3---configure-and-coordinate-a-music-or-dance-performing-whole) supplies the configuration question. HCD is needed only for a selected change in a person's contribution; different motor demands can remove one learning need and create another. |
 | A listener or other recipient changes | Recognizable or valued results may change even when the performer can still execute the material. The receiving judgement belongs to the artistic practice; a personal capability change is a separate question. |
-| The learning mechanism changes | Comparable performance can be pursued through human practice and biological adaptation, statistical model training or controller redesign. Different mechanisms require different operations and evidence; a common capability description does not supply them. |
+| The learning mechanism changes | Comparable performance can be pursued through human practice and biological adaptation, statistical model training or controller redesign. Different mechanisms require different operations and evidence. |
 
 Ease of listening and ease of performing can therefore favor different variants. Changed instruments, learning conditions or participant populations can change later cultural selection. [MDPE.20](../MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#mdpe20---forecast-how-a-music-or-dance-practice-may-develop), especially section 3.4, distinguishes perceptual and reconstructive, bodily and robotic, capability-development, recognition and transmission mechanisms. That complete Method supplies the cultural-trajectory question. One person's learning result alone does not establish the trajectory of a practice population.
+
+### HCE.Reference:4.1 - Distinguish the professional targets in human development
+
+Professional names in learning work can refer to different targets. The *Person Engineering* source uses an engineering vocabulary to distinguish contributions to developing a person, designing learning and providing the work. Its useful question is what changes, through which method, and with which resulting capability. Apply that question before equating similarly named architects, designers, methodologists or technologists.
+
+The person remains an agent with their own purposes, choices and contribution to learning. A provider can offer a route, establish conditions within its mandate and supply help. An employer can specify an organizational need. These contributions meet in an arrangement that the actual participants can undertake. A promise to develop a particular person's capability requires their learning and evidence of their performance under the intended conditions. An already adequate capability can be used directly.
+
+Choosing a worthwhile educational direction is itself a professional contribution. Its object is the proposed connection between a future activity or possibility and the mastery worth developing for it. In the source, the cultural-promoter contribution brings prospective mastery into educational strategy. This calls for knowledge of the practice and its possible changes, the people who could use the mastery, their alternatives, and the effort and provision its development would require. Forecasts remain qualified by their grounds and horizon. A popular course topic can be a promising lead without yet establishing that connection.
+
+Recover whose purpose makes the direction worthwhile. A person may want a different profession, research capability or a personally meaningful practice. An employer may need a contribution to its future work. A provider may seek a sustainable educational offer. These purposes can support one undertaking while remaining different. An employer's requirement does not establish the person's wider purpose; interest in a provider's offer does not establish its educational benefit. [Management.Reference:4.4](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-DPF-SUITE-REFERENCE.md#managementreference44---personal-and-corporate-development) explains this connection between personal and corporate development.
+
+Obtain a reasoned choice or a precise question that prevents one. [C.40.PC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40pc---construct-a-worthwhile-problem-and-proposed-contribution) separates the worthwhile difference from a preferred course or technology and gives the proposed contribution an inspectable receiving use. Strategy supplies comparison of future directions and their support; marketing inquiry can establish which people want or could use an offer and on what terms. Subject-method expertise must still establish what the proposed mastery enables. Compare learning with adequate existing capability, useful tools or expert support, and a changed aim where those alternatives could answer the actual purpose. Inquiry can reject a direction, retain it as a hypothesis or support proceeding. An individually worthwhile purpose need not be justified by an employer's return or a course market.
+
+The result is received by the person choosing their development, by those agreeing a joint undertaking, and by the professionals designing or offering learning. It explains which prospective contribution matters, for whom, under which conditions and uncertainties, and why its development is worth pursuing. HCD.1 can then derive the human demand from representative later work; HCD.28 can construct a learning product for the intended audience. Subject-method work supplies the practice's content and criteria, learning design makes its acquisition feasible, and provision establishes the resources and access. These contributions can refine the direction together: discovering that a supposed benefit depends on an unavailable method or exceeds an acceptable burden reopens its basis before further course construction.
+
+Three targets make the professional differences concrete:
+
+| Target being designed or changed | Professional result | Knowledge and practical consequences |
+| --- | --- | --- |
+| A person's connected capabilities | An account of the contributions that person needs, how they depend on one another, and feasible ways to develop or support them. | HCD.1 derives the demand from later work; HCD.2 compares programmes. The person's preparation, purposes, permitted help and ability to participate constrain the design. |
+| A learning programme or product | A coherent route through explanations, practice, feedback and assessment that can support the selected learning. | Subject knowledge determines what is to be learned and what counts as adequate performance; learning and explanation methods determine how to make it learnable under the actual conditions. |
+| The provider organization and its platform | An obtainable teaching and support service with competent participants, access, means, time and workable exceptions. | OCE, operations and HCD.7 connect the provider arrangement to the learning work. A well-designed course can remain unavailable if these contributions are missing. |
+
+An architect working on a person's capability structure can ask how diagnostic judgement, communication and permitted tool use must work together in later practice. A programme architect can ask how the learning experiences and assessments develop those contributions within a feasible route. A provider architect can ask how subject specialists, teachers, facilities and support make that route available. One person may perform all three contributions. The objects, relevant knowledge and results remain different.
+
+The broader phrase architecture of a person or personality may include aspirations, identity, values or other changes beyond this Suite's learning and somatic methods. Recover the intended target and obtain its appropriate grounds. HCD can contribute to a specified capability demand without claiming a complete method for changing a person's life or personality. The person's own choices can also change the target: an adequate joint work result does not remove their reason to pursue an individually meaningful capability.
+
+### HCE.Reference:4.2 - Connect subject expertise, learning design and teaching
+
+The source's methodological vocabulary contains several possible contributions. Developing a subject method asks how the target practice obtains its result. Synthesizing the functional behavior of a selected engineered system is the narrower applied-methodologist contribution explained in Engineering.Reference:0.8.1. Developing a learning method asks how a person can acquire and adapt a needed contribution. Designing a programme, producing its materials, arranging its delivery and conducting a teaching interaction add further work. Recover the object and result when a local title such as methodologist, instructional designer or learning technologist could refer to more than one of them.
+
+Subject expertise determines the important distinctions, valid operations, typical errors and meaningful variation in the target work. A teaching method uses that content to arrange attempts, feedback and correction that can change the learner's capability. Explanation design helps the learner recover the meaning and reasons for an operation. Production and technical provision make the materials and interaction available. None can be inferred from the quality of another contribution.
+
+The teaching team therefore needs sufficient current subject understanding as well as learning expertise. These can be combined in one person or obtained through closely connected specialists. The *Person Engineering* source explicitly allows a subject expert and an instructional specialist to work together. It also distinguishes deep knowledge of a practice from personal performance of every action: a coach can understand and develop a skill without demonstrating every difficult movement. The important requirement is a reliable professional basis for selecting tasks, recognizing performance and returning a useful correction.
+
+Obtaining and sustaining actual participation is another professional contribution. Its object is the person's engagement in the learning actions the arrangement requires. Agreeing an enrolment or explaining an exercise leaves open whether the learner can and will undertake those actions. The teacher's leadership contribution joins knowledge of the intended learning with an understanding of participants' purposes, commitments, workload, available help and experience of the work. An adviser, teacher, facilitator or qualified assistant can supply parts of this contribution; one occupational title is not required.
+
+Make the next learning action and its reason recoverable to the person. Establish a feasible occasion, the needed material and help, and how the learner can raise a difficulty, ask to change the arrangement or decline it. Observe the contribution that the action needs: an attempted diagnosis, a comparison of grounds or a requested clarification. Attendance, enthusiasm and compliance with a reminder establish different things. The useful result is an actual, supported continuation that the learner and teacher can use, or a justified change, pause or refusal with its consequences made explicit. It is not yet evidence of acquired mastery.
+
+When the action is absent, distinguish the causes that would change the remedy. The person may reject the purpose, lack protected time or access, not understand the request, lack a prerequisite, or find the available help unusable. [HCD.3](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd3--diagnose-whether-a-capability-misconception-or-behaviour-limits-work) distinguishes a supported human limitation from demand, method, provision and organizational alternatives. Obtain the relevant explanation or arrangement change, then inspect whether the needed action becomes possible. A diagnosis of low motivation cannot be inferred from an empty submission.
+
+For shared learning, [HCD.26](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd26---regulate-shared-learning) compares intended and actual work, obtains a feasible regulation move and inspects its uptake. HCD.7 supplies missing access and help; subject instruction addresses a demonstrated misunderstanding. When a person's self-regulation is itself a development target, obtain its supported demand and learning method rather than treating every interruption as that deficit. A changed purpose or refusal returns to the participants' decision; a teacher's wish to finish the programme supplies no substitute for it. Agreed work commitments and their consequences remain matters for the authorized participants.
+
+Participation and subject teaching constrain each other. An inaccessible or meaningless task can prevent an attempt; an intelligible feasible task can expose a genuine subject difficulty. A teacher may both restore the learning occasion and give feedback on what happens in it, while an external specialist supplies the subject criterion. Where these contributions are divided, their results must meet in time for the learner's next action. The provider needs to make that connection obtainable, including changes to arrangements that the teacher cannot authorize.
+
+Suppose a provider teaches equipment diagnosis. A subject specialist supplies representative fault situations and the reasons that distinguish a valid inference from an attractive guess. The instructional designer uses these distinctions to construct practice and variation; [HCD.6 and HCD.10](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) develop the relevant task construction. A teacher observes the learner's attempt and uses [HCD.9](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd9---perform-deliberate-practice-with-feedback) to connect feedback with the learner's response and a further attempt when correction requires it. HCD.11–HCD.13 supply performance, transfer and retention judgements when the promised use needs them.
+
+A polished solution can supply a useful explanation while leaving the learning operation undone. Conversely, a difficult exercise with no interpretable feedback can consume effort without developing the missing contribution. A competent teaching arrangement makes the subject criterion, the learner's attempted action and the correction meet. Its result is assessed under the help that will actually be available later; independence from every tool is not a universal objective.
+
+Tutoring and guidance concern another connection: the person chooses or revises a route, interprets difficulty and obtains suitable help. The recipient's perspective and the helper's perspective must remain recoverable. The same person can help others and work on their own development. An AI assistant can supply tutoring contributions where qualified. Changing the speaker of “I” in an instruction does not establish whose aims are being chosen or who acquires the capability.
+
+[HCD.7](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd7---arrange-providers-access-tools-and-ai-support-for-human-capability-development) obtains the actual providers and means. C.32.MWA.PP compares the complete arrangement: integrated expertise, connected specialists, external teaching provision, AI-assisted participation or another suitable way. Include the learner's work and the time required for subject judgement, feedback and exceptions. A platform can share materials or preparation, while a person-specific attempt and response can still require individual work.
+
+### HCE.Reference:4.3 - Revise the professional arrangement when the learning promise changes
+
+The following constructed variations teach how to select the professional question that a changed condition reopens. A lost reason to pursue a mastery, an absent learning action and a lost tool lead to different returns. The local programme decisions make those differences inspectable; the reusable result is the ability to retain adequate contributions while obtaining the one whose grounds or realization failed.
+
+Suppose a provider proposes an attractive new course in writing diagnostic software. Employers express interest, prospective learners register, and the provider can produce clear lessons. Inquiry into the proposed workplace use then finds that those employers already obtain maintained software from a specialist. Their technicians need to judge whether its recommendation fits the observed equipment and when to escalate. The proposed connection between software-writing mastery and that workplace benefit has failed. The educational direction must be reconsidered before better teaching of software writing could justify this course for that use.
+
+The professionals recover the distinct purposes. The employer can consider a programme for supported diagnostic judgement; the subject specialist supplies the relevant decisions and criteria; learning designers and providers compare feasible ways to develop and support them. A learner who wants to become a software developer can retain that different direction with its own grounds and route. The provider can change its offer, investigate another audience or decline to offer a programme. This variation shows why demand for an offer, a learning objective and a person's reason to learn require different evidence and receiving decisions.
+
+Consider a constructed programme for technicians who must diagnose equipment on site. Initially, they will have access to a maintained diagnostic assistant. The later-work demand requires them to recognize unsuitable inputs, supply the relevant observations, interpret the returned recommendation and stop or obtain help when its conditions fail. HCD.1 derives those human contributions; it need not require every technician to reproduce the assistant's entire method unaided.
+
+The professional arrangement still needs the diagnostic method, a qualified assistant configuration, instructional work on the human contribution, accessible practice situations and a provider able to handle exceptions. Subject specialists qualify the diagnosis and its boundaries. Learning specialists develop the practice; technical contributors provide and maintain the assistant; the provider makes their work obtainable. A shared result depends on their connection. The learner performs the selected learning work.
+
+Now suppose the technicians accept that purpose but the planned first practice produces no learner attempts. Interviews and the scheduled work show that service calls occupy the whole allocated window; one technician also cannot access the cases. The immediate missing contribution is an obtainable learning occasion. The provider restores access, and the employer and technicians agree a protected window or a different feasible route. Repeating the explanation or assigning harder cases would leave these conditions unchanged. If the window cannot be obtained, retain a supported service arrangement or revise the promise about when personal capability will be available.
+
+In the restored session, a facilitator discovers that a shared assistant has been giving the diagnosis before the technicians compare the observations. The group has obtained answers while its intended learning action remains absent. The facilitator makes that discrepancy visible and asks the technicians to choose which observations the assistant needs and which conditions would require escalation. They can then obtain its recommendation and assess it. The facilitator examines whether the technicians now supply and discuss their required contributions. HCD.26 supplies this regulation of shared work; HCD.9 supplies feedback on the resulting attempt. Further subject help is selected from what the attempt reveals. A delivered prompt alone would establish neither participation nor learning.
+
+If a technician instead disputes the usefulness of this direction or declines the proposed undertaking, return to that purpose and the available agreement. Additional exercises do not settle the disagreement. The variation separates obtaining participation from changing a person's capability: restoring a feasible occasion, revising an unhelpful prompt and reconsidering a disputed purpose obtain different results, each received by different next work.
+
+Now the organization changes the field conditions: some sites cannot provide the assistant, while the service promise still requires diagnosis there. The changed support has changed the human demand for those sites. Compare an offline qualified tool, different qualified help, a narrower field-service promise and development of the technician's own diagnostic contribution. HCD.2 and C.32.MWA.PP compare these complete alternatives. The chosen option determines what learning, support and qualification are actually needed.
+
+If the choice requires personal diagnostic capability that the technicians do not yet have, the programme must now develop and examine that contribution. Merely removing the assistant from the old final test can reveal failure; it supplies no learning route. The subject specialist must expose the distinctions the learner needs, the instructional designer must arrange suitable practice and feedback, and the provider must make it feasible. Adequate earlier learning can be retained.
+
+A different change produces a different return. If the diagnostic method itself changes while support remains available, subject work first determines which inferences and criteria changed. Then the explanatory materials, assistant configuration, teacher preparation and affected learner contributions must be reconsidered. If only the platform's access fails, repair or replace provision before assuming every participant needs retraining. If a better AI configuration can supply a previously scarce teaching contribution, qualify it for the required observations and feedback and compare the new whole arrangement.
+
+The result holder remains decisive. A good joint diagnosis establishes the service result under its conditions. A person's acquired capability requires evidence of that person's contribution. A reliable provider arrangement requires evidence about the joined work and support. A revised model, prompt, memory or tool changes a technical configuration by its own mechanism; it does not establish human learning. The shared professional account connects these results while preserving their different methods of change.
+
+This is why transferring the engineering map to education requires subject reconstruction. The broad questions of use, architecture, realization, operation and provision remain useful. Human learning, agency and the professional interpretation of performance determine what those questions mean here. The provider's organization, the programme's design and the person's capability can be developed together, with changes flowing among them through their actual dependencies.
 
 ## HCE.Reference:5 - Why a specialized Suite rather than one larger DPF?
 
@@ -17769,7 +18627,7 @@ A human target does not make every means of changing a person available in HCD o
 | Rhythmic relations or their learning | [Embodied Rhythmics (RHY)](../EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md) supplies the rhythm-specific account. RHY.12 develops human rhythmic capability and RHY.13 examines transfer, retention and support; the full field also serves technical and mixed performers. |
 | Music or dance technique, performance or cultural continuation | [Music and Dance Practice Engineering (MDPE)](../MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) supplies its artistic and cultural constructions. It determines the practice result that a human contribution must serve, while wider recognition and reproduction remain separately examined. |
 | Organizational capability or its continuing direction and provision | [Management (Management DPF Suite)](../Management%20DPF%20Suite/README.md) addresses the organized undertaking. Developing one participant may contribute, but does not establish the organization's capability, commitments or authority. |
-| A robotic or technical capability | [Engineering (Engineering DPF Suite)](../Engineering%20DPF%20Suite/README.md) supplies the applicable system construction. A missing robot-learning or controller Method still requires its specialist source; a general systems entry does not promise every technical implementation. |
+| A robotic or technical capability | [Engineering (Engineering DPF Suite)](../Engineering%20DPF%20Suite/README.md) supplies the applicable system construction. A missing robot-learning or controller Method still requires its specialist source. |
 | A physiological, psychological or clinical change outside the described learning and somatic Methods | Obtain the competent specialist contribution required by the actual target. [HCD's clinical unlike case (HCD.Application:9)](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcdapplication9---clinical-unlike-case---return-diagnosis-and-treatment-to-their-owner) returns diagnosis and treatment to their proper practice. This edition does not supply those interventions merely because they may affect capability. |
 
 The distinction between target and task also matters within human work. Personal management can regulate current priorities and activity without pursuing capability change. Pedagogy, adult education and coaching can provide different learning, advising or regulating contributions. A profession, service label or learner's age does not alone select the mechanism or establish the required expertise. Use the actual result and conditions to identify the contribution; keep the unprovided result visible.
@@ -17782,7 +18640,7 @@ The discipline retains its identity while particular theories, teaching techniqu
 
 A replacement contribution must preserve the relations on which its receiving use relies. A different movement-teaching Method can replace a SOM contribution for a particular programme when it supplies the required bodily action, retains the relevant whole-task conditions and supports the needed judgement. The words used to describe sensations can differ. HCD.5 and HCD.14 supply the corresponding Method choice and evidence-based revision.
 
-Changes run in both directions. A new observation can revise the bodily explanation or the programme; a changed task can invalidate the former test; a changed helper can alter what the person must supply. Compatible results remain usable while the affected assumption is reconsidered. The existence of a revised description does not establish a new personal capability.
+Changes run in both directions. A new observation can revise the bodily explanation or the programme; a changed task can invalidate the former test; a changed helper can alter what the person must supply. Compatible results remain usable while the affected assumption is reconsidered.
 
 This specialization can contribute to a larger engineering arrangement joining human, organizational and technical capabilities. Each holder's means of change and evidence remain identifiable. A successful service can require all three while still leaving a separate question about what one human can do. The broader system's purpose and acceptance therefore do not replace the human result specified here.
 
@@ -17850,7 +18708,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 ## Practical entries
 
-These are selected examples of use, not a catalogue or a prescribed course. Bring the movement and question you actually have. Use the Table of Contents to find a pattern when none of these examples fits.
+These are selected examples of use. Bring the movement and question you actually have. Use the Table of Contents to find a pattern when none of these examples fits.
 
 You can ask an assisting agent: “Explain this and give me comments in the language of my work, without framework jargon.” The agent works from your descriptions and observations, including what you feel and do. Choosing an unfamiliar exercise requires appropriate movement instruction.
 
@@ -18518,7 +19376,7 @@ Further architectural and source sections: [IS.Reference:11 - Supplier availabil
 
 # IS.Readme - Find the first useful contribution
 
-Implementation Facilitation helps practitioners, organizations and affected people make an evidence-informed practice usable in its setting and develop their ability to conduct subsequent changes. Enter at the missing contribution; a sufficient local answer can be enough. The examples below show ordinary entries, not a catalogue or the field boundary. Use the [pattern index](#table-of-contents) for a different question.
+Implementation Facilitation helps practitioners, organizations and affected people make an evidence-informed practice usable in its setting and develop their ability to conduct subsequent changes. Enter at the missing contribution; a sufficient local answer can be enough. The examples below show ordinary entries. Use the [pattern index](#table-of-contents) for a different question.
 
 **A tool is available but cannot be used.** A practitioner tries to compare two source editions and discovers that the older one cannot be opened. Start with IS.2. Recover the failed input and obtain the source owner's access result. If that makes the already understood operation possible, the useful answer can stop there. If the source does not exist, return the target operation to its subject owner; another invitation to use the tool will not supply it.
 
@@ -18624,7 +19482,7 @@ A.3.1.MI supplies a general introduction Method: an implementer can use it direc
 
 This framework does not supply each target profession's technical Method, a universal learning theory, every organization's design or a general development strategy. It tells the support practitioner how to obtain and use the needed contribution, keep its conditions intact, and return the work when it cannot be supplied. A provider should reduce a promise that depends on unavailable expertise rather than fill the gap with a procedure name.
 
-The short entry routes foreground the receiving work, helper contribution and next decision. They omit the detailed technical, learning and organizational constructions supplied by the pattern bodies and the external practices in IS.Reference:1. Return to those bodies when the shorter account leaves an operation, condition or evidence claim unresolved. The examples illustrate selected ways of combining the Methods; they do not define the field's coverage.
+The short entry routes foreground the receiving work, helper contribution and next decision. They omit the detailed technical, learning and organizational constructions supplied by the pattern bodies and the external practices in IS.Reference:1. Return to those bodies when the shorter account leaves an operation, condition or evidence claim unresolved. The examples illustrate selected ways of combining the Methods.
 
 ## IS.Reference:8 - Obtain the external contribution
 
@@ -19132,13 +19990,21 @@ Use A.3.1.MI:4.5 when the proposed adaptation requires the fuller delivery–mec
 
 Distinguish the support strategy from the target. Changing the time of a briefing or the availability of help can leave the target unchanged. Replacing its decision criterion, accepting a different input interpretation or removing a decisive comparison can change it. Preserve the proposed function and the evidence for its actual fulfillment separately; unchanged intended function does not prove unchanged Method identity.
 
-#### IS.3:4.4 - Construct the local way with the people who will use it
+#### IS.3:4.4 - Construct the local way with its recipients and providers
 
 Bring a representative input to the intended performer and receiver. Work through the critical operation together. Ask the performer to show where the explanation, input, tool or assistance enters. Ask the receiver to show what they must obtain to continue.
 
 Use the conversation to change the construction. If an instruction requires information the performer cannot access, obtain that input, select a compatible operation or return the target condition to its owner. If the result arrives too late, change the timing or obtaining way. If the participant's objection identifies a harmful consequence, compare a different arrangement rather than relabel the objection as resistance.
 
+Distinguish the recipient, helper and sponsor where their undertakings differ. The recipient needs to identify or examine the difficulty, choose what help to accept, supply a relevant attempt or input, perform their own contribution and use the return. The helper needs to establish the receiving need, offer a contribution they can actually supply, perform it or arrange its provider, inspect its effect and revise or conclude the engagement. A sponsor can provide resources or hold authority without being the learner or the person receiving confidential help. Obtain the actual compatible undertakings; silence, payment or attendance does not establish all of them.
+
+Select the interaction by the result. Expert performance can supply current work. Joint work can combine interpretations and expose a consequential operation. Teaching and coached practice aim to change the recipient's capability. Facilitation can help participants make and coordinate their own choices when the subject knowledge is available. Leadership can obtain a feasible role contribution. Condition repair can make an existing ability usable. Several can be connected, but their different results and professional requirements remain visible.
+
+For example, an expert reviewing a forecast can correct this forecast, help its author learn to judge later forecasts, or discover a defect in the forecasting Method. Work through one consequential choice and ask which result the undertaking requires. If the author must learn, obtain the author's own attempt and useful feedback. If only today's result is required, competent provision may suffice. If the Method is unsuitable, return to its subject owner. A routine service need not become a learning programme, and a learning promise cannot be discharged solely by expert output.
+
 Make the first-use instruction concrete enough to act: how the relevant situation is recognized, what input is needed, what the performer does with it, how they inspect the result and when they seek help, return or stop. Put that instruction where the action occurs. A.3.2.DE supplies a fuller description-construction Method when the reusable explanation is the missing contribution.
+
+The local way must remain intelligible from both positions. The recipient should know what they must do, what the helper supplies and how to question an unsuitable contribution. The helper should know which missing result they own, which conditions others provide and where a disagreement returns. Use the actual human or technical participant's capabilities and authority. An AI acknowledgement does not establish human understanding or an unlimited organizational commitment.
 
 Agree only the local variation that the target's qualification permits. A simplified input display may preserve the needed comparison; a default answer that hides the relevant difference may not. When the equivalence is unresolved, retain a proposed variant and obtain subject and A.3.1.MV judgement. A convenient tool configuration cannot settle that question by itself.
 
@@ -24101,7 +24967,7 @@ The financial relations of corporate activity and methods for valuing investment
 
 The connected cases below follow a financial question through the results it needs: dated cash into funding and execution, the value of an acquired interest into a transaction comparison, and a changed receipt into a treasury response. Enter where the missing result lies and reuse adequate supplied accounts. The short project-value example at the end also shows where a direct calculation can finish.
 
-These constructed examples do not define the framework's coverage. Use the Table of Contents for a known PatternID or another financial question. When working with a colleague or assistant, describe the payment, investment or exposure and the answer you need in ordinary language.
+These are constructed examples. Use the Table of Contents for a known PatternID or another financial question. When working with a colleague or assistant, describe the payment, investment or exposure and the answer you need in ordinary language.
 
 ### FIN-E1 - A profitable order leaves a day-7 cash gap
 
@@ -25078,696 +25944,4 @@ A corporate average is usable for a project only insofar as the valued activity 
 
 For a corporation with several activities, use the relevant business contribution rather than the average exposure of unrelated divisions. The bottom-up construction below allows a project without traded equity to use evidence from comparable activities. A new project serving different customers or operating with a materially different cost structure may need its own comparison. Explain the difference before deciding that finer estimation is worthwhile; numerical precision cannot rescue an economically poor peer.
 
-Distinguish the uncertainty of the estimate from the underlying investment risk. An imprecisely estimated beta is a reason to inspect the sample, compare an alternative estimate or carry a range. Raising the central rate merely because the analyst is unsure does not identify the price of the actual risk. A larger peer set can reduce some estimation noise while introducing less comparable activities, and common source errors do not vanish through averaging.
-
-Account for changes in business mix, contract protection and operating conditions over the valued horizon. A past regression can describe exposure that the proposed operation no longer has. In a cross-border activity, currency matching does not by itself settle the risk of customer demand, enforceability, restrictions or transfer of proceeds. Model the relevant operating and payment consequences and obtain an evidenced risk treatment; place of incorporation alone does not determine a universal surcharge.
-
-Retain the economic reason for the chosen estimate so that a changed project can be reassessed. A rate copied without that reason gives the next analyst no way to tell whether a larger plant, a long-term offtake agreement or a different customer group changes the basis.
-
-
-
-#### FIN.5:4.4 - Recover business risk before transferring a beta
-
-
-For a listed comparable business, obtain aligned stock and market total returns, including distributions, for the same periods. Subtract each period's risk-free return to obtain excess returns. If x is market excess return and y is the claim's excess return, estimate beta as Σ[(x−mean x)×(y−mean y)] / Σ[(x−mean x)²]. This is the regression slope. The same calculation can estimate a traded debt claim's beta when suitable return data exist. Alternatively, obtain an estimate with those definitions. Examine the window, market benchmark, infrequent trading and business changes before using it.
-
-Choose peers for their operating exposure and establish the financing policy underlying each estimate. Use financial statements, repayment terms and supported refinancing assumptions to distinguish a fixed amount from a market-value target and its reset dates. Then select the project's forward policy from FIN.10–FIN.11. A matching current D/E ratio alone does not establish a matching policy.
-
-Let a express the financing model's adjustment in the following relations. Two illustrative choices are:
-
-| Financing and tax-shield model | Factor a |
-| --- | --- |
-| Permanent fixed debt amount; constant usable tax rate t; tax savings have debt risk. | 1−t |
-| Debt reset each year to a constant share of market value; constant usable t and debt return kD; the next year's tax savings have debt risk, while later debt resets follow business value. | 1−t×kD/(1+kD) |
-
-The permanent-debt case values its recurring tax savings at t×D. Annual resetting fixes only the coming year's borrowing; subsequent amounts depend on business value. Both models require usable deductions and treatment of additional financing frictions. The examples below stipulate proportional loss-sharing and tax-exempt debt cancellation, with the deductions priced at the expected debt return. With risky debt, verify those loss and tax conditions; another treatment can change the tax-shield discount rate. [The policy derivation, especially equation 11 and footnote 9][ALS-POLICY], explains those conditions. A finite fixed loan does not satisfy the permanent-debt premise; use its dated financing effects in step 5. If the actual policy or shield risk is unsupported, obtain that basis or keep the valuation conditional.
-
-For each peer, remove its financing effect as βU = [βE + βD×a×D/E] / [1 + a×D/E]. Apply the target's own factor and debt estimate as βE = βU + (βU−βD)×a×D/E. Here βU is unlevered business beta, βE equity beta and βD debt beta. Set βD to zero only when negligible debt market risk is a justified approximation.
-
-Combine relevant business estimates only after removing their financing effects. Material excess cash or a different business mix needs separation; revenue weights need not equal business-value weights. Use a supported debt-beta estimate or a range when debt risk matters. [The fuller bottom-up-beta treatment][DAM-BETA] develops peer selection and combination; the policy choice above qualifies its tax-adjusted transfer. Compare the resulting valuations when more than one financing policy remains plausible. An approximation cannot settle the decision when the supported alternatives change its result.
-
-
-
-#### FIN.5:4.5 - Use discount factors and financing effects on compatible grounds
-
-
-A single annual rate is a useful compression only when the valued cash and financing model support it. For deterministic annual forward discount rates r1 through rt, the discount factor to time t is 1/[(1+r1)×...×(1+rt)]. A time-t spot rate zt instead gives 1/(1+zt)^t. Do not treat a quoted spot rate as a one-year forward rate and compound both adjustments. For risky cash, use the corresponding supported pricing factors or model; the risk-free term structure alone does not supply them.
-
-When risk changes over time, identify which remaining claim is exposed to which conditions before selecting its pricing model. A fixed contractual payment, an uncertain operating receipt and an exercisable option can have different risks even when they occur on the same date. Value materially different components on their matched grounds and combine their present values. FIN.8 supplies the changing contingent payoff of an option.
-
-For a certainty-equivalent approach, obtain the amount certain at each date that has the same value as the risky claim, then discount that amount using the matching risk-free factors. The risk adjustment needs a supported model; a discretionary haircut is not enough. For an expected-cash approach, use the required expected-return model that prices those cash flows. Keep the two representations distinct through the calculation.
-
-Do not apply an increasing “risk rate” indiscriminately to unavoidable future costs. A higher positive discount rate reduces the present magnitude of a negative payment and can make an adverse obligation appear cheaper. Establish the payment's own risk and timing. Similarly, a bond yield computed from promised payments includes a different relationship between price, default losses and receipts from a required return computed on expected payments. When losses matter, obtain the expected payment/recovery account and its matching pricing basis rather than transferring the promised yield unchanged.
-
-APV is especially useful when the financing schedule must remain visible. It separates operating value from the usable deductions, subsidies, issue costs and other financing effects that change value. Value each effect once with its own timing and risk. Adding a distress estimate already included through lost customers or recovery flows would count that consequence twice. Omitting such effects merely because a tax-shield calculation is precise would overstate the benefit of borrowing.
-
-Finally propagate a defensible range into the receiving decision. In the worked case below, a tiny rate difference changes the NPV sign. More displayed decimals cannot settle uncertain debt policy or business comparability. Return the rate's grounds and the condition that would change the choice; FIN.11 decides the financing mix and FIN.12 determines what can actually be obtained.
-
-### FIN.5:5 - Archetypal Grounding
-
-**Combining supplied inputs.** All numbers here are constructed. Suppose the supplying analysis has already qualified equity return 9% (3% + beta 1.2×premium 5%), debt return 6%, market equity 60, debt 40 and a usable 25% debt-tax adjustment for the receiving valuation. Their WACC is 0.6×9% + 0.4×6%×0.75 = 7.2%. Holding the returns and weights fixed, removing only that tax adjustment gives 7.8%. These computations combine supplied inputs; constructing them for another business or financing policy requires the following work.
-
-**Constructing a project rate.** Take a peer with equity beta 1.15, debt beta 0.6 and market D/E of 0.5. Stipulate that it maintains a permanent fixed debt amount and that its constant 25% usable tax savings have debt risk. Its factor is therefore 0.75, giving βU = (1.15 + 0.6×0.75×0.5)/(1 + 0.75×0.5) = 1. Assume comparable operating exposure and no material excess cash.
-
-The project instead resets debt each year to 40% of the remaining project's market value, with final repayment at year 2. Assume no additional financing costs in either project policy. Use the annual model's stated tax and loss-treatment assumptions, a flat 3% risk-free curve, market premium 5%, debt beta 0.6 and matched debt return kD = 3% + 0.6×5% = 6%. The factor becomes 1−0.25×0.06/1.06 = 0.985849. With D/E = 40/60, equity beta is 1 + (1−0.6)×0.985849×40/60 = 1.262893, equity return is 9.314465%, and WACC is 7.388679%.
-
-Apply FIN.6 to an investment of 1,000 and expected after-tax operating cash flows of 556 at each of the next two year-ends, before financing payments. NPV at the constructed annual-policy rate is −1,000 + 556/1.07388679 + 556/1.07388679² = −0.13, rounded. The break-even rate is about 7.379143%. Using the earlier supplied 7.2% would give +2.48, but that earlier input does not establish the annual-policy rate for this business. Using the 6% debt return gives +19.37 and prices the wrong claim. The isolated 7.8% sensitivity gives −5.78.
-
-**Changing the financing policy.** The annual-policy valuation implies initial debt of 0.4×999.868382 = 399.947353. Now hold that same amount until final repayment in year 2, instead of resetting it in year 1. Assume the expected tax savings are 0.25×0.06×399.947353 = 5.999210 each year, priced at the debt return under the stipulated tax/loss treatment. The unlevered required return is 3% + 1×5% = 8%. APV is 556/1.08 + 556/1.08² + 5.999210/1.06 + 5.999210/1.06² = 1,002.49. NPV is +2.49. This is a finite schedule calculation; the permanent-debt factor was used only to recover the stipulated peer's business risk. If the project's debt policy is unresolved, these differing signs require a conditional recommendation or resolution of that policy before choosing on value.
-
-**Changing business risk.** Return to annual debt resetting, but use a supported unlevered beta of 1.4 for a more cyclical business. Hold the illustrative debt risk, financing share and other model assumptions fixed. Equity beta becomes 1.925786, equity return 12.628931%, WACC 9.377358%, and NPV −26.92. This adaptation requires the project's operating-risk estimate. An actual leverage change would also reopen the debt estimate. The valuation does not establish funding access or authorize investment.
-
-### FIN.5:6 - Bias-Annotation
-
-Quoted market data may be stale, incomparable or unavailable for a private corporation. A model can conceal judgment in its beta, premium or target leverage. A narrow peer set can be noisy; a broad set can describe the wrong business. Expose action-changing uncertainty instead of reporting extra decimal places.
-
-### FIN.5:7 - Conformance Checklist
-
-Do the claim, currency, inflation, tax and timing bases match? Can another analyst recover how the risk inputs and financing weights were obtained? Does a peer comparison separate operating from financing risk using its own debt policy? Does the target calculation use the target's policy and tax-shield risk? Is the tax benefit usable under the assumed conditions? Do plausible changes alter the valuation or next action? Can the reader distinguish the estimated investor return, management's chosen acceptance minimum and the terms of a borrowing offer?
-
-### FIN.5:8 - Common Anti-Patterns and How to Avoid Them
-
-Using book weights merely because they are easy to find can misstate the relevant financing mix; recover suitable values or qualify the estimate. Adding a risk premium after already making the same risk adjustment to cash flows double-counts it; identify where each effect enters. Copying a peer's equity beta into a differently financed project transfers the peer's financing risk as well as its business exposure.
-
-### FIN.5:9 - Consequences
-
-The valuation has an interpretable rate and sensitivity range. A rate range can support a robust choice or identify the uncertainty on which the choice turns. The analyst can request the particular missing input instead of substituting an unsupported corporate average; financing access still depends on the actual terms and conditions.
-
-### FIN.5:10 - Architectural Rationale
-
-The required return expresses the opportunity cost of committing capital to the valued risk. Equity holders receive what remains after senior claims, so the same business can have different equity risk under different financing. Separating business exposure from financing explains both the peer adjustment and why a low debt return cannot price the whole operation.
-
-The debt policy also determines future deductions. A fixed borrowing amount and an amount reset with business value expose those tax savings to different risks. That is why policy selection precedes beta transfer. WACC is a convenient operating discount rate when its model fits; APV keeps dated financing effects explicit when the fixed-rate representation does not. The choice depends on the financial arrangement and tax basis, not on which calculation gives the preferred NPV.
-
-### FIN.5:11 - SoTA-Echoing
-
-[OpenStax 2e's WACC treatment][OS-WACC] develops the weighted calculation and estimation uncertainty. CFA Institute's public [2026 cost-of-capital discussion][CFA-COST] emphasizes model, financing and tax choices; its [private-company discussion][CFA-PRIVATE] qualifies transfer to another valuation setting. Those public discussions frame the choice.
-
-Damodaran's historical explanations develop [benchmark matching][DAM-RF], [return inputs][DAM-INPUTS], [business-risk transfer][DAM-BETA] and [separate financing effects][DAM-APV]. Arnold, Lahmann and Schwetzler's [2017/2018 analysis][ALS-POLICY] makes the financing-policy condition operational. FIN.5 uses those model distinctions with current application data and the actual tax basis; historical quotations and numerical proxies do not establish them.
-
-### FIN.5:12 - Relations
-
-FIN.4 supplies cash flows; FIN.6–FIN.8 use matching rates. FIN.10 supplies actual financing terms, FIN.11 compares financing mixes, and FIN.12 tests access constraints. FIN.17 refreshes changed inputs; FIN.18 handles a material change in rate-estimation method.
-
-### FIN.5:End
-
-## FIN.6 - Value Capital Projects
-
-**Type:** Method
-
-**Status:** Stable
-
-### FIN.6:0 - Use this when
-
-The corporation can invest in a project and needs to know what it adds relative to the relevant alternative. Construct incremental project cash and value it on matching grounds. If sufficient cash flows and discount factors are already supplied, start with the NPV calculation. Competition for scarce capital among several projects uses the result in FIN.9.
-
-### FIN.6:1 - Problem frame
-
-The analyst values a specified project alternative against a feasible baseline. Familiarity with financial statements, compounding and present value is assumed; the construction below supplies the project-specific cash-flow choices. FIN.4 provides missing projections and reconciliations.
-
-The result is a financial assessment of incremental consequences. Operating feasibility, available funding and authorization require their own grounds.
-
-### FIN.6:2 - Problem
-
-Accounting return, payback and gross revenue can favor a project whose incremental value is negative. A project account can omit value lost elsewhere in the corporation, treat a past expense as a future payment, or assume that working capital and assets turn back into cash merely because the forecast ends.
-
-### FIN.6:3 - Forces
-
-Capture consequential cash effects without building an unnecessarily detailed model. Compare value over time while exposing uncertainty, strategic dependencies and limited funding.
-
-### FIN.6:4 - Solution
-
-1. **Choose the comparison.** Specify the project and a feasible baseline: continue, replace, defer, stop or another actual alternative. Compare both over dates that include their material consequences. Obtain adequate operating quantities, capacity and service consequences; a technically impossible plan has no actionable investment value.
-2. **Construct the difference in cash.** For each alternative, project the receipts, operating payments, taxes, investment and ending consequences at their expected dates. Use the construction below when an account supplies earnings rather than cash. Subtract baseline cash from project-alternative cash at each date. Include effects elsewhere in the corporation, including displaced business and the best feasible use of a resource committed to this project.
-3. **Match the claim and financing basis.** For an operating valuation, use after-tax cash before financing flows with FIN.5's matched valuation basis. Do not subtract new borrowing's interest and principal from cash discounted at WACC. A finite debt schedule may instead require FIN.5's separately valued financing effects. For an equity valuation, include new borrowing and subtract debt service and other prior-claim payments, with the actual financing-related tax change, then use the corresponding equity return.
-4. **Value the dated difference.** NPV is the sum of incremental cash multiplied by factors bringing it to the valuation date. With a constant annual rate r, a flow CF at year t has present value CF/(1+r)^t; include the initial outlay at t = 0. Use date-specific factors when irregular timing matters. When components need different risk bases, value them on their matched grounds before combining value differences. Separate disposal and runoff from continued operation; obtain a supported continuing value from FIN.7 when activity remains beyond the forecast.
-5. **Find what can change the answer.** Solve for a decision-changing input or examine an adverse case. A sensitivity changes one assumption; a scenario combines mutually consistent changes. Rebuild affected taxes, working capital, ending effects and, when risk or financing changes, the discount basis. Use probabilities only when they support the intended expected-value claim. A supported range that crosses the decision threshold leaves the recommendation conditional.
-6. **Use supplementary measures for their own questions.** IRR solves for a rate that makes NPV zero; payback locates recovery of the initial outlay. IRR can misrank mutually exclusive projects of different scale or timing and can be multiple or absent for unusual cash-flow signs. Ordinary payback omits time value and flows after recovery; discounted payback still omits later value. Accounting measures answer an earnings question.
-7. **Return the value and its conditions.** Include the baseline, cash and return basis, and the threshold or uncertainty that changes the recommendation. Obtain valuable exercisable flexibility through FIN.8 and interactions or capital rationing through FIN.9 when material. FIN.2 separately tests whether the payments can be funded.
-
-
-
-#### FIN.6:4.1 - Construct the project cash account
-
-
-Start with the decision the corporation can still change. A past irrecoverable study cost cancels from the comparison. Its future tax effect also cancels if both alternatives obtain it; retain a refund, deduction or other future consequence that differs. An allocated overhead cancels only when taking the project leaves the actual resource commitment unchanged. For cannibalized business, subtract the contribution lost after avoided costs, not automatically its gross revenue. For a resource with another feasible use, include the cash forgone under that use. A with/without projection already containing that loss needs no second opportunity-cost charge.
-
-A compact bridge is available when the account's only noncash charge is depreciation and the relevant taxable income is taxed at a fully usable rate τ in the same period:
-
-FCF_t = (R_t − C_t − Dep_t) × (1−τ) + Dep_t − Capex_t − (NWC_t − NWC_(t−1)).
-
-Apply it to each alternative and subtract their resulting flows. R and C are period revenue and operating cost before depreciation, Dep is the tax depreciation used in this simplified account, and Capex is the dated capital payment. NWC is the operating receivables and inventory less operating payables used in the projection; cash, debt and tax balances are outside this bridge. Its change is over time within one alternative, distinct from the comparison between alternatives. If other operating balances matter, include their cash effects explicitly.
-
-Depreciation reduces the tax base but is added back because it is not another payment for the asset. If tax depreciation, deductible costs, losses or payment dates differ from the shortcut's assumptions, replace the formula's tax charge with the actual unlevered cash-tax schedule. Obtain the applicable tax treatment and use deductions only when the corporation can realize them. Capital and working-capital payments occur when needed, including before operations begin. A direct receipt/payment forecast that already includes collections and supplier settlements needs no additional working-capital subtraction.
-
-At a finite ending, estimate realizable asset-sale proceeds, their taxes, recoverable working capital, and closure payments. Include only recovery supported by the runoff: an uncollectible receivable is not a terminal receipt. If the activity continues, its continuing value needs the investment and working capital that sustain it. Do not also liquidate those same continuing assets in a separate terminal inflow.
-
-
-
-#### FIN.6:4.2 - Make the baseline and project boundary economic
-
-
-The relevant comparison is what would happen with the action versus the attainable continuation without it. “Without” need not mean unchanged sales forever. Competitor entry, asset wear, contractual commitments and maintenance can change the baseline even if the corporation takes no new initiative. A product launch should bear the loss of existing contribution it actually causes, rather than every decline that would have occurred anyway.
-
-Use operating evidence to establish those effects. A new machine may reduce scrap, require retraining and cause a shutdown before it produces savings. Include each consequence at the time it changes money. A proposed productivity improvement is not a realized saving until the forecast explains which resource commitment, purchasing or opportunity changes. If staff time is freed but payroll and other feasible uses do not change, an allocated labor saving is not yet an incremental receipt. The operating account can still show a useful capacity gain; FIN.9 considers the value of its attainable uses.
-
-For a scarce resource, compare its feasible alternative use. Cash obtainable from selling an asset, rent from an available tenant and contribution from another use are different alternatives, not charges to stack together. Choose the relevant forgone continuation and include it once. If a with/without account already includes the alternative's lost cash, do not subtract another imputed rental or sale amount. A resource with no attainable alternative can have a low immediate opportunity cost even when its historical purchase price was high.
-
-Specify the smallest project boundary that captures consequential dependencies. Infrastructure needed by several products may require a combined investment comparison; charging its whole cost to the first proposal and ignoring the later uses can misstate the choice. Conversely, calling all hoped-for later projects part of the first one can credit benefits without their investment or feasible access. FIN.9 compares the whole combination, and FIN.8 tests the contingent later opportunity and its acquisition route.
-
-Keep the timing of the decision visible. A study already paid for can be irrelevant to the next commitment while remaining relevant to whether the corporation's whole development program is worthwhile. Ignore the sunk payment in the forward choice, but do not erase it from learning about that earlier policy. A cancellation fee, recoverable deposit or future tax consequence can still differ now even though the associated contract or expenditure began earlier.
-
-
-
-#### FIN.6:4.3 - Treat working capital, replacement and endings as dated consequences
-
-
-Working capital often has to be provided before the sales it supports. Establish the required inventory, credit sales and supplier terms, then forecast balances and their cash movements through FIN.4. For each alternative, calculate the change over time; only afterward take the difference between alternatives. A continuing increase in sales can require continuing investment in receivables and inventory, so a cash margin alone does not represent all money distributable.
-
-At startup, distinguish amounts already tied up under the baseline from extra amounts caused by the project. At shutdown, model the actual collection and settlement process. Recovering inventory, receivables and deposits can take several periods and incur losses or tax. Settling payables and closure obligations can require cash after sales stop. A terminal line equal to the opening working-capital investment is justified only when that amount is actually recoverable under the case conditions.
-
-A replacement decision includes the old asset's attainable continuation and the new asset's installation, service and disposal consequences. The old purchase cost is sunk, but sale proceeds, a changed tax payment, avoided maintenance or remaining service can matter now. An accounting write-off alone is not a cash payment; its actual tax or contractual effects may be. FIN.9 compares unequal service lives and available replacements when those choices are live.
-
-When operations continue beyond the explicit forecast, value the continuing activity through FIN.7. That activity must retain the capital and working capital needed for its cash production. A liquidation recovery and a going-concern terminal value are alternative treatments of the same resources unless the valued activity explicitly excludes the assets being sold. Make the boundary clear before adding either amount.
-
-
-
-#### FIN.6:4.4 - Interpret NPV and competing measures
-
-
-NPV expresses the change in value at the comparison date after compensating capital at the matched opportunity cost. A positive NPV supports taking the project over its stated baseline on that financial basis. It does not prove that the project is the best of all mutually exclusive choices, that the cash can be raised, or that unmodeled obligations are satisfied. Those questions can require FIN.9, FIN.2 or the responsible practice.
-
-Values can be added when the components' cash, interactions, claims and pricing grounds have been made compatible. The same is not true of IRRs: a percentage discards the scale of the value increment. A small high-percentage project can contribute less total value than a larger lower-percentage one, while limited capital can make a combination preferable to either ranking. Use the actual alternative cash and constraints.
-
-For the conventional pattern of one initial outlay followed by nonnegative receipts, an economically relevant IRR can summarize the break-even constant rate. With later cleanup payments, additional investment or financing-like flows, the NPV profile need not decline monotonically with the rate. Several roots, or no useful root, may exist. Compute NPV at the warranted pricing basis and inspect the profile if the rate dependence matters; selecting the root that gives a favorable recommendation has no economic justification.
-
-Ordinary payback accumulates undiscounted receipts until the initial outlay is recovered. Discounted payback uses discounted flows but still stops counting later consequences. These measures can communicate capital exposure or a management recovery requirement. Neither establishes full value, and a project can recover quickly before incurring a major closure cost. If an actual constraint concerns payments by a date, use the dated liquidity and financing account rather than assuming a payback cutoff supplies it.
-
-A modified return measure needs explicit financing and reinvestment assumptions. It may be useful for communication, but it does not create those opportunities or supersede the underlying value comparison. Computing NPV itself does not require the corporation actually to reinvest each intermediate receipt at the discount rate. Reinvestment opportunities become explicit alternatives when they are part of the decision; a chosen terminal-wealth calculation must state its own assumptions.
-
-
-
-#### FIN.6:4.5 - Adapt the evaluation when uncertain facts or later choices matter
-
-
-First identify what could change the cash or chosen alternative: price, volume, capacity, the feasible baseline, construction delay, investment cost, tax use or financing policy. A break-even calculation asks how far a specified input can move before the comparison changes. It does not state the probability of that movement. For an input related to other drivers, recompute their consequences in a coherent scenario rather than holding a physically incompatible combination fixed.
-
-Distinguish a probability-weighted expected value from the NPV of a central planning case. FIN.4 explains why nonlinear capacity costs and timing can make them differ. A scenario can be useful without probability weights, but its existence alone cannot support an expected-return conclusion. More simulated trials reduce numerical sampling error in a stated model; they do not validate its causal relations or input distributions.
-
-Ask which decisions remain available after information arrives. A fixed plan that continues investing after failure is different from a stage-gated plan that can stop. FIN.8 constructs the latter using only information available at each decision. Do not credit its avoided losses to a fixed project forecast and then add the option's full value again. The project result should identify whether it already contains the adaptive policy.
-
-Separate uncertainty that can be reduced in time from uncertainty that must be borne. A test is worth considering when it could change an important commitment and its expected decision gain exceeds its cost and delay on supported grounds; C.11.DUA supplies the inquiry comparison. If information cannot arrive before commitment, report a conditional range or compare a feasible smaller or delayed action instead of assuming future knowledge today.
-
-Return the substantive reason for the comparison, not just its sign: the baseline it beats, the cash effects that drive the gain, the threshold that could reverse it and the actionable limitation. In the worked case, the room's obtainable rent changes the opportunity cost and reverses NPV without changing project sales. That is an economic revision to the choice; changing only the spreadsheet's discount rate would obscure it.
-
-### FIN.6:5 - Archetypal Grounding
-
-**With qualified supplied flows.** A constructed project pays 1,000 now and receives 600 at the end of each of the next two years. These are complete incremental after-tax operating cash flows; no terminal value remains. At a matching annual rate of 10%, NPV = −1,000 + 600/1.10 + 600/1.10² = 41.32. Equal annual receipts of 576.19 would give zero NPV. At a required return of 15%, the same 600 receipts give −24.57. Thus the result supports the project on the stated 10% basis, and the relevant return assumption can reverse it. The 41.32 is a value estimate; it does not supply the initial 1,000.
-
-**Construct the flows from the alternatives.** A separate constructed two-year project requires equipment costing 900 and operating working capital of 100 now. The baseline continues the existing business and rents the available room for 40 per year. The project uses that room, generates annual revenue 1,100 and incurs operating costs 400. It also reduces the existing business's annual contribution after avoided costs by 60. There are no other operating changes. A study costing 30 was paid already and has no differing future tax effect; allocated headquarters expense of 50 per year would be incurred under either alternative.
-
-Assume nominal amounts, a matched supplied annual return of 10%, and no debt. All operating receipts, payments and taxes occur at each year end; the initial working capital stays at 100 until its complete cash recovery at year 2. Under the stipulated tax rules, all the relevant income and deductions use 25% in the same year, tax depreciation is 450 each year, and no other noncash charge exists. At year 2, equipment with zero tax basis sells for 100, taxable in full, and closure costs 20 are deductible and paid.
-
-| Incremental cash construction | Now | End of year 1 | End of year 2 |
-| --- | ---: | ---: | ---: |
-| Operating margin before depreciation: 1,100 − 400 − 60 − 40 | 0 | 600 | 600 |
-| Cash tax on that margin after depreciation: (600 − 450) × 25% | 0 | −37.50 | −37.50 |
-| Equipment payment | −900 | 0 | 0 |
-| Working-capital investment and recovery | −100 | 0 | +100 |
-| Equipment sale after tax: 100 − 25 | 0 | 0 | +75 |
-| Closure payment after tax: −20 + 5 | 0 | 0 | −15 |
-| Incremental free cash flow | −1,000 | +562.50 | +722.50 |
-
-The annual operating cash can also be recovered as taxable operating income 150 × 75% + depreciation 450 = 562.50. The 900 equipment payment is counted once; the 30 study and unchanged 50 allocation cancel. At 10%, NPV = −1,000 + 562.50/1.10 + 722.50/1.10² = **108.47**.
-
-**Change the baseline.** A credible alternative tenant offers 150 per year instead of 40. Holding the other case grounds fixed, the extra forgone rent is 110 before tax, or 82.50 after tax each year. The revised flows are −1,000, +480, +640 and NPV is **−34.71**. The rent that makes the project indifferent to this baseline is 40 + 108.471074/[0.75 × (1/1.10 + 1/1.10²)] = **123.33 per year**. If the obtainable rent is unresolved across that threshold, obtain firmer terms or give a conditional comparison. The tax and timing assumptions are part of that threshold.
-
-### FIN.6:6 - Bias-Annotation
-
-Sponsor forecasts may overstate demand or understate implementation loss. An apparently conservative sensitivity can still omit a correlated adverse scenario. Keep operating evidence and the selected baseline visible.
-
-### FIN.6:7 - Conformance Checklist
-
-Can the reader rebuild both alternatives and their dated cash difference? Are opportunity cost, working capital, tax and terminal effects handled once? Do the cash and discount bases match? Is any claimed flexibility feasible, and is funding distinguished from positive NPV?
-
-### FIN.6:8 - Common Anti-Patterns and How to Avoid Them
-
-Charging an unchanged allocated overhead as incremental cost can reject a useful project; recover the resource effect. Ignoring cannibalized contribution can overvalue it; include the lost alternative cash. Choosing by highest IRR alone can discard more valuable feasible capital uses; compare their NPV and constraints.
-
-### FIN.6:9 - Consequences
-
-The result shows whether the project adds financial value on stated grounds and what changes the answer. The analyst can complete this valuation while funding for the initial investment or the project's operating feasibility remains unresolved. Building the two alternatives takes more work than discounting a supplied series; stop rebuilding when the supplied incremental series is sufficient.
-
-### FIN.6:10 - Architectural Rationale
-
-The difference between alternatives identifies what the present choice changes. The earnings-to-cash bridge locates payment and tax effects; discounting then compares their value across dates. Keeping these operations separate makes a wrong baseline or an omitted cash effect visible before a precise NPV disguises it.
-
-A project account is a causal comparison as well as a set of quantities. If the baseline would lose the same customer or incur the same payment, attributing that whole effect to the proposal misstates its contribution. If the proposal changes another product or resource use, restricting the account to the sponsor's cost center loses a real consequence. The economic boundary follows the decision's effects, while FIN.1 preserves the corporation and claimant perspective.
-
-Discounting expresses the value trade-off over time; it does not provide money on the payment date. A precise positive NPV can coexist with an insolvent implementation schedule. Nor does a fixed-project NPV settle whether waiting or making a smaller initial commitment is better. FIN.2, FIN.8 and FIN.9 supply those actual missing comparisons. Additional measures are useful when their own question is explicit, rather than as unexplained votes to be averaged with NPV.
-
-### FIN.6:11 - SoTA-Echoing
-
-The public [CFA 2026 capital-investment overview][CFA-CAPITAL] keeps after-tax cash, effects on the rest of the firm, double counting and real options central to appraisal. [Damodaran's Chapter 5][DAM-PROJECT], particularly its earnings-to-cash explanation and Illustrations 5.4–5.5, is an older developed treatment of input construction and timing. FIN.6 uses that explanatory work alongside the current professional framing; the historical examples do not supply current tax or market facts.
-
-Compared with discounting a sponsor's accounting return or supplied “project cash” without recovering its baseline, this construction exposes displaced cash and ending obligations. The worked baseline change shows when a new opportunity changes the decision. Reopen the value when those grounds, realizable flexibility or the matching return changes.
-
-### FIN.6:12 - Relations
-
-FIN.4 provides missing projections and accounting bridges; FIN.6 constructs the incremental project comparison, and FIN.5 supplies its matched return or financing-effects basis. FIN.7 supplies a needed continuing value. FIN.8 values flexibility; FIN.9 compares interacting uses. [MA][MA] and [OPS][OPS] supply missing resource and feasibility results. FIN.16 returns the financial recommendation.
-
-### FIN.6:End
-
-## FIN.7 - Value Assets and the Corporation
-
-**Type:** Method
-
-**Status:** Stable
-
-### FIN.7:0 - Use this when
-
-A decision needs the value of an asset, operating enterprise or ownership interest at a stated date. Identify exactly what is being valued and choose methods that answer that purpose. A qualified supplied valuation can be used without recreating it.
-
-### FIN.7:1 - Problem frame
-
-An income valuation requires familiarity with present value and required returns; market and asset approaches require comparable or asset-value evidence and the relevant adjustments. Obtain the additional expertise for the approach actually used, or use an adequate supplied valuation.
-
-
-The object is a value estimate for an identified interest under a stated premise and purpose. Operating enterprise value, equity value, transaction price and book amount can concern related objects while answering different questions.
-
-### FIN.7:2 - Problem
-
-An enterprise value can be quoted as the amount payable to shareholders without treating debt and other claims. A multiple from an unlike company or a perpetual-growth assumption can drive an apparently precise result with little support.
-
-### FIN.7:3 - Forces
-
-Use available market and operating evidence while retaining differences in rights, risk, control, liquidity and growth. Reconcile methods without mechanically averaging incompatible estimates.
-
-### FIN.7:4 - Solution
-
-1. Identify the asset or interest, ownership rights, valuation purpose and date. State the premise, such as continued operation or disposal, and the relevant information and scope limits. Use the actual engagement and applicable standards when a formal valuation conclusion is required.
-2. Select the income, market or asset approach that fits the subject and evidence. An income approach values expected cash; a market approach uses sufficiently comparable prices or multiples; an asset approach values the relevant assets and liabilities. Explain why a method contributes to this question.
-3. For an operating income valuation, forecast cash available to capital providers and discount it on matching grounds. A common FCFF construction is after-tax operating profit plus noncash depreciation, minus capital investment and the increase in operating working capital. In a simple debt-and-common-equity case, FCFE is net income after interest and tax, plus noncash depreciation, minus capital investment and the increase in operating working capital, plus new borrowing minus principal repaid. Other prior claims require their appropriate cash treatment. Discount equity cash flow at the required equity return.
-4. Construct continuing cash before applying a terminal formula. Obtain the expected return on new operating capital as explained below, or use a qualified supplied estimate. For positive after-tax operating profit, nonnegative growth generated by new investment, maintained existing productivity and a stable positive new-capital return with a one-period lag, the reinvestment fraction is growth divided by that return. Thus FCFF = after-tax operating profit × (1 − reinvestment fraction). Reinvestment is net capital expenditure plus the increase in operating working capital; it is withheld from that year's profit to sustain the next year's growth. The explicit forecast must reach these operating conditions. At the end of year n, constant-growth terminal value = next year's sustainable cash / (terminal required return − growth). Growth must be below that required return and supportable for the long-run activity, currency and inflation basis. Discount the terminal value from year n using the intervening required returns; the terminal return need not be the earlier-period rate.
-5. Reconcile operating enterprise value to the specified equity interest by adding the nonoperating assets actually included and subtracting the debt and other prior claims treated in the transaction or valuation. Match market values, ownership shares and claim treatment; avoid counting cash or a liability twice.
-6. For comparables, choose evidence for economically similar rights and activities, then align valuation dates, historical or forecast periods, currency and accounting definitions. Construct each multiple from a claim value and a measure belonging to those claims: for example, operating enterprise value divided by earnings before interest, tax, depreciation and amortization (EBITDA), or equity value divided by earnings attributable to that equity. Treat lease and other claim adjustments consistently on both sides. Normalize a nonrecurring item only with grounds; a low multiple can reflect worse growth, margins, investment needs or risk. Apply a supported multiple or range to the target's correspondingly defined measure, then bridge to the required interest. If the evidence cannot support an adjustment, retain the conditional range or reject that comparable. For an asset approach, value the recoverable assets under the stated continued-use or disposal premise and subtract the relevant liabilities, tax, transaction and closure costs. Bring differently dated recoveries to the valuation date. Do not add a capitalized going-concern value to assets already producing it.
-7. Reconcile differences between approaches by their assumptions and evidential strength. Return a supported value or range, its use, and the condition that would require a new estimate.
-
-
-
-#### FIN.7:4.1 - Choose the valued interest and the approach
-
-
-Ask what the value is for before choosing a technique. A shareholder's sale, a buyer's acquisition, a lender's recovery and management's continued-operation decision can concern the same assets under different rights and premises. Use FIN.1 to recover that frame. A formal engagement may impose a particular basis, scope and reporting requirement; obtain the actual applicable standard and competent interpretation. A calculation in this Method does not itself establish a standards-compliant valuation.
-
-For an operating business, an income approach makes the connection between future activity, investment and value explicit. It is especially useful when current earnings do not describe the expected future operation. Its strength depends on the forecast's grounds, not on the number of projected years. A market approach uses the prices of sufficiently comparable claims and can challenge a forecast, but it imports the comparables' pricing and economic conditions. An asset approach can be appropriate when separable asset realizations drive the value; adding carrying amounts does not estimate those realizations.
-
-Select the approaches that supply useful evidence for the stated premise. A company with negative current profit can still have supported future operating cash or recoverable assets. A young business does not become valueless because a price/earnings multiple is unusable, and it does not acquire a supported large value merely because a distant forecast turns positive. When evidence cannot support a consequential premise, show conditional values and the unresolved operating question.
-
-
-
-#### FIN.7:4.2 - Build the explicit forecast and reach a supportable continuation
-
-
-Use FIN.4's operating and financial accounts to project revenue, resource costs, operating tax, capital expenditure and operating working capital. For the operating enterprise, construct cash before distributions and financing payments. For equity, include the actual financing flows and prior-claim treatment. FIN.5 supplies the matching return or separate financing-effects approach. A stable debt policy can make an FCFF/WACC calculation convenient; a changing schedule may be clearer through APV or an explicit equity account.
-
-Capacity to distribute cash is different from a dividend already declared. A company can retain available cash, raise financing or face restrictions on transfer. Identify the ownership and access assumptions when valuing the interest, then keep the actual acquisition funding question in FIN.2 and FIN.9. Do not treat an FCFE estimate as a promise that a particular shareholder receives every modeled amount at that date.
-
-Choose the explicit horizon from the transition that must be explained. A temporary peak margin, startup loss, construction period or unusual working-capital release cannot be extended mechanically into perpetuity. Project how utilization, margins, tax use and investment requirements reach the continuing condition. The length of a standard spreadsheet is no reason to declare that transition complete.
-
-At the transition, recover the first continuing year's cash from its operating assumptions. The final forecast year's cash may include one-time disposals, deferred maintenance or a release of working capital. Remove those effects only by supplying the continuing operation and investment that replace them. The new-capital construction below links growth to the resources required to sustain it. A zero-growth activity may still need maintenance and replacement; zero net investment is not a claim that no gross capital spending occurs.
-
-The condition that growth is below the required return makes the constant-growth sum finite; it does not prove an economic growth premise. Match growth to currency and inflation, the activity's mature market and the ability to repeat investment. Persistent excess operating returns require an explanation of why competition does not remove them. If these conditions cannot be supported, extend the explicit transition, compare alternative continuing premises or use a finite runoff. Do not conceal the uncertainty by selecting a terminal multiple that implies the same unsupported growth.
-
-
-
-#### FIN.7:4.3 - Constructing the return on new operating capital
-
-
-Start with the operating plan for an identifiable addition of capital and compare it with the operation without that addition. Use the revenue and resource forecast supplied through FIN.4 and MA.5. Deduct attributable operating expenses, including depreciation, and the corresponding operating tax before financing effects to obtain the additional after-tax operating profit. Match it to the preceding addition of net operating capital: net capital expenditure plus added operating working capital. Exclude financing balances and excess cash; treat leases or capitalized development consistently in both capital and profit. Separate profit changes in existing assets from profit attributable to the new investment.
-
-For the one-period steady case, expected new-capital return = the next period's sustainable incremental after-tax operating profit / the preceding net operating investment that produces it. State when the investment becomes productive and how maintenance preserves the capital and profit afterward. This operating-profit ratio differs from FIN.5's investor-required return and FIN.6's return on dated cash flows. An adequate supplied estimate with these definitions and conditions can be used directly.
-
-Support the estimate with the plan's demand, utilization, prices, resource costs and investment requirements. A historical trend or peer investment can inform those assumptions after aligning capital, profit, tax and timing definitions and explaining why its economics apply to future additions. A high average return on old assets does not establish the return on new ones; competition can reduce prices or utilization. Continuing growth also requires opportunities to repeat the investment on the assumed terms. For multiyear construction or ramp-up, changing existing productivity, or investment that cannot scale as assumed, forecast the dated transition explicitly. When future conditions remain unresolved, carry a conditional value range instead of selecting an unsupported return.
-
-
-
-#### FIN.7:4.4 - Convert operating value into the actual claim
-
-
-An operating valuation covers the assets whose cash was modeled. Add a nonoperating asset only when it is excluded from those cash flows and belongs to the valued interest. Excess cash can qualify, but a reserve required to sustain operations cannot be removed without changing the forecast. Recover restrictions, ownership and realizability. A receivable already included in working-capital cash does not create an additional asset value to add afterward.
-
-Subtract prior claims on the same date and basis. In a simple business this includes market debt; other cases may require preferred interests, noncontrolling interests, contractual obligations or other claims whose effects have not already been deducted. Their treatment depends on what the operating cash and ownership perimeter include. For example, cash flows from an entire controlled subsidiary cannot support an equity value attributable wholly to the parent when outside owners retain part of the claim.
-
-Match the valuation treatment of leases, pensions and similar obligations with the cash forecast and comparable definitions. Do not subtract an obligation as debt while retaining a full duplicate charge for its settlement in the valued cash. Do not omit it merely because its label differs from a bank loan. FDM supplies an unresolved position; the actual valuation basis determines its financial treatment.
-
-Translate aggregate equity value into the specific ownership rights being considered. Shares with different distributions, control or transfer conditions are not necessarily interchangeable fractions of one total. A minority or liquidity adjustment requires an economic and evidential basis and consistent prior treatment; applying a standard percentage can duplicate effects already in cash, comparables or the required return. FIN.9 then adds the buyer's attainable combination effects and compares the actual price.
-
-
-
-#### FIN.7:4.5 - Construct and challenge a comparable valuation
-
-
-Choose the economic comparison before choosing the multiple. Inspect business mix, geography of activity, growth, margins, reinvestment needs and risk, then the claim rights and transaction conditions. Sharing an industry can locate candidates but cannot establish equal economics. A past control transaction may include buyer-specific benefits or financing terms absent from a quoted minority share price.
-
-Align numerator and denominator. Enterprise value must cover the operations represented by the operating measure; equity price must match the earnings or assets attributable to that equity. Use the same period convention: a trailing measure and a next-year forecast are different denominators. Align currency, accounting and lease treatment where they affect comparability. Keep changes that cannot be supported visible in a range or exclude the comparison.
-
-Normalize a distortion through its economic cause. A demonstrated one-time gain can be removed; recurring “exceptional” costs may be part of running the business. For a cyclical business, peak earnings can make a price/earnings multiple appear low just before earnings fall. Use a supported representative earnings basis or another suitable measure, retaining the uncertainty about the cycle. Near-zero or negative earnings can make that multiple unstable or uninterpretable; choose an approach that still represents the value-producing activity.
-
-Explain why the selected multiple or range applies to the target. Higher growth can justify a higher multiple only with its investment and risk consequences. EBITDA omits capital expenditure, working-capital needs and tax, so businesses with similar EBITDA but different reinvestment can have different values. A sales multiple omits differences in sustainable margins. A regression or peer average summarizes the supplied sample; it does not eliminate omitted economic differences.
-
-Apply the justified range to the correspondingly defined target measure and then recover the actual interest. Check whether the resulting value implies growth, investment and risk consistent with the income valuation. A terminal multiple in a DCF is a market-based continuing assumption, so that valuation is not fully independent corroboration of a market comparison using the same peers.
-
-
-
-#### FIN.7:4.6 - Use an asset premise and reconcile the answer
-
-
-For an asset approach, identify what can be realized separately and under what conditions. Continued use, an orderly disposal and a forced sale can yield different recoveries and require different times. Estimate realizable proceeds, tax, sale and closure costs, and relevant claims at their actual dates. Book value records a reporting treatment; replacement cost can describe the cost of obtaining capacity, but neither automatically states the cash a seller receives.
-
-Some value belongs to relationships, organization or joint use and may not survive sale of the assets separately. Conversely, an underused property can have an attainable separate use not reflected in the operating forecast. Choose the premise and account for the operating consequences before adding a separate realization. In distress, FIN.22 compares the actual recovery routes and claimant treatment; a negative residual in a simplified asset-minus-claims account does not by itself determine each claimant's legally realizable loss or obligation.
-
-Reconcile disagreement by locating its cause. Bring the methods to the same date, rights and premise; then inspect forecast margins, growth, reinvestment, required returns, comparable adjustments and claim deductions. If two estimates share an input, their agreement supplies less independent corroboration than it first appears. Explain why one approach is more informative for this subject or retain the conditional range. Averaging incompatible premises gives an apparently precise amount with no coherent use.
-
-Return the interest, value or range, significant assumptions and condition that would reopen it. Distinguish an estimated value from a negotiated price and from available funding. The next practitioner should be able to tell whether a changed debt amount, collection premise, operating return or exercise right changes this valuation before relying on it in FIN.9.
-
-### FIN.7:5 - Archetypal Grounding
-
-Suppose two years of FCFF are 10 each, the matching WACC is 10%, and continuing year-3 FCFF is sustainably 10 with zero growth. Terminal value at year 2 is 100. Operating enterprise value is 10/1.1 + (10+100)/1.1² = 100. If debt with a market value of 30 remains outstanding in the acquired company and the company includes excess cash of 10 that is freely transferable after closing, with no other claim adjustment, standalone equity value is 80. FIN.9 compares that interest's value with the price. A price of 100 for the equity is not made reasonable by calling the operating business worth 100.
-
-Now suppose a separately supported continuing forecast reaches year-3 after-tax operating profit 12. With a qualified supplied new-capital return of 15%, growth of 3% and stable existing productivity, reinvestment is 3%/15% = 20% of profit, or 2.4 in year 3; FCFF is 9.6. At terminal WACC 10%, year-2 continuing value is 9.6/(0.10−0.03) = 137.14. Retaining explicit-year FCFF of 10 and 10 and the 10% intervening return gives enterprise value 130.70 and equity value 110.70 with the same claims.
-
-Suppose instead that 15% describes old assets and the new-capital return must be constructed. The operating plan adds equipment 3.2 and operating working capital 0.8 at a year end, before a full year of production. Added annual revenue 2.4 less cash operating cost 1.6 and depreciation 0.4 gives operating profit 0.4. With matching tax depreciation and a same-year usable operating tax of 25%, incremental after-tax profit is 0.4 × 0.75 = 0.3. The return on the preceding 4 of new operating capital is therefore 0.3/4 = 7.5%. In this constructed case, ongoing maintenance expenditure offsets depreciation, preserves that capacity and profit, and leaves working capital stable. The plan supports repeating the addition and scaling it proportionally over the relevant range; existing-asset productivity stays constant.
-
-At that 7.5% return, growing year-3 profit 12 by 3% requires 0.36 extra profit in year 4, hence 0.36/0.075 = 4.8 net investment in year 3. Reinvestment absorbs 40%; year-3 FCFF is 7.2, year-2 continuing value 102.86, enterprise value 102.36 and equity value 82.36. If the new capacity's annual cash cost rises from 1.6 to 1.8, its after-tax profit becomes 0.15 and return 3.75%; holding the other conditions, reinvestment for the same growth absorbs 80%, leaving FCFF 2.4. Rebuild the existing-profit forecast too if the cost change affects old capacity. Neither the old 15% average nor the required 10% return can replace this operating calculation. Each continuing premise requires the explicit forecast to support the transition; growth alone does not select the more favorable value.
-
-A separate market comparison uses two economically comparable businesses on matched dates and definitions. One has equity value 180, debt 40 and excess cash 20: operating enterprise value 200 divided by EBITDA 20 gives 10 times. The other has equity 148, debt 70 and excess cash 20: enterprise value 198 divided by EBITDA 22 gives 9 times. Suppose the target's reported EBITDA 13 includes a demonstrated one-time gain of 1 and the comparable figures exclude such gains. Its matching measure is 12. If the evidence supports using 9–10 times without further adjustment, operating value is 108–120 and equity value 88–100 after debt 30 and excess cash 10. Compare the implied growth, investment and risk with the income valuation before preferring an estimate; do not average the ranges to hide disagreement.
-
-Under a different, liquidation premise, suppose present values of realizable equipment, receivables and cash are 70, 25 and 10. Prior-claim settlements are 30 and additional tax and closure costs 5, all on the same date basis. The residual is 70. That calculation supplies a liquidation equity estimate, not an extra asset to add to the going-concern equity value.
-
-### FIN.7:6 - Bias-Annotation
-
-Market comparables can privilege listed companies and recent transactions while omitting private-company conditions. A terminal value can dominate the estimate. State whose interest is valued and what can actually be transferred.
-
-### FIN.7:7 - Conformance Checklist
-
-Is the interest, date, purpose and premise clear? Do cash flows, rates and terminal assumptions agree? Can the enterprise-to-equity bridge be replayed? Are comparable definitions and meaningful differences examined? Is a formal standards claim supported by the applicable requirements?
-
-### FIN.7:8 - Common Anti-Patterns and How to Avoid Them
-
-Averaging an equity multiple with an enterprise multiple does not reconcile them; align claims first. Treating all cash as excess can remove operating reserves; recover its use. Adding a terminal growth rate without funding reinvestment creates unsupported value; make growth and cash generation compatible.
-
-### FIN.7:9 - Consequences
-
-The receiving transaction or allocation decision obtains a value for the actual interest and can see its sensitive assumptions. Different purposes may properly yield different estimates.
-
-### FIN.7:10 - Architectural Rationale
-
-The method starts from the valued interest because no technique can repair a mistaken object. Discounting an operating stream and valuing a shareholder's claim are connected through rights, financing and nonoperating assets, not through a change in label. Keeping the bridge explicit allows the result to enter an acquisition or capital-allocation decision without treating enterprise value as the price paid to owners.
-
-Growth changes both later profit and the investment withheld now. The return on new operating capital connects those two effects. Its numerator comes from the operating plan, whereas the investor-required return prices the resulting risk. Confusing the two can manufacture value or hide value-destroying expansion. The same relation explains why a terminal assumption must describe an attainable operation rather than only satisfy an algebraic inequality.
-
-The approaches make different evidence useful. Income valuation exposes forward assumptions; market comparison exposes how similar claims are priced; asset realization exposes an attainable alternative use or recovery. Their differences can reveal a mistaken premise or a material uncertainty. Reconciliation preserves that information and gives the recipient a warranted use, even when the available evidence cannot support one precise amount.
-
-### FIN.7:11 - SoTA-Echoing
-
-The public [CFA free-cash-flow][CFA-FCF] and [multiples][CFA-MULTIPLES] readings distinguish claims and comparison bases. Damodaran's historical [growth][DAM-GROWTH] and [terminal-value][DAM-TERMINAL] explanations connect sustainable growth to the investment that supports it. FIN.7 makes those constructions usable with explicit conditions. The [IVSC public overview][IVSC] identifies engagement concerns without supplying full standards requirements. Changing the operating premise, claim or evidence reopens the estimate; a source's historical numbers supply no current market inputs.
-
-### FIN.7:12 - Relations
-
-FIN.5 supplies required investor returns. FIN.4 and its MA.5 supplier provide operating projections and accounts; FIN.7 constructs the new-capital operating-profit return needed for continuing value. FIN.8 assesses embedded flexibility; FIN.9 uses standalone and transaction values. FIN.22 uses a valuation adapted to the actual recovery route and claimant treatment.
-
-### FIN.7:End
-
-## FIN.8 - Value Financial and Real Options
-
-**Type:** Method
-
-**Status:** Stable
-
-### FIN.8:0 - Use this when
-
-The corporation can wait, expand, switch or abandon after new information arrives, and this flexibility may change an investment or financing comparison. Identify the actual right or operational ability before valuing it. An uncertain future alone does not establish an exercisable option.
-
-### FIN.8:1 - Problem frame
-
-The valuation requires familiarity with present value and payoffs that depend on later events or choices. Using the replication model also requires understanding its trading and borrowing assumptions, stated in the procedure below.
-
-
-The object is a contingent choice available to a named party within an exercise window and constraints. Financial options derive their rights from an instrument; real flexibility also requires capacity, access and the ability to act. This method assesses their value or a useful bound.
-
-### FIN.8:2 - Problem
-
-A fixed cash-flow forecast can omit valuable flexibility. Conversely, applying an option formula to a project with no feasible exercise path creates value that the corporation cannot obtain.
-
-### FIN.8:3 - Forces
-
-Represent contingent decisions without claiming that every business risk is tradable or that risk-neutral weights are observed probabilities. Balance modeling detail with the choice it can change.
-
-### FIN.8:4 - Solution
-
-Use an adequate supplied option value with its rights, timing and valuation grounds intact. When constructing or adapting it, begin with the decisions the holder can actually make. The exercise rule, the value of the strategy and the price worth paying to obtain it are connected but different results.
-
-
-
-#### FIN.8:4.1 - Establish the choice and what makes it available
-
-
-Name the holder, underlying asset or activity, exercise actions, window and expiry. Recover the actual financial right through [FDM][FDM] when disputed. For operational flexibility, identify the capacity, access, implementation time and people or counterparties required to act. A plan to switch suppliers is not an available switch if qualification takes longer than the decision window. A plan to abandon is not a costless right to disregard existing obligations.
-
-Describe what the action changes in cash and future choices. Waiting postpones commitment and can preserve a later investment decision. Expansion adds scale; contraction reduces it. Switching changes an operating mode or input. Abandonment ends an existing activity and creates its actual exit consequences. Several of these may coexist, but they can exclude or enable one another. Selling equipment may surrender the ability to restart; installing flexible equipment may permit repeated switching.
-
-Distinguish holding a choice from buying or creating it. An existing right can have value even if no new acquisition payment is required. A reservation fee, pilot, license, extra design cost or capacity commitment may create a new choice; retain its full incremental cost and the alternatives for obtaining access. Count costs of keeping the right alive, as well as later exercise costs. A nonrefundable fee belongs in today's acquisition decision even when the optimal later action is not to exercise.
-
-
-
-#### FIN.8:4.2 - Identify information and build the contingent action
-
-
-Place observations and decisions in their actual order. At each decision use only information then obtainable; future outcomes must remain uncertain where they are not yet revealed. If a test produces an imperfect signal, condition the valuation on that signal and retain the remaining uncertainty. A scenario model that chooses the best action separately in every final state can falsely grant perfect foresight to an earlier decision.
-
-Use operating forecasts and FIN.6's incremental cash construction to specify the consequence of each available action. FIN.7 can supply an asset value at the decision date; keep its uncertainty and claim definition. The value of an expansion must exclude the exercise outlay if that outlay is subtracted separately. A payoff belongs to the holder and to one date and currency, with its tax and remaining liabilities treated consistently.
-
-Select a valuation basis before averaging those consequences. Where probabilities and risk treatment support a conditional expected value, compare the available actions using that basis. Where a supported price or value range suffices, use it. If overlapping ranges prevent a unique choice, retain the condition under which each action is preferable rather than inventing a probability or risk rate.
-
-For several stages, work backward. At the last decision, compare the values of the actions still feasible with the information available there. At the preceding observation, value the resulting conditional choices using the supported pricing or probability/risk model. Include cash paid or received between those points. At the earlier decision, compare that continuation with immediate exercise, another mode, abandonment or lapse as applicable. Repeat to the present. The result is an action rule attached to observations, not merely a favorable terminal payoff.
-
-
-
-#### FIN.8:4.3 - Value a replicable financial claim
-
-
-For traded contingent claims, an appropriate no-arbitrage model can infer value from a position reproducing the claim's payments. In a one-period binomial model without an intermediate underlying payout, let current underlying value be S, up/down factors u and d, and accessible risk-free borrowing and lending growth R lie between d and u. The risk-neutral up weight is (R−d)/(u−d); discount the weighted state payoffs by R.
-
-The reason is replication: choose an underlying holding and borrowing or lending so that both end-state payments match the option. Since the two available positions deliver the same payments under the model, different prices would allow an arbitrage. The worked call below recovers the actual holding and borrowing. The weight is not a forecast frequency, and substituting an analyst's optimistic probability into that price calculation changes the model.
-
-At an allowed early-exercise date, compare immediate exercise with the value of retaining the claim; at a date without that right, do not insert the exercise branch. For multiple periods apply the same local valuation backward under the model's trading assumptions. Intermediate distributions, exercise restrictions, transaction frictions, borrowing limits, counterparty risk or path-dependent settlement can change both the payoff and replication. Obtain a model that treats those features when they matter instead of importing the simple price unchanged.
-
-Match estimated inputs to the modeled quantity and period. Volatility of an underlying value, volatility of accounting profit and beta are different measures. An uncertainty estimate for the whole project including flexibility cannot automatically serve as the uncertainty of a fixed underlying activity to which that flexibility is then added. More finely spaced tree branches do not repair the wrong underlying definition or unavailable replication.
-
-
-
-#### FIN.8:4.4 - Value a nontraded strategy on stated grounds
-
-
-A factory expansion or operating switch usually cannot be bought and sold in the same way as a traded underlying. A market proxy may hedge some exposure while leaving residual risk. Explain what the available trades span and what valuation treatment covers the remainder. A calculated risk-neutral weight from an untraded scenario pair alone does not establish a unique no-arbitrage price.
-
-With supported real-world probabilities, value the contingent strategy using a justified treatment of its risk and the relevant decision perspective. FIN.5 explains matching cash and risk representations. The underlying project's constant WACC is not automatically appropriate: exercising only in favorable conditions changes the payoff's exposure, and successive decisions can change it again. Expected cash, certainty equivalents and market pricing weights are different representations and must not be mixed halfway through the tree.
-
-If the basis supports only state-dependent exercise choices or conditional values, return that useful result. Show what remains to establish today's amount worth paying. Supported bounds can sometimes settle the purchase decision: if even an upper bound on incremental flexibility is below its unavoidable cost, that cost cannot be justified on this basis. A claimed bound itself needs grounds; an optimistic scenario is not automatically an upper bound.
-
-Compare the strategy with the best available fixed commitment and with declining where that is possible. Deduct obtaining and preserving the choice once. The value gained from flexibility is the difference between otherwise comparable strategies, not the entire favorable-state project value. A positive gross option value can coexist with an unattractive purchase price. Include actual exercise funding through FIN.2 and obtainable terms through FIN.10–FIN.12; the right can be valuable while the holder cannot presently finance its use.
-
-
-
-#### FIN.8:4.5 - Test whether the first investment earns its claimed later opportunity
-
-
-When a sponsor justifies an initially unattractive investment by later expansion, reconstruct the connection. What would the first investment supply: a legal right, a scarce site, installed infrastructure, a distribution relationship, operating capability or useful information? What later cash or available action would be absent or worse without it? The first project's negative standalone NPV is not proof that it buys an option, and the attractiveness of a future market is not proof that this corporation can capture its gains.
-
-Compare attainable routes to the later opportunity. The corporation might license access, buy a smaller pilot, partner, enter later without the initial project or obtain information from another source. Value the full routes on compatible grounds, including what they cannot provide. If the same later choice is available without the first investment, its whole value cannot be credited as the first investment's incremental benefit. If the first investment improves the later choice, identify and value that improvement rather than assigning the whole market to it.
-
-Establish why the later gain could remain attainable when the firm acts. Competition may reduce margins, raise the price of a scarce input, shorten the exercise window or remove the first mover's advantage. Contracts, capabilities, access, cost position or timing can matter. Universal exclusivity is not required for operational flexibility to be valuable; equally, calling an opportunity “strategic” cannot establish an advantage or its duration. Model the actual holder's access and achievable payoff after the relevant competitive response.
-
-Keep learning separate from acquiring access. A pilot can improve information without being necessary for market entry; a license can secure entry without resolving demand. If the pilot changes both, describe both effects and the cheaper alternatives for each. Waiting alone does not guarantee learning: identify the observation expected to arrive and whether it arrives before the right expires. If information requires operating expenditure, include that expenditure in the strategy that obtains it.
-
-Construct the combined initial and contingent investment through the backward procedure, including the future investment needed to earn the later cash. An additive decomposition into standalone NPV plus incremental option value is useful only when the standalone account excludes the same adaptive policy. If the favorable later projects, avoided losses or expansion benefits are already in that cash forecast, adding their value again double counts them.
-
-
-
-#### FIN.8:4.6 - Compare waiting with acting now
-
-
-Waiting can preserve the ability to avoid an unfavorable commitment and can postpone the payment itself. It can also lose interim operating cash, customer access, a favorable price or a limited exercise window. Include both sides. A longer legal expiry need not mean a longer economic opportunity if competitors can enter or necessary capacity disappears.
-
-Compare immediate investment, waiting under a specified information and access process, and declining. At a later decision, compare immediate exercise with continued waiting only where continued waiting remains feasible. A positive immediate exercise value need not make immediate exercise best; conversely, more uncertainty does not universally make waiting more valuable once costs, competition, obligations and risk-bearing conditions change.
-
-The exercise threshold is a result of that comparison. It can differ from zero NPV for immediate investment because exercising can surrender a valuable remaining choice. Rebuild the threshold if exercise cost, foregone cash, the arrival of information or risk grounds change. Do not transfer the numerical threshold from a financial call to an operating project whose holder cannot trade or wait on the same terms.
-
-
-
-#### FIN.8:4.7 - Distinguish non-entry, abandonment and switching
-
-
-Declining a new investment can have zero future incremental cash in a case with no remaining obligation. Abandoning an existing activity instead creates an exit account. FIN.6 supplies the remaining cash under continuation and the dated disposal, working-capital runoff and closure effects; FIN.7 can supply realizable asset values. Include tax, cancellation, cleanup, employee and customer obligations according to the actual applicable terms. The original sunk investment does not need to be recovered before exit can be preferable.
-
-At an exit decision date, let C be the supported value of feasible continuation and A the value of feasible abandonment, both for the same claim and remaining consequences. Choose the higher available value under the stated financial criterion. Relative to mandatory continuation, the gross value of having this exit choice at that node is max(A−C, 0). A itself can be negative: paying 5 to exit can be preferable to a remaining loss valued at 12. It is false to replace every abandonment branch with zero or with the asset's unadjusted book value.
-
-Past losses do not determine that comparison. Nor does stopping production automatically cancel finance or contract obligations. Retain obligations that survive exit in the relevant claim account, and use FIN.22 where the question is a wider restructuring or claimant recovery route. A contractual sale price may give an exit amount more support than a speculative salvage forecast; absent such terms, exit proceeds and timing can vary with the same adverse conditions that reduce operating value.
-
-Switching keeps an activity available in another mode. Define the current mode, feasible destination, transition cost and delay, operating consequences and ability to switch back. Compare remaining value in the current mode with value after the transition, including lost output and future choices. A reversible switch is not a sequence of free choices of the cheapest input each instant: repeated changeover costs and minimum operating periods can make remaining in the current mode preferable even after spot prices cross.
-
-The financial account follows the actual operating capability. A dual-fuel plant, a flexible production line or a temporary suspension may create different choices, not one generic “switching premium.” Obtain the feasible modes and constraints from the operating practice, then use FIN.6's cash construction and this Method's conditional comparison. If expansion, switching and abandonment share capacity or destroy one another, value the combined policy once rather than sum separately optimized options.
-
-
-
-#### FIN.8:4.8 - Return a strategy that can be used and revised
-
-
-Return the initial choice, the observations that trigger later actions, the supported value or bound, and the conditions on which those actions remain available. A recommendation to reserve capacity now is incomplete if the holder cannot recognize when to exercise or cannot obtain the necessary funds. Monitoring through FIN.17 should follow the changes that could alter the rule, rather than treat the initial option value as permanent.
-
-Also inspect whose option the contract creates. Giving customers cancellation rights may increase initial sales while shifting unfavorable-state losses to the corporation. The holder's flexibility can be the counterparty's exposure. Include that exercise behavior in the corresponding cash account and use FIN.13–FIN.14 where the corporation needs to assess or change the exposure.
-
-The practical conclusion can be to pay for flexibility, commit now, choose a cheaper access route, keep an already owned right, or decline. It can also be a conditional exercise rule while today's valuation remains unresolved. A valid option calculation supplies neither performance of the exercise nor authority to abandon an obligation.
-
-### FIN.8:5 - Archetypal Grounding
-
-A constructed European call has exercise price 100. Its tradable underlying is worth 100 now and can be worth 120 or 80 in one period, with no interim payout. Risk-free growth is 1.05; the stated idealized model permits replication without transaction frictions. Payoffs are 20 and zero. The risk-neutral up weight is (1.05−0.8)/(1.2−0.8) = 0.625, so option value is 0.625×20/1.05 = 11.90. The weight is a pricing device under these assumptions, not a forecast that the up state occurs with probability 62.5%. To see the replication, buy 0.5 units of the underlying and borrow 40/1.05 = 38.10. The initial outlay is 50 − 38.10 = 11.90; at expiry the position pays 60 − 40 = 20 or 40 − 40 = 0. If those trades or terms are unavailable, this particular replication no longer establishes a price.
-
-For a different, nontraded expansion, suppose the decision date has two stated scenarios: an expansion costing 60 then produces value 90 in the favorable case and 40 in the adverse case. If the corporation may choose at that date, net exercise values are 30 and zero, instead of 30 and −20 under an unavoidable commitment. That shows the consequential branch. A price today additionally needs the cost of preserving the choice and justified timing and risk grounds; the two scenario numbers alone do not establish it.
-
-To complete a present decision, now stipulate a one-year waiting period, a nonrefundable fee of 8 paid today, and information that reveals which of those two values applies before exercise. The values and costs are after tax. Suppose the favorable probability is 0.5 and the qualified valuation basis assigns no risk premium to either strategy's incremental payoffs before that decision: the uncertainty has no priced systematic component, and no additional nonmarket risk charge is required for this use. The applicable one-year risk-free return is 5%. These are case assumptions; an ordinary nontraded project must establish its own risk basis.
-
-| Available strategy | Net value today under these assumptions |
-| --- | ---: |
-| Decline the investment | 0 |
-| Commit now to pay 60 at the decision date in either state | (0.5×30 + 0.5×(−20))/1.05 = 4.76 |
-| Pay 8 now and exercise only in the favorable state | 0.5×30/1.05 − 8 = 6.29 |
-
-The extra value of waiting before its fee is 14.29 − 4.76 = 9.52. A fee of 12 therefore makes waiting worth only 2.29: committing is preferable at the stated probability, even though the net waiting strategy remains positive. With fee 8 and favorable probability p, waiting beats declining when p > 0.28 and beats committing when p < 0.58; at a boundary the relevant strategies tie. The changed probability must retain the same unpriced-risk assumption for these thresholds to apply. Outside that basis, keep the exercise comparison and obtain supported pricing grounds. In every case the 60 must be available before exercise; a favorable value cannot supply the money by itself.
-
-Now replace perfect revelation with two equally likely signals, whose conditional favorable probabilities are 0.65 and 0.35. The overall favorable probability stays 0.5. Retain the stipulated absence of an additional priced-risk adjustment for this signal-conditioned strategy and its residual uncertainty. At exercise, conditional net values are 0.65×30 + 0.35×(−20) = 12.5 and 0.35×30 + 0.65×(−20) = −2.5. Exercise only after the first signal; its favorable indication does not guarantee the favorable final outcome. Today's value is 0.5×12.5/1.05 − 8 = −2.05, below the fixed commitment's 4.76 and declining at zero. Substituting the unchanged unconditional probability into the earlier perfect-information formula would incorrectly retain 6.29. The information available before action has changed the strategy, even though the final-state frequencies have not.
-
-**Combining switching and abandonment.** In another constructed case, an existing operation must continue unless a package bought for 5 today secures both a switching capability and an exit arrangement. At year 1 an equally likely high or low state becomes known. Continuing produces net cash 12 or −12 at year 2. Switching costs 3 at year 1 and changes year-2 cash to 18 or −4. Exit instead produces net cash 5 or −5 at year 1 and irreversibly removes the operating and switching asset. These are complete after-tax cash consequences, including the relevant obligations. Funds and implementation are available at the required dates; every strategy has a qualified zero-premium valuation basis of 5% per year.
-
-At year 1 compare the available actions at that same date:
-
-| Observed state | Continue | Switch | Exit | Best available action |
-| --- | ---: | ---: | ---: | --- |
-| High | 12/1.05 = 11.43 | 18/1.05 − 3 = 14.14 | 5 | Switch |
-| Low | −12/1.05 = −11.43 | −4/1.05 − 3 = −6.81 | −5 | Exit |
-
-Mandatory continuation has value zero today because the equally weighted year-2 cash is zero. The combined policy, before its purchase cost, is worth 0.5 × [(18/1.05 − 3) − 5]/1.05 = 4.35 today. Paying 5 makes its incremental NPV −0.65, so the package is not worth buying on these grounds. At the low node, exit still costs 5; it is preferred because the remaining loss is smaller than under either operating action.
-
-To see why separate option values cannot be added, first value each permission alone against the same mandatory continuation, excluding the purchase fee. With switching alone, switch in both states: today's value is 0.5 × [(18/1.05 − 3) + (−4/1.05 − 3)]/1.05 = 3.49. With exit alone, continue in the high state and exit in the low: 0.5 × (12/1.05 − 5)/1.05 = 3.06. Their sum 6.55 would falsely justify paying 5. In the low state both separate calculations credit an improvement over the same continuation loss, although exit destroys the asset that could switch. The feasible joint policy takes the best available action once at each observation.
-
-### FIN.8:6 - Bias-Annotation
-
-Model convenience can conceal nonmarket risk, illiquidity or a loss of operational freedom. Scenario selection can overstate how much information will be available before exercise.
-
-### FIN.8:7 - Conformance Checklist
-
-Can the named party actually take each exercise action at the modeled time? Are preservation and exercise costs included? Are pricing weights distinguished from factual probabilities? Does the comparison count flexibility once and identify the grounds for any reported price?
-
-### FIN.8:8 - Common Anti-Patterns and How to Avoid Them
-
-Calling a forecast range an option omits an action; identify the exercisable choice. Using traded-option assumptions for an unreplicable project without explanation overstates precision; return conditional scenarios or a supported bound. Assuming exercise finance will exist can turn a valuable right into an unusable plan; state the funding condition.
-
-### FIN.8:9 - Consequences
-
-The result can justify paying to preserve flexibility, selecting a fixed commitment or declining the opportunity. A conditional exercise strategy remains useful when today's price is unresolved. Its later execution still depends on the modeled information, right, capacity and funding.
-
-### FIN.8:10 - Architectural Rationale
-
-Flexibility changes which cash flows the holder chooses under information available later. Its value therefore depends on both uncertainty and the ability to change action. A wider forecast distribution without an available response is merely more uncertainty; a response chosen with information that arrives too late is an unattainable strategy. Backward valuation keeps the action and information order intact.
-
-An initial investment can create access, information, operating capacity or several of these. Only its improvement over attainable alternatives belongs to its incremental value. This connects option analysis with FIN.6's baseline and FIN.9's whole-route comparison. It explains why a superficially unprofitable first stage can sometimes be worthwhile, while a generic promise of future opportunity cannot justify it.
-
-Abandonment and switching expose the same principle from the other direction: the valuable action may preserve less activity or accept a smaller remaining loss. The relevant comparison is between future consequences still affected by the decision. Keeping sunk cost, exit obligations and preserved choices distinct prevents both throwing more money after a past loss and pretending that stopping is free.
-
-Replication supplies a market price under a supported trading model. Nontraded strategy analysis must establish its additional risk grounds or retain a conditional result. These are different inference routes to a usable financial comparison, not different labels for the same probability calculation.
-
-### FIN.8:11 - SoTA-Echoing
-
-The public [CFA contingent-claims reading][CFA-OPTIONS] supplies market no-arbitrage framing. Damodaran's historical [real-option explanation][DAM-REAL-OPTIONS], especially printed pp. 25–32, develops exit consequences, alternative access to later investment and the persistence of an initial advantage. FIN.8 retains those useful questions while treating exclusivity as one possible source of access or advantage, not a universal prerequisite for valuable flexibility. It does not import a unique market price for an unreplicable project or add an option premium to cash already generated by the adaptive strategy. Replication is used where supported; other strategies retain their justified risk treatment or conditional comparison. Losing timely information, the exercise path or the valuation basis changes the result.
-
-### FIN.8:12 - Relations
-
-FIN.6 and FIN.7 use option assessments when material; FIN.9 compares the resulting alternatives. FIN.10 supplies embedded financing terms, and FIN.14 may use option protection. [FDM][FDM] establishes the right when unresolved.
-
-### FIN.8:End
-
-## FIN.9 - Compare Capital Investments and Allocations
-
-**Type:** Method
-
-**Status:** Stable
-
-### FIN.9:0 - Use this when
-
-Several uses of capital compete, interact or displace one another, or the corporation is considering an acquisition or divestment. Compare feasible combinations and their incremental value. Use FIN.6 directly for a sufficient standalone project question.
-
-### FIN.9:1 - Problem frame
-
-The object is a capital-use choice or combination for a named corporation. Acquisition and divestment are transaction uses of this comparison: they add a specified interest, consideration and combination or separation effects. Legal closing and operational execution require their applicable professional methods.
-
-### FIN.9:2 - Problem
-
-Choosing the largest standalone NPV can exclude a better combination. Adding an attractive business to the corporation can destroy buyer value at the offered price. Divestment proceeds can look beneficial while the remaining business loses shared services or customers.
-
-### FIN.9:3 - Forces
-
-Compare value, limited capital, operating dependencies and risk concentration on compatible grounds. Preserve indivisibilities and institutional feasibility without hiding judgments in an unexplained weighted score.
-
-### FIN.9:4 - Solution
-
-1. Specify the feasible alternatives and combinations, including continuation or deferral where available. Recover the capital, capacity, time, financing and authority constraints. If alternatives are still missing, develop them before claiming to rank the available set.
-2. Obtain matching values from FIN.6–FIN.8 and relevant cash requirements from FIN.2. Align valuation date, currency, baseline, tax and risk treatment. Compatible treatment need not mean the same discount rate: price each component on its supported risk grounds and bring its value to the common date. Identify shared costs, mutually exclusive projects and dependencies; do not sum contributions that assume the same scarce resource twice. For a proposed combination, forecast its whole incremental cash against the feasible baseline. An interaction is the difference between those combined flows and the sum of the individual incremental flows; value it on matching grounds. This captures, for example, customer overlap or a shared resource block that the separate forecasts treated differently.
-3. Compare whole feasible combinations. For a few indivisible projects, list the empty choice, single projects and possible combinations, removing those that violate a constraint and retaining the best supported whole value. For larger sets, use an appropriate constrained model. A binary variable can mean whether an indivisible project is selected; an exclusion limits two such variables to a total of one, while a dependency permits one project only if its prerequisite is selected. Resource and funding limits apply at the dates they bind, including shared requirements. Use the combination's dated cash account: later receipts do not pay earlier obligations. Inspect the meaning and completeness of the model before relying on its optimum. Stress shared demand, input-price and funding shocks across the combination. A profitability index can help a suitable divisible-capital question but does not solve arbitrary indivisible combinations.
-4. For an acquisition, identify the interest and included claims. Compare its standalone value, incremental buyer-specific benefits, integration and other incremental costs, and total consideration. Include the conditions required to obtain benefits and the effect on the buyer's remaining business. Reconcile debt, cash and other claims through FIN.7 before comparing equity value with an equity price.
-5. For a divestment, compare net disposal proceeds plus the value and obligations of the remaining business with the no-sale alternative. Include taxes, transaction costs, lost contribution, retained liabilities and changes to shared operations. Do not count both sale proceeds and continued ownership of what is sold.
-6. Use FIN.10–FIN.12 for material financing conditions and FIN.21 for the retain-or-return alternative. Separate a favorable financial comparison from the availability of funds and transaction consents.
-7. State the recommendation, robust alternatives, constraints and facts that can reverse it. [FPF C.11][CHOICE] supplies the general choice contribution over these available alternatives; this pattern supplies their financial consequences and feasible combinations.
-
-
-
-#### FIN.9:4.1 - Construct the alternatives that actually compete
-
-
-Start with the corporation's choice and the work or service it must accomplish. Include continuation without new investment, and retention or return of capital through FIN.21 where relevant. A mandatory service need can make “spend nothing” infeasible while still leaving several ways to meet it. A financially attractive project can be excluded by a real capacity or permission limit. Preserve the distinction between a required constraint and a sponsor's preference.
-
-Describe each available whole alternative before ranking it. Projects may be independent, mutually exclusive, complementary or prerequisites for later work. Two projects using the same site can exclude each other; a shared facility can make the combined cost lower than the sum; a first stage can create a later choice whose value FIN.8 must establish. Names such as “strategic” or “synergistic” do not specify those relations.
-
-Recover the baseline used by each valuation. If two projects each count the full benefit of replacing the same old process, adding their NPVs double counts that improvement. If one project presumes that another has already paid for a facility, its apparent standalone value belongs to a different alternative. Rebuild the whole cash account or adjust the contributions explicitly before comparison. FIN.6 owns that cash construction; this Method owns which whole alternatives and combinations are compared.
-
-A resource shortage can be a genuine external limit or a chosen internal budget. If the budget can be changed, compare the obtainable financing or additional resource with the gain it enables and the costs it creates. Do not silently relax a binding limit because the projects have positive NPV, and do not treat a discretionary budget as an immutable physical fact. Use FIN.10–FIN.12 to establish obtainable financing that could change the available set.
-
-
-
-#### FIN.9:4.2 - Compare value under interactions and dated constraints
-
-
-Bring values to one date, currency, claimant and compatible tax and risk grounds. Different components may properly have different required returns. Value them on their supported bases before combining present values; forcing their cash differences through one convenient rate can change the economics. If selecting the combination changes financing terms or risk treatment, recalculate those affected values through FIN.5.
-
-For a proposed combination, project whole incremental cash against the common baseline. Compare it with the sum of the individual incremental cash accounts. Their difference is the interaction to be valued: shared setup savings, lost customers, capacity congestion, duplicated costs or another actual effect. It can be positive or negative and can arise at several dates. Explain the operating cause so that it can be revised when the combination changes.
-
-Map the resource use and money needed when each constraint binds. Include initial commitments, later investment, collateral, working capital, operating capacity and financing access. A project with a modest initial outlay can absorb the capital needed by another one next year. A positive annual ending balance can conceal an earlier shortage. FIN.2 supplies the dated cash requirement; operating practice supplies the capacity account.
-
-For a small set, enumeration is often enough. Include the empty choice when feasible, singles and combinations; remove only those excluded on established grounds; compare the whole values of those remaining. A useful dominance conclusion requires one alternative to be no worse on every relevant consequence and constraint and better on at least one, under the stated conditions. A higher NPV alone does not dominate a lower-NPV alternative that uses less scarce capital.
-
-A larger problem can use a constrained optimization model. Let a binary selection variable represent an indivisible project. A mutual exclusion restricts two selections to at most one; a prerequisite requires the dependent selection to imply the prerequisite. Resource constraints use the actual dates and amounts. Interaction terms or scenario-dependent choices need their own representation. Inspect what the objective and constraints mean before accepting the computed optimum; a solver cannot find an alternative omitted from the model.
-
-For divisible independent investments with one initial capital limit, linear scalable values and no other constraints, ranking value per unit of capital can construct an allocation. State the chosen profitability-index definition; conventional PV-of-receipts divided by initial outlay and NPV divided by initial outlay differ by one for that simple flow pattern. Indivisibility, minimum scale, interactions or future funding constraints can defeat the ranking. A large ratio is not evidence that the leftover budget can be usefully deployed.
-
-
-
-A financing constraint can be either fixed for this decision or open to a worthwhile construction. If useful combinations are excluded by the current funding set, use FIN.10 to develop missing terms or FIN.23 to change group financing when that could improve the choice. Add each proposed arrangement's cost, claims and conditions to its own combination. Continue to distinguish a conditional proposal from a presently available alternative; obtaining more finance cannot rescue an investment whose full consequences remain unattractive.
-
-#### FIN.9:4.3 - Align service lives and preserve later choices
-
-
-Different asset lives do not automatically make NPVs incomparable. Ask what is being chosen. Two complete opportunities can be compared at one date even if their cash ends at different times. A choice of equipment to deliver the same continuing service is different: the shorter-lived asset may require replacement, outsourcing or a period without that service. Include the actual continuation instead of comparing only the first purchase.
-
-Construct the service horizon, operating effects, available replacements, residual values and timing through FIN.6. Repeating the shorter investment on unchanged terms is a substantive premise about future availability and cost. If technology, prices, capacity or the service requirement changes, use the changed continuation. Do not assume perpetual identical replacement solely to make a standard calculation convenient.
-
-An equivalent annual amount can compact a comparison under an appropriate common service and repeatabilit
+Distinguish the uncertainty of the estimate from the underlying investment risk. An imprecisely estimated beta is a reason to inspect the sample, compare an alternative estimate or carry a range. Raising the central rate merely because the analyst is unsure does not identify the price of the actual risk. A larger peer set can reduce some estimation noise while introducing less comparab

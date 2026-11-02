@@ -1,4 +1,435 @@
-tion, a false correspondence, a missing implementation and an incompatible access condition are different obstacles. State which dependent answer each obstacle prevents; do not reduce them all to “more data needed”.
+## SIE.11 - Trace Semantic Change and Revalidate Affected Uses
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Normative method guidance within SIE; examples are constructed and non-normative.
+>
+> **Primary working result:** qualified results for the semantic-integration uses affected by a changed premise; an `AffectedSemanticUseRevalidationAccount@Change` assembles them when a receiving use needs a common account.
+
+### SIE.11:1 - Problem Frame
+
+**Use this when** a relied-on source definition, model commitment, identifier meaning, mapping premise, or interface interpretation changes and the integration's continued use needs a decision. A familiar warning sign is an unchanged API field that now answers a different question.
+
+Start by comparing the earlier and later meaning at the receiving question. A compatible documentation move can finish with a reference repair. A changed meaning can require repair or renewed validation of the integration results that relied on it.
+
+The object is the affected semantic reliance and its consequences for receiving uses. The gain is a justified continuation, repair, narrowed use, or scoped unresolved result. To assert that all uses remain unaffected, establish adequate coverage of the relevant uses and their reliance.
+
+Use the applicable domain Method directly for a known operational change that does not alter a relied-on source or semantic premise. If one already identified use is the whole question, resolve that use directly with the relevant domain Method and A.10 reliance guidance. A.10.1 is needed when affected uses must be discovered across a scope.
+
+### SIE.11:2 - Problem
+
+A source update can be treated as harmless because the schema still parses, or as universally disruptive because its version changed. Either response misses the actual reliance. Some consumers use a definition that changed; others use a different proposition from the same source; still others are merely mentioned in nearby records.
+
+Indiscriminate revalidation consumes work without settling those differences. An incomplete search can create the opposite error: one repaired mapping is reported as proof that the entire integration remains valid.
+
+### SIE.11:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Selectivity | Only affected reliance needs reopening, while hidden consumers can remain dependent on changed meaning. |
+| Continuity | Matching earlier results save work, while changed assumptions can invalidate them. |
+| Coverage | A local answer can finish promptly, while a wider no-impact claim needs wider support. |
+| Authority | An integrator can repair its mappings and interfaces, while source and receiving decisions retain their owners. |
+| Evidence effort | Additional inquiry can change a decision, while unavailable or low-value information can consume the work needed for repair. |
+
+### SIE.11:4 - Solution
+
+Follow the changed proposition through actual semantic dependencies to the results and receiving uses it can alter. Complete supported branches at their proper scope. Assemble a wider account only for a receiver that needs it.
+
+#### SIE.11:4.1 - Pattern-Use Unfolding
+
+1. **Compare the relied-on meaning.** Identify what the receiving question depended on in the earlier source or premise and what the later content says. Include changed applicability, subject grain, interval, assumptions, or limits where relevant. An inaccessible later definition leaves that comparison unresolved.
+2. **Finish a compatible repair when sufficient.** If content, applicability, and access remain compatible for the use, make the needed reference repair and retain matching results. A version or URL change alone does not require every downstream Method to run again.
+3. **Find affected uses when their scope is unsettled.** Apply A.10.1 to discover actual reliance within the question's scope, using source-side and receiver-side evidence or an index that adequately covers both. Distinguish a material dependency from a mention. Retain coverage gaps that limit the intended conclusion.
+4. **Select the integration result that the change can alter.** Use the domain returns below. Follow a further consumer only when the changed result can alter its action or claim. The physical proximity of files is not a dependency rule.
+5. **Repair or revalidate that result.** Apply its defining Method to the changed premise. Reuse earlier evidence whose actual conditions still match. Return a supported continuation, repair, permitted narrower use, or scoped gap. Source truth, master identity, product release, and application decisions go to the owners of those decisions.
+6. **Return the completed branch.** Give the receiver the result it needs, with the changed premise and remaining limits where those affect reliance. A completed direct result is sufficient for its own receiving question.
+7. **Combine results when a receiver needs the wider answer.** State the covered uses, their relevant results, unresolved uses or discovery gaps, and the continuation that those results support. A broader no-impact conclusion requires the corresponding coverage; completed local branches cannot supply unexamined ones.
+
+When additional evidence is being considered, apply `C.11.DUA` to compare its attainable contribution to the receiving decision with its cost, delay, downside, and displaced work. A gap can remain a qualified gap when further inquiry cannot support a worthwhile next action; that limitation does not warrant a stronger claim.
+
+#### SIE.11:4.2 - Domain Returns
+
+| Changed reliance | Integration result to revisit |
+| --- | --- |
+| A concept, relation, or model constraint | SIE.3 model adequacy and any affected SIE.4 correspondence. |
+| Identifier meaning, scheme, grain, or interval | SIE.5 identity disposition and the results that actually use it. |
+| Source-claim scope or interpretation | SIE.6 composition, conflict, or non-comparability result. |
+| A transformation premise | SIE.7 mapping and its affected outputs. |
+| Availability, permissions, freshness, or service conditions | SIE.8 realization choice or SIE.9 receiving interface, according to the changed condition. |
+| Receiving meaning or acceptance condition | SIE.9 interface contract and the corresponding SIE.10 validation. |
+
+This table locates the defining result; the actual dependency determines which returns are needed and their useful order.
+
+#### SIE.11:4.3 - Record the Result
+
+For a direct repair, use the result already needed by its consumer. For a common account, retain the following content at the scope the receiver needs:
+
+| Account position | Receiving content |
+| --- | --- |
+| Change and reliance | Earlier relied-on meaning, later meaning, and the affected question. |
+| Covered uses | Actual dependencies and the basis for the stated discovery scope. |
+| Direct results | Completed repairs, revalidation, permitted continuation, or narrowed uses under their defining Methods. |
+| Unresolved reach | Unexamined or inaccessible reliance, discovery gaps, and their effect on the conclusion. |
+| Continued use | What the receiver can now rely on and which changed conditions would reopen it. |
+
+The account summarizes its constituent results. It does not serve as a circular input that those results must await before they can be completed.
+
+#### SIE.11:4.4 - What Changes in Practice
+
+The maintainer can say which interface meaning changed, which mapping or identity result was revisited, and what can continue. A corrected local reference can finish immediately. A broader claim remains bounded by the uses actually discovered and assessed.
+
+### SIE.11:5 - Archetypal Grounding
+
+#### SIE.11:5.1 - Compatible Reference Repair
+
+A publisher moves a vocabulary definition to a new documentation address. The integrator can access both the relied-on content and its new location. The definition, applicability, and access needed by the mapping remain compatible.
+
+The integrator updates the reference used by that mapping. Its existing qualification still answers the unchanged question. This is the completed result for the reference-maintenance use; no multi-use account is needed.
+
+If the later definition cannot be inspected, the same evidence cannot support this conclusion. The result then names the inaccessible comparison and the reliance it leaves unresolved.
+
+#### SIE.11:5.2 - Changed Promise Horizon
+
+A provider changes `availableToPromise` from the reservation meaning used for present availability to a promise for a future horizon. The API field and its numeric type stay the same. The semantic-integration maintainer compares the two meanings and inspects the actual consumers.
+
+| Use | Reliance and result |
+| --- | --- |
+| Present-availability endpoint | Its mapping treated the quantity as answering “available now”. That premise changed. Repair the mapping and interface meaning, or withhold that answer until a qualified present-time source is supplied. SIE.10 checks the supported receiving result. |
+| Future planning view | It can potentially use the new quantity when it exposes the horizon and the receiving question agrees. Validate those conditions instead of assuming that every use must stop. |
+| Descriptive product catalogue | Its definitions and product descriptions do not consume the changed quantity. Where that independence is established, retain its matching result. |
+| A consumer with unavailable interpretation | The maintainer cannot determine how it uses the quantity. Return that scoped uncertainty; the other completed branches retain their own results. |
+
+If the service owner needs an integration-wide continuation decision, the account combines those results and the remaining uncertainty. It does not state that all uses are unaffected. The provider controls its source definition; the integrator controls the supplied semantic interface; each application owner determines whether the qualified answer is adequate for its decision.
+
+### SIE.11:6 - Bias-Annotation
+
+| Lens | Likely drift | Repair |
+| --- | --- | --- |
+| Governance | The integration maintainer appears to authorize the application's decision. | Return the qualified integration result to the receiving decision owner. |
+| Architecture | Every linked component is treated as an affected consumer. | Follow the changed proposition through dependencies that can alter results. |
+| Ontology/Epistemology | An unchanged field name is read as unchanged meaning. | Compare the actual definition, applicability, and receiving interpretation. |
+| Pragmatics | All validation restarts after every source version change. | Retain matching results and finish sufficient direct repairs. |
+| Didactics | A list of completed checks looks like complete coverage. | State which uses the evidence covers and preserve unresolved reach. |
+
+### SIE.11:7 - Conformance Checklist
+
+- [ ] The compared change concerns a premise used by an identified receiving question.
+- [ ] Compatible reference repair can complete without a wider account.
+- [ ] Discovery, where needed, supports the stated scope and distinguishes dependencies from mentions.
+- [ ] Each affected integration result uses its defining Method.
+- [ ] Reused evidence still matches its actual conditions.
+- [ ] Independently supported branches finish at their own scope.
+- [ ] A common account has a receiving use and preserves unresolved coverage.
+- [ ] A wider no-impact claim has support for the uses it covers.
+
+### SIE.11:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | Repair |
+| --- | --- |
+| Schema compatibility as semantic compatibility | Compare the question answered by the field, including its horizon and applicability. |
+| Every reference occurrence requires revalidation | Establish whether the result relies on the changed proposition. |
+| One repaired branch clears the whole integration | Bound the conclusion by discovered and assessed uses. |
+| Summary required before its constituent decisions | Complete direct domain results first and summarize only when a receiver needs it. |
+
+### SIE.11:9 - Consequences
+
+Supported uses can continue while affected branches receive focused repair. Dependency evidence becomes useful because it points to a changed receiving result. Local completion no longer waits for an unnecessary integration-wide account.
+
+Finding hidden reliance and interpreting source changes can require domain and receiver participation. A wider assurance claim may remain unavailable while an actual consumer or later definition is inaccessible. The result preserves that limitation without erasing completed branches.
+
+### SIE.11:10 - Architectural Rationale
+
+The changed proposition, rather than the changed carrier, determines semantic impact. Direct domain Methods decide the affected result; discovery determines where those questions arise. Keeping those contributions distinct permits reuse, independent completion, and limits on wider conclusions.
+
+### SIE.11:11 - SoTA-Echoing
+
+The practice question is which receiving uses must change when one semantic premise has changed and the affected scope is still unsettled. In §5.2, both the present-availability endpoint and other consumers exist; knowing the changed field alone does not settle their reliance. The selected line combines A.10/A.10.1's premise comparison and scoped discovery with the integration-specific returns in §4.2.
+
+The serious alternative is a bounded full regression: identify the same receiving scope, update the tests to the new source meaning, and revalidate every registered use in it. This can be preferable when the suite is small and inexpensive or a reliable dependency analysis would cost more. It is not merely rerunning old tests against an unchanged schema.
+
+| Answer to the same multi-use horizon change | Work and evidence at the same scope | Selection and accepted trade-off |
+| --- | --- | --- |
+| Discover changed reliance and revalidate affected results | Compare the two meanings, inspect source-side and receiver-side dependencies, qualify coverage, and retest results that rely on the changed horizon. Keep applicable evidence for the independent catalogue. | **Adopt** A.10/A.10.1 in §4.1.1–3/5–7; **adapt** §4.2 and §5.2 to semantic model, mapping, interface, and validation results. This avoids repeating the catalogue's unrelated checks and lets supported branches finish. It spends effort establishing dependencies and leaves an inaccessible consumer unresolved. |
+| Revalidate every identified use in the same receiving scope | Make the same meaning and coverage comparison, then execute the appropriate receiving-use checks for every member, including those ultimately found independent. | Retain this alternative when those checks are cheaper or more dependable than selective impact analysis. It may reduce reliance on a detailed dependency model, but can repeat unaffected checks and delay a common release. It still cannot clear an unknown consumer or infer meaning from schema compatibility. |
+
+For the worked horizon case, the established catalogue independence and separable endpoint results justify selective revalidation. The accepted trade-off is the work needed to establish that independence and the explicit limit on the unknown consumer; no universal cost or completeness advantage is claimed. §4.1.7 prevents local completions from being mistaken for a wider no-impact result. For one already known use, the direct domain result remains sufficient under §1.
+
+[LOT4KG](https://lot.linkeddata.es/LOT4KG/) supplies a current candidate line for changes that propagate between an ontology, mappings, graph content, constraints, and validation. **Adapt** those relationships in §4.1.4–5 and §4.2 when a KG realization is selected. They help locate which integration result needs work; they do not choose source truth, application action, or a universal regression policy. For other realizations, the same return question is answered from their actual semantic dependencies. **Reject** a changed version alone as evidence that every use failed, and an unchanged carrier alone as evidence that every use passed.
+
+Reopen this comparison when one actual affected use was missed, when a dependency or coverage claim is defeated, or when the cost of qualifying selective impact exceeds the available full receiving-use regression. Reconsider only the affected discovery and checking choice in §4.1.3–5. Changed results still require their domain evidence whichever strategy is selected.
+
+### SIE.11:12 - Relations
+
+- A.10.1 governs affected-use discovery when the scope of reliance needs to be found.
+- SIE.2 supplies the source meaning, edition, authority, and access premises used in the comparison.
+- SIE.3–SIE.9 supply the domain results located in §4.2; SIE.10 supplies validation for the affected receiving claim.
+- SIE.12 supplies the module dependencies and material-change arrangements of an actual commons.
+- Domain source owners, MDM, SYSE, operational providers, and receiving applications retain their respective decisions.
+
+### SIE.11:End
+
+## SIE.12 - Govern Modular Semantic Commons without Universal Authority
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Normative method guidance within SIE; examples are constructed and non-normative.
+>
+> **Primary working result:** a `ModularSemanticCommonsAccount@Community` describing how actual users maintain and rely on shared semantic modules, their dependencies, decisions, and releases.
+
+### SIE.12:1 - Problem Frame
+
+**Use this when** independently governed participants depend on shared semantic modules and need an arrangement for maintaining them. A typical failure is a changed shared term whose consumers cannot determine who could approve the change, which meaning their interface uses, or how to migrate.
+
+Start with one module and the uses that actually depend on it. Establish its scope, who can decide its content and release, and how its users can obtain an identifiable maintained edition. The first useful result is an agreement through which those participants can make and use a concrete module change.
+
+The object is the shared maintenance and reliance arrangement for semantic modules. The gain is continued reuse with explicit local commitments, contribution rights, dependencies, and change consequences. A compatibility claim covering additional users needs support for those users' relevant reliance.
+
+A team or a pair maintaining one interface can use its ordinary model and interface agreement when that suffices. A repeated file or shared repository alone does not establish a commons that needs this Method.
+
+### SIE.12:2 - Problem
+
+Reusable semantic assets acquire users outside their original project. A term, class, relation, or mapping then carries assumptions into interfaces maintained by other participants. Changes can break those assumptions even when the shared file remains available.
+
+One response is to require every participant to adopt one centrally controlled model. Another is to allow local changes without a recoverable relation to the shared meaning. Both can defeat useful reuse: the first can suppress necessary domain distinctions, while the second makes compatibility impossible to assess.
+
+### SIE.12:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Shared meaning | Common modules reduce repeated work, while participants retain distinct purposes and source authority. |
+| Local development | Extensions can answer local questions, while consumers need to know which shared commitments still hold. |
+| Decision rights | Maintainers need power to release a module, while contact or repository access alone cannot establish that remit. |
+| Stability | Identifiable meanings support reliance, while mistakes and changed requirements need correction. |
+| Participation | Open contribution can improve coverage, while unresolved proposals still need a usable decision path. |
+
+### SIE.12:4 - Solution
+
+Define the smallest shared module arrangement that serves the actual users. Make its semantic scope, decisions, dependencies, and releases usable in their integration work. Preserve local modules and disagreement where convergence is unnecessary or unsupported.
+
+#### SIE.12:4.1 - Pattern-Use Unfolding
+
+1. **Identify the shared use.** Name the users and questions that depend on the module. Locate the semantic content they share and the local distinctions they still need. If the actual need is only one interface agreement, complete that agreement through the relevant SIE Methods.
+2. **Set module boundaries.** State the module's domain, concepts and relations, intended uses, material exclusions, and relation to local extensions. Use SIE.3 for content that needs model development and SIE.4 for qualified correspondences between different module meanings.
+3. **Establish identification and dependencies.** Choose namespaces or identification practices that let consumers recover the intended term or module meaning. Identify editions and the dependencies each supported use needs. A permitted version range must have a semantic compatibility basis for its claimed use.
+4. **Assign the decisions and communication.** State who may propose changes, decide module content, release an edition, resolve a disagreement under the community's rules, and communicate with users. Record the actual remit of each responsibility. A source owner retains its source meaning and issuance authority.
+5. **Make contribution workable.** Give a proposer enough guidance to supply the changed meaning, rationale, examples, affected modules, and known consumer consequences. Route the proposal to the people authorized to decide it. Keep an unresolved disagreement explicit and permit a scoped local extension or alternative module when it can serve its users.
+6. **Prepare the release for its consumers.** Identify material semantic changes and use SIE.11 for affected reliance. Provide the edition, access, dependency conditions, and migration or deprecation information needed by those users. Distinguish a clarification from a changed meaning; preserve a way to identify the earlier meaning when consumers still rely on it.
+7. **Notify and maintain at the agreed scope.** Give affected users notice that permits the action required by their dependency and the community agreement. Maintain a responsive contact and a workable path for corrections. An urgent correction may require immediate qualified publication and notification; describe the resulting limits.
+8. **Return the usable arrangement.** Show how the named participants can obtain a module, propose a change, decide and release it, and interpret the effect on their supported uses. An unresolved decision right or dependency limits the part of the commons that can be claimed as governed.
+
+These responsibilities can fit a small agreement for a small commons. Broader participation adds work only where additional semantic dependence or decision needs arise.
+
+#### SIE.12:4.2 - Record the Result
+
+| Arrangement position | Content used by participants |
+| --- | --- |
+| Shared module and users | Semantic scope, supported uses, and the participants who depend on it. |
+| Local relationship | Extensions, maintained correspondences, disagreements, and the commitments claimed across module boundaries. |
+| Identification and dependencies | Namespaces or equivalent identifiers, recoverable editions, access, and dependency or compatibility conditions. |
+| Decisions and communication | Proposal, content, release, dispute, and contact responsibilities at their actual remit. |
+| Change and continued use | Material-change assessment, notices, correction, migration, deprecation, and maintained access needed by consumers. |
+
+Refer to existing module definitions and working agreements when they supply this content. The account makes the arrangement recoverable; it need not reproduce every module or introduce a separate record for each responsibility.
+
+#### SIE.12:4.3 - What Changes in Practice
+
+A user can identify the meaning and edition its interface consumes and find the decision needed for a proposed change. Maintainers can release a scoped improvement while preserving the commitments they claim to retain. Participants can keep different local meanings through explicit module boundaries and correspondences.
+
+### SIE.12:5 - Archetypal Grounding
+
+#### SIE.12:5.1 - Equipment Classes Shared by Three Organizations
+
+Two manufacturers and a service partner exchange service observations using a shared equipment-classification module. Each manufacturer also has local classes needed for its own products.
+
+| Arrangement | Concrete use |
+| --- | --- |
+| Shared core | Describes the equipment categories needed to interpret the service observations. |
+| Local modules | Retain product-specific distinctions and identify their relation to the shared core. |
+| Correspondences | State the qualified relations between local and shared classes; different meanings remain visible. |
+| Content decision | The agreed maintainers decide changes to the shared module within its stated scope. |
+| Release decision | The participant authorized to release the module publishes an identified edition and its dependency conditions. |
+| Contact | A reachable participant receives questions, communicates decisions, and helps route disputes. |
+| Source authority | Each manufacturer retains the authority for its product descriptions and issued source claims. |
+
+A participant proposes changing a shared class from “equipment with a replaceable drive” to “equipment serviced through a replaceable drive module.” The second definition changes the classification criterion. Existing service queries can depend on the first meaning.
+
+For this constructed agreement, the maintainers retain the earlier class and introduce a distinct class for the new criterion. The illustrative identifier `equip:DriveReplaceable` continues to mean “equipment with a replaceable drive”; `equip:DriveModuleServiceable` means “equipment serviced through a replaceable drive module.” The second module edition contains both definitions and leaves the earlier edition accessible. It asserts no equivalence between the classes.
+
+The manufacturers' qualified product descriptions supply these discriminating cases:
+
+| Equipment | Earlier class | New class |
+| --- | --- | --- |
+| X: its drive can be replaced as a separate part; it has no replaceable drive service module. | Included: the drive is replaceable. | Excluded: module replacement is not its service arrangement. |
+| Y: its drive can be replaced separately, and the supported service arrangement also provides a replaceable drive module. | Included. | Included under the module-service criterion. |
+
+SIE.11 follows the changed classification need to the actual queries. Two consumer outcomes complete the illustrative transition:
+
+- The service partner changes its receiving question to module-replacement planning. It adopts `equip:DriveModuleServiceable`, updates the relevant correspondence and query, and verifies that Y is included and X excluded. The receiving owner accepts that scoped result; SIE.10 validates its integration premises.
+- Manufacturer A retains its spare-drive query against `equip:DriveReplaceable`. Its required meaning and the qualified X/Y results remain unchanged, so it retains matching evidence for that use. Adopting the new class is not a prerequisite for continuing this query.
+
+The participant authorized to release the module publishes the identified edition with those definitions, dependency conditions, and migration information. Contact supplies the notice; the content decision, product-source claims, and receiving decisions keep the separate remits shown above. The two completed consumer results do not establish migration by every other user.
+If the two manufacturers require incompatible local criteria, the commons can retain scoped local modules and their qualified correspondences. No broader equivalence is asserted merely to make the shared diagram simpler.
+
+#### SIE.12:5.2 - A Sufficient Interface Agreement
+
+Two providers agree to expose separately attributed `on hand` and `available to promise` values. They have no additional users maintaining a shared module.
+
+Their agreement identifies the meanings, source owners, interface responsibilities, and change conditions. SIE.3 and SIE.9 can supply the model and interface results. Those results complete the current need. A commons arrangement becomes useful if independently maintained shared modules and their users create a further maintenance problem.
+
+#### SIE.12:5.3 - Urgent Semantic Correction
+
+A shared mapping incorrectly interprets a quantity's unit, and a supported interface can return a wrong answer. The authorized maintainer corrects or withdraws the affected mapping according to the community's rules, identifies the affected edition, and notifies its consumers. The notice explains the correction and the supported continuation.
+
+The completed action is an urgent qualified correction with notification. Earlier users' unresolved reliance remains visible for SIE.11; the action cannot establish that every consumer has already migrated.
+
+### SIE.12:6 - Bias-Annotation
+
+| Lens | Likely drift | Repair |
+| --- | --- | --- |
+| Governance | A listed contact is treated as the owner of every semantic decision. | State content, release, dispute, communication, and source responsibilities at their actual remits. |
+| Architecture | A single large model replaces useful local modules. | Start with the shared uses and retain local distinctions through scoped dependencies and correspondences. |
+| Ontology/Epistemology | A stable label conceals a changed classification criterion. | Compare meanings and examples; keep earlier and replacement meaning identifiable. |
+| Pragmatics | A small interface acquires unnecessary community machinery. | Complete the local agreement when that is the actual shared need. |
+| Didactics | A version number is read as a guarantee of compatibility. | State the semantic basis and receiving scope of compatibility. |
+
+### SIE.12:7 - Conformance Checklist
+
+- [ ] Actual users and their shared-module reliance justify the arrangement.
+- [ ] The shared scope and local extensions preserve the commitments they claim to use.
+- [ ] Consumers can identify the model meaning, edition, access, and applicable dependencies.
+- [ ] Proposal, content, release, dispute, contact, and source responsibilities are distinguishable where they matter.
+- [ ] A material change has a usable decision and affected-consumer path.
+- [ ] Identification, notice, migration, and deprecation follow the chosen rules and actual use consequences.
+- [ ] A local interface can finish without creating an unnecessary commons.
+- [ ] Unresolved rights or reliance limit the corresponding claimed arrangement.
+
+### SIE.12:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | Repair |
+| --- | --- |
+| Shared repository treated as governance | Establish the decisions and dependency conditions actual users need. |
+| Contact metadata treated as decision authority | Identify who may decide content and releases and at what scope. |
+| Silent meaning replacement | Expose the changed criterion, identification treatment, and consumer consequences. |
+| Mandatory convergence of incompatible meanings | Retain scoped alternatives and the correspondences that are actually supported. |
+| Announcement treated as completed migration | Distinguish notification from each affected consumer's result. |
+
+### SIE.12:9 - Consequences
+
+Shared modules can evolve while their users retain identifiable meanings and workable returns. Local development remains possible, and a community can decide changes without claiming authority outside its remit.
+
+The arrangement costs maintenance, communication, and change assessment. Those costs increase with real dependency and participation. Some proposals remain local or unresolved when shared convergence cannot be justified.
+
+### SIE.12:10 - Architectural Rationale
+
+A commons is useful through the semantic commitments its users share and the decisions they can actually make. Module boundaries preserve the scope of those commitments. Identifiable meanings and dependencies let users determine how a change affects their work; assigned rights let the relevant participants act on that result.
+
+### SIE.12:11 - SoTA-Echoing
+
+The practice question is how the three independently governed organizations in §5.1 can change their shared equipment classification while keeping supported service queries interpretable. The selected line is a scoped shared core with separately maintained local modules, explicit dependencies, identifiable meanings, and assigned content and release rights. It adapts the [OBO Foundry principles](https://obofoundry.org/principles/fp-000-summary.html) to these actual users.
+
+A serious alternative for these same users is a jointly qualified release bundle: publish the relevant shared core and local profiles as one identified, compatible combination. This also preserves source authority and can retain older supported editions. It offers one combination to qualify instead of asking every consumer to select compatible module editions; it need not impose a universal ontology.
+
+| Arrangement for the same equipment-class change | Comparable effort and gain | Selection and accepted trade-off |
+| --- | --- | --- |
+| Shared core with independently maintained local modules | Examine the same changed criterion, equipment counterexamples, mappings, and receiving queries. Qualify the affected module interfaces and state the editions each supported use can combine. An unchanged local module can remain on its supported basis. | **Adapt** §4.1.2–3/5–7 and §5.1. Separate module maintenance preserves the participants' local distinctions and lets a scoped change proceed without constructing another joint bundle. It requires explicit dependency and compatibility evidence; independent version numbers alone are insufficient. |
+| One jointly qualified bundle of the relevant core and profiles | Use the same meanings and cases and reuse unchanged component evidence, then qualify and identify the supported combination. Coordinate its release and continued support with the three participants. | Retain this alternative when consumers need a common deployment combination or the participants can qualify it more economically than separate compatibility claims. It simplifies edition selection but adds joint-release coordination, including when only one component changes. |
+
+For §5.1's independently owned local classifications, the modular arrangement is selected to preserve useful local change and scoped reuse. The accepted cost is maintaining compatibility and reliance evidence at the module interfaces. A joint bundle may be better when the shared receiving use actually requires it; fewer files or a central release number cannot decide the comparison. A pair needing only one interface remains the distinct sufficient-agreement case in §5.2, not the rival used to justify this commons.
+
+The source contributions change particular responsibilities:
+
+| Source and role | Operative move and transfer limit |
+| --- | --- |
+| OBO Foundry principles supply the selected commons-practice line. | **Adapt** actual users, collaboration, modular reuse, and maintained access in §4.1.1–2/5/8. OBO participation criteria keep their community scope; they do not prescribe the release arrangement of these three organizations. |
+| OBO [term stability](https://obofoundry.org/principles/fp-019-term-stability.html) constrains either arrangement. | **Adapt** §4.1.3/6 and §5.1 so a materially changed criterion remains distinguishable from the earlier meaning under the chosen identification rules. **Reject** silent replacement behind a familiar label. |
+| OBO [contact responsibility](https://obofoundry.org/principles/fp-011-locus-of-authority.html) supplies a communication contribution. | **Adapt** §4.1.4/7 to a reachable contact and mediation path. Assign content and release rights separately; contact alone establishes neither. |
+| OBO [change notice](https://obofoundry.org/principles/fp-013-notification.html) constrains continued reliance. | **Adapt** §4.1.6–7 to actual consumer action and the community agreement. A community-specific notice interval does not settle another commons' timing, and notification does not prove migration. |
+| The public [ISO/IEC 21838-1](https://www.iso.org/standard/71954.html) scope supplies a possible common top-level basis. | **Adapt** §4.1.2 only when that basis contributes needed coherence. It decides neither module maintenance nor the release and versioning arrangement compared above. |
+
+Reopen the arrangement comparison when one supported use requires a joint edition that separate compatibility claims cannot economically supply, when a mistaken module-dependency claim breaks a receiving query, or when changed participant rights prevent the selected release path. Reconsider the affected module combination and §4.1.3–7. A new local distinction alone does not require replacing the entire commons.
+
+### SIE.12:12 - Relations
+
+- SIE.3 develops or qualifies module content; SIE.4 establishes correspondences between different meanings.
+- SIE.5 retains identifier authority and grain when identity is actually a premise.
+- SIE.9 supplies the receiving interfaces that consume shared modules.
+- SIE.11 follows material semantic change to affected results and users; SIE.10 supplies their integration validation.
+- Domain authorities retain source meanings and claims. A.3.1.MI contributes Method introduction or revision when the community is changing how it works.
+
+### SIE.12:End
+
+
+## SIE.13 - Construct a Semantic Integration for a Named Receiving Use
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Normative method guidance within SIE; examples are constructed and non-normative.
+>
+> **Primary working result:** a `SemanticIntegrationPackage@Use` whose required semantic contributions, implementation and evidence support one receiving use together, or a bounded partial result, unresolved question or stop that states what the receiver can now do.
+
+### SIE.13:1 - Problem Frame
+
+**Use this when** a query, decision or operation needs separately governed information to work together, but obtaining the individual meanings, correspondences or mappings still leaves the receiving answer unavailable. A team may already have good source inventories, a model, mapping rules and working endpoints. The remaining question is how to connect those results, obtain the missing contributions and make an answer usable under their joint conditions.
+
+The working object is one semantic integration for a named receiving use. Its whole result is the connected package described in [SIE.Reference:4](#siereference4---the-first-whole-result): a use contract, source premises, warranted semantic relations and claim composition, mapping behavior, realization and interface, with validation of the claimed use. Identity premises and model development enter where the answer depends on them. The package can reference existing results; it need not be one document, database or graph.
+
+Start with the action the receiver must be able to perform and the information that could change that action. Compare the available contributions with what that answer requires. The practical gain is a way to choose the next useful piece of work and know when the connected result is sufficient, rather than completing every SIE pattern in numerical order.
+
+**Ordinary non-use.** Use the individual Method directly when its result finishes the question: SIE.4 can settle one correspondence, SIE.8 can reject a prohibited realization, and SIE.10 can identify a decisive defect in a supplied interface. An already adequate package can be used without reconstructing it. SIE.13 is needed when those local results still have to be made usable together. It does not select product configuration, establish master-data authority, operate a pipeline, authorize a purchase or accept a physical inspection result.
+
+### SIE.13:2 - Problem
+
+Local correctness does not compose automatically. A relation may be true but too lossy for the intended substitution. A mapping may preserve a meaning while consuming an identity disposition for another configuration. Two sources may be individually fresh yet concern different periods. Separately feasible retrievals may compete for one request allowance. A correct response can still be read as the wrong kind of claim.
+
+The opposite failure is to treat the complete repertoire as a mandatory lifecycle. A practitioner repeats qualified source work, builds an ontology that already exists, or develops an excluded realization before answering a small question. This spends effort without supplying the missing connection.
+
+Neither a list of completed tasks nor a collection of approved descriptions establishes a usable integration. Someone must determine which contributions the receiving answer depends on, whether their conditions match, what remains to obtain, and how the supplied result reaches the receiver.
+
+### SIE.13:3 - Forces
+
+| Force | Working consequence |
+| --- | --- |
+| Sufficient answer and wider reuse | The present contract bounds construction; a useful local answer need not anticipate every future consumer. |
+| Source autonomy and combined meaning | Preserve source meanings and authority while establishing the relations the receiving use actually needs. |
+| Reuse and changed conditions | Reuse a qualified result where its premises still match; a familiar result under a different interval or permission can need reopening. |
+| Local feasibility and joint performance | Include shared limits and dependencies that no component can settle alone. |
+| Useful partial result and misleading omission | Narrow only under the receiving contract, keeping excluded or unresolved branches interpretable. |
+| Assurance and acquisition cost | Obtain evidence that can settle the current claim; a decisive rejection can finish without completing unrelated positive checks. |
+
+### SIE.13:4 - Solution
+
+Construct the integration by working backward from the receiving answer and forward through the contributions that can supply it. At each connection, establish what one result permits the next operation to do, under which conditions. Obtain or repair the missing contribution, bring its result back into the combination, and test the claimed receiving use. Revisit only dependencies affected by a changed premise.
+
+The organization is conditional. Several contributions may be available already; one result can expose a different question; and construction can end with a warranted stop. The sections below explain these moves, not a compulsory sequence of completed forms.
+
+#### SIE.13:4.1 - Establish what would let the receiver continue
+
+Name the receiver's question and the next action or judgement that the answer must support. Recover the required answer claims and the circumstances in which a partial, conflicting or unavailable answer is still useful. If these are unsettled, use [SIE.1:4](#sie14---solution) to obtain the receiving-use contract. Otherwise use the supplied contract and reopen only a condition that no longer fits.
+
+Distinguish the answer from its downstream authority. “These inspection observations concern this configured feature” can be a needed integration result; “release this product” remains an engineering or quality decision. This distinction determines which premises the integration must supply and which judgement remains with the receiving decision owner.
+
+Compare the current available result with that continuation. If it already suffices, return it with its applicable limits. If only one correspondence or one failed conversion matters, obtain that result from its Method and finish the bounded question. When the receiver still lacks a usable combination, retain the whole receiving need while identifying a smaller next contribution.
+
+#### SIE.13:4.2 - Derive the required contributions from the answer
+
+Take each answer claim that can change the receiving action and ask how it would be obtained. Follow it to the source meanings, represented claims, relations and transformations it relies on. For a query row, for example, recover why the selected records belong together, what each value means, which rule produces the output, and how an unavailable or incompatible input is represented. For a semantic exchange between organizations, recover the corresponding interpretation and use of each supplied statement.
+
+Use the following returns where that dependency occurs:
+
+| The receiving answer depends on… | Contribution to obtain or reuse | What returns to the construction |
+| --- | --- | --- |
+| A source's meaning, applicability or authority | [SIE.2:4](#sie24---solution) | Qualified source-local premises and the gaps that limit their use. |
+| A distinction the available model may not express | [SIE.3:4](#sie34---solution) | Sufficient model reuse, an extension or a different model, qualified for the required questions. |
+| A relation between source meanings | [SIE.4:4](#sie44---solution) | A warranted relation, difference or incompatibility, with its permitted operations and loss. |
+| Records concerning the same entity | [SIE.5:4](#sie54---solution) | An identity disposition at the required grain and interval, retaining source identifiers and authority. |
+| Several source claims contributing to an answer | [SIE.6:4](#sie64---solution) | A qualified composition, conflict, non-comparability or unresolved branch. |
+| Executable extraction or transformation | [SIE.7:4](#sie74---solution) | Rules tied to those premises, including selection, conversion, absence, errors, loss and trace. |
+| Obtaining and presenting the result in practice | [SIE.8:4](#sie84---solution), [SIE.9:4](#sie94---solution) and the implementation supplier | A feasible realization choice, the implementation obtained from its supplier, and a receiving interface with defined interpretations. |
+
+This is a dependency account, not a demand to perform every row. For example, two already distinguished subjects can retain separately attributed claims without a cross-source identity merge. A qualified existing model can supply the required distinction without new model construction. A supplied mapping may already carry the relevant source and correspondence references.
+
+For each required contribution, determine whether it is available under the needed conditions, unavailable, or not yet qualified. An inaccessible definition, a missing distinction, a false correspondence, a missing implementation and an incompatible access condition are different obstacles. State which dependent answer each obstacle prevents; do not reduce them all to “more data needed”.
 
 Keep the account in the working material the participants can use. A short annotated query or mapping specification can be sufficient. A larger integration may need linked descriptions. Their form matters only insofar as the actual dependencies and unresolved questions remain recoverable.
 
@@ -351,7 +782,7 @@ Search the Keywords & Search Queries column for the engineering difficulty, subj
 | 7 | [SYSE.5 - Develop an Engineered System's Functional Organization and Bearer Alternatives](#syse5---develop-an-engineered-systems-functional-organization-and-bearer-alternatives) |  Stable  | *Keywords:* function, functional organization, bearer, allocation, interface, operating mode, placement, redundancy. *Queries:* "Which different organizations could produce the required outside effect?" "How could Systems share or alternate the functional contributions?" Develop functional and constructive alternatives together with their proposed allocations, interfaces, integration dependencies, and evidence, giving the architecture decision materially different structures to compare. | SYSE.2, SYSE.16; FPF A.6.F, A.22 |
 | 8 | [SYSE.6 - Decide and Reopen the Engineering Architecture](#syse6---decide-and-reopen-the-engineering-architecture) | Stable | *Keywords:* architecture decision, functional allocation, module boundary, interface, control, redundancy, product family, trade-off, software architecture styles, layers, pipeline, plugins, microservices. *Queries:* "Which engineering architecture should the project choose for this use?" "Which evidence or changed condition would reopen that choice?" Understand software-style mechanisms where relevant; select the decision-relevant structures, compare materially different alternatives and accepted losses, and state the constraints that later realization and specialist decisions must respect. | SYSE.2, SYSE.5; FPF C.30, C.32 |
 | 9 | [SYSE.7 - Keep Engineering Descriptions Usable Together for Decisions](#syse7---keep-engineering-descriptions-usable-together-for-decisions) |  Stable  | *Keywords:* engineering descriptions, model, requirement, CAD, simulation, digital twin, configuration, correspondence, contradiction. *Queries:* "Which claims across our models and records support this decision?" "Do they concern compatible subjects, configurations, intervals, and interpretations?" Maintain a usable ensemble of descriptions with explicit links to sources and returned evidence, justified correspondences, and identified contradictions that can change the engineering answer. | SYSE.6; FPF C.29, A.10 |
-| 10 | [SYSE.8 - Develop an Integrated Offering and Provider Concept for Using an Engineered Result](#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) |  Stable  | *Keywords:* integrated offering, provider concept, service, access, consumables, maintenance, support, financing, risk allocation. *Queries:* "What provider arrangement could fulfil this offering in its intended use?" "How do provider, access, and support choices change the technical concept and allocation of risk?" Develop the offering and provider concept alongside the System concept, naming the needed Systems, Work, promises, and supported contributions. | SYSE.2; FPF A.2.3 |
+| 10 | [SYSE.8 - Develop an Integrated Offering and Provider Concept for Using an Engineered Result](#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) |  Stable  | *Keywords:* integrated offering, provider concept, service, access, consumables, maintenance, support, financing, conditional payment, risk allocation. *Queries:* "What provider arrangement could fulfil this offering in its intended use?" "How do provider, access, and support choices change the technical concept and allocation of risk?" "How can we provide the result when payment depends on its technical acceptance?" Develop the offering and provider concept alongside the System concept, connecting the needed Systems, Work, promises, supported contributions and conditional finance. | SYSE.2; FPF A.2.3 |
 | 11 | [SYSE.9 - Use or Request Specialist Engineering Results](#syse9---use-or-request-specialist-engineering-results) |  Stable  | *Keywords:* specialist result, engineering contribution, receiving decision, safety, calculation, authority, evidence limits. *Queries:* "Which specialist answer could change this whole-System decision?" "What subject, configuration, conditions, and evidence must that answer address?" Use an adequate qualified specialist result or return its material limit. Select a new request only when its attainable contribution warrants the whole acquisition burden for the engineering choice; preserve the supplier Method and authority. | SYSE.2, SYSE.6; FPF A.15.9, C.11.DUA, A.6.REL, E.10.ROLE |
 | 12 | [SYSE.10 - Assess Research, Model, and Trial Results for an Engineering Decision](#syse10---assess-research-model-and-trial-results-for-an-engineering-decision) |  Stable  | *Keywords:* research result, engineering model, simulation, experiment, prototype, field trial, formal proof, validity. *Queries:* "What can this research, model, or trial result support in our engineering decision?" "Which implementation correspondence or untested condition limits that use?" Assess what the result supports, its remaining uncertainty, and any need for further observation, so the decision uses partial knowledge within its justified limits. | SYSE.6, SYSE.7; FPF A.10, C.16 |
 
@@ -591,6 +1022,8 @@ concrete use. The result may be sufficient common understanding for the current 
 coordination condition, or distinct projects with a defined receiving contribution. A shared project name or
 written account cannot supply that result by itself.
 
+The product SoI and the immediate engineering subject can differ. A factory, planning organization or shared laboratory can be designed in full as a creator while its products and their uses ground the work. Use `SYSE.1` when this relation is unclear; carry the local subject, required capability and bounded acceptance into the relevant engineering Methods. Several products can share the creator without becoming one product or one project. Local acceptance can finish before their later use, with the remaining assumptions and commitments identified.
+
 The choice of Methods must accommodate useful effects, cost and time, available evidence, and consequences for
 other Systems. Preserving an option can be worth more than completing a design early; a faster local operation
 can transfer delay or risk to integration, maintenance or a user. Compare the complete arrangements that would
@@ -604,7 +1037,7 @@ action that depends on it.
 
 ### SYSE.Reference:1.1 - The system-thinking long mantra in engineering
 
-The **system-thinking long mantra** holds these engineering questions together: agree the intended use and common target; connect outside effects, functioning, construction, ways of obtaining the system, capable creators and their cooperation; repeat for creators that must themselves be obtained; make the answers fit and follow results into use. The general construction and its reasons are developed in FPF A.1.STM:4.1–4.3.1. Use that pattern when the shared project account is itself unresolved. Here the connections explain how the engineering Methods form a language rather than a sequence of independent tasks.
+The **system-thinking long mantra** first looks toward intended receiving use and upward to the relevant encompassing functioning at the operating time. Recover the product systems-of-interest and their intended uses. Then look inward to construction and backward to obtaining Methods, capable creators and their cooperation. When engineering an organization as a creator, keep those product grounds and examine the creator's own use, functions, construction and obtaining needs. A separate organizational project has its own contribution and acceptance; its name or contract does not create another SoI. Make the answers fit and follow results into use. A proposed future use gives a reason for inquiry; its mechanism and conditions need engineering grounds. The general construction and its reasons are developed in FPF A.1.STM:4.1–4.3.1. Use that pattern when the shared project account is itself unresolved. Here the connections explain how the engineering Methods form a language rather than a sequence of independent tasks.
 
 The needed effect gives a reason to investigate particular functioning, but it does not determine a unique construction. A proposed construction permits some behaviour and requires particular ways of realization. SYSE.2 and SYSE.5 therefore develop related alternatives; SYSE.6 compares whole candidates under the conditions that matter. A proposal cannot borrow performance from one configuration and realization cost from another. SYSE.7 keeps the related engineering descriptions usable together. SYSE.8 develops the offering and provider concept alongside the technical concept, so the promise to a user and the ways of fulfilling it constrain the same proposed result.
 
@@ -612,7 +1045,7 @@ Obtaining the chosen system also depends on its creators. SYSE.3 connects recurs
 
 Configuration and evidence keep this reasoning about the same proposed or actual system. SYSE.9 and SYSE.10 connect inquiry and qualification to the claim at issue; SYSE.13 preserves the configuration distinctions on which the claims depend. SYSE.11 and SYSE.14 distinguish obtaining an increment from authorizing its use, while SYSE.19 traces a changed source or description into the engineering decisions that relied on it. SYSE.15 revises the repertoire of engineering Methods when that is the contribution in question. The following Reference sections develop these relations and their limits.
 
-In actual work, a test result, an available component or a missing production capability can be the first thing known. Its consequences may travel back to functioning or intended use, and several alternatives may develop together. A team needs enough compatible answers for the decision now being made, not a completed answer to every possible project question. Keep supported local results while revising the premises that no longer hold.
+In actual work, a test result, an available component or a missing production capability can be the first thing known. The mantra can also expose an unanswered question before any difficulty is felt. A.1.STM:4.0 connects these entries: recover or reuse the grounds in intended use and wider functioning, then investigate the consequential construction or creation dependency. New evidence can reopen those grounds, and alternatives may develop together. A team needs enough compatible answers for the decision now being made, not a completed answer to every possible project question. Keep supported local results while revising the premises that no longer hold.
 
 ## SYSE.Reference:2 - One System can appear in several engineering structures
 
@@ -637,6 +1070,8 @@ candidate families rather than letting one preferred technical solution determin
 An available construction can also start the inquiry: develop a plausible use, follow its consequential
 behaviour, and let the failed assumption change the required functioning or proposed bearer. The next result
 can be a grounded architecture question while the proposed use remains conditional.
+
+The form of provision can also change which concept is obtainable. [SYSE.8:4.4](#syse844---connect-the-offering-to-conditional-finance) connects a promised result and its technical acceptance to the financial events needed for realization. A changed acceptance milestone or temporary operating method returns to the provider, capability and engineering choices, while finance retains its own calculation and commitment questions.
 
 Functional organization and constructive organization answer different questions. A function claim concerns a
 contribution under conditions. A bearer claim concerns an actual System or intended System referent that could
@@ -1146,46 +1581,22 @@ For source qualifications, citation and edition information, see the [Sources an
 
 ### SYSE.1:1 - Problem frame
 
-Use this pattern when a project is already discussed through a familiar name—for example, a product, solution,
-tool, provider, organization, component, desired effect, or broad programme—but no defensible current decision
-yet identifies which System the project is intended to change or bring about. The choice matters because it
-changes later questions about use, boundary, architecture, realization Work, evidence, and specialist decisions.
+Use this pattern when participants use a familiar project name but cannot say which system's intended use gives their joint work its purpose. A product, tool, provider, organization, component or desired effect can occupy the discussion while referring to different subjects. The choice matters to use, architecture, realization, evidence and resource decisions.
 
-The first result is a **project-system choice account** stating the selected actual System or intended referent,
-the current reason for that decision, and what may reopen the choice.
+The first useful result is a **project-system choice account**: the actual System or intended referent selected as the system-of-interest (SoI), its intended use, the grounds for the choice and what would reopen it. When the immediate engineering subject differs, identify that subject and its bounded result alongside the product it serves.
 
-First useful move: name one candidate actual System or intended referent, state the present use or change reason
-for choosing it, and write the main unresolved assumption. An individual can use this provisional choice to ask
-the next use-and-system concept question. Before coordinated Work relies on a common focus, compare the
-participants' intended referents and how their contributions connect, as in §4.4.1. Expand the account only when
-disagreement, a valuable alternative, or a later answer can change its use.
+First recover the intended use and the first assumption that could change the choice. A.1.STM explains why receiving use and encompassing functioning ground construction and provision decisions. An individual can use a provisional answer for the next concept question. Before joint work relies on it, compare the participants' referents and contribution connections through §4.4.1. Reuse an adequate existing account.
 
-If the choice is missed, participants can work competently on different projects while using the same project
-name. A supplier optimizes a component, an integrator changes an operating assembly, and a client expects an
-outside effect, yet each assumes that the familiar noun names the same project system-of-interest.
+A manufacturer may need to improve its planning organization while a vendor supplies a software product. Naming both projects does not settle their SoIs. The manufacturer's product remains the common reference for work on its creator; the vendor's independently supplied software can be its own SoI. Both the organizational work and the software supply can have finite results and acceptance conditions.
 
-The payoff is a defensible provisional choice and, when participants have established the needed common
-understanding, a shared focus for the current coordination. Evidence from use, architecture, realization,
-operation, or a participant's different understanding can reopen the claim on which that coordination relies.
+Use this pattern when a System designation is needed for the current coordination. Keep another recognized subject—such as Work, a Method, capability, state, material portion, description or research question—under its direct pattern when that answers the decision. Use `A.1.SCR` for unresolved System recognition. A System already identified for engineering can proceed to `SYSE.2` without first being renamed the SoI.
 
-Use this pattern only when project coordination needs a System designation. If the decision already concerns
-another recognized subject—for example Work, a Method, a capability, a state, a material portion, a
-description, a collection, a structure, or a transformation—keep that subject under the pattern that defines
-or constrains its claim. If the issue is only whether a named entity is a System, use `A.1.SCR`. If the System
-has already been selected and the live question is how it participates in use, continue with `SYSE.2`.
-
-At the first consequential use of source wording such as *system of interest*, *target system*, *our system*,
-*product*, or *solution*, ask one question: **is the project choosing which actual System or intended referent
-it will change?** If yes, state the candidate and its current use or change reason. *Project
-system-of-interest* names the designation made for this project; it is not another System kind.
+At a consequential use of *system of interest*, *our system*, *product*, *solution* or the source phrase *target system*, ask which system's useful functioning grounds the cooperation and which subject the local work changes. **SoI is a relative project role; system-in-hand names the immediate System being worked on.** Explain what “our” refers to and who is responsible for the local result. Several named products or classes of future use may jointly ground a shared creator's development. Their differences and competing demands remain visible.
 
 ### SYSE.1:2 - Problem
 
 Project names are chosen early, often before outside use, engineering boundaries, and realization constraints
-are understood. The first plausible referent then becomes an unstated premise in later decisions. A tool
-is selected as the project system-of-interest merely because it is purchased; a provider System is selected
-merely because its people perform the Work; or a desired state is forced into a System because the project is organized around achieving
-it.
+are understood. The first plausible referent then becomes an unstated premise in later decisions. A purchased tool can displace the product it serves; an organization can become the proposed SoI merely because the current project changes it; or a desired state can be forced into a System because the project is organized around achieving it.
 
 The opposite error is also common: a useful tool, software product, or component is categorically excluded even
 when its own product project legitimately selects it. Compare referents for the current project and keep the
@@ -1195,10 +1606,10 @@ choice revisable as understanding of the problem and solution changes together.
 
 | Force | Tension |
 | --- | --- |
-| Coordination and revision | Contributors need one usable focus now, while new evidence may change it. |
+| Coordination and revision | Contributors need shared product grounds now, while new evidence may change them. |
 | Outside use and technical discovery | Outside use justifies the choice, while architecture and realization discoveries can revise the use and boundary. |
 | Actual and intended Systems | Brownfield work can concern an existing System, while new development may only have an intended referent in decision or plan content. |
-| One project and related projects | Related parties—for example, a client, supplier, integrator, provider, and operator—may share components and evidence while their projects select different Systems. |
+| Products and local projects | Several projects can serve the same product; independently supplied products can have different SoIs while their contributions and commitments remain connected. |
 | Candidate breadth and decision cost | A single familiar candidate hides alternatives, while an exhaustive catalogue delays the next useful question. |
 | Stable language and ontic precision | A shared designation aids communication, while agreement on a name alone can leave the referent and contribution connections unresolved. |
 
@@ -1206,16 +1617,22 @@ choice revisable as understanding of the problem and solution changes together.
 
 #### SYSE.1:4.1 - State the current project decision
 
-Begin with the project whose coordination is current. State:
+Begin with the cooperation and decision that need a shared reference. Recover:
 
-1. what change or later use this project is meant to enable;
-2. which plan or decision needs a shared project-system designation now; and
-3. which subject is presently proposed as the System to be changed or brought about.
+1. the product or products and the intended use that justify the work;
+2. the System or other subject the local work must create, change or investigate;
+3. the contribution needed from that work and the conditions for accepting or stopping it; and
+4. the plan or decision that needs the SoI designation now.
 
-Keep related projects separate. A manufacturer's planning-improvement project, a software vendor's product
-project, and an integration provider's deployment project may use the same software and evidence without making
-the same project-system choice. A programme or portfolio may coordinate shared matters—for example, priority,
-resources, investment, risk, or evidence—without thereby becoming a composite acting System.
+For work that creates or develops an organization as a creator, retain the SoI on the product side. Name the organization as the creator being engineered. Its use, functions, structure, characteristics, realization and own creators can all require full engineering. The SoI name is not a prerequisite for those operations. A new contract, external consultant or label such as “enterprise producer” does not change this relation.
+
+The local project can finish when its agreed contribution has been established. For example, a planning-system project can establish the ability to produce usable plans under specified order changes before the corresponding products enter service. Product usefulness, organizational capability, software installation and acceptance of a limited supplier contribution have different evidence. Preserve the responsibility and limits of each undertaking.
+
+For a shared creator, retain the products or classes of future use that actually govern its capability, including differences that compete for the same resources. Do not select one convenient product to hide that competition. An unsettled future use can require research into concrete possibilities; do not invent a finished product to complete the account. Research retains its own epistemic result and stopping conditions.
+
+A supplier can have a different product. A machine can be its maker's SoI and a creator at the customer's factory; an engine can be its maker's SoI and an aircraft component. Recover the usable supply, recipient or class of applications, substantive decision boundaries and acceptance obligations. The customer may specify the design and use. The supplier need not control the whole product strategy or accept responsibility for every larger system. These facts inform the judgement; the existence of a separate contract alone does not make the same servicing or organizational work a different product.
+
+Keep each local project, commitment and result identifiable. A programme or portfolio can coordinate priority, resources, investment, risk or evidence without becoming one acting System. Use A.1.STM when the product purpose or its relation to the creator remains unresolved.
 
 #### SYSE.1:4.2 - Recover the direct subject before forcing a System choice
 
@@ -1231,93 +1648,58 @@ When the decision does need a System, distinguish two cases:
 - For a System that does not yet exist, keep the intended referent in the current plan, decision, or description.
   Do not describe it as an already acting System.
 
-Recognition and project designation remain different claims. Recognizing an actual System does not select it
-for the project; selecting an intended referent does not make it physically present.
+Recognition, choice of an engineering subject and SoI designation remain different claims. Recognizing an actual System does not determine its project role; selecting an intended referent does not make it physically present. An organization can be the immediate engineering subject while remaining a creator of the product SoI.
 
 #### SYSE.1:4.3 - Generate and criticize materially different referents
 
-Generate alternatives from the working situation under the actual-System and intended-referent conditions in
-§4.2. Use its direct-subject exit when a System designation is unnecessary.
-
-Examples include a product or tool System, an engineering platform, an operating or provider System, a containing
-or organization System, and intended counterparts. Retain only candidates that would change a later decision.
+Generate materially different product referents from the working situation under §4.2's existence and recognition conditions. A product, component, tool or operating System can be a candidate when its intended use supplies the product grounds for the cooperation. Apply §4.1 to distinguish a supplier's own product from work on the same creator under another project name.
 
 For each candidate, compare the claims that matter now:
 
-- the outside use or change the candidate is expected to support;
-- the project boundary and the relation to related projects;
+- the intended useful functioning and the receiving situation;
+- the product boundary and its relation to the participants' contributions;
 - the participating and affected Systems;
-- the boundary, interaction, constituent, containment, ownership, authority, or other direct relations that
-  actually change the choice;
-- the important characteristics, constraints, feasibility branches, evidence, and uncertainty; and
+- the part, interaction, containment, ownership, authority or other relations that can change the decision;
+- characteristics, constraints, feasibility, evidence and uncertainty; and
 - the assumption or observation that would defeat the candidate.
 
-Facts about payment, delivery, ownership, an enterprise boundary, the transformer performing realization Work,
-or the subject changed by a tool can inform comparison of candidates and project boundaries. A diagram can
-represent those facts. Choose the project system-of-interest through the project's stated use and decision.
+Alternatives for an organization, platform or production arrangement remain full engineering alternatives. Compare their functions, construction, obtaining ways and capability against the products or future uses they must serve. Choosing among those creators does not by itself change the product SoI.
 
-Retain several candidates when later learning can change their order or when different candidates preserve
-valuable options. Let the current decision, available resources, and named stop determine the candidate count
-and comparison effort. Stop when the current choice is good enough to ask the next consequential question and
-its reopening evidence is named.
+Payment, delivery, ownership, organizational boundaries and local acceptance can inform the judgement. None alone establishes the SoI. In particular, a firm's sale or valuation is an economic question; work on that firm's productive capability still engineers a creator. Preserve the economic question and its own evidence.
+
+Retain several product candidates when learning can change their order or when they preserve valuable options. For several products served together, retain their common demands and consequential differences. Let the current decision, available resources and useful stop determine the comparison effort. Stop when the next engineering question is askable and the reopening condition is clear.
 
 #### SYSE.1:4.4 - Record a sufficient choice account
 
-Start with the following content:
+Start with the following content in any readable form:
 
 ```text
 Project-system choice account:
-  current project and decision:
-  selected actual System or intended referent:
-  current use or change reason:
-  main unresolved assumption:
+  cooperation and current decision:
+  product SoI or intended referent, and intended use:
+  immediate engineering subject and bounded result, when different:
+  current grounds and main unresolved assumption:
+  local acceptance and receiving obligations that matter now:
   reopen condition:
 ```
 
-Use any readable form for this content. Add further content—for example, comparison
-grounds, candidate alternatives, boundary and participation claims, affected Systems, authority, realization,
-or evidence—only when it changes the current choice or a downstream use.
+Include several products or classes of use where the creator must serve them together. Add alternatives, participation, authority, realization or evidence only when they change the choice or its use. A short existing explanation can suffice.
 
-Stop when the project can ask a concrete use-and-system concept question about the named referent for the stated
-reason. The resulting account supplies that referent, reason, boundary question, alternatives, and reopen
-condition to `SYSE.2`.
+Stop when the project can ask the next concrete engineering question about the identified subject for the stated purpose. Supply `SYSE.2` with that subject's use, the product grounds it serves, the boundary question, alternatives and reopening condition. Engineering the creator does not require designating it as another SoI.
 
 ##### SYSE.1:4.4.1 - Establish enough common focus for the current coordination
 
-When the next decision relies on several contributors working on the same project System, compare their
-understanding through one concrete use or change. Include the people whose contributions, receiving use, or
-limits can change that decision. Existing compatible exchanges may already supply the answer.
+When a decision depends on several contributors, compare their understanding through one concrete use or change. Include the people whose contribution, receiving use or limits can change that decision. Existing compatible exchanges may already supply the answer.
 
-Ask each contributor to point to the actual System or intended referent they mean, explain what matters to them
-in the project, and trace how their contribution would help change or use that referent. Follow a contribution
-across its next dependency: have the person relying on it explain what they expect to receive and how it supports
-the proposed use. A short conversation, annotated example, or asynchronous exchange can expose the connection;
-no particular meeting or form is required.
+Ask each contributor to identify the product or products the joint work serves and the subject of their own work. Have them explain the contribution, its recipient, the conditions for using it and the limit of their commitment. Follow each consequential connection: the receiver explains what they expect to obtain and how it supports the proposed use. A conversation, annotated case or asynchronous exchange can suffice.
 
-For example, “install the planning software” and “produce a feasible production plan” may initially share a
-project name. Following one changed order reveals whether installation, current stock information, capacity
-decisions, and the planner's use actually connect. Compare the decision-changing differences under §4.3.
-Distinguish different accounts of one proposed project from legitimate separate projects that must exchange
-contributions.
+For example, “install the planning software” and “produce a feasible production plan” can share a project name. Follow one order moved to an earlier date. Determine whether installation, current stock information, capacity decisions and the planner's use connect to feasible commitments for the manufacturer's products. A missing contribution can leave the planning capability unavailable even when installation is complete.
 
-Resolve a material mismatch through the project's actual decision authority and the contributions available.
-Explain the selected referent and the reason for selecting it; then ask the affected contributors to apply that
-choice to the same example. The current coordination has enough common focus when those relying on it can
-identify the selected referent, connect the contributions on which their next action depends, and state the
-unresolved condition that limits that action. They may retain different interests and preferred alternatives.
-Common understanding supplies neither permission to act nor a commitment to perform Work; obtain those when
-the next action requires them.
+Resolve a material mismatch through the actual decision authority and available contributions. Explain the selected product grounds and local engineering subject, then ask the affected contributors to use them on the same case. Enough common focus exists for this decision when those relying on it can identify these subjects, connect the contributions needed by their next action and state the unresolved condition that limits it. They may retain different interests and preferred alternatives. Obtain permission and commitments separately where the next action needs them.
 
-If the participants still mean different referents or cannot connect a needed contribution, preserve the
-individual choice as provisional and hold the joint claim that depends on the unresolved connection. Name the
-difference and the answer needed to resolve it. Independently supported work can continue. If the apparent
-disagreement instead comes from separate projects, keep their designations and coordinate the receiving result
-between them; use `SYSE.8` for a provider-use arrangement or `SYSE.9` for a specialist contribution when that
-question is current.
+If participants still mean different subjects or cannot connect a needed contribution, retain the individual account as provisional and hold only the joint claim that relies on the unresolved connection. Name the missing answer; independently supported work can continue. Separate projects retain their own boundaries and acceptance. They can share a product SoI. When an independently supplied product has its own SoI, coordinate the receiving contribution between them; use `SYSE.8` for provision or `SYSE.9` for a specialist return where needed.
 
-Keep the choice account aligned with this result: provisional individual choice, sufficient common focus for a
-named decision, unresolved mismatch, or coordination between distinct projects. The account makes the result
-recoverable; writing it does not produce agreement or establish that an intended System already exists.
+Keep the account aligned with the result: a provisional individual choice, sufficient common focus for a named decision, an unresolved mismatch or coordination between distinct product undertakings. Writing the account does not establish agreement or bring an intended System into existence.
 
 #### SYSE.1:4.5 - Reopen the choice from the answer that failed
 
@@ -1328,16 +1710,17 @@ Reopen the account when one of these changes the comparison:
 - an architecture candidate moves important functioning to another System;
 - no feasible realization branch supports the selected referent;
 - operating or assurance evidence defeats the reason for the choice; or
-- a related project is separated, combined, or reoriented in a way that changes the current project decision.
+- a changed product or intended use materially changes the grounds of the cooperation.
+
+A project split, new contract or changed performer can reopen local scope, provision or authority without changing the product SoI. Reconsider that designation only when its product and use grounds change.
 
 An observed mismatch between contributors reopens the common-focus claim in §4.4.1 even when the individual
-choice remains defensible. Repeat only the exchange affected by that mismatch; reconsider the designation if
-its reason or boundary has changed.
+choice remains defensible. Repeat only the exchange affected by that mismatch; reconsider the SoI designation if
+its product or intended-use grounds have changed.
 
 Return to the failed claim or linked claims that affect the next move. A changed use assumption may require `SYSE.2` before the project focus
 changes. A failed bearer or architecture candidate may return through `C.30` or `C.32`. Reopen the
-project-system designation only when the evidence changes which System should orient this project or where
-the project boundary lies.
+SoI designation only when the evidence changes which product or intended use should orient the cooperation. Reopen the local engineering subject or acceptance separately when those are the affected claims.
 
 ### SYSE.1:5 - Archetypal Grounding
 
@@ -1364,46 +1747,19 @@ the project-system choice only when that changed claim defeats the reason or bou
 
 #### SYSE.1:5.2 - Manufacturer and ERP vendor
 
+A manufacturer supplies pump installations for water supply and seasonal irrigation. Its “new ERP” project begins because production plans repeatedly fail. The engineering lead compares software installation, a changed planning organization and an integrated planning arrangement. These are alternatives for improving the creator. The product grounds remain the two lines' installations and their intended uses; their different configurations, delivery commitments and resource demands must fit the plans.
 
-A manufacturer opens a “new ERP” project because production plans repeatedly fail. Its engineering lead compares
-the software product, the planning organization, an intended deployed planning System, and the wider
-production-control System. She provisionally selects the deployed planning System because the project is meant
-to improve production-planning use, with data quality as the main assumption. That choice is enough for her
-first concept question.
+The lead selects the deployed planning arrangement as the immediate engineering subject. Its proposed local result is the ability to produce feasible production commitments from current orders, stock and capacity under specified changes. Current-information availability is the main unresolved assumption. This is enough to begin concept work without naming the planning organization a new SoI.
 
-Before assigning joint work, she asks the contributors to follow one order moved to an earlier date. The IT lead
-means the installed ERP runtime by “our system”; his contribution is software installation and data interfaces.
-The production planner means an arrangement that produces feasible commitments; she needs current stock and
-capacity information and a way to resolve conflicts. The stock controller expects the existing overnight update
-to remain sufficient. The vendor means its software product and wants to preserve a supportable standard
-configuration.
+Before assigning joint work, she asks the contributors to follow one order moved to an earlier date. IT means the installed ERP runtime by “our system” and can supply software installation and data interfaces. The planner needs current stock and capacity information and a way to resolve conflicts between the two product lines. The stock controller expects the overnight update to remain sufficient. The independent software vendor supplies a standard ERP product and needs to preserve a supportable configuration.
 
-Tracing the intended contributions exposes a mismatch. IT can deliver the interface and the vendor can supply
-rescheduling, but the planner would receive a new schedule based on stock information that predates the moved
-order. No contribution yet supplies the missing current information. Recording the lead's choice again would
-leave the same joint plan unsupported.
+The exchange exposes a missing contribution: rescheduling can use stock information that predates the moved order. Installation and software delivery alone cannot establish the planning capability. The manufacturer's authorized decision holder retains the planning arrangement as the local engineering subject. The stock controller and planner investigate current-information and confirmation alternatives; IT identifies the required interfaces. Each contributor explains what the planner would receive, and the planner states what is still needed before issuing a production commitment. `SYSE.2` can compare these arrangements while retaining the product obligations they serve.
 
-In this worked case, the manufacturer's authorized project owner retains the intended deployed planning System
-as the focus. The stock controller and planner agree to investigate current-information and confirmation
-arrangements; IT identifies what each would require from the software interface. Each explains how that
-contribution would support the moved-order decision, and the planner identifies what she would still need
-before treating a proposed schedule as a production commitment. The common next decision is now to compare
-those arrangements in `SYSE.2`. Software installation alone is no longer their completion claim. This establishes
-enough common focus for that investigation, while feasibility, implementation permission and the eventual
-production benefit remain to be established.
+If that information cannot be obtained, the joint planning-capability claim remains open. An independently supported interface investigation can continue. If the authorized scope covers only software deployment, acceptance can close that bounded contribution against its own criteria. It leaves the planning capability and product consequences unestablished. The smaller contract does not change the manufacturer's product SoIs.
 
-If the stock-information contribution cannot be obtained or participants still disagree about the proposed
-referent, the shared planning-change claim remains open. The lead's provisional designation and independently
-supported interface investigation can remain useful; the missing contribution prevents reliance on the joint
-change. If the manufacturer authorizes only a software deployment project, that is a different bounded
-designation whose completion cannot establish the planning benefit.
+Now transfer the same planning-change work to an external consultant with a separate budget and completion date. The consultant may design the organization, its functions, responsibilities, tools and supporting work. Acceptance can establish its agreed capability under representative order changes and operating conditions before the resulting pumps enter service. The consultant's responsibility remains limited to the accepted scope. The external contract creates neither another product purpose for this work nor a requirement to wait for every downstream product outcome before closing it.
 
-The vendor's product project continues to select the ERP software product. The parties coordinate its
-contribution to the manufacturer's use without merging their projects or requiring identical interests.
-“Software is always the project system-of-interest” and “software is never the project system-of-interest”
-would both erase this distinction. Their respective choice accounts retain the shared software, different
-referents and receiving use.
-
+The ERP vendor's own product undertaking has different grounds: a usable software product supplied to customers under identified decision and acceptance boundaries. That software can be its SoI while it is a means in the manufacturer's planning arrangement. The parties coordinate their real contributions and commitments without merging their projects or interests. A vendor label or a deployment contract by itself would not establish this independent product case.
 
 #### SYSE.1:5.3 - Continuing building through several projects
 
@@ -1430,11 +1786,11 @@ plausible referent into permanent project scope; retain material alternatives an
 | `CC-SYSE1-1` | A conforming use SHALL name the current project and the decision that needs a project-system choice. |
 | `CC-SYSE1-2` | It SHALL retain a direct non-System subject when System designation is not needed, and SHALL use `A.1.SCR` when actual System recognition remains load-bearing. |
 | `CC-SYSE1-3` | It SHALL distinguish an actual System from an intended referent in plan, decision, or description content. |
-| `CC-SYSE1-4` | The first useful account SHALL name the selected referent, current use or change reason, main unresolved assumption, and reopen condition. |
+| `CC-SYSE1-4` | The first useful account SHALL name the product SoI or intended referent, intended use, main unresolved assumption and reopen condition; when the local engineering subject differs, it SHALL preserve that subject and the bounded result needed from it. |
 | `CC-SYSE1-5` | When materially different actual Systems or intended System referents remain plausible, the account SHALL compare their decision-relevant claims and SHALL keep every non-System subject under its direct pattern rather than admit it as a candidate referent for the project system-of-interest. |
 | `CC-SYSE1-6` | Additional account content SHALL be added only when it changes the current choice or a downstream use. |
 | `CC-SYSE1-7` | A stop SHALL make the next use-and-system concept question askable; a reopen SHALL name evidence or a changed project condition that can alter the choice. |
-| `CC-SYSE1-8` | Related projects SHALL keep their own designation decisions even when they share Systems, Work, resources, descriptions, or evidence. |
+| `CC-SYSE1-8` | Related projects SHALL retain their own work boundaries and acceptance while preserving a common product SoI where they serve the same product. A different contract or performer SHALL NOT alone justify another SoI for organizational work; an independent supplier product needs its own use, decision and acceptance grounds. |
 | `CC-SYSE1-9` | Before coordinated Work relies on a shared focus, the relevant contributors SHALL establish a common referent and the contribution connections needed for that decision, or identify the unresolved mismatch and limit the dependent coordination. A written account alone SHALL NOT establish this result. |
 
 ### SYSE.1:8 - Common Anti-Patterns and How to Avoid Them
@@ -1442,7 +1798,7 @@ plausible referent into permanent project scope; retain material alternatives an
 | Anti-pattern | Working symptom | Repair |
 | --- | --- | --- |
 | Project-name shortcut | The noun in a charter or backlog is used as the selected System without a use or change reason. | State the current project decision, generate plausible referents, and compare how each changes the next question. |
-| Tool or provider substitution | The most visible tool or the System performing realization Work replaces the System whose use the project changes. | Keep tool, transformer, provider, changed subject, and project designation as separate claims; compare them as candidates only when each could orient this project. |
+| Tool or provider substitution | The immediate engineering subject replaces the product that justifies work on its creator. | Keep the product SoI, creator and local result distinct. Engineer the creator fully and accept its bounded contribution; establish separate product grounds before selecting a supplier product as another SoI. |
 | Account-as-agreement | A clear choice written by one person is treated as the participants' shared project focus. | Follow a concrete use through contributors and receivers; resolve the material mismatch or limit the coordination that depends on it. |
 | First-candidate freeze | Work has started, so later use or feasibility evidence is treated as irrelevant to project focus. | Record the main assumption and reopen condition with the first choice; return evidence to that claim when it changes. |
 | Important-subject inflation | A desired state, Work result, description, collection, capability, or transformation is called a System because the project centres on it. | Keep the direct subject and use its FPF pattern. Open `SYSE.1` only if a System designation is required for the current project decision. |
@@ -1450,27 +1806,17 @@ plausible referent into permanent project scope; retain material alternatives an
 
 ### SYSE.1:9 - Consequences
 
-The project gains a defensible provisional focus and a way to establish how far contributors can rely on it
-together. An unresolved mismatch becomes a bounded coordination question. Related projects can share resources
-and evidence while retaining their own designations. Architecture and realization discoveries can change the
-project focus without being treated as late exceptions.
+The cooperation gains defensible product grounds and an explicit local engineering subject. Contributors can compare what each must supply without treating a local completion as the final product result. Several projects can retain one product SoI; independent product undertakings can retain different SoIs and connected commitments. Architecture and realization evidence can reopen the claim it actually defeats.
 
-The cost is visible uncertainty and, for a shared claim, the work of comparing participants' understanding.
-Several candidates may remain open, and changed assumptions require a return. Spend that effort where an
-unresolved difference could redirect architecture or realization; a compatible existing result needs no repeated
-elicitation.
+The cost is visible uncertainty and, for a shared claim, comparison of participants' understanding. Several candidates may remain open. Spend that effort where an unresolved difference can redirect architecture, provision or acceptance; reuse compatible established results.
 
 ### SYSE.1:10 - Rationale
 
-Systems Engineering needs a project focus because architecture, realization, and assurance questions require a
-referent. That focus is a decision under uncertainty, not a fact supplied by the project name or by System
-recognition alone. Separating actual System identity, intended reference, project designation, and the account
-that describes the choice lets practitioners coordinate without confusing an episteme with the physical or
-operational System.
+Engineering decisions need an identified subject. The system being engineered and the product whose use justifies the cooperation can be different Systems. Keeping both makes it possible to develop a creator's full functioning and construction while using product requirements to judge its capability, priorities and shared resources.
 
-Ask about outside use when comparing candidates because it tests why each candidate matters. This check does
-not prescribe the calendar order of project Work. Problem framing, candidate development, architecture,
-realization, and evidence can change one another; the explicit reopen condition makes that movement normal.
+SoI designation remains a choice under uncertainty. System recognition, a project name and a local contract do not settle it. Actual identity, intended reference, the project role and the account describing the choice have different grounds. Local acceptance establishes only the contribution it tests and can precede the product's later use.
+
+Outside use supplies the grounds of the comparison rather than a fixed calendar order. Problem framing, concepts, architecture, realization and evidence can develop together. Reopen the product choice, local subject or provision arrangement according to which premise changed.
 
 ### SYSE.1:11 - SoTA-Echoing
 
@@ -1497,8 +1843,7 @@ every provisional choice.
 Compare both ways on the ERP case at the same effort: the same contributors examine one moved order and its
 receiving use. A bounded expectations-and-scenario discussion can expose the stale-information gap. The
 §4.4.1 contribution comparison can expose it too. SYSE makes the designation question explicit alongside that
-discovery: does the decision need a System designation, which actual System or intended referent is selected,
-and which contributions belong to separate projects? Its direct-subject exit remains available in §4.2.
+discovery: which product use grounds the cooperation, which System is being engineered, and which contributions have separate acceptance boundaries? Its direct-subject exit remains available in §4.2.
 
 For this next concept decision, the selected result is a revisable focus and the unresolved connection.
 It deliberately leaves a complete expectations set and broader commitments unprovided. When the receiving
@@ -1512,9 +1857,7 @@ less reconstruction. Repair the failed connection or use the better-suited treat
 research contribution when its evidence or transfer conditions no longer support the receiving use; keep the
 affected project's assumptions and return in view.
 
-These sources support comparing and revising project focus. Actual System recognition uses the FPF `U.System`
-criterion. Choosing an actual System or intended referent for the project uses the project's decision and case
-facts, as in the pump, ERP, and building cases above.
+These sources support comparing and revising project focus. Actual System recognition uses the FPF `U.System` criterion. FPF A.1.STM supplies the Library convention that organizational engineering retains the product SoI while fully engineering the creator. The research lines above do not establish that convention or its human effects. The pump, ERP and building cases apply it to their stated product, use and acceptance grounds.
 
 ### SYSE.1:12 - Relations
 
@@ -1524,19 +1867,18 @@ facts, as in the pump, ERP, and building cases above.
   an actual acting or changed System. It also supplies the direct-subject exit when systemhood is not
   load-bearing.
 - `SYSE.16`, `SYSE.17`, `SYSE.2`, and `SYSE.8` may use the project-system choice account when their question
-  concerns the same subject, configuration, decision, and evidence window. That use identifies the engineering
-  focus for the receiving question; it imposes no temporal order.
+  concerns compatible subjects, configuration, decision and evidence. Supply the immediate engineering subject and its relation to the product SoI separately when they differ; this imposes no temporal order.
 - An engineer uses `SYSE.2` to develop linked use and concept claims whose failure may revise the choice. The
   resulting linked proposal helps frame the architecture question. `C.30` defines that question and `C.32`
   guides candidate synthesis; infeasibility or harm returns
   through the affected linked claims and reopens this pattern only when project focus changes.
 - `A.1.STM` provides the wider systems-mantra traversal when a practitioner must reconnect this local choice to
-  outside use, architecture, realization Work, change, and recursive transformer Systems. It adds no project
-  designation or fixed Work order.
+  intended product use, architecture, realization, change and recursive creators. It supplies the product/creator distinction while leaving the case-specific designation and actual Work order to their grounds.
 - The applicable FPF decision, authority, evidence, value, harm, temporal, and direct-relation patterns define
   or constrain those claims when they become current; this pattern does not replace them.
 
 ### SYSE.1:End
+
 
 ## SYSE.16 - Recover the Systems and Conditions Needed for a Use Decision
 
@@ -1544,7 +1886,7 @@ facts, as in the pump, ERP, and building cases above.
 
 ### SYSE.16:0 - Use This When
 
-Use this pattern when an engineering decision concerns an actual System or intended System referent selected as the project system-of-interest, but everything outside it
+Use this pattern when an engineering decision concerns an actual System or intended System referent selected for engineering, but everything outside it
 has been reduced to one box called *environment*, *stakeholders*, *users*, *the business*, or *the platform*.
 The decision needs to know which larger Systems contain it, which other Systems interact with it, which
 transformation flows and interfaces matter, and which outside conditions can change the result.
@@ -1559,13 +1901,13 @@ world-side subjects.
 
 Do not use this pattern merely to draw a context diagram or inventory every nearby object. Use the governing FPF
 pattern directly when one already-known relation—such as parthood, interface, interaction, flow, or an architecture
-relation—answers the question. If the project system-of-interest designation is still unclear, use `SYSE.1` first.
+relation—answers the question. Use `SYSE.1` when the relation between that engineering subject and the product SoI is unclear. A creator retains its own engineering-use question while serving the product use.
 
 #### SYSE.16:0.1 - Terms and Distinctions
 
 | Name in this pattern | What it denotes |
 | --- | --- |
-| project system-of-interest | A project-relative designation in plan or decision content. It names either an actual System or an intended System referent. The designation, actual System identity, intended referent, and existence are separate claims. |
+| engineering subject and product SoI | The actual System or intended referent examined here can be the product, a component or a creator. For a creator, retain the products and intended uses that ground its required capability. Engineering subject, product role, identity and existence are separate claims. |
 | use situation | A bounded actual situation in which the System participates, or a described possible-future situation in which the intended referent would participate. A scenario or diagram is a description of that situation. |
 | containing whole | An actual System of which the selected System is a proper part under a stated relation, or a possible-future whole in a proposed proper-part claim. One System can belong to several relevant wholes under different relations. |
 | suprasystem | Optional source wording for a containing whole. Use it only when the proper-part claim is stated. |
@@ -1615,8 +1957,7 @@ Recurring tensions include:
 ### SYSE.16:4 - Solution
 
 Recover the Systems, structures, relations and conditions needed to ground one use decision.
-Begin with the actual System or intended System referent selected as the project system-of-interest and a named
-use situation; stop when the account exposes a material mismatch, alternative, evidence gap or reopen condition.
+Begin with the actual System or intended System referent selected for engineering and its named use situation; stop when the account exposes a material mismatch, alternative, evidence gap or reopen condition.
 
 Reuse an adequate existing account or direct relation result for the same decision and conditions.
 Use the bounded recovery below when a missing connection prevents that answer. If the operating situations
@@ -1625,9 +1966,7 @@ obtain any missing specialist result from its domain before relying on it.
 
 #### SYSE.16:4.1 - Perform the Move
 
-1. **Bound the use and decision.** State the actual System or intended System referent selected as the project system-of-interest,
-   the use situation, configuration or variant, decision, relevant place, interval or horizon, and the description
-   sources being used. Keep the descriptions separate from the Systems and situation.
+1. **Bound the use and decision.** State the actual System or intended System referent selected for engineering, its use situation, configuration or variant, decision, relevant place, horizon and description sources. When it is a creator, retain the products or classes of use that ground the required contribution and local acceptance. Keep the descriptions separate from the Systems and situation.
 2. **Find containing and receiving Systems.** Identify every larger System that matters because the selected
    System is, or would be, its proper part, and every System that receives or would receive a result of its
    functioning. State each direct relation and whether it is actual or proposed; retain several wholes when
@@ -1665,7 +2004,7 @@ concept development, architecture development and trials can overlap and recur w
 
 | Field | Required content |
 | --- | --- |
-| focus and decision | Project System-of-interest as an actual System or intended referent, project designation, use situation, receiving decision, configuration, place when relevant, and horizon. |
+| focus and decision | Actual System or intended referent being engineered, its use, receiving decision, configuration, relevant place and horizon; for a creator, the product uses and contribution that ground its capability and local acceptance. |
 | containing and receiving Systems | Each larger or receiving System and the proper-part, transfer, interaction, or other direct relation that matters. |
 | functional organization | Selected transformations, flows, interactions, contributions, changed or receiving Systems, and operating conditions. |
 | constructive organization | Selected parts, bearers, interfaces, modules, and connections needed by the use. |
@@ -1738,8 +2077,7 @@ environmental, or financial practice. Agents with the relevant authority make th
 
 ### SYSE.16:7 - Conformance Checklist
 
-- [ ] The actual System or intended System referent selected as the project system-of-interest, use situation, receiving decision,
-      configuration, and horizon are stated.
+- [ ] The actual System or intended System referent selected for engineering, use situation, receiving decision, configuration and horizon are stated; a creator retains its product-use grounds and bounded acceptance.
 - [ ] Actual Systems and intended referents remain distinct from accounts, models, scenarios, and diagrams.
 - [ ] *Suprasystem* is used only with a stated actual or possible-future proper-part relation.
 - [ ] Functional transformation remains separate from constructive parts, bearers, and interfaces.
@@ -1810,8 +2148,7 @@ Retain qualified evidence for unaffected claims while revising the dependent con
 
 ### SYSE.16:12 - Relations
 
-- `SYSE.1` supplies the System designation, decision, boundary question, alternatives, and reopen evidence needed
-  here. Its result creates no temporal order.
+- `SYSE.1` can supply the engineering subject and its product-use grounds, decision, boundary question, alternatives and reopening evidence. A creator is usable as the engineering subject without another SoI designation. These dependencies create no temporal order.
 - `A.1.SCR` distinguishes an actual acting or changed System from a designation, role word, description, process,
   or organization label.
 - `A.22` governs each selected structure. `A.6.F` restores function, bearer, capability, Work, and
@@ -2271,8 +2608,7 @@ failed claim.
 
 #### SYSE.2:4.1 - Start with one decision-changing use situation
 
-Take the selected actual System or intended System referent and current reason from the project-system choice
-account, or state the bounded engineering subject when no project-system choice is needed. If that choice is
+Take the immediate engineering subject and its receiving purpose from the project-system choice account, or identify that bounded subject directly when no SoI question remains. For a creator, retain the product-use grounds while developing the creator's own use and System concepts. If that choice is
 needed but no compatible `SYSE.1` account is available for the same subject and decision, use a qualified direct
 source for the focus claim or record the missing project-focus result and stop only the linked claim
 it blocks. An individual can explore a linked proposal from a provisional focus. When its use depends on
@@ -2419,8 +2755,7 @@ Reopen the affected linked claims when:
 - operating observation changes a condition or effect; or
 - a specialist result changes permission, feasibility, harm, value, or the participating Work arrangement.
 
-Return to `SYSE.1` only when the failed claim changes which System should orient the project or where the project
-boundary lies.
+Return to `SYSE.1` when the failed claim changes the immediate engineering subject or the product and use grounds. Distinguish those returns: a changed local scope can preserve the product SoI.
 
 ### SYSE.2:5 - Archetypal Grounding
 
@@ -2450,8 +2785,7 @@ An available construction starts this concept question: deployed `ERP-Runtime-E3
 when an order date changes. The manufacturer considers using that facility to revise production commitments.
 Its usefulness depends on what the planners would receive and could act on.
 
-The manufacturer keeps `PlanningSystem-P1` as an intended System referent in its project decision; actual System
-identity remains unestablished. Actual person Systems `Planner-A` and `Planner-B` perform `PlanningWork-PW1`.
+The manufacturer keeps `PlanningSystem-P1` as the intended creator being engineered; actual System identity remains unestablished. As in `SYSE.1:5.2`, the product SoIs remain the water-supply and irrigation installations in their intended uses. The planning capability must support their different orders and commitments with shared production resources. Actual person Systems `Planner-A` and `Planner-B` perform `PlanningWork-PW1`.
 They use `ERP-Runtime-E3` and demand, capacity, material, and production-order records as resources and evidence.
 The records are epistemes; `PlanningAPI-PA2` and the user interface are separately identified interfaces.
 The common-focus exchange in `SYSE.1:5.2` has made the missing stock-information contribution visible.
@@ -2482,12 +2816,9 @@ specific function, possible bearers, failure path and uncertainty; it does not s
 
 If confirmation cannot arrive in time, return to the timing claim or proposed allocation. If the required
 stock-control contribution or authority cannot be obtained, hold the commitment relying on it and revisit the
-affected concept claims or focus decision. Reopen `SYSE.1`'s designation only when the failure changes the
-project's selected referent or boundary.
+affected concept claims or choice of the immediate engineering subject. Reopen the product SoI designation only when its product or use grounds change; a failed local arrangement or new contract alone does not make the planning creator the SoI.
 
-The vendor's product project can still select `ERP-Runtime-E3` or its product referent for its own decision.
-Installation completion, an organization chart, and user acceptance establish neither the manufacturer's
-production effect nor the intended composite `PlanningSystem-P1`.
+The independent ERP supplier can select its software product as its own SoI on the usable supply, decision and acceptance grounds in `SYSE.1:5.2`. The manufacturer's planning project can close its agreed capability result through representative order changes and operating conditions. Software installation or an organization chart alone does not establish that capability or the existence of the composite `PlanningSystem-P1`. Its System identity, qualified capability and later product consequences require their respective evidence; local acceptance need not wait for every later product outcome.
 
 
 
@@ -2615,9 +2946,7 @@ These current lines support continuing, use-led, model-linked revision within th
 
 ### SYSE.2:12 - Relations
 
-- A `SYSE.1` project-system choice account supplies the selected actual System or intended System referent,
-  current reason, boundary question, alternatives, and reopen condition used here. A changed use or boundary
-  returns to `SYSE.1` only when it changes the project focus.
+- A `SYSE.1` account can supply the immediate engineering subject, its relation to the product SoI, current reason, boundary question, alternatives and reopening condition. Use the subject of the present concept question; developing a creator's concept retains the product grounds. Return a changed local subject or product purpose to the corresponding choice.
 - A compatible `SYSE.16` result supplies selected operational structures, conditions, and unsupported
   assumptions; a compatible `SYSE.17` result supplies qualified consequence claims and unresolved representation
   or protection needs; a compatible `SYSE.8` account supplies only its supported provider-arrangement claims and
@@ -3102,9 +3431,7 @@ retention nor an unchanged receiving use requires a fresh trial.
 The Method uses eight recurring moves. They organize production of the account; problem-development, System-development,
 research, realization, integration, operation, and decision Work can overlap.
 
-1. **Decision boundary.** The Agent identifies the actual System or intended System referent selected as the project system-of-interest, or the System family and its
-   membership and effectivity rules; current use, environment, affected Systems, configuration, horizon,
-   resources, `DecisionSubject`, and authority complete the boundary.
+1. **Decision boundary.** The Agent identifies the actual System or intended System referent selected for engineering, or the System family with its membership and effectivity rules. For a creator, retain the products or classes of future use whose demands and shared resources its options must serve. Current use, environment, affected Systems, configuration, horizon, resources, `DecisionSubject` and authority complete the boundary. Local realization and acceptance do not require calling the creator a new SoI.
 2. **Situation and problem records.** The Agent separates the world-side occurrence or condition from assertions,
    observations, and evidence about it. Each selected `ProblemCard` states detection, problematic relation or
    unresolved claim, improvement check, constraints, affected Systems, evidence, receiving use, and the premises
@@ -3461,8 +3788,7 @@ Watch for these six recurring biases:
 
 ### SYSE.22:7 - Conformance Checklist
 
-- [ ] The decision boundary identifies the actual System or intended System referent selected as the project system-of-interest, or the System family; current use, environment, affected
-      Systems, configuration, horizon, chooser, and authority.
+- [ ] The decision boundary identifies the actual System or intended System referent selected for engineering, or the System family; current use, environment, affected Systems, configuration, horizon, chooser and authority. For a creator, it retains the product-use grounds and bounded acceptance.
 - [ ] World-side problem situations and `ProblemCard` epistemes remain separate.
 - [ ] The problem archive and finite selected problem portfolio have separate membership rules.
 - [ ] Actual Systems and configurations remain separate from possible-future specifications.
@@ -3680,9 +4006,7 @@ assurance, and continuing change.
 
 #### SYSE.5:4.1 - Perform the Move
 
-1. **Bind the engineering decision.** Name the actual System or intended System referent selected as the project system-of-interest, decision question,
-   use situation, required outside effect or observed failure, configuration or variant, operating envelope,
-   horizon, and protected characteristics. Use `SYSE.2` candidates and unresolved use–System mismatches when
+1. **Bind the engineering decision.** Name the actual System or intended System referent whose functioning and bearer alternatives are under consideration, the decision, use situation, required outside effect or observed failure, configuration, operating envelope, horizon and protected characteristics. For a creator, state the products or classes of use that ground its required contribution; its own functions and construction remain the subject here. Use `SYSE.2` candidates and unresolved use–System mismatches when
    they are current and compatible; otherwise use a qualified direct source or record the missing result.
 2. **Restore the blocking function-like claims.** For each material contribution, use `A.6.F` to state the
    predicate, possible bearer, receiving whole or effect, conditions, and claim status. Begin from outside use,
@@ -3941,7 +4265,7 @@ human- or AI-generated graph outrun bearer physics; recover the claims, Systems,
 
 | ID | A conforming use... |
 | --- | --- |
-| `CC-SYSE5-1` | names one actual System or intended System referent selected as the project system-of-interest, decision question, use, configuration, operating envelope, horizon, and required outside effect or observed failure. |
+| `CC-SYSE5-1` | names the actual System or intended System referent selected for engineering, decision, use, configuration, operating envelope, horizon and required effect or failure; for a creator, preserves the product-use grounds of its required contribution. |
 | `CC-SYSE5-2` | restores function-like claims through their predicates, possible bearers, conditions, and receiving effects rather than relying on functional labels. |
 | `CC-SYSE5-3` | develops materially different functional and bearer-and-interface alternatives or justifies a smaller decision-sufficient set, explaining how the cooperating contributions would produce the required effect and what changes between arrangements. |
 | `CC-SYSE5-4` | keeps functional organization, constructive organization, placement, Work, Method, descriptions, and evidence distinct. |
@@ -5169,7 +5493,7 @@ authority claims require their own support.
 Apply the pattern when a choice among forms of provision—for example, transfer, access, continuing provision,
 or responsibility for a result—changes the engineered System, interfaces, provider Systems, capabilities,
 risks, or realization network. A mere change from *product* to *service* wording is outside its boundary. Use `A.2.3` for promise content alone; use `SYSE.1`,
-`SYSE.16`, and `SYSE.2` when the project system-of-interest or use is unclear. Neighboring specialist practices retain
+`SYSE.16`, and `SYSE.2` when the engineering subject, its use or its relation to the product SoI is unclear. Neighboring specialist practices retain
 their own Methods, results, and authority—for example, practices governing demand, positioning, price, finance,
 legal duty, organization change, continuing operations, or shared enabling Systems.
 
@@ -5249,8 +5573,7 @@ in :11 to generate candidates before qualifying them for the engineering decisio
 
 #### SYSE.8:4.1 - Perform the Move
 
-1. **Bound the use and decision.** Name the client-side use, intended change, receiving Systems, project
-   system-of-interest or intended System referent, configuration, horizon, and decision. Use `SYSE.1`, `SYSE.16`, or `SYSE.17` results only
+1. **Bound the use and decision.** Name the client-side use, intended change, receiving Systems, the actual System or intended System referent selected for engineering, configuration, horizon and decision. When engineering a provider, retain the product uses and obligations that ground its capability and distinguish them from the provider's local acceptance. Use `SYSE.1`, `SYSE.16`, or `SYSE.17` results only
    when they fit that subject, configuration, use, horizon, decision, and evidence window. Otherwise use a
    qualified direct source or record the missing result, then pause only the decision that needs it. These result
    dependencies do not prescribe the order of Work.
@@ -5285,7 +5608,7 @@ in :11 to generate candidates before qualifying them for the engineering decisio
 8. **Obtain specialist results.** Request a specialist result only when it can change the candidate—for example,
    a result from strategy, marketing, commercial analysis, finance, law, organization change, operations,
    supporting-System engineering, safety, security, or environmental engineering. Preserve its source and
-   authority boundary.
+   authority boundary. When finance depends on the engineering result or its acceptance, use :4.4 to develop the connected alternative.
 9. **Compare the candidates.** Compare decision-relevant consequences—for example, client-side use, technical
    feasibility, architecture, capability, value, cost, financing, risk allocation, operational burden,
    changeability, evidence, or affected-System consequences. Keep non-equivalent measures separate unless an
@@ -5316,6 +5639,27 @@ descriptions as sources and ground the provider arrangement in its actual System
 
 The practitioner follows the receiving use beyond product transfer, exposes the provider's continuing Work and
 the burden passed to the client, and returns their consequences to the engineering decision.
+
+
+#### SYSE.8:4.4 - Connect the offering to conditional finance
+
+Use this continuation when obtaining money depends on a technical result or its acceptance, or when financing terms change the result the provider can supply. An adequate funded arrangement can be used directly. The question here is how to develop a coherent offering when the engineering and financial conditions still change one another.
+
+**Connect the promised result to the event that permits payment.** For each live candidate, recover the required functioning and operating conditions, the configuration to which the evidence applies, and what must be observed or demonstrated. Identify who judges that result and what the proposed terms make payable after that judgement. Obtain the applicable terms and event interpretation through [FDM.1](../FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md#fdm1---recover-the-financial-position-behind-a-record) and [FDM.3](../FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md#fdm3---derive-events-and-conditional-flows-from-financial-contract-terms) when those relations are unresolved. Keep the technical result, its acceptance, the payment obligation and the money's usable date distinguishable. A satisfactory trial can support the technical claim while the agreed payment still arrives too late for the next construction action.
+
+**Ask finance for the condition that the engineering proposal must resolve.** Supply the relevant realization and operating account, including the work and means needed to obtain the acceptance evidence. [FIN.2](../Management%20DPF%20Suite/CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin2---assess-liquidity-and-funding-needs-by-date) returns the payer, amount, usable date and remaining exposure; [FIN.10](../Management%20DPF%20Suite/CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin10---design-financing-instruments-and-terms) constructs or compares terms with prospective participants. Recover which technical or acceptance premise those results consume. If funds are released after commissioning but commissioning needs those funds, the current proposal has no funded start. ECO.4 supplies the general construction of attainable complementary commitments; the engineer must still identify a realizable first result and what its evidence establishes.
+
+**Develop the changed offering with the affected specialists.** Work back from that failed condition. A smaller independently useful result may be obtainable with available means. A different bearer, temporary qualified operating method, supplied component or division of responsibility may change the first payment, preparation cost or continuing work. Compare these with retaining the technical arrangement and changing only financing. Preserve the receiving use's necessary performance and protection; a proposed reduction in the promise needs the affected recipient's decision.
+
+For every serious variation, explain what changes in functioning, realization, observation, recovery and provider capability. Obtain the corresponding operating and financial consequences. For example, replacing an automatic observation with a manual one requires an adequate observation method, capable available performers and an interval that fits the required response. Its recurring labour and exception work belong in the new account. A temporary method also needs a supported end or transition; calling it temporary supplies neither the replacement nor the work of switching.
+
+An earlier milestone can become a financing condition if a participant accepts the result it actually establishes and the exposure that remains. A readiness test might justify an advance while leaving performance in use to later acceptance. State that allocation in the proposal. Changing a payment milestone does not make the earlier evidence establish the later performance claim. Conversely, a qualified earlier test can be useful even when it does not establish the entire service: use its result for the bounded decision it supports.
+
+**Return one compatible alternative to both decisions.** Send the changed configuration, evidence requirement, preparation and operating work to the financial contributor. Return the resulting cash dates, conditions and restrictions to the engineering and provider decisions. Replace the affected premises together: a new advance changes the later amount due, while a new operating method can change the cost and meaning of acceptance. Use FIN.10 for participation, financing claims and closing, and ECO.3–ECO.4 when the missing contribution is a different exchange or combination of commitments. The participating decision-makers retain their respective authority.
+
+Follow an ordinary completion and a consequential interruption through the proposed arrangement. If evidence arrives late, fails, or applies to another configuration, determine which payment, draw or next action is still supported and what remains due. Reconsider the dependent construction or service commitment while it can still be changed. A contractual remedy for failure can allocate loss without providing the means to maintain the promised functioning; obtain the engineering recovery separately.
+
+Return the supported concept, a conditional proposal for the participants, a justified wait for a specified result, or rejection of an unsupported arrangement. A wait is useful only while it can still meet the receiving need or leads to an agreed changed need. Technical approval, acceptance of commercial terms and provision of money remain decisions or events of their respective participants. This engineering account supplies their connection and the design consequences; it does not itself perform those acts.
 
 
 ### SYSE.8:5 - Worked Case: Cast-Iron Transfer, Delivery, or Replenishment
@@ -5397,6 +5741,40 @@ observation test, financing and restoration commitment to their responsible prac
 does not supply those results.
 
 
+#### SYSE.8:5.4 - A replenishment promise needs money before service acceptance
+
+Now change the foundry case from one delivered lot to keeping the machining plant's accepted stock above an agreed minimum during days 10–60. This is a new receiving use, so the single-lot selection in :5.3 remains valid for its original question. The new proposal needs observation, replenishment and exception response under stated limits on consumption and delivery delay.
+
+The following constructed inputs are supplied for comparing two provider arrangements. They are stipulated engineering, operating and negotiating grounds, not observations of a real provider. Amounts are thousands of euros. The provider has 5 of usable cash after other commitments and must retain 1. The compatible operating account covers routine purchases and replacements; the table shows the additional preparation, opening inventory and observation work that distinguish these proposals. At day 60 the plant resumes its established stock arrangement; the supplied account includes the needed handover and support. The initial schedule assumes timely successful performance and payment, with no other incremental cash flows, taxes or financing charges.
+
+The automatic candidate costs 4 on day 0 to prepare the observation and control system, 6 for inventory on day 10, and 2 for operation on day 45. Its stipulated commissioning method requires the installed stock and plant configuration. The customer offers total payment 12 on day 30, after acceptance of the initial service period. No presently offered finance is drawable before that acceptance. A successful component test would not satisfy either this installed commissioning requirement or the customer's service-acceptance condition.
+
+A qualified operating comparison also supplies a manual candidate for the same bounded stock promise. Preparation and a readiness demonstration cost 3 on day 0, inventory still costs 6 on day 10, and manual observation and response cost 5 on day 45. The specified consumption and delivery limits permit this method; the needed people, observation interval and exception response are included in that account. Its readiness can be demonstrated with existing means before buying the opening inventory. A satisfactory demonstration would support readiness for the bounded manual operation under those conditions; acceptance of the actual service period remains later.
+
+The customer is willing to consider paying 6 on day 7 after that readiness judgement and the remaining 6 on day 30 after service acceptance. This advance transfers exposure to the customer. Its stated negotiating position accepts that exposure only for the demonstrated manual arrangement and the proposed correction or refund terms. The parties must still agree those terms and make the payments. Before commitment, FIN.10 must also establish the cash consequences of the agreed correction or refund obligations in the states where they apply. The successful-performance schedule below leaves that exposure unresolved. There is no corresponding early-payment offer for the automatic candidate.
+
+| Event | Automatic candidate: projected cash | Manual candidate with the proposed advance: projected cash |
+| --- | ---: | ---: |
+| Opening usable cash | 5 | 5 |
+| Day 0: preparation | 5 − 4 = 1 | 5 − 3 = 2 |
+| Day 7: conditional advance | 1 | 2 + 6 = 8 |
+| Day 10: opening inventory | 1 − 6 = −5 | 8 − 6 = 2 |
+| Day 30: remaining customer payment | Not a feasible continuation from the unfunded day-10 action | 2 + 6 = 8 |
+| Day 45: operation | Not reached on the supplied funding grounds | 8 − 5 = 3 |
+
+FIN.2 exposes a day-10 need for 6 of additional usable money in the automatic candidate: paying 6 from cash 1 while retaining reserve 1 requires that amount. The later payment of 12 cannot cover that date. For the manual candidate, the forecast retains the reserve at every displayed event, provided readiness, terms and settlement occur as proposed. Its 6 advance is part of the total 12, so the day-30 receipt is only 6.
+
+The engineering return is a conditional manual offering with its observation method, staffing, supported operating limits, early readiness question and later service acceptance. The financial return is its dated conditional coverage. Neither return establishes the other's premises: the cash account does not qualify manual replenishment, and the operating comparison does not create the customer's advance. The useful next work is to obtain the stated readiness judgement and participant agreements, or change the proposal if their conditions cannot be met. The customer can also retain ordinary lot purchasing if it prefers arranging its own stock protection to accepting the new exposure.
+
+This is not a choice of the cheapest isolated component. The manual method has higher continuing work cost, while its different readiness conditions make an earlier payment proposal possible. The parties compare that complete arrangement with obtainable finance for automation, another complete provider offer, a changed service start or refusal. A financial value comparison uses FIN.6 or FIN.9 if the decision needs it; the displayed balances establish only dated payment capacity under the supplied terms.
+
+**Change the readiness date.** Suppose the manual readiness result cannot be obtained until day 14, so the proposed advance cannot settle before then. On day 10, cash would be 2 − 6 = −4. Maintaining the reserve now requires 5 of earlier net funding. Waiting for the unchanged day-14 advance leaves the promised day-10 start unsupported. Obtain a finance arrangement covering that interval, agree a later start with its operating consequences, select another provider arrangement, or decline the start. Preserve the manual method's otherwise adequate technical result; the changed evidence date has invalidated the funding and start conditions.
+
+**Change financing while retaining the automatic design.** Instead, suppose a lender actually offers 6 net before the day-10 inventory payment, independently of service acceptance, for repayment of 7 on day 30. With all other supplied conditions retained, automatic-candidate cash is 1 after preparation, 1 after funding and inventory purchase, 6 after receiving 12 and repaying 7, and 4 after operation. It now meets the reserve without changing the technical concept. FIN.10 compares that financing proposal and its conditions; the engineering decision can retain the automatic arrangement if the whole comparison supports it. The earlier funding failure no longer supplies a reason to prefer manual provision.
+
+If consumption or the permitted response interval changes, obtain the affected operating qualification and return its cost, capability and evidence consequences to the same comparison. A cash forecast for the earlier manual arrangement remains evidence about that earlier arrangement. The decision needs the version that can fulfil the changed stock promise.
+
+
 ### SYSE.8:6 - Bias Annotation
 
 Select candidate distinctions and Methods for the named engineering decision rather than importing a branded
@@ -5414,7 +5792,7 @@ them.
 
 | ID | A conforming use... |
 | --- | --- |
-| `CC-SYSE8-1` | names a client-side use, intended change, receiving Systems, project system-of-interest or intended System referent, configuration, horizon, and decision. |
+| `CC-SYSE8-1` | names the client-side use, intended change, receiving Systems, actual System or intended System referent selected for engineering, configuration, horizon and decision; provider engineering retains product-use grounds and its own bounded acceptance. |
 | `CC-SYSE8-2` | separates promise content, commitments, permissions, supplied or accessed subjects, Systems, Methods, Work, fulfilment, acceptance, payment, and evidence. |
 | `CC-SYSE8-3` | compares materially different offering and provider arrangements, reuses adequate existing results, and develops further candidates or connections only where the decision needs them. |
 | `CC-SYSE8-4` | identifies provider and partner Systems, relations, assignments when current, capabilities, interfaces, Work, resources, shared enabling Systems, and recovery. |
@@ -5422,6 +5800,7 @@ them.
 | `CC-SYSE8-6` | connects the selected concept to realization, provider-capability change, configuration, continuing operation, and reopen evidence. |
 | `CC-SYSE8-7` | preserves specialist decisions and authority rather than absorbing, for example, strategy, finance, law, organization change, operations, or Platform Engineering. |
 | `CC-SYSE8-8` | returns a bounded conditional or selected concept with unsupported claims, evidence needs, receiving decisions, and reopen conditions. |
+| `CC-SYSE8-9` | when finance depends on technical acceptance, connects the same configuration, evidence, payment conditions and usable dates; returns changed work and exposure to both the engineering and financial comparisons. |
 
 ### SYSE.8:8 - Common Failures and Repairs
 
@@ -5437,6 +5816,7 @@ them.
 | Hidden burden transfer | Automation or self-service reduces provider effort while increasing user Work or excluding cases. | Trace Work, exception handling, affected Systems, and burden under each candidate. |
 | Specialist absorption | Systems Engineering invents a neighboring result—for example, a price, legal duty, organization design, operating policy, or Platform Engineering result. | Obtain the specialist result and use it as an input with its authority boundary. |
 | Frozen provider | Launch architecture is treated as sufficient for continuing provision. | Record configuration, update, maintenance, partner, migration, recovery, and reopen evidence. |
+| Unfunded acceptance | The plan needs money before the technical or acceptance event that permits its release. | Use :4.4 to compare a realizable earlier result, changed terms or another provider arrangement, and retain the exposure of each party. |
 
 ### SYSE.8:9 - Consequences
 
@@ -5490,6 +5870,9 @@ arithmetic. Reopen the depth choice when a changed use, overlooked actor or cont
 better feasible arrangement defeats the existing account. Reconsider only the affected provider or engineering
 claims when a local capability, allocation or evidence condition changes.
 
+The [PPP Reference Guide 3.0, Performance Requirements](https://ppp.worldbank.org/performance-requirements) connects the required service with observation and consequences of failure. Its [Payment Mechanism](https://ppp.worldbank.org/payment-mechanism) treatment connects payment conditions, timing and risk allocation, including financial consequences of underperformance. **Adapt** that connection in :4.4: an engineering result and its evidence can determine which financial event is supportable, while financing can require a changed provider arrangement. The guide's public-project setting supplies neither this private customer's willingness to advance money nor a general preference for outcome payment. The stock case supplies its own constructed terms. Use current applicable professional and institutional grounds for the actual arrangement.
+
+
 ### SYSE.8:12 - Relations
 
 - `A.15.6` supplies the general project-focus and system-of-interest distinctions. `SYSE.1` specializes that
@@ -5509,6 +5892,8 @@ claims when a local capability, allocation or evidence condition changes.
 - Application profiles retain specialized offering and provider Methods—for example, software, electrical,
   mechanical, building, ship, transport, medical, industrial, or public-sector Methods—when their subjects,
   risks, evidence, or working moves differ.
+
+For conditional finance, FIN.2 supplies dated funding needs and FIN.10 constructs financing terms; FDM.1 and FDM.3 supply unresolved positions and contractual events. ECO.3 and ECO.4 supply exchange construction and complementary commitments. SYSE.8:4.4 returns those results to the offering, technical evidence and provider arrangement; the financial and economic Methods remain external suppliers.
 
 ### SYSE.8:End
 
@@ -7538,7 +7923,7 @@ The comparison in :11.1 works this choice through the pump case.
 When feasibility evidence arrives, update the branch description and WorkPlan. If one branch fails but another
 admissible branch remains, repair or replace that branch. If no admissible realization remains, reopen the
 architecture candidate or decision. Reassess the linked use-and-system concept under `SYSE.2` only when its use or concept claim must change,
-and reassess the project-system choice under `SYSE.1` only when the project focus or boundary must change. Cost already incurred supplies no
+and reassess the choice account under `SYSE.1` when its immediate engineering subject or product-use grounds must change. A revised local scope does not by itself change the product SoI. Cost already incurred supplies no
 reason to preserve an unsupported answer.
 
 ### SYSE.3:5 - Archetypal Grounding
@@ -9729,7 +10114,7 @@ basis.
 
 ### SYSE.23:11 - SoTA and Source Use
 
-Continued engineering can require changes in a target System, its builder platform or both. Relate those alternatives to product and problem portfolios, characterize the changes they make possible, and examine reversibility and the observations that would reopen a choice. Apply the builder question recursively when changing a builder requires changing its own means of construction.
+Continued engineering can require changes in a project system-of-interest, its builder platform or both. Relate those alternatives to product and problem portfolios, characterize the changes they make possible, and examine reversibility and the observations that would reopen a choice. Apply the builder question recursively when changing a builder requires changing its own means of construction.
 
 
 
@@ -10440,7 +10825,7 @@ These recurring release errors change the next permissible action:
 | Gate pass equals release | Use the gate result as one premise and state the release subject, kind, and effectivity separately. |
 | Release equals implementation | Identify performed Work and actual transformation, or state that they remain future. |
 | Updated status equals actual configuration | Obtain evidence about the identified units and keep the status as a claim. |
-| Apply one software pipeline to every engineered System | Select review, automation, assurance, and permission by consequence, reversibility, and the actual System or intended System referent selected as the project system-of-interest. |
+| Apply one software pipeline to every engineered System | Select review, automation, assurance, and permission by consequence, reversibility, and the actual System or intended System referent selected for engineering and the use this release permits, including bounded creator acceptance when that is the current question. |
 | All units inherit one release | Name supported units and conditions; narrow or withhold the rest. |
 | A changed source reopens everything | Trace the changed claim and reconsider only the affected decisions. |
 
@@ -11671,8 +12056,7 @@ toolchain, or AI workflow supplies the whole engineering Method, yet practitione
 cannot say which reusable Methods the project's Agents should apply in Work to obtain the results their current decisions need. Use it also when a local automation
 makes one task faster while integration, assurance, rework, or the engineered System shows no benefit.
 
-Begin with one recurring engineering result that is missing, unreliable, or too costly. State the project
-System-of-interest, the relevant use and conditions, and the decision that needs the result.
+Begin with one recurring engineering result that is missing, unreliable, or too costly. State the actual System or intended System referent selected for engineering, its relevant use and conditions, and the decision that needs the result. For a creator, retain the products or future uses that ground its required contribution.
 Then identify and compare reusable ways of obtaining that result without importing an entire source bundle.
 
 The first useful result is a **decision account for the project's engineering Method repertoire**. It states
@@ -11776,9 +12160,7 @@ leave a gap with evidence and a reopen condition.
 
 #### SYSE.15:4.1 - Perform the Move
 
-1. **Name the engineering result and receiving decision.** State the actual System or intended System referent selected as the project system-of-interest, relevant use,
-   configuration, conditions, decision horizon, intended users of the account, and the first recurring result whose
-   Method is missing or doubtful.
+1. **Name the engineering result and receiving decision.** State the actual System or intended System referent selected for engineering, relevant use, configuration, conditions, horizon, account users and the first recurring result whose Method is missing or doubtful. For a creator, keep its product-use grounds and local acceptance identifiable.
 2. **Recover candidate Methods from Work.** Inspect representative Work, including successful, failed, and
    difficult occurrences. For each candidate, recover the reusable action, generic participant meanings,
    conditions, intended result, applicability limits, and evidence. Keep actual performing Agents, assignments, capabilities, and authority
@@ -11787,7 +12169,7 @@ leave a gap with evidence and a reopen condition.
    standards, handbooks, lifecycles, model-based frameworks, AI workflows, or local traditions. Apply `A.3.1`
    before identifying a Method and `A.3.2` before relying on a MethodDescription. Keep an unresolved cue when the
    reusable way cannot yet be stated.
-4. **Compare the same result under the same conditions.** Hold the result, actual or intended System kind stated in the project-system choice account, use,
+4. **Compare the same result under the same conditions.** Hold the result, System kind identified for the engineering subject, use,
    configuration, evidence needs, and protected losses stable while varying the Method. A new tool, description,
    assignment, or parameter is not automatically a new Method. State the criterion that will prefer one
    feasible option, including continuing with an adequate existing Method. Compare the work needed through
@@ -11822,7 +12204,7 @@ platform development, and Method development can overlap and recur; choose Work 
 
 | Field | Required content |
 | --- | --- |
-| use boundary | Project System-of-interest, use, configuration, relevant conditions, decision horizon, intended account users, recurring engineering results, and protected losses. |
+| use boundary | Actual System or intended System referent selected for engineering, use, configuration, conditions, horizon, account users, recurring results and protected losses; product-use grounds and bounded acceptance when it is a creator. |
 | Method choices and open cues | Methods retained now, alternatives, replacements, exclusions, proposed developments, unresolved cues, and relied-on MethodDescriptions or direct sources. |
 | Method identity | For each Method: reusable action, generic participant meanings, intended result or preserved condition, applicability, and limits. |
 | Method relations | Supported classifications, whole–part participation, alternatives, refinements or replacements, result uses, and compatibility claims. Table order supplies no relation. |
@@ -11961,7 +12343,7 @@ These recurring substitutions hide a Method choice or send the project to the wr
 | AI speed stands for engineering improvement | Compare generation gains with review, integration, assurance, maintenance, and System consequences. |
 | Missing capable Agent or platform is called a bad Method | Keep the Method choice and return the separate capability, provider, assignment, or platform gap. |
 | Visibility stands for prevalence | State observed use or a bounded expert estimate; publication and teaching coverage establish neither enactment nor retention. |
-| Generalize one application profile to all engineering | Preserve the project-system choice and domain boundary and obtain the relevant specialist result. |
+| Generalize one application profile to all engineering | Preserve the engineering subject, product-use grounds and domain boundary and obtain the relevant specialist result. |
 
 ### SYSE.15:9 - Consequences
 
@@ -11978,7 +12360,7 @@ them behind a universal process name.
 
 FPF supplies general Method identity, descriptions, specialization, whole–part relations, Work, cultural change,
 and source-use discipline. Systems Engineering adds the recurring subject-specific question: for the actual
-or intended System selected by this project-system choice under these physical and organizational conditions,
+or intended System referent selected for engineering under these physical and organizational conditions,
 which reusable Methods should the project's Agents apply in Work to obtain the connected engineering results—
 for example, concept, modeling, realization, integration, configuration, assurance, release, or continuing-change
 results—and what did representative Work applying those Methods actually produce?
@@ -18415,6 +18797,7 @@ A recipient who only needs an already understood fact can use it directly. Creat
 
 The **subject** is what the explanation concerns. The **question** selects the connection sought; the **purpose** explains why that question matters here. The **account** supplies the selected claims, relations and conditions. Its **expression** is the prose, formula, table, diagram, demonstration or combination through which it is available. The **recipient** interprets and may contribute under particular preparation, access, assistance and effort conditions.
 
+When an explanation teaches a Method, distinguish that reusable way, an actual or stipulated performance of it, and the material used in the performance. For example, an explainer selects unequal groups so that two averaging rules give different answers. The arithmetic is the material being explained to the recipient; selecting and working the contrast illustrates an operation of explanation design. State that correspondence where the reader needs it. A mathematically correct answer and a usable account of how to construct explanations have different criteria.
 These distinctions support concrete diagnoses:
 
 | What changes | Example | Consequence for the explanation |
@@ -18425,7 +18808,7 @@ These distinctions support concrete diagnoses:
 | Assistance | A hint directs attention to the unit counted by the denominator. | Preserve the help when interpreting the response. |
 | Required outcome | The task changes from following today's calculation to doing a new one next week. | Select later evidence at the required assistance and delay conditions. |
 
-[FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover) characterizes extractable structural information for an expressed account, its expressing form and an observer under selected conditions. For an explanation, state which relations the recipient should recover, what counts as a correct reconstruction, and which preparation, operations, help, access and budget matter. The question is “How much of the selected structure can this recipient recover at these conditions?” A useful local answer can identify correctly reconstructed relations and consequential omissions. A numeric comparison needs a justified scale and comparable conditions.
+[FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover) characterizes extractable structural information for an expressed account, its particular expression and an observer under selected conditions. For an explanation, state which relations the recipient should recover, what counts as a correct reconstruction, and which preparation, operations, help, access and budget matter. The question is “How much of the selected structure can this recipient recover at these conditions?” A useful local answer can identify correctly reconstructed relations and consequential omissions. A numeric comparison needs a justified scale and comparable conditions.
 
 This structural characterization is relational. The same text may make a connection available to an expert and leave a novice unable to reconstruct it at the same effort. Repetition may assist access or retention while introducing no new relation into the account. A familiar relation still belongs to the recoverable structure; recoverability is not a novelty score. For human recipients, attention and memory inform the use conditions and selected outcome.
 
@@ -18639,7 +19022,7 @@ At the same practical grain, “Why is 5.5 wrong?” and “Which unit receives 
 
 [EXD.4](#exd4---co-construct-and-repair-an-explanation-in-dialogue) uses and revises the question during an exchange. [The supplied-account entry](#exdreference3---obtain-and-carry-the-subject-explanation) obtains the answer's subject relations and conditions.
 
-[FPF A.2.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a29--uspeechact--communicative-work-and-its-intended-use) supplies communicative-use distinctions where that analysis is needed. [FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover) characterizes what a particular observer can recover from an account and form under selected conditions; it does not choose the question's purpose.
+[FPF A.2.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a29--uspeechact--communicative-work-and-its-intended-use) supplies communicative-use distinctions where that analysis is needed. [FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover) characterizes what a particular observer can recover from an account and its expression under selected conditions; it does not choose the question's purpose.
 
 ### EXD.1:End
 
@@ -18681,13 +19064,13 @@ State what the recipient must connect. In a pooled mean, each group mean multipl
 
 Use a real case when its evidence and complexity fit. A constructed case is useful when its assumptions and answer criterion can be made explicit. Identify which it is.
 
-Choose the example's role in the whole explanation as well as its local correctness. Recover the relations and grounds owed to the recipient from the subject and requested use. A case can help discover them; it cannot silently limit them to what happens in that case. Keep a sufficient direct account when an illustrative instance supplies no additional needed connection. If the account itself is missing, return to its subject source or construction rather than expanding a story in its place.
+Choose the example's role in the whole explanation as well as its local correctness. Recover the relations and grounds owed to the recipient from the subject and requested use. Derive meaningful variation from differences in objects, conditions, available grounds and receiving work. A case can help discover these distinctions; carry the discovery into the common account. Keep a sufficient direct account when an illustrative instance supplies no additional needed connection. If the account itself is missing, return to its subject source or construction rather than expanding a story in its place.
 
 #### EXD.2:4.2 - Work the correspondence, not only the answer
 
-Show the intermediate quantities, relations and conditions needed to obtain the result. Connect each significant step to the claim: which quantity instantiates which part, why this operation is legitimate, and what condition makes the inference usable.
+Show the intermediate quantities, relations and conditions needed to obtain the result. Connect each significant step to the claim: which quantity instantiates which part, why this operation is legitimate, and what condition makes the inference usable. When illustrating an explanatory Method, also show the explainer's choice and its reason. Selecting unequal counts to distinguish rules is such a choice; the subsequent multiplication is part of the mathematical account used to perform it.
 
-For a worked calculation, name the units and what each numerator or denominator counts. For a causal example, distinguish observations from an inferred mechanism. For an analogy, identify the relation that corresponds and a feature that does not transfer. A picture of two similar objects cannot supply that correspondence by itself.
+For a worked calculation, name the units and what each numerator or denominator counts. For a causal example, distinguish observations from an inferred mechanism. For an analogy, identify the corresponding relation and the conditions needed to use it. Explain a non-correspondence when it changes an inference the intended use depends on. A picture of two similar objects cannot supply that correspondence by itself.
 
 If a recipient contribution would help locate the difficulty, first invite a small unassisted mapping: “Which quantity here is the total represented by the group mean?” Retain the response. Then provide targeted component guidance, such as identifying the count and asking how to recover the sum. A recipient with little relevant preparation may instead need the worked relation first.
 
@@ -18699,13 +19082,17 @@ Inspect the rule as well as the number. Equal group counts allow an unweighted a
 
 Use [EXD.5](#exd5---guide-a-recipients-own-explanation) when a recipient's own account and supported correction serve a learning purpose. Use [EXD.4](#exd4---co-construct-and-repair-an-explanation-in-dialogue) when the response changes the question, premise or next explanation.
 
+Build a family of materially different examples when the explanation promises several kinds of relation, grounds or use. Retain ordinary cases as well as informative contrasts, and show what stays common across them. A mathematical derivation, a causal account supported only conditionally and a recommendation under competing preferences need different subject grounds. Their shared explanatory operations remain visible through those differences. For human learning of a family of regularities, HCD.6.1:4.2.2 supplies qualified encounters, contextual variation and focused returns; it does not require inventing one verbal rule for the family.
+
+Keep the grounds of generalization explicit. A worked instance can reveal a missing condition or suggest a wider account. Determine through the subject practice whether the wider claim follows from a definition or argument, is supported by observations, or remains a proposal. Bring that result back to the explanation with its conditions. The examples ground and discriminate the account while retaining their own evidential roles.
+
 #### EXD.2:4.4 - Bound the example and stop at its useful result
 
 State which relation the example preserves and where that correspondence stops. A branch can be a unit in one aggregation question and contain several equally weighted people in another. The same data then support different summaries.
 
-Retain the smallest example or pair that supplies the needed distinction. Add another case only when it can reveal a remaining wrong generalization or support the intended next use.
+Retain the examples and comparisons needed to make the relation and its claimed variation usable. For a local distinction, one example or a pair can suffice. For a broader account, preserve the materially different cases that make its generality understandable, even when each local case is simple. Remove incidental detail when it adds no needed connection.
 
-Continue the same case across explanations when carrying its state, earlier result or known circumstances helps the next connection. At each return, compare that benefit with the relations the next explanation must supply. Change or end the case when it makes an alternative, important condition or claimed kind of application disappear. The account can remain connected through its question and reasoning while its examples change. A varied number inside the same story may test a calculation without testing the wider scope of a general Method.
+Continue the same case across explanations when carrying its state, earlier result or known circumstances helps the next connection. At each return, identify the relation or operation being explained and the contribution the case supplies. Change or end the case when it makes an alternative, important condition or claimed kind of application disappear. The account can remain connected through its question and reasoning while its examples change. A varied number inside the same story may test a calculation without testing the wider scope of a general Method.
 
 Judge the resulting explanation by what the recipient can recover and use at the promised scope: the relation, its reason, its conditions and a consequential changed use. Recalling the story or obtaining its correct answer is a narrower result. Repair any missing content even if the illustration is clear. An example is evidence of the particular relation it demonstrates; claims about learning from it need the recipient evidence appropriate to that claim.
 
@@ -18729,6 +19116,18 @@ The useful outcome is a justified choice of rule, including when a convenient sh
 
 For a constructed technical example, a manual states that a batch of twelve parts costs 30 currency units. A guide promises to explain the cost per part without requiring that manual. It correctly repeats the batch price but omits the batch size. The quoted claim agrees with the source, yet the reader cannot recover the promised calculation: 30 / 12 = 2.50 per part. Supplying the batch size repairs that omission. In a second guide the calculation is fully shown as 36 / 12 = 3, but the price 36 is attributed to the same manual. The calculation can be followed; its price claim contradicts the source. These cases distinguish agreement with a source from recovery of a promised contribution. Both questions matter when both defects occur.
 
+#### EXD.2:5.1 - Keep the explanatory Method visible across different subject grounds
+
+The averaging case illustrates how an explainer selects circumstances that separate plausible rules, works their correspondence and varies a deciding condition. Its mathematical definition supplies the answer criterion. To explain that Method across a wider subject range, vary the kind of ground as well as the numbers.
+
+In a stipulated technical account, two pumps share one power supply. The recipient asks why adding the second pump does not provide pumping after loss of that supply. The explainer chooses a dependency sketch that shows both power connections, then follows the stated loss through them. A contrasting arrangement gives the second pump an independently available supply under the same stipulated loss. This contrast makes the dependency usable; checking an actual installation's independence remains engineering work. The explanation-design operation is selecting and working the decisive correspondence. The pumps and their supply relations are its subject material.
+
+In a causal account, a software revision is followed by fewer recorded failures, while traffic and logging also change. The recipient asks why the revision caused the fall. The explainer juxtaposes two accounts compatible with the stated observation: the revision prevents failures; or fewer occasions for failure and less complete recording reduce the observed count. This comparison makes the missing discrimination visible. Return the causal question to subject inquiry while preserving the observed fall. Drawing a cleaner arrow from revision to improvement would add an unsupported connection. The common Method still selects and works a revealing comparison, but the current useful result is an explicit gap in the causal basis rather than a proved cause.
+
+In the advisory case developed in the technical and advisory profile, protected time is a decisive premise for the recommended assignment. Contrast that available arrangement with withdrawal of the time, and separately with the recipient understanding the rationale but preferring the course's social setting. The first change defeats a premise; the second changes the decision through a preference. The explainer makes those different relations usable and returns the appropriate question to advising. Agreement is not the criterion of a successful explanation.
+
+These constructions retain the same explanatory choices while changing what warrants the subject answer and what result is currently attainable. The reader can recover the Method through the correspondences among the cases, rather than infer that every explanation must end in a numerical answer. They are stipulated applications, not observations of learning or effectiveness.
+
 ### EXD.2:6 - Bias-Annotation
 
 Expert familiarity can hide intermediate relations a recipient cannot yet supply. Inspect the needed mapping at the actual task grain. A familiar story may also smuggle in a causal or normative assumption absent from the subject account; retain only the correspondence the explanation can justify.
@@ -18737,7 +19136,7 @@ Expert familiarity can hide intermediate relations a recipient cannot yet supply
 
 Recognition asks whether a particular instance or comparison can make the needed connection usable.
 
-For assurance, inspect whether the example has a warranted basis, an explicit correspondence, a correct worked result and an action-changing boundary. Check that any recipient response retains the help available for it. A matching answer with a wrong rule remains a reason to inspect the explanation.
+For assurance, inspect the subject basis, explicit correspondence, worked result and conditions of each relied-on example. Compare the family with the material variation of the promised explanation, and recover the common Method or relation across the cases. For an explanatory-Method illustration, distinguish the explainer's choices from the domain work used as material. Check that any recipient response retains the help available for it. A matching answer with a wrong rule remains a reason to inspect the explanation.
 
 ### EXD.2:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -18892,7 +19291,7 @@ FPF C.37 and C.37.CF preserve the general selection and content/form comparison.
 
 [EXD.2](#exd2---build-and-bound-an-explanatory-example) supplies a worked correspondence and boundary. [EXD.4](#exd4---co-construct-and-repair-an-explanation-in-dialogue) can expose the local expression difficulty during use. [EXD.6](#exd6---compare-explanations-for-the-recipients-use-and-decide-whether-a-repair-is-worthwhile) compares a candidate with a sufficient incumbent.
 
-[FPF C.37](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c37---select-and-use-representations-for-one-action) governs representation selection and co-use. [FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover) characterizes selected structural recovery under explicit conditions. The [instructional profile](#exdprofiles1---instructional-explanation) qualifies human learning and assistance uses.
+[FPF C.37](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c37---select-and-use-representations-for-one-action) governs representation selection and co-use. [FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover) characterizes selected structural recovery under explicit conditions. The [instructional profile](#exdprofiles1---instructional-explanation) qualifies human learning and assistance uses.
 
 ### EXD.3:End
 
@@ -18991,7 +19390,7 @@ In advisory use, a recipient may say, “I understand why the assignment fits my
 
 An engineer explains that a proposed service reduces response time from eight minutes to five. A colleague replies: “You keep treating my objection as resistance to speed. I need somebody available throughout the night.” The comparison of response times does not answer that staffing concern.
 
-Use the colleague's stated correction: “You need continuous coverage; the five-minute figure applies only while an operator is present.” The explanation now exposes its condition. If coverage remains the question, return it to staffing and resource work; another account of the speed calculation will not supply an operator. If the colleague instead asks why the time falls to five minutes, provide that derivation under its stated conditions. The two continuations answer different contributions. Neither establishes agreement to deploy the service.
+Use the colleague's stated correction: “You need continuous coverage; the five-minute figure applies only while an operator is present.” The explanation now exposes its condition. If coverage remains the question, return it to staffing and resource work. If the colleague instead asks why the time falls to five minutes, provide that derivation under its stated conditions. The two continuations answer different contributions.
 
 ### EXD.4:6 - Bias-Annotation
 
@@ -19054,7 +19453,7 @@ At the same local opportunity to respond, repeating the pooled-mean derivation a
 
 [EXD.1](#exd1---establish-and-revise-what-a-recipient-needs-explained) supplies and revises the question. [The supplied-account entry](#exdreference3---obtain-and-carry-the-subject-explanation) provides the subject basis and its return.
 
-[FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover) qualifies structural recovery at an identifiable point in the exchange by the account, expression, observer and conditions. Changes after help receive their changed conditions. Human capability development supplies task-specific assistance, feedback tied to the task criterion and retry when the receiving purpose is instructional.
+[FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover) qualifies structural recovery at an identifiable point in the exchange by the account, expression, observer and conditions. Changes after help receive their changed conditions. Human capability development supplies task-specific assistance, feedback tied to the task criterion and retry when the receiving purpose is instructional.
 
 ### EXD.4:End
 
@@ -19307,7 +19706,7 @@ The serious alternative is to select the most fluent, extensive or visually attr
 
 [EXD.1](#exd1---establish-and-revise-what-a-recipient-needs-explained) establishes the receiving question. [EXD.2](#exd2---build-and-bound-an-explanatory-example), [EXD.3](#exd3---coordinate-the-expression-of-an-explanation) and [EXD.5](#exd5---guide-a-recipients-own-explanation) construct candidate repairs. [EXD.4](#exd4---co-construct-and-repair-an-explanation-in-dialogue) exposes changes during the exchange.
 
-[FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---uextractablestructuralinformation--structure-this-reader-can-recover), [FPF C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11crc---configuration-relative-contribution-comparison) and [FPF C.11](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11---decision-theory-decsn-cal) retain their defining questions. The [source and dependency account](#explanation-design-principles-framework-architectural-reference) names the actual Core's Method-development family and HCD receiving uses.
+[FPF C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover), [FPF C.11.CRC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11crc---configuration-relative-contribution-comparison) and [FPF C.11](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11---decision-theory-decsn-cal) retain their defining questions. The [source and dependency account](#explanation-design-principles-framework-architectural-reference) names the actual Core's Method-development family and HCD receiving uses.
 
 ### EXD.6:End
 
@@ -19422,9 +19821,9 @@ This local naming settlement concerns this six-pattern Domain Principle Framewor
 
 **NameCard EXD-NAME-01.** The governed value is the Explanation Design DPF specified by this edition's Architectural Reference, six EXD Methods and Use profiles. Its kind is Domain Principle Framework as constrained by E.4.DPF. Its Tech designation is **Explanation Design Principles Framework**; its Plain designation is **Explanation Design**. **EXD** is the local pattern-address prefix.
 
-The effective local reference scheme fixes the governed practice as constructing and adapting explanations for a recipient's use. It distinguishes subject, question, purpose, warranted account, expression, recipient, contribution and use conditions; supplying subject Methods and their outcomes remain external. The local sense of “Explanation Design” is this DPF for that practice, including performed interaction. The expression does not name every theory of explanation or a new FPF kind.
+The effective local reference scheme fixes the governed practice as constructing and adapting explanations for a recipient's use. It distinguishes subject, question, purpose, warranted account, expression, recipient, contribution and use conditions; supplying subject Methods and their outcomes remain external. The local sense of “Explanation Design” is this DPF for that practice, including performed interaction.
 
-“Explanation Practice” was considered because it includes performance, but underexpresses the constructive repertoire. “Explanation and Understanding” was considered because it names both sides of the relation, but suggests broader coverage than this governed practice. The selected name is made precise by the opening scope and the direct dialogue entry. Existing FPF and supplying-DPF designations suffice for their own values; no parallel name family is introduced. This is an initial naming settlement, with no predecessor rename or cross-framework equivalence asserted.
+“Explanation Practice” was considered because it includes performance, but underexpresses the constructive repertoire. “Explanation and Understanding” was considered because it names both sides of the relation, but suggests broader coverage than this governed practice. The selected name is made precise by the opening scope and the direct dialogue entry. Existing FPF and supplying-DPF designations identify their own values. This is an initial naming settlement.
 
 Reopen the name when its actual use systematically hides performed interaction, when the governed practice changes, or when an actual naming collision prevents unambiguous citation. A new source citation alone does not change this value's identity.
 
@@ -19444,13 +19843,10 @@ The [FPF F.17](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#f17---make-a-s
 | NameCardRef | EXD-NAME-01 in Naming settlement, this edition. |
 | SenseCellRefs | EXD-SENSE-01: the local scheme above, the expression “Explanation Design”, and the local sense “this Domain Principle Framework for constructing and adapting explanations for recipient use, including performed interaction”. |
 | LocalSenseBasisRelation | EXD-SENSE-BASIS-01 relates this edition's account in the Architectural Reference, six Methods and Use profiles to EXD-SENSE-01: that account specifies the named practice, repertoire and boundary. This edition is the basis episteme; its section titles locate the supporting content. |
-| RowRationale | Stable public citation is useful; the selected name includes preparation and interaction through its explicit scope. No new foundational kind or equivalence with a supplier is claimed. |
+| RowRationale | Stable public citation is useful; the selected name includes preparation and interaction through its explicit scope. |
 | AdmissibleUse | Refer to this framework and its EXD pattern addresses at this edition and stated scope. |
-| BlockedUse | Infer universal coverage of all explanation or understanding, or supplier membership, from the name. |
 | RowEditionId | EXD-TERM-01@2026-09-09, an edition designator. |
 | CurrentnessCondition | The named value and local sense remain applicable to the receiving citation. Reconsider an affected use if the practice, repertoire identity or collision changes; preserve the distinction between naming, publication availability and substantive adequacy. |
-
-No F.9 Bridge occurrence is asserted: the row publishes the same local naming claim and does not establish a cross-scheme equivalence. Publication and substantive fitness are answered by their own evidence; the row makes neither claim merely by being filled.
 
 ## EXD.Edition:End
 
@@ -20553,7 +20949,7 @@ Think of a computational description as a way of specifying a family of possible
 
 If the computational question is not yet clear, use FPF C.29.2 to connect the receiving need to represented information, required observations, available operations and resources. Then follow the difficulty that the formulation exposes. An adequate known algorithm can finish the inquiry. A missing way to assemble useful operations may need [CMP.16](#cmp16---construct-computational-units-and-operations-for-a-required-whole); a missing argument or an unavailable physical operation may need a different supplier. CMP.Reference:1 explains these grounds and their consequences before the method-family map in :3.
 
-The examples below show how one method's result makes another method usable, including where to branch or return when a condition changes. They are selected uses of the pattern language, not a catalogue or a prescribed workflow. Use the Table of Contents and the patterns' own `Use this when` and `Problem frame` for other questions. Open only the contributions the question needs; a sufficient existing answer does not require a new analysis.
+The examples below show how one method's result makes another method usable, including where to branch or return when a condition changes. Use the Table of Contents and the patterns' own `Use this when` and `Problem frame` for other questions. Open only the contributions the question needs; a sufficient existing answer does not require a new analysis.
 
 For inexpensive direct help, [CMP.10 - Choose a Computational Representation for Its Access and Update Operations](#cmp10---choose-a-computational-representation-for-its-access-and-update-operations) can settle how to make one membership query in an existing unsorted list: a scan may suffice, with no new index to build. Many later queries or a different update workload can change that choice.
 
@@ -24273,9 +24669,11 @@ MATH.17 and MATH.18 supply the composition and interpretation grounds used here.
 
 The Suite also helps when the available concepts or methods cannot express a worthwhile question or construct an answer. A useful result may be a new mathematical object, a subject model or explanatory account, an algorithm, or a notation whose operations make further questions and Methods possible. A subject difficulty can lead to a new formal construction; a new construction can reveal a subject question that was previously unavailable. Research designs, observations and subject knowledge supply their own grounds, while the five contributions here construct and connect the means of inquiry. These results can enlarge both the Suite's own repertoire and knowledge used elsewhere in the Library. The same research programme may draw on several frameworks and contribute to several of them.
 
+These practices contribute to the Library’s [canon for a shared human–AI culture of thinking and acting](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture). People and AI agents can share methods for constructing and criticizing accounts while making different contributions to the same inquiry. A warranted result can expand what they can investigate and how they work together. The mathematical, physical and computational grounds of that result still come from the corresponding practice.
+
 If you have a mathematical question already, start with [Mathematical Thinking (MATH)](MATHEMATICAL-PRACTICE-DPF.md). If you need to turn a subject question into a mathematical one, start with [Mathematical Modeling (MMP)](MATHEMATICAL-MODELING-PRACTICE-DPF.md). For a physical account, consequence or observation, start with [Physical Thinking (PHY)](PHYSICAL-THINKING-DPF.md). For algorithm construction, interpretation or analysis, start with [Computational Thinking (CMP)](COMPUTATIONAL-THINKING-DPF.md). For expressions whose rules, interpretation or changes need repair, start with [Notational Engineering (NOT)](NOTATIONAL-ENGINEERING-DPF.md). When the difficulty lies between contributions, use the question index below.
 
-The linked patterns describe methods; their results still have to be obtained or supplied for your situation. A small example shows what that use can produce. A missing result can require a specialist contribution or a further method; a reference alone does not supply it.
+The linked patterns describe methods; their results still have to be obtained or supplied for your situation. A small example shows what that use can produce. A missing result can require a specialist contribution or a further method.
 
 Section addresses use `Foundational.Reference:n` and nested numbers. They identify sections of this Reference, not patterns. The contents links follow the heading hierarchy; a complete section includes its child sections up to the next heading of the same or a higher level.
 
@@ -24374,7 +24772,7 @@ The five branches retain their complete declared subjects. Their DPFs describe s
 - **Mathematical Modeling** constructs and revises a mathematical question that retains the subject distinctions needed by the intended answer. Its subject may be a physical situation, a way of working, a computation or another mathematical construction. Formulation, observation models, inference, reduction, coupling and return to the subject are work in their own right. A model is not complete for a use merely because an equation has a solution, and the DPF does not cover every kind of modeling.
 - **Physical Thinking** constructs and challenges an account of interactions, preparation, constraints, scales, evolution and observation. A physical explanation, discriminating observation or limit on possible transformation can be its primary result. Particular material laws and specialist physical knowledge can be supplied from outside the repertoire. Obtaining a numerical prediction is one continuation, not the definition of the branch.
 - **Computational Thinking** develops algorithmics within computer science: effective operations, their representations and semantics, correctness and progress, resource demands and interaction. An algorithm, interpreter, lower bound or changed computational representation can be the result. A mathematical definition of an answer does not by itself supply a way to obtain it. This subject is wider than numerical calculation and narrower than all computer science or software engineering.
-- **Notational Engineering** constructs and changes conventions for structured expressions: formation and binding, interpretation, transformation, translation, coordinated representations and the operations their readers need to perform. A usable notation or an improved reading and editing procedure can be the primary result. Its subject includes temporal and embodied notation, not only formulas and programs. Designing a score's timing and reference rules does not perform the music; specifying a gesture's frame does not supply the capability to execute the motion. General semiotics, perception and learning remain outside this declared subject.
+- **Notational Engineering** constructs and changes conventions for structured expressions: formation and binding, interpretation, transformation, translation, coordinated representations and the operations their readers need to perform. A usable notation or an improved reading and editing procedure can be the primary result. Its subject includes temporal and embodied notation, not only formulas and programs. Notation supplies timing and reference conventions; musical or movement performance and its required learning come from the corresponding practice. General semiotics, perception and learning remain outside this declared subject.
 
 These are equal entry points, not stages of one mandatory workflow. Their conditions determine which further contribution is needed. A mathematical question may lead to a more suitable representation; a notational ambiguity may lead to an algorithmic or physical question; a failed inference may require another observation rather than more computation. A familiar adequate contribution can be used directly, without opening the other four languages.
 
@@ -24837,7 +25235,7 @@ The Suite publishes **71 pattern bodies in five DPFs**: twenty in MATH, seventee
 
 [MMP.21](MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp21---compare-interacting-operations-through-mathematical-models) and [MMP.22](MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp22---construct-a-way-of-working-through-mathematical-transformation) are included in the seventeen MMP bodies: the first compares interacting operations mathematically, and the second constructs a changed way of working through a mathematical transformation. General methodological development remains supplied by Core. [FPF C.39.RQ](../../FPF-Spec.md#c39rq---construct-situated-method-requirements) constructs situated requirements; [FPF C.32.MWA.PP](../../FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) constructs and compares performance and provision arrangements; [FPF B.1.5.CM](../../FPF-Spec.md#b15cm---construct-and-qualify-a-composite-method) qualifies the proposed composition; and [FPF A.3.1.CC](../../FPF-Spec.md#a31cc---check-the-coherence-of-a-method-claim) checks the relevant claims for coherence. A mathematical model contributes to these questions without replacing their practical conditions or decisions.
 
-A new difficulty, source contribution, medium or working condition can require further methods or a specialized profile. Use a suitable source or existing specialist method when it already supplies the needed operation. When the current language cannot provide a promised result, the missing operation or connection remains an open need. It can require a specialist contribution, development of the method or a narrower answer; the Reference does not supply that missing construction merely by pointing to it.
+A new difficulty, source contribution, medium or working condition can require further methods or a specialized profile. Use a suitable source or existing specialist method when it already supplies the needed operation. When the current language cannot provide a promised result, the missing operation or connection remains an open need. It can require a specialist contribution, development of the method or a narrower answer.
 
 
 
@@ -25098,7 +25496,7 @@ The methods in this language work together through the results they produce. A f
 
 Enter where the difficulty occurs and reuse results you already have. If the question is not yet mathematical, FPF B.5.FM helps choose participants and propose relations; B.5.TU helps interpret an unfamiliar theory. C.29 connects the construction with what it represents. For example, a cart's total distance does not determine its final position. Signed displacements and a starting position answer that question on a straight path; a question about visits along the way needs further information. Once the needed objects are recognizable, MMP.10 expresses their constraints; MMP.11 constructs a family when a relation remains unknown.
 
-The worked connections below show how an intermediate result changes the next operation. They are selected examples, not a catalogue or a prescribed modeling process. Use the Table of Contents for other questions and the pattern bodies for the methods, prerequisites and further examples. FPF supplies shared reasoning methods; Mathematical Thinking supplies reusable mathematical constructions.
+The worked connections below show how an intermediate result changes the next operation. Use the Table of Contents for other questions and the pattern bodies for the methods, prerequisites and further examples. FPF supplies shared reasoning methods; Mathematical Thinking supplies reusable mathematical constructions.
 
 You can ask an assisting agent: “Explain the result and give feedback in the language of my work, without framework jargon.”
 
@@ -28726,778 +29124,3 @@ For the scalar bounded case in :5.1, interpolation already answers the needed co
 - **C.11 and C.11.CRC** compare worthwhile choices and contributions; **C.18** governs retention and Pareto-front claims; **G.5** declares a selected set when that is the needed result. **E.22 and E.23** frame and conduct improvement. MMP.17 supplies the candidate replacements and their response/error/cost consequences, not another portfolio or improvement method.
 
 ### MMP.17:End
-
-## MMP.18 - Couple Models with Compatible Exchanges and Scales
-
-> **Type:** Method pattern
-> **Status:** Stable
-> **Normativity:** Normative within the stated use
-
-### MMP.18:1 - Problem frame
-
-Use this pattern when the required answer combines models whose shared quantities, representations or scales differ. One model may return an average while another needs a distribution. Two simulations may exchange a flow at different times. Two statistical analyses may reuse the same prior or observations.
-
-Begin at one exchange that affects the answer. Identify what the supplying model returns, what the receiving model uses it to mean, and the relation needed to connect them. A matching variable name or software interface leaves that relation to be constructed.
-
-The result is a joint formulation: component models with their shared quantities, interface relations and the assumptions needed to use their combined answer. It may expose a missing closure, incompatible conditions or a dependency that an available simulator cannot realize. The first useful result can be that obstruction, or a restricted coupled answer sufficient for the work.
-
-This is mathematical coupling across models. A.3.3.TR supplies joint relations and change rules; MMP.10 supplies their constraint formulation. The additional work here constructs exchanges between representations, preserves the quantities the use depends on, and accounts for shared information. Subject methods supply the meaning and applicability of those exchanges.
-
-The reader needs the mathematics used by the components and their connection. Algebra suffices for the first coupling steps; time-dependent, spatial or probabilistic branches require the corresponding integration, mapping or probability knowledge. A collaborator can construct the mathematics from supplied models and a recoverable subject question.
-
-Use an already adequate joint model directly. Merely keeping several alternative models in a portfolio does not require coupling them into one model. Use portfolio and improvement methods when the alternatives serve complementary questions without exchanging modeled quantities or information.
-
-### MMP.18:2 - Problem
-
-Locally useful models can give an unusable combination. An exchange may be counted twice or disappear between different time steps. Components may share an unknown while their combined calculation treats its values as independent. An average may conceal a variation needed by a nonlinear response. A sequential software call may insert a delay into relations intended to hold together.
-
-The difficulty is to construct the joint model without silently changing what the components mean or the answer they are meant to support. Compatibility at the interface and adequacy in the subject remain separate questions.
-
-### MMP.18:3 - Forces
-
-| Force | Tension |
-| --- | --- |
-| Reuse and joint meaning | Existing components save work but may describe their common quantity differently. |
-| Local accuracy and combined behavior | Accurate component calculations can lose a balance or destabilize feedback through their exchange. |
-| Different scales and required detail | A coarse result can omit the variation, timing or dependence another component needs. |
-| Separate uncertainty and common information | Independent treatment can count shared evidence twice or remove correlation. |
-| One joint solve and separate execution | Separate solvers retain existing tools but introduce exchange approximations and synchronization work. |
-| More coupling and sufficient use | Recovering every interaction can cost more than the question warrants. |
-
-### MMP.18:4 - Solution
-
-Choose the combined answer. Recover the meaning and conditions of each consequential exchange. Construct interface relations that preserve what the receiving use needs, then impose them with the component models. Obtain and interpret a joint result, distinguishing a formulation defect from an approximation in its computation. Reopen only the exchange or component whose changed assumption affects that result.
-
-#### MMP.18:4.1 - Identify what the models share and what they exchange
-
-Start from the required result and trace which component supplies each quantity it uses. Recover the quantity's referent, unit and reference point, as well as any time interval, spatial region or probability conditioning that changes its meaning.
-
-Distinguish a shared quantity from a transferred result. If both models describe the same unknown offset, retain one common offset or a justified relation between their coordinates. If one supplies an estimated offset to the other, specify whether the receiving calculation uses its uncertainty or only an approximation by a point value.
-
-Locate overlapping subject effects. If both component laws already include the same interaction, composing them may count it twice. Decide from the subject model which contribution is being retained and which is a second description of it. A.3.3.TR and C.29.BB supply the resulting joint change and balance relations.
-
-Also recover the operating conditions. A component calibrated for one boundary condition may cease to apply when connected to a responsive neighbor. Replacing a supplied input by another model's output can therefore require a changed component law, even when the variable types match.
-
-#### MMP.18:4.2 - Construct the interface relation
-
-Express the exchange as a relation between the component descriptions. A deterministic map is appropriate when the supplied result determines the needed input. Use a broader relation or conditional law when several inputs remain possible.
-
-For a conversion, translate the quantity and its reference point. For an aggregate, state the operation over the specified region or interval. For example, an amount over [t0,t1] is the integral of a rate over that interval; a rate at t0 alone determines that amount only under an additional evolution assumption.
-
-Let x range over values expressed by the supplying model and y over those used by the receiving model. A relation H(x,y) states the compatible pairs. A.3.3.TR supplies composition with other relations, and MMP.10 expresses the joint possibilities. MATH.18 helps determine which operations and consequences the interpretation preserves. Equality of numerical values is one possible relation, not the default.
-
-Derive the property the map must preserve. For amounts at locations, a linear map b=W\*a preserves their total for every a when every column of W sums to one. For values of an intensive field, a map preserving a constant field instead has every row sum to one. If amounts must remain nonnegative, nonnegative weights are an additional sufficient condition. The needed property chooses the map; a convenient interpolation routine does not choose the property.
-
-The two conditions solve different problems. A common field value should remain that value on another discretization. The total amount distributed among cells should remain the same total. When both requirements matter, construct a map with the appropriate geometry or integration weights rather than substituting one condition for the other.
-
-#### MMP.18:4.3 - Restore what the receiving scale needs
-
-Apply the receiving operation to the proposed supplied description. If the result still depends on discarded detail, identify that dependency before choosing a closure.
-
-For example, a component supplies only the mean of x over a region, while a neighboring response requires the mean of x^2. The missing contribution is the variance:
-
-~~~
-mean(x^2) = mean(x)^2 + variance(x).
-~~~
-
-Two fields with the same mean can therefore yield different received responses. Supplying the squared mean silently sets the variance to zero. Retain the needed statistic, obtain it from the finer model, supply a justified closure or return bounds sufficient for the question. MMP.9 derives reduced evolution and closures; MMP.17 constructs a surrogate when that is the chosen supplier.
-
-A time-scale change can create memory. An interval average need not determine a response at an intermediate instant. A rapidly changing component can also leave an accumulated effect after its local state has relaxed. Recover the information needed by the receiving answer instead of assuming that a small or fast component has no relevant contribution.
-
-Use a coupled approximation only within the conditions supporting it. If feedback drives a surrogate or closure into a different regime, revise that contribution or return to a suitable supplier. Good behavior on isolated component inputs does not establish behavior on inputs generated by the coupled system.
-
-#### MMP.18:4.4 - Impose the joint conditions before choosing execution order
-
-Combine the component relations and interface conditions for the same modeled situation. Shared boundary values and initial conditions must satisfy that joint formulation. Redundant equations can express a useful invariant; contradictory equations expose incompatible assumptions or a failed identification of the shared quantities.
-
-Feedback can require a joint solve. Suppose the selected same-instant relations are x=1+y and y=x/2. Substitution gives x=2 and y=1. Starting from y=0 and calling the first model once, then the second, returns x=1 and y=0.5; those values fail x=1+y. That call order is only one unfinished computation of the joint relation.
-
-Choose between a common solve and separate interacting computations from the available capabilities and error needed by the answer. For time-dependent components, specify which inputs are held, interpolated or extrapolated between communication times, how events are synchronized, and whether a proposed step can be repeated. These are computation assumptions unless the actual subject has that delay or sampling behavior.
-
-Compare the obtained exchange against the joint conditions and the required result. A residual can reveal a mismatch. Turning a small residual into an error bound needs the relevant conditioning or stability argument; CMP.8 supplies that approximate-computation work. CMP.14 supplies interaction between computations. More iterations cannot repair an incompatible physical or statistical premise.
-
-#### MMP.18:4.5 - Combine uncertainty without duplicating information
-
-When components are probabilistic, construct a joint law for the common quantities and the component-specific quantities. Marginal distributions alone generally leave dependence unspecified. Obtain the needed dependence from the modeled mechanism, a conditional law or an explicit additional assumption.
-
-For components sharing z, one possible factorization is:
-
-~~~
-p(z,u1,u2) = p(z) * p(u1 | z) * p(u2 | z).
-~~~
-
-It assumes conditional independence of u1 and u2 given z. If that assumption is unavailable, construct their joint conditional law or retain the unresolved dependence. A common random quantity is sampled or integrated once as that same quantity; two independent draws would describe a different model.
-
-For two analyses using the same positive prior pi(z) and conditionally independent data D1,D2, their posteriors satisfy q1(z) proportional to pi(z)\*L1(z) and q2(z) proportional to pi(z)\*L2(z). The combined posterior is proportional to q1(z)\*q2(z)/pi(z) on the common prior support. Multiplication without the division counts the prior twice.
-
-If the analyses use overlapping records, first recover which observations and likelihood factors are shared. Dividing out a prior does not remove a duplicated observation. If component priors disagree, selecting a common prior or a pooling rule changes the model and needs a stated basis. MMP.7 supplies the record law and MMP.13 the resulting inference; a computational sampler obtains values from that law.
-
-Point estimates can still be sufficient for a particular receiving use. To replace a distribution by a point, establish that the omitted uncertainty does not alter the required result at its chosen tolerance. Keep a consequential dependence when a nonlinear operation or tail probability needs it.
-
-#### MMP.18:4.6 - Return the coupled result and localize a failure
-
-Return the combined formulation with the exchanged quantities and assumptions needed to reproduce the required result. The subject recipient must be able to interpret that result, including any approximation or unresolved interface contribution that changes its use.
-
-Check the consequence at the scope actually claimed. An interval balance establishes the amount transferred over that interval, not the time of a threshold crossing within it. A joint posterior accounts for the supplied data under its dependence assumptions; it does not establish that those assumptions describe the subject.
-
-If a result fails, locate whether the problem lies in the quantity identification, map, closure, component law, dependence or computation. Repair that contribution and its affected consumers. For a physical question, B.5.MPC.R coordinates a change crossing the physical, mathematical and computational accounts.
-
-Stop with the sufficient coupled answer or the missing contribution that prevents it. C.11.DUA governs whether obtaining that contribution is preferable to a restricted answer or a different method. More detailed coupling is useful when its difference matters to the work.
-
-### MMP.18:5 - Archetypal Grounding
-
-These constructed cases keep the model assumptions visible so that the reader can change the exchange and recompute its consequence.
-
-#### MMP.18:5.1 - Preserve a transfer across different time resolutions
-
-Two components model stores A and B. Material flows from A to B with the supplied rate q(t)=k\*t, where t is time since the interval's start and k=1 unit per minute squared. The stores have enough material and capacity for the stipulated transfer over T=1 minute. Initially A=10 units and B=0.
-
-The donor computes the interval amount:
-
-~~~
-Q = integral from 0 to T of k*t dt = k*T^2/2 = 0.5 units.
-A(T) = 10 - 0.5 = 9.5 units.
-~~~
-
-The receiving simulator takes the initial rate q(0)=0 and holds it throughout the minute. It obtains B(T)=0. The combined stores now total 9.5 units, although the model contains no external removal.
-
-The error is in the exchange. Both components must use the same transferred amount over the same interval. Sending Q=0.5 units and applying A(T)=10-Q, B(T)=Q gives a total of 10 units. C.29.BB supplies the balance; this construction makes the exchange between the two component representations satisfy it.
-
-Now change the requested result: when does B first reach 0.125 units? Under the supplied continuous rate, B(t)=k\*t\^2/2, so it reaches the threshold at t=0.5 minutes. A receiver that inserts the entire amount only at T=1 minute reports a different crossing time despite preserving the final balance.
-
-For that question, send or reconstruct the cumulative transfer Q(t)=k\*t\^2/2 over the interval, or use a computation with adequate intermediate and event resolution. Exchanging only the interval amount is sufficient for the final stores but insufficient for the crossing. The changed question reopens the temporal representation, not the already correct conservation argument.
-
-A nonlinear receiver can likewise need more than an averaged input. Suppose two equally weighted fine cells supply x values (0,2), and the receiver requires the average of x^2. The mean input is 1, but the required response is (0+4)/2=2. Sending only the mean and squaring it gives 1. Supplying variance 1 restores 1^2+1=2; a justified closure could supply the same missing contribution in a larger model.
-
-#### MMP.18:5.2 - Join two analyses without counting their prior twice
-
-Two analyses concern the same binary condition z. Both start from P(z=1)=0.2 and P(z=0)=0.8. Each has one positive observation with the supplied law:
-
-~~~
-P(positive | z=1) = 0.75
-P(positive | z=0) = 0.25.
-~~~
-
-The two observations are distinct and conditionally independent given z. Each separate posterior gives:
-
-~~~
-P(z=1 | one positive) = (0.2*0.75)/(0.2*0.75 + 0.8*0.25) = 3/7.
-~~~
-
-Multiplying the two posterior mass functions and normalizing gives 9/(9+16)=9/25=0.36. This has counted the shared prior twice.
-
-Construct the joint model from one prior and the two likelihood factors:
-
-~~~
-P(z=1 | two positives)
- = (0.2*0.75^2)/(0.2*0.75^2 + 0.8*0.25^2)
- = 9/13, approximately 0.692.
-~~~
-
-The same result is recoverable from the separate posteriors by dividing their product by the common prior before normalizing. That operation preserves their intended contributions under the supplied conditional independence.
-
-Now discover that the two reports contain the same observation, copied into two analyses. There is only one likelihood factor. The correct result under the original observation model is again 3/7; the 9/13 calculation is no longer supported. If there are two dependent observations instead, their joint conditional law is needed.
-
-The exchange therefore includes the identity and dependence of the contributing information, not just two numbers labeled “probability.” In a method assessment, the same problem appears when two models of performance use overlapping case records.
-
-### MMP.18:6 - Bias-Annotation
-
-Coupling is often presented through physical simulations, which can suggest that every interface carries a conserved flow. Statistical components instead require coherent shared distributions and dependence. Both cases need an explicit relation between components; the relation's governing property comes from the modeled quantity.
-
-The examples use small equations with known solutions. A large coupled formulation may be well defined but expensive to compute, or locally accurate but poor for the receiving use. Preserve that distinction when choosing a simpler interface or component.
-
-### MMP.18:7 - Conformance Checklist
-
-The coupled construction supports its stated use when:
-
-- the requested combined result and the component contributions needed for it are recoverable;
-- shared quantities retain their subject meanings and relevant units, reference points and conditions;
-- each consequential exchange has a relation that connects what is supplied to what is used;
-- aggregation or scale change retains, obtains or bounds the information the receiving operation needs;
-- jointly applicable component and interface conditions hold for the claimed solution;
-- computational exchange approximations are distinguished from actual subject delays or events;
-- shared uncertainty and evidence have the dependence and multiplicity asserted by the joint model;
-- the result retains a consequential limit and a usable return to the contribution that failed.
-
-These conditions recognize the coupled model. Establishing its subject applicability or a numerical error guarantee needs the corresponding subject or computational argument when the use requires it.
-
-### MMP.18:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Failure | Repair |
-| --- | --- | --- |
-| Connect equal names as equal quantities | Different intervals, references or populations become silently identified | Construct the quantity correspondence before exchanging values |
-| Use an interpolation because the tool offers it | A total or constant field may be altered | Derive the preservation condition from the receiving use |
-| Pass an average into an arbitrary nonlinear operation | Lost variation changes the result | Derive and supply the missing statistic or closure |
-| Treat software call order as the subject law | Inserts a delay or leaves same-instant relations unsatisfied | Formulate the joint conditions, then choose their computation |
-| Preserve the final balance and claim the trajectory | Intermediate timing remains unresolved | Retain the temporal information required by the question |
-| Multiply fitted component distributions | Can duplicate a prior or shared records | Recover and combine the actual likelihood and dependence contributions |
-| Reuse an isolated closure under changed feedback | The coupled system can leave the closure's supported regime | Revise its supply conditions or use a suitable richer component |
-
-### MMP.18:9 - Consequences
-
-A component can be replaced without rebuilding the entire model when its replacement supplies the same required exchange under the same conditions. MATH.18 gives the mathematical comparison; the present method identifies what the neighboring models actually require.
-
-Coupling may reveal that a previously useful component is insufficient or incompatible. The resulting repair can add a shared state, a closure or a joint solve. It can also remove unnecessary detail when the receiving answer depends only on an aggregate already preserved.
-
-For working methods, this helps model the interaction of distinct procedures: a scheduling account may consume a resource or duration distribution supplied elsewhere. The coupling explains that mathematical dependence. MMP.22 reconstructs a changed working rule where the mathematics suggests one; C.32.MWA.PP retains its actual execution and provision conditions.
-
-### MMP.18:10 - Architectural Rationale
-
-The general relation-composition method supplies the way to impose conditions together. Model coupling adds the construction needed when those conditions use different representations, scales or overlapping information. It makes the supplier's result usable by the receiver.
-
-A separate interface relation keeps three possible repairs distinguishable: change a component, change how its contribution is represented, or change the computation of their joint conditions. Without that distinction, solver adjustments can conceal a subject-model error, while a harmless numerical approximation can provoke an unnecessary redesign of the subject account.
-
-Conservation and probabilistic coherence are different preservation questions. Their coexistence here reflects a common modeling task, not an assertion that a probability distribution is a physical flow. The appropriate mathematics remains with its governing pattern or specialist method.
-
-### MMP.18:11 - SoTA-Echoing
-
-**Interoperable components still need a coupling construction.** The Modelica Association's *Functional Mock-up Interface* 3.0.2, §§3–4, distinguishes exchanging model equations from co-simulation and leaves the coordinating solver to the importer. This supports :4.4: an interface format does not select the numerical interaction or establish its error. Reusing existing simulators remains valuable when their exchange capabilities support the required result; a joint solve is the alternative when independently advanced components do not. [Specification](https://fmi-standard.org/docs/3.0.2/).
-
-**Choose a map by what it preserves.** The current preCICE documentation, “Mapping configuration,” distinguishes sum-preserving maps, constant-field interpolation and weighted integral preservation. The adopted move in :4.2 is to derive the required map property from the exchanged quantity. The documentation's mesh algorithms are useful specialized realizations, not universal choices for every representation. A cheap nearest-neighbor map can suffice when its error and preserved quantities fit the use. [Source](https://precice.org/configuration-mapping).
-
-**A common unknown needs a coherent joint distribution.** Goudie and colleagues, *Joining and splitting models with Markov melding* (2019; arXiv v3), §3, constructs combinations through shared variables and addresses inconsistent marginal priors. This supplies a serious alternative to informal transfer of fitted summaries. The simple common-prior case in :4.5 and :5.2 is adopted here; more general pooling requires its additional assumptions. [Read version](https://arxiv.org/html/1607.06779v3). Manderson and Goudie, *Combining chains of Bayesian models with Markov melding* (2023), extends the construction to distinct shared quantities along a chain while retaining their dependence. That extension matters when one shared variable cannot represent all interfaces; an arbitrary network or dependent evidence still requires its own joint construction. [Source](https://arxiv.org/html/2111.11566v2).
-
-**Scale interfaces can need learned or derived closures.** Sanderse and colleagues, *Scientific machine learning for closure models in multiscale problems: a review* (2024), §2, locates the missing contribution when reduction and evolution do not commute. That result supports :4.3's return to MMP.9 or a suitable surrogate. A learned closure is one candidate alongside derived memory, retained state and sufficient bounds; its isolated fit does not settle its coupled use. [Source](https://arxiv.org/html/2403.02913v2).
-
-Revisit the coupling when a component, exchange representation, shared data, scale or receiving result changes. A new numerical or learned method is useful when it improves that same coupling under its applicability conditions and available resources.
-
-### MMP.18:12 - Relations
-
-
-- **A.3.3.TR** constructs joint change rules and **A.3.3.PI** tests whether retained information suffices for the needed continuation.
-- **C.29.1** transfers a result between mathematical accounts. **C.29.BB** constructs a balance whose exchange this pattern may need to preserve.
-- **MATH.18** compares mathematical accounts and the consequences their interpretations carry.
-- **MMP.10** formulates constraints on the combined possibilities; **MMP.9** derives reduced evolution and closures.
-- **MMP.7** supplies the observation law and **MMP.13** the inference under the combined probabilistic assumptions. **MMP.14** investigates a failed model prediction.
-- **MMP.17** constructs a surrogate for a needed contribution. Its approximation conditions remain relevant inside the coupling.
-- **[MMP.20](#mmp20---obtain-a-computable-continuation-when-physical-constraints-change)** obtains a consistent continuation when the active constraints of the composed physical model change, including a restart derived from its history and impact law.
-- **CMP.8** controls numerical approximation, while **CMP.14** constructs interactions between computations. These obtain a result from the formulation rather than supplying its subject meaning.
-- **PHY.5** selects effective physical descriptions by scales and couplings; **PHY.6** supplies physical evolution from balances and response laws.
-- **B.5.MPC.R** coordinates repairs across physical, mathematical and computational accounts when the receiving question is physical; **C.11.DUA** compares further coupling work with an adequate restricted answer.
-- **MMP.21** compares arrangements using the coupled model; **MMP.22** constructs a working-rule candidate from a mathematical transformation. **C.32.MWA.PP** receives the practical conditions, and **B.1.5.CM** judges a claimed Method whole.
-
-### MMP.18:End
-
-## MMP.20 - Obtain a Computable Continuation When Physical Constraints Change
-
-> **Type:** Method pattern
-> **Status:** Stable
-> **Normativity:** Normative within the stated use
-
-### MMP.20:1 - Problem frame
-
-**Use this when** component equations describe a physical system in several modes, but changing the active constraints leaves the next computation undefined, inconsistent or dependent on an unexplained reset. A diode starts conducting, a loose rope becomes taut, or two rotating shafts engage. The task is to obtain the next admissible state and the equations that can evolve it.
-
-The mathematical object is a physical model whose active differential and algebraic equations change with the mode. A differential-algebraic equation system (DAE) combines evolution laws with constraints that must hold at the same time. Here the working question is how that model can continue through a change of constraints.
-
-The result is a conditional continuation: a processed system for each used mode, a restart relation tied to the preceding state, and the conditions under which integration may resume. A missing impact law or a contradictory switch can instead be the useful result. A model with an already justified reset and suitable numerical realization can be used directly.
-
-The reader needs the component laws, elementary differential equations, differentiation of constraints and linear algebra. The worked cases below need only small systems. Larger models need symbolic structural analysis and suitable numerical solvers. An engineer may obtain those operations from a specialist or tool, while retaining responsibility for the physical assumptions and requested outputs.
-
-### MMP.20:2 - Problem
-
-Joining the component equations can determine motion in each mode while leaving the transition between them undefined. A velocity inherited from free flight can violate the tangency required by a newly taut rope. Finding a point that satisfies the new equations then leaves a further question: is it the state produced by the preceding motion and the specified impact?
-
-A consistent initializer can solve the new constraints while changing quantities that the physical transition must preserve. Conversely, imposing continuity on every stored variable can make an admissible impulse impossible. The missing construction connects the previous trajectory, the active physical laws and the new consistency conditions before numerical evolution resumes.
-
-### MMP.20:3 - Forces
-
-| Force | Consequence for the construction |
-| --- | --- |
-| Component equations are reusable, but their dependencies change with the mode. | Recover constraints and solvable unknowns for the active equation set. |
-| The old trajectory fixes event data; the new mode imposes additional conditions. | Separate inherited values from variables the restart may determine. |
-| A short physical interaction can have a finite integrated effect. | Preserve impulse balance while taking the event-duration limit. |
-| A numerical state must be both determined and physically admissible. | Check the actual equations and mode inequalities as well as their structural matching. |
-| An ideal constraint can admit several impact laws. | State the physical choice or return the missing specification. |
-
-### MMP.20:4 - Solution
-
-Start at one such event. Write the equations active before it, the equations intended to hold afterwards, and the values fixed by the preceding trajectory. Try those values in the new mode's consistency conditions. A failed condition locates the restart problem.
-
-Use an existing justified restart when it supplies the needed continuation. Otherwise perform the following construction on the affected modes. The small cases in :5 show both a continuous restart and an impulse derived from the event equations.
-
-#### MMP.20:4.1 - Compose equations and recover the constraints on a start
-
-Write component laws and connection balances together, retaining their units and sign conventions. Distinguish equations common to the modes from equations activated by a mode. A mode is a selected set of equations and inequalities over an interval. The choice of that set does not choose an order in which to calculate its variables.
-
-For an active DAE, F(z,z_dot,t)=0, identify the highest derivative of each variable appearing in each equation. An equation–variable incidence graph can expose a missing determination or an overconstrained subsystem. When a constraint must hold throughout an interval, differentiate it to obtain the additional relations needed to solve for the leading derivatives and algebraic variables. Keep the undifferentiated and lower derivative constraints as conditions on a consistent start.
-
-For example, a mass m>0 on a taut rope of length L has position q=(x,y) and velocity v. With downward gravitational acceleration g, its equations are
-
-~~~
-q_ddot + lambda*q + (0,g) = 0,
-q·q = L^2.
-~~~
-
-Here lambda is a force coefficient: the tension magnitude is m\*L\*lambda on the circle. Differentiating the circle constraint within the taut mode gives q·v=0, then v·v+q·q_ddot=0. Substitution yields lambda=(v·v-g\*y)/L\^2. The position and tangency conditions constrain initialization; the last equation determines the coefficient used in the acceleration. Require L>0 and lambda≥0 for a rope that can pull but cannot push.
-
-Differentiation applies on the smooth segment. Differentiating a position constraint across an impact while silently assuming continuous velocity would remove the very jump that needs explanation.
-
-For larger DAEs, the Sigma or Pantelides methods organize this index reduction. They use equation–variable incidence and derivative orders to select differentiations and solution blocks. Obtain the transformed equations, consistency conditions and reconstruction of requested outputs from the implementation. An equation count or a perfect matching alone cannot establish solvability at the actual parameter values: the equations a+b=1 and 2a+2b=2 have a perfect structural matching but a singular numerical Jacobian.
-
-A cold initializer chooses values satisfying the initial specification and these constraints. A hot restart additionally has to respect the preceding trajectory and the physical effects concentrated at the event. Replacing a physical initial value is a model change; replacing a numerical starting guess is part of solving the same model.
-
-#### MMP.20:4.2 - Preserve the preceding state while constructing the event
-
-Locate the first enabled event with its specified direction of crossing. At that instant, retain a copy of the preceding values. Recover any equality implied by the event, such as q·q=L^2 when the rope first reaches full extension. A time command to tighten a rope does not imply that equality.
-
-Determine which stored quantities can remain continuous from the governing laws. With finite current a capacitor voltage is continuous; an impulsive current can change it. With finite force a velocity is continuous; a force impulse can change it. Thus continuity is a consequence to justify for the transition, not a universal property of every variable labelled a state.
-
-If the inherited values satisfy the new consistency conditions, solve for the new algebraic variables and derivatives and check the new mode's inequalities. This can produce a continuous restart even when some algebraic readouts jump. If inherited values conflict with a newly imposed constraint, preserve the common physical balances and construct the effect needed at the event. A numerical projection onto the new constraint set is suitable only when that projection follows from the specified physical transition.
-
-#### MMP.20:4.3 - Construct and rescale a mode-change array when an impulse is needed
-
-The method in [Benveniste et al., v1, §§2–7](https://arxiv.org/abs/2512.10580v1) uses a small formal interval epsilon to relate derivatives to successive values, for example v_dot=(v_next-v)/epsilon. Combine finitely many shifted copies of the new mode's equations and their necessary differentiated constraints. Add these Euler identities. This finite system is a mode-change array; it is used to derive an event relation, not to select the eventual integration step size.
-
-Values already determined by the previous mode are data. Event equalities involving only those data can be removed from the unknown solve when their validity follows from the guard and previous smooth trajectory. Record that reason: an inconvenient equation with a small residual is not automatically such a fact.
-
-The array must retain the dynamics common to the two modes and all the new mode's equations at its final instant, including the consistency conditions and the equations for leading derivatives. Some new constraints that conflict with the inherited state may be postponed at earlier instants of the array. This is the constrained construction in the source, not permission to delete whichever equation prevents a solve. Match the dependent variables to equations while retaining all equations required to be active. A structurally underdetermined part identifies values still lacking a determining relation.
-
-Find the orders of the potentially impulsive quantities. If z grows as epsilon\^(-mu), replace it by z_bar=epsilon\^mu\*z and scale its equations accordingly. The source solves conditions that preserve a matched term of maximal order in each equation; for the linear occurrences of impulsive quantities these reduce to difference constraints on the offsets. Its general procedure also chooses bounded array heights and diagnoses underdetermined portions.
-
-A usable result needs finite offsets, finite restart variables, and enough array values to express the scaled quantities without introducing an unavailable later value. A nonlinear function of an impulsive variable can defeat this construction. Failure of that test is a limitation of the proposed restart construction; further physical specification or another mathematical treatment may be needed.
-
-After scaling, set epsilon to zero. Solve the remaining restart equations using the preceding values as inputs. Check existence, local uniqueness and conditioning at the actual data, the new consistency constraints, conserved quantities and the physical inequalities. Reconstruct the new mode's algebraic values and leading derivatives. Resolve further immediate events before advancing time. If a mode requires a negative rope tension or a negative conducting diode current, it is not the admissible continuation.
-
-For automatic processing of a larger array, the cited paper supplies the construction in §5, the rescaling problem and goodness conditions in §6, and the bounded-height and offset results in §7. The derivation below makes the limit construction explicit for one small model. It assumes a genuine outward crossing and a specified following interval. Grazing contact, simultaneous impacts and an accumulating sequence of events require further event semantics and analysis.
-
-#### MMP.20:4.4 - Choose and use a sufficient realization
-
-For the small cases, hand reduction plus event location and the derived restart is sufficient. For a larger composition, obtain a tool that supports the selected mode equations, structural changes, event localization and the chosen restart semantics. Exercise the consequential transition on the actual configuration; a successful single-mode solve does not answer that question.
-
-[Modelica's reinit operator](https://specification.modelica.org/master/equations.html#reinit), as described in its development specification, applies a supplied state reset at an event. [ModelingToolkit's event API](https://docs.sciml.ai/ModelingToolkit/dev/API/model_building/#Event-handling) provides event effects and DAE reinitialization options. These are ways to execute and reconcile a specified update; the cited API descriptions do not establish that they derive the impulse law above from every multimode DAE. When computing a reset in a callback, preserve the pre-event values before updating any component, then solve the new algebraic conditions.
-
-If an instantaneous idealization is unsuitable, model a finite contact duration, compliant rope or nonideal diode. That changes the physical or mathematical model and can introduce stiffness. Compare the answer needed at the receiving time scale as the added parameters vary. Reducing a solver's step alone does not supply the omitted contact law.
-
-Use the checks that bear on the requested continuation: equation and constraint residuals, signs that admit the mode, conserved or dissipated quantities, event location, and numerical sensitivity. Structural regularity and actual numerical solvability answer different questions. A convergence check supports the computed case and horizon; it does not validate the physical idealization.
-
-### MMP.20:5 - Archetypal Grounding
-
-The circuit first shows a change of algebraic readouts with continuous stored energy. The rope then shows why a changed velocity needs a derived impulse and a stated impact law. The executable realization in :5.4 supplies the event and the following short trajectory for both cases.
-
-#### MMP.20:5.1 - A mode change that needs no storage-state jump: RLDC2
-
-Use the RLDC2 balance and component equations below. For each k=1,2, i_k is the diode current, u_k its signed voltage, v_k the capacitor voltage, and j_k the current through the resistor–inductor branch. The diode convention is i_k≥0, u_k≤0, i_k\*u_k=0. Set V=u1+v1=u2+v2, R=(10,15) ohm, L=(1,1.5) H and C=(0.1,0.15) F. The common equations include
-
-~~~
-i1+i2+j1+j2 = 0,
-Lk*j_k_dot = V-Rk*j_k,
-ik = Ck*v_k_dot.
-~~~
-
-A conducting diode imposes u_k=0; a blocking diode imposes i_k=0. The modes require different reductions. When both conduct, v1=v2 and differentiation gives v1_dot=v2_dot. When both block, j1+j2=0 and differentiation supplies the relation used to find V. With only one conducting, only its capacitor voltage is tied to V. Preserve the reduced state's reconstruction of the eliminated voltage or current.
-
-Begin with v1=0.5 V, v2=0.7 V, j1=-0.2 A and j2=-0.3 A, with only the first diode conducting. Then V=v1, i1=-(j1+j2)>0 and u2=v1-v2<0. Because R1/L1=R2/L2=10 s^-1, V satisfies
-
-~~~
-V_ddot + 10*V_dot + (50/3)*V = 0,
-V(0)=0.5, V_dot(0)=5.
-~~~
-
-The two characteristic roots r,s solve r\^2+10\*r+50/3=0. Write V=A\*exp(r\*t)+B\*exp(s\*t), with A=(5-0.5\*s)/(r-s) and B=0.5-A. This derivative stays positive through t=0.1 s, so the bracket [0,0.1] contains the first crossing of V=0.7. To recover the individual currents, set J=-C1\*V_dot and D=L1\*j1-L2\*j2. The component equations give D_dot=-10\*D, hence D=0.25\*exp(-10\*t), j1=(D+L2\*J)/(L1+L2), and j2=(L1\*J-D)/(L1+L2).
-
-The second diode reaches u2=0 while u2 is increasing at t≈0.055317579971 s. At the event, V=v1=v2=0.7 V, j1≈-0.088645906588 A and j2≈-0.154950677682 A. The capacitor voltages and inductor currents are a consistent start for the mode with both diodes conducting. Set
-
-~~~
-V_dot = -(j1+j2)/(C1+C2),
-i1 = C1*V_dot, i2 = C2*V_dot.
-~~~
-
-This yields i1≈0.097438633708 A and i2≈0.146157950562 A, both admissible. Just before the event the currents were approximately (0.243596584270,0) A. Their finite jump changes neither capacitor voltage nor inductor current. Both modes satisfy the energy balance
-
-~~~
-E = (L1*j1^2+L2*j2^2+C1*v1^2+C2*v2^2)/2,
-E_dot = -R1*j1^2-R2*j2^2.
-~~~
-
-One millisecond into the new mode gives V≈0.700967203954 V and j1+j2≈-0.240011099724 A; both diodes still conduct. The implementation below uses the closed form on each of these two segments and locates the event by a bracketed root. Its chosen bracket contains the first crossing for these initial data.
-
-When the R/L ratios change, return to the joint equations for V,j1,j2 and choose a numerical solution or a new reduction. The displayed scalar closed form uses the equal ratios. The mode equations and continuity argument remain available. A changed connection that instantaneously ties unequal capacitor voltages can instead require a charge-transfer impulse or a model of the intervening resistance. Use the equations of that new connection to determine it.
-
-#### MMP.20:5.2 - Construct an impact and continue the motion
-
-Take a unit mass, L=1 m, and g=9.81 m/s^2. During free flight the initial values are q0=(0.4,-0.74905) m and v0=(2,-0.019) m/s. The trajectory
-
-~~~
-q(t) = (0.4+2*t, -0.74905-0.019*t-g*t^2/2),
-v(t) = (2, -0.019-g*t)
-~~~
-
-first reaches the circle at t=0.1 s, with q_minus=(0.6,-0.8) and v_minus=(2,-1). The radial component is outward: q_minus·v_minus=2. The new taut mode requires q_plus·v_plus=0, which continuity of the old velocity would violate.
-
-Specify an inelastic capture into a taut interval. Keep q continuous. To display the event limit, use the inherited limiting position and velocity as the earlier array values and set q_epsilon=q_minus+epsilon\*v_minus. Using the source's past-determined Euler values instead changes these data by O(epsilon) and gives the same limit here. The circle residual at q_epsilon is O(epsilon), owing to the boundary event, and tends to zero. Use the common force equations and the velocity Euler identity, imposing tangency at that next position:
-
-~~~
-a + lambda*q_minus + (0,g) = 0,
-v_epsilon-v_minus = epsilon*a,
-q_epsilon·v_epsilon = 0.
-~~~
-
-These are five scalar equations for a_x,a_y,lambda,v_epsilon_x,v_epsilon_y. This reduced subsystem follows the construction in the source's Figures 2–3: the earlier tangency condition and its acceleration-level consequence are postponed, while the final-instant constraints remain active. The new mode's equations for leading derivatives at the final instant can be solved once this velocity is known; the calculation below reconstructs them through lambda_plus.
-
-Acceleration and lambda can be O(1/epsilon), while both velocities remain finite. Set a_bar=epsilon\*a and alpha=epsilon\*lambda, multiply the force equations by epsilon, and take the limit q_epsilon→q_minus, v_epsilon→v_plus:
-
-~~~
-v_plus-v_minus + alpha*q_minus = 0,
-q_minus·v_plus = 0,
-q_plus = q_minus.
-~~~
-
-The Jacobian of the first three scalar equations with respect to v_plus_x,v_plus_y,alpha has determinant -(x_minus^2+y_minus^2)=-L^2. For L>0 this system has the unique solution
-
-~~~
-alpha = (q_minus·v_minus)/L^2,
-v_plus = v_minus - alpha*q_minus.
-~~~
-
-Here alpha=2 s\^-1 and v_plus=(0.8,0.6) m/s. The impulse is radial; the scalar angular momentum per unit mass x\*v_y-y\*v_x is 1 m\^2/s both before and after. Kinetic energy falls from 2.5 J to 0.5 J. In general, the loss for this inelastic capture is m\*(q_minus·v_minus)\^2/(2\*L\^2). These results follow from the displayed equations.
-
-Now compute the taut-mode coefficient using the new velocity: lambda_plus=8.848 s\^-2. It is positive, so a taut interval is locally admissible. Parameterize q=L\*(sin(theta),-cos(theta)); then theta_dot=omega and omega_dot=-(g/L)\*sin(theta). The restart gives theta=atan2(0.6,0.8), omega=1 s\^-1. Integrating those equations for another 0.1 s gives theta≈0.712977020833 and omega≈0.380685005685 s\^-1. Tension stays positive over that computed segment.
-
-This example has passed through a free trajectory, an event, a derived impulse and a computable new segment. Continue monitoring the tension. A later loss of tension changes the active equations again.
-
-#### MMP.20:5.3 - Change the impact law or event and return to the affected construction
-
-The rope constraint and common force direction do not select an impact law. Add a coefficient of restitution e with 0≤e≤1 and radial relation q_minus·v_plus=-e\*(q_minus·v_minus). The same impulse balance now gives
-
-~~~
-v_plus = v_minus - (1+e)*(q_minus·v_minus)*q_minus/L^2.
-~~~
-
-For e=0.5 the initial event above yields v_plus=(0.2,1.4), radial component -1, and kinetic energy 1 J. The ball moves inward and the next interval is free flight. Imposing the taut interval's tangency condition together with this restitution relation would contradict the nonzero incoming radial velocity. Preserve the free-flight equations and replace the event law and selected next mode.
-
-Without a restitution or capture law, radial impulse balance leaves alpha free. For this case, inward or tangent departure and no energy gain still allow every alpha in [2,4]. The values alpha=2 and alpha=4 give different valid departures under different impact assumptions. Report the missing law instead of choosing an arbitrary nearby consistent state.
-
-Changing the guard can require a different model as well. If a time command imposes the length L=1 when q_minus=(0.5,0), the event no longer supplies q_minus·q_minus=L^2. Position continuity and the new circle constraint cannot both hold. Obtain a law for reeling, finite compliance or another specified physical action. Reusing the boundary-impact reset would silently change the situation.
-
-#### MMP.20:5.4 - Run the two small models
-
-Save the following code as `mode_changes.py` and run `python mode_changes.py` with Python 3. It uses the standard library. The default circuit event is near 0.055317579971 s; its voltage 1 ms later is near 0.700967203954 V. The rope event is at 0.1 s, with inelastic restart velocity (0.8,0.6) m/s. A further 0.1 s of taut motion gives theta near 0.712977020833 rad and omega near 0.380685005685 s^-1.
-
-The code uses the reductions derived above. Its root brackets and horizons belong to these initial data. To change the event or parameters, establish a bracket for the first enabled crossing and follow the relevant return in :5.1 or :5.3. The final calls demonstrate rejection of a missing impact law and an event away from the rope boundary. Residuals, conserved quantities and the step-halving comparison help distinguish an implementation error from a change in the modeled physics.
-
-~~~python
-"""Small-model realization: RLDC2 event and a specified rope impact (SI units)."""
-from math import atan2, cos, exp, sin, sqrt
-
-
-def first_root(f, lo, hi):
-    assert f(lo) < 0 < f(hi)
-    for _ in range(60):
-        mid = (lo + hi) / 2
-        if f(mid) < 0:
-            lo = mid
-        else:
-            hi = mid
-    return (lo + hi) / 2
-
-
-def voltage(v0, dv0, capacitance, t):
-    # Applies here because R1/L1 = R2/L2 = 10 and L = (1, 1.5).
-    d = sqrt(100 - 4 * (1 + 1 / 1.5) / capacitance)
-    r, s = (-10 + d) / 2, (-10 - d) / 2
-    a = (dv0 - s * v0) / (r - s)
-    b = v0 - a
-    return a * exp(r * t) + b * exp(s * t), r * a * exp(r * t) + s * b * exp(s * t)
-
-
-te = first_root(lambda t: voltage(.5, 5, .1, t)[0] - .7, 0, .1)
-V, dV = voltage(.5, 5, .1, te)
-J = -.1 * dV
-D = .25 * exp(-10 * te)
-j1, j2 = (D + 1.5 * J) / 2.5, (J - D) / 2.5
-assert J < 0 and abs(V - .7) < 1e-14
-di = [(V - 10 * j1), (V - 15 * j2) / 1.5]
-for cap_rates in ([dV, 0], [-J / .25, -J / .25]):
-    i1, i2 = .1 * cap_rates[0], .15 * cap_rates[1]
-    assert i1 >= 0 and i2 >= 0 and abs(i1 + i2 + J) < 1e-14
-    energy_rate = j1 * di[0] + 1.5 * j2 * di[1] + V * (i1 + i2)
-    assert abs(energy_rate + 10 * j1**2 + 15 * j2**2) < 1e-14
-print('RLDC2 event:', te, V, j1, j2, 'diode currents after:', -.1 * J / .25, -.15 * J / .25)
-Vr, dVr = voltage(V, -J / .25, .25, .001)
-assert dVr > 0  # Both diodes continue conducting on this short segment.
-print('RLDC2 1 ms later:', Vr, 'J:', -.25 * dVr)
-
-
-def dot(a, b):
-    return sum(x * y for x, y in zip(a, b))
-
-
-g, length = 9.81, 1.0
-
-
-def flight(t):
-    return (.4 + 2 * t, -.74905 - .019 * t - g * t * t / 2), (2, -.019 - g * t)
-
-
-def impact(q, v, restitution):
-    if restitution is None:
-        raise ValueError('Specify an impact law before computing its reset.')
-    if not 0 <= restitution <= 1 or abs(dot(q, q) - length**2) > 1e-12:
-        raise ValueError('This reset requires a boundary impact and 0 <= e <= 1.')
-    radial = dot(q, v) / length**2
-    if radial <= 0:
-        raise ValueError('This entry requires outward approach to the boundary.')
-    return tuple(v[k] - (1 + restitution) * radial * q[k] for k in range(2))
-
-
-tb = first_root(lambda t: dot(flight(t)[0], flight(t)[0]) - length**2, 0, .2)
-q, vm = flight(tb)
-vp = impact(q, vm, 0)
-assert abs(dot(q, vp)) < 1e-12
-assert abs(q[0] * vm[1] - q[1] * vm[0] - (q[0] * vp[1] - q[1] * vp[0])) < 1e-12
-assert abs((dot(vm, vm) - dot(vp, vp)) / 2 - 2) < 1e-12
-print('ball event:', tb, q, vm, 'inelastic restart:', vp)
-
-
-def taut_segment(h):
-    theta = atan2(q[0], -q[1])
-    omega = (q[0] * vp[1] - q[1] * vp[0]) / length**2
-    initial_energy = .5 * length**2 * omega**2 - g * length * cos(theta)
-    min_tension = float('inf')
-    for _ in range(round(.1 / h)):
-        k1 = omega, -g / length * sin(theta)
-        k2 = omega + h * k1[1] / 2, -g / length * sin(theta + h * k1[0] / 2)
-        k3 = omega + h * k2[1] / 2, -g / length * sin(theta + h * k2[0] / 2)
-        k4 = omega + h * k3[1], -g / length * sin(theta + h * k3[0])
-        theta += h * (k1[0] + 2 * k2[0] + 2 * k3[0] + k4[0]) / 6
-        omega += h * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1]) / 6
-        min_tension = min(min_tension, omega**2 + g / length * cos(theta))
-    assert min_tension > 0
-    energy_error = abs(.5 * length**2 * omega**2 - g * length * cos(theta) - initial_energy)
-    return theta, omega, energy_error
-
-
-coarse, fine = taut_segment(.001), taut_segment(.0005)
-assert max(abs(coarse[k] - fine[k]) for k in (0, 1)) < 1e-10
-print('ball after 0.1 s taut:', fine, 'step-halving difference:', max(abs(coarse[k] - fine[k]) for k in (0, 1)))
-ve = impact(q, vm, .5)
-assert abs(dot(q, ve) + 1) < 1e-12 and abs(dot(ve, ve) / 2 - 1) < 1e-12
-print('changed restitution e=0.5:', ve, 'radial velocity:', dot(q, ve), 'new mode: free')
-for args in [(q, vm, None), ((.5, 0), vm, 0)]:
-    try:
-        impact(*args)
-    except ValueError as exc:
-        print('required model return:', exc)
-    else:
-        raise AssertionError('An unsupported reset was accepted.')
-~~~
-
-### MMP.20:6 - Bias-Annotation
-
-Ideal diodes and an inextensible rope concentrate the question on equation changes. Real switching and contact can involve resistance, compliance and a finite interaction time. Choose that idealization from the physical question and the time scale on which the answer will be used.
-
-A numerically convenient reset can conceal a physical choice. Recover the physical law and admissible signs before accepting it. For a different component, obtain its balances, event and consistency conditions before transferring either derivation.
-
-### MMP.20:7 - Conformance Checklist
-
-Use this checklist when deciding whether the computed continuation can answer the physical question.
-
-| Check | What to establish |
-| --- | --- |
-| CC-MMP.20.1 | The active equations, mode inequalities, sign conventions and quantities inherited from the preceding trajectory are explicit. |
-| CC-MMP.20.2 | The processed mode equations determine the required leading derivatives and algebraic variables. Any differentiated constraints retain their lower conditions at a start; the actual solve is sufficiently determined and conditioned. |
-| CC-MMP.20.3 | The event direction and any equality treated as a fact follow from the guard and preceding trajectory. |
-| CC-MMP.20.4 | Continuity or a jump of each affected stored quantity follows from its governing balance and the specified transition. |
-| CC-MMP.20.5 | An array used to derive an impulse preserves the common dynamics and final constraints, admits finite rescaling, and uses no unavailable later value. |
-| CC-MMP.20.6 | The restart satisfies the new consistency conditions, physical inequalities and relevant conserved or dissipated quantities. Any additional impact law is stated. |
-| CC-MMP.20.7 | The numerical realization resolves the event and next segment at sufficient accuracy; further immediate events are settled before time advances. |
-| CC-MMP.20.8 | A changed law, guard or reduction assumption returns to the affected construction; an absent determining law is reported as a model question. |
-
-### MMP.20:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Effect | Repair |
-| --- | --- | --- |
-| Keep every stored variable continuous at an impact | Excludes the velocity change required by the new constraint | Derive the jump from the impulse balance and impact law |
-| Project to any nearby consistent state | Can change momentum or energy without a physical cause | Derive which projection, if any, the transition permits |
-| Drop a conflicting equation solely to obtain a square system | Can remove the common balance or a required final constraint | Preserve those equations and use the constrained array construction |
-| Treat a perfect matching as numerical invertibility | Misses parameter-dependent or algebraic singularities | Examine the actual Jacobian and the resulting solve |
-| Treat a time command as a boundary crossing | Introduces a geometric fact the event did not supply | Reconstruct the event or obtain the missing physical action |
-| Reuse a reduction after its parameter relation changes | Evolves a different model | Return to the joint mode equations and derive a suitable reduction |
-| Reduce the integration step to select an impact law | Adds precision without determining the physical continuation | Specify the law or resolve a finite contact model |
-
-### MMP.20:9 - Consequences
-
-The model can supply a next state together with the equations and conditions that make its continuation meaningful. A failure can be localized to the component laws, event, consistency constraints, structural processing or numerical computation.
-
-This changes repair in practice. A different coefficient of restitution reopens the event law and next mode. A changed R/L relation reopens the circuit reduction. A tighter requested numerical tolerance changes the computation while preserving a justified physical restart. An unresolved impact law remains a modeling question even when a solver returns a consistent point.
-
-The construction costs more than executing a supplied reset. Use it where that reset or its admissibility is missing. Large arrays require appropriate symbolic and numerical support, and a singular or unsupported event can require a richer physical model.
-
-### MMP.20:10 - Architectural Rationale
-
-The preceding trajectory and the new mode contribute different information. Treating both as freely adjustable initialization data loses the relation between the event and its physical history. Treating both as simultaneously smooth can suppress a real jump. Keeping inherited values separate from restart unknowns exposes the determining relation.
-
-A mode-change array preserves the time relation long enough to identify the concentrated effect. Scaling before taking the limit retains the finite impulse that would disappear from an unscaled calculation. The final constraints then connect that event result to ordinary evolution in the new mode.
-
-Separate physical specification, mathematical processing and numerical realization so that a change returns to the operation it affects. An improved numerical solver can compute an already determined answer more accurately; choosing a different impact law changes the answer being computed.
-
-### MMP.20:11 - SoTA-Echoing
-
-**Mode-dependent structural processing.** Benveniste, Caillaud and Malandain, *The Mathematical Foundations of Physical Systems Modeling Languages* (2020/2021), §12, uses RLDC2 to show that dependencies and differentiations change with the diode modes. This pattern adopts that structural lesson. The example in :5.1 uses the declared complementarity directly and permits finite jumps of algebraic diode currents. The source's continuous-diode-current assumption would exclude this event. The printed auxiliary convention s=i when conducting, s=−u when blocking, with conduction selected by s≥0, would classify a constant blocking state i=0,u=−1 as conducting. Its fixed initial currents j1=2,j2=1 also require i1+i2=−3 under the displayed balance, contradicting i_k≥0. Use the explicit convention and consistent initial data in :5.1. The source's discussion of particular compiler versions is historical. [Source, §12](https://arxiv.org/abs/2008.05166).
-
-**Derive the restart before integrating it.** Benveniste et al., *Structural Methods for handling mode changes in multimode DAE systems*, v1 (December 2025), §§2–7, develops the array, permitted postponement, rescaling and restart construction used in :4.3 and :5.2. The source supplies general structural procedures and conditions for a well-defined limit. The small derivation here exposes the physical balances and the finite system an engineer can solve directly; automatic treatment of larger arrays needs the source's height, matching and rescaling algorithms. [Source](https://arxiv.org/abs/2512.10580v1).
-
-**An impact choice remains a physical input.** The January 2026 revision adds a restart constraint T and an elastic-impact example in §9. This supports the explicit-law alternative in :5.3: a different restitution can require a different following mode. Adopt that distinction when specifying the transition; a mode declaration alone leaves the impact choice unresolved. [Revision v2, §9](https://arxiv.org/html/2512.10580v2#S9).
-
-**Use the simplest adequate realization.** A supplied, justified reset can be executed with an event update, such as the Modelica or ModelingToolkit facilities cited in :4.4. Deriving a mode-change array is useful when the reset itself is missing. A finite contact or switching model is another choice when its duration or internal behavior matters; it adds parameters and possibly stiffness, while retaining the transient physics the instantaneous idealization removes. Compare those alternatives against the same physical question and required time scale.
-
-### MMP.20:12 - Relations
-
-- **MMP.18** supplies a joint formulation when the component models still need compatible exchanges. This pattern processes an already composed model when its active constraints change.
-- **A.3.3.TR** uses the resulting mode equations, event and restart relation to describe and compose the continuation. Its supplied-reset case can be used directly when that relation is already justified.
-- **C.29.2** connects mathematical equations with an effective computation; **CMP.8** controls the numerical approximation of the answer determined here.
-- **MMP.10** helps revise an inconsistent constraint formulation. The subject practice supplies the component and impact laws whose meaning the formulation must retain.
-- **MMP.9** can reduce a determined evolution and **MMP.17** can replace selected responses when their preservation conditions hold. Neither is a required stage for the small continuations above.
-- **MMP.14** investigates a failed prediction when the discrepancy, rather than an already identified changed premise, is the unresolved question.
-
-### MMP.20:End
-
-# D. Compare and construct ways of working mathematically
-
-## MMP.21 - Compare Interacting Operations through Mathematical Models
-
-> **Status:** Stable
-
-> **Type:** Method pattern
->
-> **Normativity:** Normative within the stated use
-
-### MMP.21:1 - Problem frame
-
-**Use this when** materially different ways of ordering, combining or allocating method contributions are plausible, and their interaction can change the receiving result. Two checks may compete for the same performer. A parallel summary may discard a distinction needed later. A reordered operation may preserve the final object while changing the answer on which someone acts.
-
-Begin with one consequence that could change the choice, then construct the smallest mathematical account that can distinguish the arrangements. The first useful result is a derived property, feasible construction, bound or counterexample, interpreted back into the method comparison.
-
-This method refines C.32.MWA.PP's comparison of arrangements. Here an arrangement concerns how contributions are connected for the selected work; it need not form one Method whole. The mathematical model represents the relevant operations, observations and shared resources. C.29 supplies the correspondence to the working situation. B.1.5.CM supplies the separate judgment about whether participant Methods and their whole relations actually obtain.
-
-Preparation requires the ability to describe the proposed work and its criteria, elementary algebra, and reasoning about functions, inequalities or finite sequences. A larger concurrent model may require a specialist using CMP.14. The specialist's result must expose the property, assumptions and decisive construction or counterexample needed by the method decision.
-
-Use ordinary C.32.MWA.PP comparison when the consequences are already clear and another model would add nothing. A different diagram of the same arrangement is not a rival. If only the status of a proposed Method whole is at issue, use B.1.5.CM. This method compares arrangements; constructing and introducing a changed way of working requires its own design and realization.
-
-### MMP.21:2 - Problem
-
-Locally adequate contributions can fail together. Their inputs may have incompatible meanings, their conditions may not survive another contribution's operation, or their combined demand may exceed an available resource. Conversely, arrangements that look different can preserve everything the receiver needs.
-
-A mathematical model can resolve these questions only if it retains the distinctions that matter. A proof about a reduced description may otherwise conceal the difference that should have changed the decision.
-
-### MMP.21:3 - Forces
-
-| Force | Tension |
-| --- | --- |
-| Useful simplification | A small model makes comparison affordable, while omitted observations or shared resources can reverse it. |
-| Local and combined adequacy | Each contribution can satisfy its own conditions while their connection fails. |
-| Result and history | Equal final values can accompany different intermediate answers, delays or failures. |
-| Composition and allocation | Independent operations can overlap in principle while competing for the same equipment or attention. |
-| Mathematical and practical grounds | A derivation establishes what follows from the model; reliance on the work requires the correspondence and assumptions to hold. |
-| Comparison and development | A result can reject or retain an arrangement without constructing a replacement or requiring a new trial. |
-
-### MMP.21:4 - Solution
-
-MMP.10 supplies the mathematical formulation and its answer correspondence. MMP.18 supplies compatible exchanges when component models must first be coupled. This Method uses those contributions for a different choice: which proposed connection, order or allocation of working operations preserves the receiving consequence under shared conditions? Its construction below retains the observations and capacities needed to distinguish the arrangements and derives the conditional comparison. An adequate existing formulation is an input, not a reason to repeat modeling.
-
-Select the consequence, model the competing arrangements and their interactions, derive the difference, and return what it changes in the Method decision.
-
-#### MMP.21:4.1 - Fix the receiving question and the actual alternatives
-
-Take the receiving result and its criteria from C.39.RQ, or reuse an adequate account already available. Take the serious alternatives from C.32.MWA.PP. State how their proposed ordering, result use, allocation or shared resources differ. Keep a feasible incumbent in the comparison when it remains an option.
-
-Choose the property that matters now. Examples include preserving an answer after regrouping work, completing before a deadline with the available capacity, preventing an obsolete result from being used, or ensuring that a required response eventually occurs. Name the inputs, variations and operating conditions over which it is required.
-
-Distinguish an existence question from a guarantee. Finding one schedule establishes that the model admits that schedule; it does not show that every allowed scheduling policy will meet the deadline. Finding one successful sequence does not establish that all allowed interleavings preserve the result.
-
-Retain each alternative's status. A proposed allocation, available tool, performed operation and obtaining Method relation are different facts. Carry a proposed arrangement's unconfirmed conditions into the result.
-
-#### MMP.21:4.2 - Represent the operations and the distinctions the receiver uses
-
-Use C.29 to say what the mathematical objects represent. Define the relevant inputs, state, operations, outputs and conditions. For a sequential contribution, a function or partial function may suffice. For a changing document, state can include its revision and which revision a result concerns. For a shared resource, include its occupancy and availability.
-
-Choose what the receiver can observe. Retain an intermediate answer if another step uses it, even when it disappears from the final store. Retain case identity or version when using the wrong case or version changes the result. If probability, timing or cost matters, represent that quantity and the assumptions supporting it; a plain set of possible outputs does not supply its distribution or duration.
-
-Distinguish what is known from what the model assumes. A measured duration, a proposed upper bound and a convenient constant have different grounds. A human or automated performer can be represented by a transition rule for this calculation, but the rule needs a correspondence to the capability and conditions of that performer.
-
-When alternatives use different representations, interpret both through the selected receiving quantities. MATH.18 supplies preservation and recovery across mathematical accounts. If a summary sends two cases to the same value but their required answers differ, that summary cannot support the comparison without recovering the lost distinction.
-
-#### MMP.21:4.3 - Construct the connection, including shared resources
-
-For sequential functions, form \(g\circ f\), meaning first \(f\), then \(g\). Check that every relevant output of \(f\) is an allowed input of \(g\), including its meaning and conditions. With partial functions, determine the inputs on which the composite is defined. MATH.17 supplies the operation collections and closure argument.
-
-Associativity permits regrouping a fixed sequence. Reordering needs a different property: the two orders must agree in the observations the receiver uses. If the operations return information as well as changing state, retain both in that comparison.
-
-For overlapping work, represent the shared state or resource once. Connecting two models that each contain a private copy of the same bench or performer doubles the modeled capacity. Describe when each operation can begin, what it reads, what it changes or occupies, and when it releases a resource.
-
-For example, let operation \(i\) have start time \(s_i\), fixed duration \(d_i\), and resource demand \(r_{ik}\) on resource \(k\). For nonpreemptive work, a precedence \(i\) before \(j\) requires
-
-\[
-s_j\geq s_i+d_i.
-\]
-
-If the available capacity is \(c_k(t)\), then at every time \(t\),
-
-\[
-\sum_{i:\ s_i\leq t<s_i+d_i}r_{ik}\leq c_k(t).
-\]
-
-Add input-availability and deadline conditions where they matter. These inequalities describe one timing model; interruptions, setup, rework or uncertain durations require the corresponding extension when they can change the answer.
-
-Use CMP.14 when communications or interleaved updates need a computational interaction model. It supplies allowed steps, interference, coordination and progress arguments. For ordinary schedules or algebraic combinations, the simpler construction can be sufficient.
-
-#### MMP.21:4.4 - Derive the property or the separating case
-
-Carry out the mathematical operation that can settle the question. Compose the functions, derive the resource bound, build a schedule, or explore the allowed transitions. A model name or a diagram is not yet that result.
-
-For a preservation claim, state the condition initially and show why each allowed step retains it. For modular reasoning, establish what each contribution guarantees under its assumptions, then check that the connected contributions and environment supply those assumptions. Two contributions that each wait for the other's result can both satisfy a conditional promise while neither starts. Progress requires an enabling basis and any needed scheduling or delivery assumptions.
-
-For a failure claim, give the input or sequence that produces the prohibited consequence. One admitted counterexample defeats a universal assertion. Check whether it represents a possible working case; an over-broad abstraction can introduce a sequence the work cannot realize. Conversely, a model that omitted a real interaction can miss a failure. CMP.14 and the applicable mathematical interpretation supply the needed refinement.
-
-For a finite construction, exhaustive exploration can establish the property over the explored state space. A few simulation runs establish their observed outcomes. A bound may settle the question without enumeration; if even an optimistic capacity bound misses the deadline, searching more schedules under the same conditions cannot repair that alternative.
-
-Keep the scope of equivalence explicit. Equality of final outputs can be sufficient for a final-output question. Equality of histories, distributions or burdens requires those distinctions in the comparison. A later receiving operation may distinguish arrangements that were equivalent for the earlier use.
-
-#### MMP.21:4.5 - Compare the consequences without hiding moved burden
-
-Return the result in the quantities and conditions chosen in :4.1. Explain which alternative preserves the required answer, which fails, which remains unresolved, and why. Where alternatives trade off time, effort, retained information or another criterion, keep the distinct consequences available to C.32.MWA.PP and the applicable C.11 choice.
-
-Include burden moved by the arrangement: a faster central step may require more preparation elsewhere; releasing a checked snapshot may require storage while a newer revision awaits review; independent instruments may still require the same operator. A local improvement is useful only to the extent that the receiving comparison can accept those effects.
-
-Compare the chosen model with a cheaper sufficient argument. A two-step trace can expose an ordering failure without a model checker. A workload lower bound can rule out a schedule without detailed simulation. Use a larger construction when it can change an unresolved consequence or support a broader claim that the decision actually needs.
-
-The outcome may support retaining an incumbent, rejecting one proposal, preserving several alternatives, or selecting a bounded trial. It need not rank every arrangement. Existing FPF choice, Pareto and improvement methods govern those results; no new scoring rule is introduced by drawing a mathematical model.
-
-#### MMP.21:4.6 - Interpret the result and reopen the affected premise
-
-State the mathematical conclusion and the working conclusion it supports. For example: under the stated durations and exclusive-resource rule, no schedule of this arrangement completes by the deadline; if those conditions describe the proposed work, this arrangement cannot meet that criterion.
-
-For reliance on actual work, examine the correspondence where a wrong premise could change the decision. Existing observations or a subject argument may suffice. If the decisive uncertainty concerns setup time, operator availability or a possible edit, obtain the relevant clarification only when its contribution warrants the effort. C.11.DUA governs that choice. A mathematical comparison does not create a requirement for an experiment.
-
-A changed premise returns to its affected operation or constraint. Adding a second bench leaves the operator constraint unchanged. Allowing an intervening update can invalidate a formerly adequate sequence. Changing the requested statistic can invalidate an otherwise correct summary. Preserve conclusions whose conditions remain unchanged.
-
-Use B.1.5.CM when the receiving claim concerns an actual Method whole and its participant relations. Mathematical composition alone establishes neither those relations nor a performed trial. If the comparison reveals a needed change of procedure, return the candidate's required behavior for construction; if it only reveals a different description of the same behavior, say so. A comparison can finish with its conditional decision and return condition.
-
-### MMP.21:5 - Archetypal Grounding
-
-The following constructed cases expose different comparison questions.
-
-#### MMP.21:5.1 - Compare centralized calculation with combined local summaries
-
-Two teams must report the mean of all their measurements. The proposed arrangements are to send every measurement to one calculator, or to compute a summary in each team and combine the summaries. All values have the same meaning and units, and every included measurement has equal weight.
-
-Represent a finite list \(x=(x_1,\ldots,x_n)\) by
-
-\[
-T(x)=\left(\sum_{i=1}^{n}x_i,\ n\right).
-\]
-
-Combine pairs by \((s,n)\oplus(t,m)=(s+t,n+m)\). For concatenation of lists \(x\) and \(y\),
-
-\[
-T(x\,y)=T(x)\oplus T(y).
-\]
-
-Both components follow from adding the sums and counts. Pair addition is associative, so repeated regrouping preserves the summary. For a nonempty combined list, recover the mean as total sum divided by total count. This supplies the composition and recovery needed by the parallel arrangement.
-
-With lists \((0,4)\) and \((10)\), the summaries are \((4,2)\) and \((10,1)\). Their combination is \((14,3)\), giving \(14/3\), the same mean as central calculation. Averaging the two local means instead gives \((2+10)/2=6\), answering a different weighting question.
-
-The mathematical comparison supports using sum-and-count summaries when this mean is the receiving result. Application requires consistent inclusion and weighting rules, with every included record assigned to one team and counted once. The algebra uses exact addition; a rounded implementation needs the relevant numerical error comparison. Whether the two teams use those rules needs grounds from their work.
-
-Now the recipient asks how many measurements exceed \(3\). Replacing \((0,4)\) by \((2,2)\) leaves the local sum-and-count pair unchanged, and leaves the combined pair \((14,3)\) unchanged, but changes the requested count from two to one

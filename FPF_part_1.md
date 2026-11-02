@@ -6,6 +6,8 @@
 
 A task can finish with a sufficient analysis, design, recommendation or justified decision to keep the current arrangement. An actual system change requires evidence of that change; approving a model or specification does not establish it.
 
+This Suite contributes engineering methods to a **shared culture of thinking and acting among people and AI agents**. Its repertoire helps them connect design, realization and sustained functioning, then use the result to develop further capabilities and ways of working. The [Library account of this culture](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) explains how a shared canon supports that continuation.
+
 Links to fpf.tools open readable text; **Markdown** links and the CAD entries below open the repository source. GitHub previews can truncate large files. Check the [displayed source edition](https://fpf.tools/status) when the version matters.
 
 ## How this Suite is organized and why
@@ -14,7 +16,7 @@ Links to fpf.tools open readable text; **Markdown** links and the CAD entries be
 
 ## Keep the project reasoning together
 
-The **[system-thinking long mantra (FPF A.1.STM)](https://fpf.tools/A.1.STM)** connects the intended use and common target to functioning, construction, ways of obtaining the system, capable creators and their cooperation. Its questions hold large areas of knowledge together: a good component, capable team and approved plan still have to fit the same project.
+The **[system-thinking long mantra (FPF A.1.STM)](https://fpf.tools/A.1.STM)** starts with receiving use and encompassing functioning at the operating time, then connects construction, ways of obtaining the system, capable creators and their cooperation. The system-of-interest (SoI) keeps the product purpose in view while the creators and their means receive full engineering treatment. An independent supplier's product can be a means for another producer; a separate contract to improve the same creator keeps the existing product reference. Local work has its own scope and acceptance conditions. The mantra can expose a consequential gap before anyone complains, while its developed explanation connects a noticed difficulty to the same project reasoning.
 
 Use the [connected explanation in Engineering.Reference:0.5](ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference05---the-system-thinking-long-mantra-across-engineering-contributions) to see how the Suite's contributions constrain one another. The mantra's order helps explain and remember the reasoning; actual work can begin at any consequential question and return as answers change. The full Methods supply the knowledge needed to answer those questions.
 
@@ -42,7 +44,7 @@ The [Engineering Architectural Reference](ENGINEERING-DPF-SUITE-REFERENCE.md) he
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Systems Engineering (SYSE)](https://fpf.tools/SYSE) · [Markdown](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 1.834 |
+| [Systems Engineering (SYSE)](https://fpf.tools/SYSE) · [Markdown](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 1.856 |
 | [Maintenance Engineering and Management (MNT)](https://fpf.tools/MNT) · [Markdown](MAINTENANCE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Select maintenance policy from condition and failure knowledge; prepare interventions, restore functioning and qualify return to use. | 16 | 0.252 |
 | [Knowledge-Corpus Access Engineering (KCAE)](https://fpf.tools/KCAE) · [Markdown](KNOWLEDGE-CORPUS-ACCESS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Engineer arrangements for finding, reading and using documentary knowledge, including links back to source passages, delivery and coherent updates. | 11 | 0.242 |
 | [Semantic Integration Engineering (SIE)](https://fpf.tools/SIE) · [Markdown](SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Make separately governed meanings usable together through models, mappings, interfaces, validation and response to change. | 13 | 0.315 |
@@ -50,7 +52,7 @@ The [Engineering Architectural Reference](ENGINEERING-DPF-SUITE-REFERENCE.md) he
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators, not a required reading load.
 
-These five frameworks are the current direct coverage, not a claim to cover all engineering branches. Platform Engineering is developed within Systems Engineering. The organizational specialization has its own [Management Suite](../Management%20DPF%20Suite/); the human specialization has its own [Human Capability Engineering Suite](../Human%20Capability%20Engineering%20DPF%20Suite/).
+The Suite currently contains these five frameworks. Platform Engineering is developed within Systems Engineering. The organizational specialization has its own [Management Suite](../Management%20DPF%20Suite/); the human specialization has its own [Human Capability Engineering Suite](../Human%20Capability%20Engineering%20DPF%20Suite/).
 
 ## Connect the contributions
 
@@ -83,7 +85,9 @@ Anatoly Levenchuk, with AI-assisted development and review. These publications c
 
 **Construct, justify and revise models, mathematical and physical accounts, algorithms and notation.** Use this Suite when familiar formulas or operations do not yet connect into the answer you need, or a changed question makes an earlier construction inadequate.
 
-A theorem, physical explanation, algorithm, interpreted model or usable notation can itself be the result. These methods also help develop new ways of working. They do not cover all intellectual activity, all mathematics and physics, or the whole of computer science.
+A theorem, physical explanation, algorithm, interpreted model or usable notation can itself be the result. These methods also help develop new ways of working.
+
+This Suite contributes ways of constructing and criticizing knowledge to a **shared human–AI culture of thinking and acting**. People and AI agents can use its methods together and develop new constructions, capabilities and methods from the results. The [Library account of this culture](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) connects this repertoire to open-ended development.
 
 Framework and method links open readable text on fpf.tools; **Markdown** links open the repository source. GitHub previews can truncate large files. Check the [displayed source edition](https://fpf.tools/status) when the version matters.
 
@@ -116,7 +120,7 @@ The [Foundational Thinking Architectural Reference](FOUNDATIONAL-THINKING-DPF-SU
 | --- | --- | ---: | ---: |
 | [Mathematical Thinking (MATH)](https://fpf.tools/MATH) · [Markdown](MATHEMATICAL-PRACTICE-DPF.md) | Construct mathematical objects, operations and alternatives; derive consequences and meet proof obligations. | 20 | 0.480 |
 | [Mathematical Modeling (MMP)](https://fpf.tools/MMP) · [Markdown](MATHEMATICAL-MODELING-PRACTICE-DPF.md) | Relate a subject question to mathematics; infer, predict, compare interventions, design observations and revise or combine models. | 17 | 0.574 |
-| [Physical Thinking (PHY)](https://fpf.tools/PHY) · [Markdown](PHYSICAL-THINKING-DPF.md) | Construct and test physical accounts; select interactions and idealizations, derive consequences and distinguish them by observation. | 10 | 0.305 |
+| [Physical Thinking (PHY)](https://fpf.tools/PHY) · [Markdown](PHYSICAL-THINKING-DPF.md) | Construct and test physical accounts; select interactions and idealizations, derive consequences and distinguish them by observation. | 10 | 0.304 |
 | [Computational Thinking (CMP)](https://fpf.tools/CMP) · [Markdown](COMPUTATIONAL-THINKING-DPF.md) | Construct algorithms that obtain the required answer within correctness, resource and interaction conditions. | 16 | 0.438 |
 | [Notational Engineering (NOT)](https://fpf.tools/NOT) · [Markdown](NOTATIONAL-ENGINEERING-DPF.md) | Design expressions, interpretations and transformations that make operations usable and changes recoverable. | 8 | 0.221 |
 
@@ -126,7 +130,7 @@ The [Foundational Thinking Architectural Reference](FOUNDATIONAL-THINKING-DPF-SU
 
 Predicting an oscillating system can require a physical account, a model with stated idealizations, a mathematical consequence, an algorithm for the approximation and notation whose variables and units remain interpretable. A measurement that defeats the idealization returns to the physical and modeling premises; computing more accurately cannot repair that defect. Conversely, a numerical error need not invalidate the physical law.
 
-These are different grounds for a connected result: mathematical validity, physical adequacy, computational feasibility and intelligibility of expression. Each matters only where that claim is made. A pure proof needs no invented physical test, and a notation problem need not start with a physical question. For example, `q + q = 2*q` remains an identity, while `read() + read()` need not equal `2*read()` when each call obtains a new value.
+These are different grounds for a connected result: mathematical validity, physical adequacy, computational feasibility and intelligibility of expression. Each matters only where that claim is made. A pure proof needs no invented physical test, and a notation problem need not start with a physical question. Transferring an algebraic rewrite to a program expression depends on what evaluating that expression does: `q + q = 2*q` remains an identity, while `read() + read()` need not equal `2*read()` when each call obtains a new value.
 
 The Reference explains [how the contributions constrain one another (Foundational.Reference:2.2)](FOUNDATIONAL-THINKING-DPF-SUITE-REFERENCE.md#foundationalreference22---relations-that-form-the-field) and [what preserves or changes the field (Foundational.Reference:2.3)](FOUNDATIONAL-THINKING-DPF-SUITE-REFERENCE.md#foundationalreference23---the-whole-its-continuity-and-its-boundaries). The connected methods remain independently usable.
 
@@ -153,11 +157,13 @@ Anatoly Levenchuk, with AI-assisted development and review. These publications c
 
 The person is the holder whose capability changes. A teacher, AI assistant or provider organization may perform part of the work. This edition covers learning and somatic contributions through two full frameworks; it does not offer comprehensive methods for the whole organism, personality, health or personal management.
 
+Within a **shared human–AI culture of thinking and acting**, this Suite develops the human capabilities needed for joint practice and further development. People may learn with AI contributions while retaining the judgements and skills their own roles require. Changing an AI agent’s capabilities or execution conditions calls for the appropriate engineering methods. The [Library account of this culture](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) connects these different contributions.
+
 Framework and method links open readable text on fpf.tools; **Markdown** links open the repository source. GitHub previews can truncate large files. Check the [displayed source edition](https://fpf.tools/status) when the version matters.
 
 ## How this Suite is organized and why
 
-**[Read the Human Capability Engineering Architectural Reference](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md).** It explains why learning and somatic change are connected here, what makes this an engineering specialization, and which needs require other fields. The two available frameworks do not cover every kind of human change. Read it for the overall design and its alternatives; use a familiar sufficient method directly when that is all your task needs.
+**[Read the Human Capability Engineering Architectural Reference](HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md).** It explains why learning and somatic change are connected here, what makes this an engineering specialization, and which needs require other fields. Read it for the overall design and its alternatives; use a familiar sufficient method directly when that is all your task needs.
 
 ## Choose an entry
 
@@ -193,7 +199,7 @@ Use [Core's connected development method (C.40.OD)](https://fpf.tools/C.40.OD) f
 
 This is the human specialization of [Engineering](../Engineering%20DPF%20Suite/). Use [Management](../Management%20DPF%20Suite/) when the required change concerns an organization's capability, commitments, authority or resources. Arranging shared learning remains within HCD when the intended result is each person's learning: [compare individual and group arrangements (HCD.20)](https://fpf.tools/HCD.20) and [form learning work groups (HCD.21)](https://fpf.tools/HCD.21).
 
-Developing an AI or robot requires its own mechanisms; a common capability question does not justify transferring human learning or somatic methods unchanged. For an agent's execution procedure and its testing, the [Engineering entries](../Engineering%20DPF%20Suite/#choose-an-entry) lead to SYSE.47 and SYSE.46. Other technical changes require the methods for the actual system; this is not a promise of complete robot-learning or AI-training coverage.
+Developing an AI or robot requires its own mechanisms; a common capability question does not justify transferring human learning or somatic methods unchanged. For an agent's execution procedure and its testing, the [Engineering entries](../Engineering%20DPF%20Suite/#choose-an-entry) lead to SYSE.47 and SYSE.46. Other technical changes require the methods for the actual system.
 
 ## Reading, use and reuse
 
@@ -212,11 +218,13 @@ Anatoly Levenchuk, with AI-assisted development and review. These publications c
 
 The undertaking can be a company, public service, temporary collaboration or voluntary community. A shared employer is unnecessary, but contributions, resources and authority need an actual basis. A smaller promise, sufficient existing arrangement or justified refusal can be the useful result.
 
-Framework and method links open readable text on fpf.tools; **Markdown** links open the repository source. GitHub previews can truncate large files. Check the [displayed source edition](https://fpf.tools/status) when the version matters.
+This Suite contributes methods for organizing a **shared culture of thinking and acting among people and AI agents**: connecting their direction, contributions, commitments and conditions of work. Its methods can help sustain both current performance and open-ended development. The [Library account of this culture](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) explains the common canon; actual roles and authority follow the working arrangement.
+
+Framework and method links open readable text on fpf.tools or Markdown sources in the repository. GitHub previews can truncate large files. For fpf.tools, check the [displayed source edition](https://fpf.tools/status) when the version matters.
 
 ## How this Suite is organized and why
 
-**[Read the Management Architectural Reference](MANAGEMENT-DPF-SUITE-REFERENCE.md).** It explains why strategy, commitments, operations, resources, communities and organizational change belong in one connected management account, what each contributes, and which related disciplines remain outside this Suite. Read it for the overall design and its alternatives; use a familiar sufficient method directly when that is all your task needs.
+**[Read the Management Architectural Reference](MANAGEMENT-DPF-SUITE-REFERENCE.md).** It explains why strategy, goals, commitments, operations, resources, communities and organizational change belong in one connected management account, what each contributes, and which related disciplines remain outside this Suite. Read it for the overall design and its alternatives; use a familiar sufficient method directly when that is all your task needs.
 
 ## Choose an entry
 
@@ -224,8 +232,10 @@ Framework and method links open readable text on fpf.tools; **Markdown** links o
 | Your question | Open |
 | --- | --- |
 | Which direction and investment are worth pursuing? | [Strategy](https://fpf.tools/STR). |
+| How do we construct, pursue and revise goals or use a complete OKR/CFR practice? | [Goals and OKR (GOALS)](GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md); [GOALS.6](GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md#goals6---make-a-professional-goal-workable-for-the-person-pursuing-it) for a human professional goal and [GOALS.7](GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md#goals7---assign-and-continue-goal-directed-ai-work) for AI work. |
 | How can production or service be arranged, and current work meet its promises? | [Operations Management](https://fpf.tools/OPS); use [Organization Administration](https://fpf.tools/ADM) for permissions, provision and obligations. |
 | How do we answer different clients without losing repeatability or scale? | [Manage client variation and develop repeatable offerings (CUST.1)](https://fpf.tools/CUST.1). Its constituent methods also work for a bounded offering, delivery or transition question. |
+| How do we connect hiring, pay, employee voice, protection and work transitions? | [Human Resource Management (HRM)](HUMAN-RESOURCE-MANAGEMENT-PRINCIPLES-FRAMEWORK.md). |
 | How do we direct personal action, establish joint direction and sustain participation? | [Leadership](https://fpf.tools/LDR) and [Community Management](https://fpf.tools/CB), according to the missing result. |
 | Do roles, authority or capability allocations need to change? | [Organization Change Engineering](https://fpf.tools/OCE). |
 
@@ -233,7 +243,7 @@ For a connected case, the [Management Architectural Reference](MANAGEMENT-DPF-SU
 
 ## Keep strategic decisions connected
 
-The **[strategizing mantra (STR.18)](https://fpf.tools/STR.18)** connects **strategic question → worthwhile contribution → explained way → feasible contributions and means → justified choice and commitment → realization, use and renewed questions**. An attractive direction can lack an obtaining way; individually affordable initiatives can compete for the same people; a useful preparation can finish without authorizing implementation. The developed account explains how to assemble and revise these answers, including when a technological possibility comes first or an existing answer is enough.
+The **[strategizing mantra (STR.18)](https://fpf.tools/STR.18)** connects **strategic question → worthwhile contribution → explained way → feasible contributions and means → justified choice and commitment → realization, use and renewed questions**. An attractive direction may lack an explained way to obtain its intended result; individually affordable initiatives can compete for the same people; a useful preparation can finish without authorizing implementation. The developed account explains how to assemble and revise these answers, including when a technological possibility comes first or an existing answer is enough.
 
 ## Keep operating decisions connected
 
@@ -244,17 +254,19 @@ The **[operational mantra (OPS.23)](https://fpf.tools/OPS.23)** connects local w
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
 | [Strategy (STR)](https://fpf.tools/STR) · [Markdown](STRATEGY-PRINCIPLES-FRAMEWORK.md) | Find a worthwhile direction; compare options, capabilities, investments and business models; revise commitments when conditions change. | 18 | 0.550 |
-| [Operations Management (OPS)](https://fpf.tools/OPS) · [Markdown](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Understand, construct and revise operating arrangements; manage work, provision, service and improvement under actual conditions. | 29 | 0.951 |
+| [Goal Construction and Regulation (GOALS)](GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md) | Construct worthwhile goals and achievement evidence, coordinate their pursuit and revise the practice; complete OKR/CFR and human and AI applications. | 9 | 0.150 |
+| [Operations Management (OPS)](https://fpf.tools/OPS) · [Markdown](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Understand, construct and revise operating arrangements; manage work, provision, service and improvement under actual conditions. | 29 | 0.967 |
 | [Organization Administration (ADM)](https://fpf.tools/ADM) · [Markdown](ORGANIZATION-ADMINISTRATION-PRINCIPLES-FRAMEWORK.md) | Make requests, permissions, obligations, provision, records and provider coordination effective without unnecessary burden. | 15 | 0.302 |
 | [Corporate Governance (CGOV)](https://fpf.tools/CGOV) · [Markdown](CORPORATE-GOVERNANCE-PRINCIPLES-FRAMEWORK.md) | Constitute and exercise corporate powers, decisions, controls and accountability under applicable governing rules. | 17 | 0.272 |
 | [Management Accounting (MA)](https://fpf.tools/MA) · [Markdown](MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md) | Explain costs, capacity and economic consequences; forecast outcomes; develop activity designs from economic requirements and arrange how accounting information is used. | 10 | 0.211 |
 | [Corporate Finance (FIN)](https://fpf.tools/FIN) · [Markdown](CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md) | Understand financial relations, construct financing terms and group arrangements, and compare value, liquidity, capital uses and exposure. | 23 | 0.643 |
-| [Marketing (MKT)](https://fpf.tools/MKT) · [Markdown](MARKETING-PRINCIPLES-FRAMEWORK.md) | Connect customer inquiry, offers, advertising, acquisition, distribution and use; construct workable provision and revise it from experience. | 14 | 0.411 |
+| [Marketing (MKT)](https://fpf.tools/MKT) · [Markdown](MARKETING-PRINCIPLES-FRAMEWORK.md) | Connect customer inquiry, offers, advertising, acquisition, distribution and use; construct workable provision and revise it from experience. | 14 | 0.412 |
 | [Customization and Productization Management (CUST)](https://fpf.tools/CUST) · [Markdown](CUSTOMIZATION-AND-PRODUCTIZATION-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Handle client differences while developing repeatable offerings, delivery and compatible transitions for existing clients. | 8 | 0.178 |
 | [Engineering Asset Management (EAM)](https://fpf.tools/EAM) · [Markdown](ENGINEERING-ASSET-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Compare use, renewal, replacement and other asset changes over time, including shared risk, cost and capacity. | 16 | 0.262 |
 | [Leadership (LDR)](https://fpf.tools/LDR) · [Markdown](LEADERSHIP-PRINCIPLES-FRAMEWORK.md) | Direct personal action; develop joint direction, participation and responsibility; obtain feasible contributions and first useful work. | 4 | 0.185 |
 | [Community Management (CB)](https://fpf.tools/CB) · [Markdown](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Develop useful participation, relationships, shared practices and contributions in organizations or voluntary communities. | 16 | 0.524 |
-| [Organization Change Engineering (OCE)](https://fpf.tools/OCE) · [Markdown](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Construct and qualify organizational changes to contributions, roles, authority, interfaces, capabilities and culture. | 17 | 0.726 |
+| [Organization Change Engineering (OCE)](https://fpf.tools/OCE) · [Markdown](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Construct and qualify organizational changes to contributions, roles, authority, interfaces, capabilities and culture. | 17 | 0.753 |
+| [Human Resource Management (HRM)](HUMAN-RESOURCE-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Construct and revise workforce conditions, assessment and selection, reward, voice, protection and continuing participation. | 5 | 0.140 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators, not a required reading load.
 
@@ -262,9 +274,11 @@ The **[operational mantra (OPS.23)](https://fpf.tools/OPS.23)** connects local w
 
 An attractive new order can require a revised offering, delivery capacity, a financial commitment and a change in who may authorize work. Each can look feasible alone while the combination exceeds shared capacity. The Suite helps connect those judgements and revise the offer, provision or commitments together. Use only the contributions needed by the undertaking; Corporate Governance and Corporate Finance retain their corporate conditions.
 
+[GOALS](GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md) keeps the desired results, achievement evidence, shared means and revisions connected within this arrangement. Its full language is part of the Suite, while a person or an AI can use a sufficient Method directly without an organization or an OKR cycle. The [goal account (Management.Reference:3.4)](MANAGEMENT-DPF-SUITE-REFERENCE.md#managementreference34---goals-are-part-of-the-management-arrangement) explains the membership and its limits.
+
 Management can change an organization's functioning while retaining its organization chart. OCE develops deliberate organizational construction, but does not exhaust management. The [Architectural Reference](MANAGEMENT-DPF-SUITE-REFERENCE.md) explains this organizational specialization of engineering and its [coverage limits (Management.Reference:7)](MANAGEMENT-DPF-SUITE-REFERENCE.md#managementreference7---continuity-and-coverage).
 
-For maintained equipment, [Maintenance Engineering and Management](https://fpf.tools/MNT) supplies its full methods from Engineering. For a person's capability, use [Human Capability Engineering](../Human%20Capability%20Engineering%20DPF%20Suite/). A manager may perform a method when capable or obtain its result from another contributor. The [organizational construction and maintenance account (Management.Reference:3.1)](MANAGEMENT-DPF-SUITE-REFERENCE.md#managementreference31---organizational-construction-and-maintenance-use) explains how organizational choices and maintenance conditions constrain one another.
+For maintained equipment, [Maintenance Engineering and Management](https://fpf.tools/MNT) supplies its full methods from Engineering. For personnel decisions and work participation, [Human Resource Management](HUMAN-RESOURCE-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) connects assessment, reward, voice and participation with the conditions of the work. When a work adjustment requires clinical judgement, HRM obtains qualified help and arranges the resulting work restrictions with those responsible for the work. People's own interests remain part of these decisions. For a person's capability, use [Human Capability Engineering](../Human%20Capability%20Engineering%20DPF%20Suite/). A manager may perform a method when capable or obtain its result from another contributor. The [organizational construction and maintenance account (Management.Reference:3.1)](MANAGEMENT-DPF-SUITE-REFERENCE.md#managementreference31---organizational-construction-and-maintenance-use) explains how organizational choices and maintenance conditions constrain one another.
 
 ## Organize conditions for continuing development
 
@@ -285,11 +299,13 @@ Anatoly Levenchuk, with AI-assisted development and review. These publications c
 ---
 # Domain Principle Frameworks
 
-**Find a field's methods for the result you need.** These 34 frameworks explain domain practice through connected patterns, with conditions, worked cases and source grounds. Use them for a current task or as contributions to continuing development; applying a method once does not require a development programme.
+**Find a field's methods for the result you need.** These 36 frameworks explain domain practice through connected patterns, with conditions, worked cases and source grounds. Use them for a current task or as contributions to continuing development; applying a method once does not require a development programme.
+
+Together with FPF Core, these domain frameworks can provide the repertoire for a **shared human–AI culture of thinking and acting**, oriented toward open-ended development. Each field contributes its own methods and standards of judgement. Participants select and connect them for their work, develop the capabilities they need, and return useful improvements to the shared repertoire. The [Library Architectural Reference](../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture) explains this cultural use.
 
 If you know the field, choose a Suite or framework below. If you only know the difficulty, describe it in ordinary words and search the texts; [Using FPF Library](../USING-FPF.md#choose-what-to-read) explains how to find and connect useful contributions. The [Library introduction](../) gives the overall purpose and a first-use route.
 
-Framework and method links open readable text on fpf.tools; **Markdown** links open the repository source. GitHub previews can truncate large files. Check the [displayed source edition](https://fpf.tools/status) when the version matters.
+This catalogue links to readable text on fpf.tools and to Markdown sources in the repository. GitHub previews can truncate large files. Check the [displayed source edition](https://fpf.tools/status) when the version matters.
 
 ## How the frameworks fit together
 
@@ -302,10 +318,12 @@ A Suite brings together constituent disciplines and explains how their knowledge
 
 | Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 2.791 |
-| [Management](Management%20DPF%20Suite/) | Direction, commitments, operations, resources, markets, communities and organizational change. | 12 | 187 | 5.216 |
+| [Engineering](Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 2.813 |
+| [Management](Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 201 | 5.549 |
 | [Foundational Thinking](Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.017 |
 | [Human Capability Engineering](Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.207 |
+
+For a goal or OKR question, open [GOALS](Management%20DPF%20Suite/GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md) directly within Management. Its complete language includes organizational OKR/CFR, human professional goals and AI work; Suite membership does not require reading every constituent first.
 
 ## Further domain frameworks
 
@@ -315,14 +333,14 @@ These ten fields have their own files here. They are not a fifth Suite: research
 | --- | --- | ---: | ---: |
 | [Decision Design (PSDA)](https://fpf.tools/PSDA) · [Markdown](DECISION-DESIGN-PRINCIPLES-FRAMEWORK.md) | Formulate a decision problem, construct alternatives, compare consequences and uncertainty, and connect a recommendation to its use. | 19 | 0.843 |
 | [Research Method Practice (RMP)](https://fpf.tools/RMP) · [Markdown](RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md) | Frame and design research, obtain and criticize evidence, synthesize sources, and return a warranted knowledge contribution. | 11 | 0.557 |
-| [Explanation Design (EXD)](https://fpf.tools/EXD) · [Markdown](EXPLANATION-DESIGN-PRINCIPLES-FRAMEWORK.md) | Design an explanation, worked example or dialogue that helps its recipient understand and perform the needed operation. | 6 | 0.135 |
-| [Narrativization and Narrative Studies (NSTD)](https://fpf.tools/NSTD) · [Markdown](Narrativization-and-Narrative-Studies-Principles-Framework.md) | Develop and interpret followable narratives; construct working accounts and fictional or hypothetical events; preserve relations, uncertainty and useful returns to source material. | 10 | 0.364 |
-| [Implementation Facilitation (IS)](https://fpf.tools/IS) · [Markdown](IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md) | Help participants put an evidence-informed practice to use under local conditions, adapt the assistance and develop their capacity for further change. | 7 | 0.194 |
+| [Explanation Design (EXD)](https://fpf.tools/EXD) · [Markdown](EXPLANATION-DESIGN-PRINCIPLES-FRAMEWORK.md) | Design an explanation, worked example or dialogue that helps its recipient understand and perform the needed operation. | 6 | 0.139 |
+| [Narrativization and Narrative Studies (NSTD)](https://fpf.tools/NSTD) · [Markdown](Narrativization-and-Narrative-Studies-Principles-Framework.md) | Develop and interpret followable narratives; construct working accounts and fictional or hypothetical events; preserve relations, uncertainty and useful returns to source material. | 10 | 0.396 |
+| [Implementation Facilitation (IS)](https://fpf.tools/IS) · [Markdown](IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md) | Help participants put an evidence-informed practice to use under local conditions, adapt the assistance and develop their capacity for further change. | 7 | 0.196 |
 | [Economic Reasoning and Coordination (ECO)](https://fpf.tools/ECO) · [Markdown](ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md) | Reason about exchange, commitments, incentives, shared resources and coordination under changing information and demand. | 10 | 0.133 |
 | [Financial Domain Modeling (FDM)](https://fpf.tools/FDM) · [Markdown](FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md) | Model financial positions, rights, obligations, events and payment flows without confusing their different effects. | 5 | 0.105 |
 | [Defense and Transmission Modeling (DTM)](https://fpf.tools/DTM) · [Markdown](DEFENSE-AND-TRANSMISSION-MODELING-DPF.md) | Explain how practices persist and spread, how they help or impair work, and how protective action changes those outcomes. | 9 | 0.158 |
 | [Embodied Rhythmics (RHY)](https://fpf.tools/RHY) · [Markdown](EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md) | Recognize, represent, alter and perform rhythmic relations; coordinate sound, movement, reference and simultaneous layers. | 14 | 0.271 |
-| [Music and Dance Practice Engineering (MDPE)](https://fpf.tools/MDPE) · [Markdown](MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Create, configure, perform, learn and transmit music and dance practices, including changes in tools, environments and styles. | 28 | 1.031 |
+| [Music and Dance Practice Engineering (MDPE)](https://fpf.tools/MDPE) · [Markdown](MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Create, configure, perform, learn and transmit music and dance practices, including changes in tools, environments and styles. | 28 | 1.032 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators, not a required reading load. Suite totals sum their constituent frameworks and exclude the separate Suite Reference.
 
@@ -351,7 +369,9 @@ FPF Library brings together the **First Principles Framework (FPF Core)** and do
 
 The Library is developing as a **methodology of open-ended development**. A result can make a previously unattainable problem approachable; working on that problem can expand both your capabilities and your ways of developing them. The aim is to keep that continuation possible, without a predetermined final level. This includes noticing limitations that have not yet become explicit problems, using existing knowledge, constructing missing methods, and passing useful capabilities and knowledge to others.
 
-You can also use one method for one calculation, design, decision or learning need and stop there. A completed task, a new procedure or learning a known method does not by itself establish continuing development.
+It can serve as a **canon for a shared culture of thinking and acting among people and AI agents**, oriented toward their open-ended development. Here, a canon is a common, revisable body of explanations and methods through which participants can organize work, learn from results and improve their practice. People and AI can contribute as assistants or teammates according to their capabilities and roles. The culture takes shape in how they work and develop together; using the Library does not require every participant to master the entire Library.
+
+You can also use one method for one calculation, design, decision or learning need and stop there.
 
 [Start using the Library](USING-FPF.md) · [Domain frameworks](DPFs/) · [FPF Core](https://fpf.tools/FPF)
 
@@ -368,9 +388,11 @@ You do not need to read the Library from beginning to end. Bring a situation, th
 | What you are trying to do | Where to begin |
 | --- | --- |
 | Find a way to obtain a result when the familiar answer is insufficient | [Find and develop a way to obtain a result (FPF C.39)](https://fpf.tools/C.39). It connects existing answers, missing constructions and the use that needs the result. |
+| Bring partial findings back to the original question or develop an account of a whole subject | [Return results to the original question (FPF C.39.QR)](https://fpf.tools/C.39.QR) connects the obtained result, its grounds and the receiving use. [Develop an account of the whole subject (FPF C.39.WA)](https://fpf.tools/C.39.WA) supplies the common explanation and relations when that is the missing contribution. |
 | Develop your own, a team's or an organization's ability to continue beyond its present limits | [Construct and continue open-ended development (FPF C.40.OD)](https://fpf.tools/C.40.OD), together with the domain methods needed for the actual change. |
 | Design, acquire, integrate or maintain a functioning system | [Engineering](DPFs/Engineering%20DPF%20Suite/). |
 | Make direction, promises, resources and collective work fit together | [Management](DPFs/Management%20DPF%20Suite/). |
+| Construct, coordinate, pursue or revise goals, including a complete OKR practice | [Goal Construction and Regulation (GOALS)](DPFs/Management%20DPF%20Suite/GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md), with organizational, human and AI applications. |
 | Obtain or check a mathematical or physical answer, model, algorithm or notation | [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/). Apply the needed method yourself or have a capable specialist or AI apply it; learning to perform it yourself is a separate choice. |
 | Help a person acquire or retain a capability for later work | [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/). |
 | Investigate a question, design a decision, explain material or work in another field | [Further domain frameworks](DPFs/#further-domain-frameworks), including research, decision design, explanation and narrativization. |
@@ -379,30 +401,30 @@ Before applying a method, read [Using FPF Library](USING-FPF.md). It explains ho
 
 ## Keep connected reasoning in view
 
-**Long mantras** help recall how answers to related questions depend on one another. For a project, the **[system-thinking long mantra (FPF A.1.STM)](https://fpf.tools/A.1.STM)** connects intended use, a common target, functioning, construction, ways of obtaining it, capable creators and their cooperation. Its full explanation shows why those answers must fit and what to revisit when one changes.
+**Long mantras** recall how answers to related questions depend on one another. [B.5.PI](https://fpf.tools/B.5.PI) explains how a suitable mantra can help find a consequential problem before it is felt: examine its connected questions in a case and investigate a consequential gap when one appears. For a systemic project question, **[A.1.STM](https://fpf.tools/A.1.STM)** first examines receiving use and encompassing functioning at the operating time, then construction, obtaining Methods and creators. The system-of-interest (SoI) keeps the product purpose in view when improving its creators. Those improvements can have their own finite projects and acceptance conditions. Independent suppliers connect their product purposes through the actual receiving use and obligations. The full account explains how a noticed difficulty reaches those same grounds and what to revise when a premise changes.
 
 The **[control mantra (FPF C.43)](https://fpf.tools/C.43)** connects assessment of the situation, possible continuations, comparison and choice, realization, examination of what happened and revision. Its full Method explains how observations can change later choices, how means and timing constrain them, and how an intervention can develop the capability to address further problems. Technical control, economic choices and developmental recommendation retain their particular mechanisms.
 
-A mantra is a logical teaching unfolding, not a fixed order of thinking or work. The [Library's account of connected reasoning (Library.Reference:1.1)](FPF-LIBRARY-REFERENCE.md#libraryreference11---long-mantras-and-connected-reasoning) leads to developed connections in several fields. Read the full account to understand and adapt the method; use the short formula to recall it.
+A mantra presents logical dependencies in an order useful for explanation and recall. The present problem determines the order of thinking and work. The [Library's account of connected reasoning (Library.Reference:1.1)](FPF-LIBRARY-REFERENCE.md#libraryreference11---long-mantras-and-connected-reasoning) leads to developed connections in several fields. Read the full account to understand and adapt the method; use the short formula to recall it.
 
 ## From a useful result to further development
 
 Suppose a team can deliver its current product, but a more demanding order is beyond its capabilities. Buying a specialist's result might meet the immediate need. Learning to produce it would change what the team can do. Learning how to recognize the next limitation, obtain or invent a needed method and organize its acquisition would change how the team can continue developing. These are different results, with different evidence.
 
-The Library helps connect them without requiring the same arrangement everywhere. A person working with an AI, several collaborating teams and a company with a development office need different domain methods and allocations of work, resources and authority. An office is one possible arrangement, not a prerequisite for development.
+The Library helps connect them without requiring the same arrangement everywhere. A person working with an AI, several collaborating teams and a company with a development office need different domain methods and allocations of work, resources and authority.
 
 The general methods are in **Core**: [connect development work (C.40.OD)](https://fpf.tools/C.40.OD), [connect a method, the capability to perform it and the conditions for its use (C.40.JD)](https://fpf.tools/C.40.JD), and [continue from a result to new attainable problems (C.40.NP)](https://fpf.tools/C.40.NP). The DPFs supply the particular mechanisms of learning, research, engineering, management and other practices. Developing a method, changing an agent's capability and actually performing work remain distinct contributions.
 
 ## What is available
 
-**FPF Core** contains 400 patterns in 17.697 million characters. It supplies transdisciplinary concepts and methods, including methodological work and open-ended development. **34 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 24 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 403 patterns in 18.265 million characters. It supplies transdisciplinary concepts and methods, including methodological work and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
 | DPF Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 2.791 |
-| [Management](DPFs/Management%20DPF%20Suite/) | Direction, commitments, operations, resources, markets, communities and organizational change. | 12 | 187 | 5.216 |
+| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 2.813 |
+| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.549 |
 | [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.017 |
 | [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.207 |
 
@@ -426,11 +448,11 @@ Give the assistant access to the full relevant texts, your actual situation, con
 
 Then ask a concrete question. For example: “Our team can deliver the current product but not the proposed variant. Help compare acquiring an external result, developing our capability and changing the offering. What information could change that choice?”
 
-An assistant can retrieve methods, calculate, compare alternatives, draft and challenge reasoning. Its fluent answer does not establish an observed fact, a new capability, permission, a commitment or an implemented system. Check the output against the actual work, evidence and applicable decision authority. FPF Library is a method library, not an agent runtime or a grant of autonomous authority. It is intended for human use as well as AI-assisted work, across physical, organizational, intellectual and embodied practices.
+An assistant can retrieve methods, calculate, compare alternatives, draft and challenge reasoning. Its fluent answer does not establish an observed fact, a new capability, permission, a commitment or an implemented system. Check the output against the actual work, evidence and applicable decision authority. FPF Library is intended for human use as well as AI-assisted work, across physical, organizational, intellectual and embodied practices.
 
 ## Understand, check or extend a contribution
 
-README pages help you choose; full patterns teach the methods and state their conditions. Read the exact explanation when a recommendation matters. A maintained account of useful approaches can include competing schools, failures and limits; neither the newest standard nor one successful example establishes universal applicability.
+README pages help you choose; full patterns teach the methods and state their conditions. Read the exact explanation when a recommendation matters. A maintained account of useful approaches can include competing schools, failures and limits.
 
 For a precise reference, retain the complete PatternID or section address and enough context to identify the publication. [Using FPF Library: resolve a portable reference](USING-FPF.md#resolve-a-portable-reference) explains how this works across files, search and MCP. You need not learn document codes before choosing what to read.
 
@@ -438,7 +460,7 @@ For an [issue or proposed improvement](https://github.com/ailev/FPF/issues), ide
 
 ## Author, status and reuse
 
-**Anatoly Levenchuk, with AI-agent assistance.** The publications are usable and continuously revised: an “eternal alpha.” That describes continued development, not a guarantee of suitability for every use. Cite the publication, edition and pattern when their identity matters.
+**Anatoly Levenchuk, with AI-agent assistance.** The publications are usable and continuously revised: an “eternal alpha.” Cite the publication, edition and pattern when their identity matters.
 
 Original framework content is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [licensing terms](LICENSING.md) for attribution, third-party material and software boundaries. Sharing or adapting licensed text requires the applicable attribution and change notices. Independently authored DPFs and LPFs may use their authors' chosen licenses; using the methods or publication form does not by itself impose CC BY.
 
@@ -557,7 +579,7 @@ Now suppose deployment is unavailable in the required window. The mobile branch 
 
 ## Practical entries
 
-Bring the question that is blocking useful work. The examples below show how professional support uses intellectual inquiry and returns a qualified answer, and how a changed premise can send that use back. They are not a catalogue or a required sequence. Use the pattern index or search when another question is live; an adequate direct result can finish the task. The [Architectural Reference](#decision-design-principles-framework-architectural-reference) and its [Architectural Rationale](#psdareference5---why-retain-this-connected-language) explain how the contributions fit together. You can ask an assisting agent: “Explain this and give me your comments in ordinary language, without framework jargon.”
+Bring the question that is blocking useful work. The examples below show how professional support uses intellectual inquiry and returns a qualified answer, and how a changed premise can send that use back. Use the pattern index or search when another question is live; an adequate direct result can finish the task. The [Architectural Reference](#decision-design-principles-framework-architectural-reference) and its [Architectural Rationale](#psdareference5---why-retain-this-connected-language) explain how the contributions fit together. You can ask an assisting agent: “Explain this and give me your comments in ordinary language, without framework jargon.”
 
 If the useful future contribution itself is still unclear, use the general [C.40.OCN opportunity construction (FPF C.40.OCN:1)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40ocn1---problem-frame) directly. You can construct an opportunity and stop at its next question without appointing an adviser. When a distinct performer must recommend a development direction to a recipient, use the [advising profile](#development-direction-advising) or the second example below.
 
@@ -1563,7 +1585,7 @@ A source is useful only for its named subject, condition, and evidence window. I
 
 For each serious candidate, describe the action in plain language: what participants do, with what accepted inputs, to produce which result under which conditions. When the proposed reusable way is already recoverable, use `A.3.1` to identify it.
 
-Use `A.3.1.MR` only when several grounded occurrences or direct sources create a candidate-recovery question about what reusable way the material may show, and no Method has yet been established. It returns provisional source-traceable candidate accounts, a distinguishing question, or an honest lower result; Method identification remains a separate `A.3.1` question.
+Use `A.3.1.MR` only when observations or evidence about performances leave a reusable way to recover and no Method has yet been established. It returns provisional source-traceable candidate accounts, a distinguishing question when useful, or an honest lower result; Method identification remains a separate `A.3.1` question. For a proposed way in documentary guidance, use `A.3.1.DR` when its source meaning or status needs recovery.
 
 If the way is known and only its wording is unclear, clarify the statement; use `E.10` only if an FPF kind or relation question remains. If a prospective recipe lacks a decision about its intended action or applicability, return that missing design question to the person designing the inquiry Method. A missing design choice is not by itself a reason to reconstruct past practice.
 
@@ -1708,7 +1730,7 @@ Method fit is relational: it depends on what the inquiry needs and what its cond
 
 - `PSDA.2` supplies the scope/result frame for the same subject and decision. `PSDA.3` supplies model contributions only where they discriminate Method alternatives. Either needed input can be replaced only by a qualified direct result or returned as an exact gap.
 - `PSDA.13` and `PSDA.17` may consume the selected Method and limits for the named situation and qualification window. Availability establishes neither fit nor enactment or cultural uptake.
-- `A.3.1.MR` supplies provisional accounts only when several grounded occurrences or direct sources create a reusable-way recovery question and no Method is yet established; `A.3.1` identifies a recoverable proposed way without making that recovery compulsory. `A.3.2` governs a description of one identified Method; `B.1.5` governs the composite qualification when needed.
+- `A.3.1.MR` recovers provisional candidate accounts from performance evidence; `A.3.1.DR` recovers the source meaning and status of documentary contributions when needed. `A.3.1` identifies a ready candidate way without making either recovery compulsory. `A.3.2` governs a description of one identified Method; `B.1.5` governs the composite qualification when needed.
 - `A.15.2` governs intended Work and `A.15.1` actual Work and its enactment relation. Direct competence, participation, authority, evidence, and safety practices govern their own premises.
 - This selection can request a missing domain result; it cannot manufacture that result by choosing a better workshop format.
 
@@ -4045,7 +4067,7 @@ Use C.39.RP when the offered repertoire and its missing contributions need const
 
 State each serious candidate as a way of doing: its entry conditions, participant meanings, actions, input/result commitments, required joins, allowed variation, and stop. Use `A.3.1` for Method identification. Keep an unresolved proposal as a candidate account; an attractive name, complete document or parent Method does not admit it.
 
-When several grounded occurrences or direct sources leave the reusable way genuinely unclear, `A.3.1.MR` can help recover candidate accounts. It is not the route for filling a missing design choice in a prospective recipe. Ask the designer to state the proposed action and its conditions.
+When observations or evidence about performances leave the reusable way unclear, `A.3.1.MR` can help recover candidate accounts. Use `A.3.1.DR` when a proposed way in documentary guidance needs its source meaning or status recovered. If a prospective recipe lacks a design choice, ask the designer to state the proposed action and its conditions; reconstructing past practice does not make that choice.
 
 Decompose a heavyweight school or package only far enough to compare contributions. The following contrasts are useful starting questions, not an exhaustive taxonomy or automatic assignment rule.
 
@@ -4267,7 +4289,7 @@ The practice question is **how to develop a usable professional repertoire under
 - `PSDA.15` supplies bounded follow-up evidence only when it can change the repertoire decision under the same relevant conditions and horizon. A local observation neither entails nor authorizes the repertoire result.
 - `PSDA.4` chooses and combines Methods for an engagement; this pattern develops and maintains the reusable offerings and their limits. It does not require a new repertoire cycle before every selection.
 - `PSDA.13`, `PSDA.5`, `PSDA.6`, `PSDA.7`, `PSDA.8`, `PSDA.9`, `PSDA.14`, `PSDA.15` and `PSDA.17` expose participation, alternative, comparison, recommendation, follow-up and arrangement requirements that a Method offering may need to preserve. Their available descriptions are not evidence of this particular Method's enactment or effectiveness.
-- `A.3.1` governs Method identification; `A.3.1.MR` supplies candidate recovery only under its actual source/occurrence conditions; `A.3.2` governs a MethodDescription rather than admitting every multi-Method package.
+- `A.3.1` governs Method identification; `A.3.1.DR` recovers documentary contributions when their source meaning or status is unclear; `A.3.1.MR` recovers candidate ways from performance evidence. `A.3.2` governs a MethodDescription rather than admitting every multi-Method package.
 - `A.3.1.MV` can supply qualified generic variant, derivation and non-variant maintenance guidance. Resemblance or shared repertoire vocabulary does not by itself establish a formal Method-specialization relation.
 - `A.10` and `A.15.9` qualify and obtain exact source or specialist results. `A.10.1` and `G.11` apply to their respective affected-use and currentness questions, not as substitutes for the field repertoire decision.
 - `G.5` declares a selector-facing result when that claim is live over identified members and grounds; it supplies neither a universal Method-family classification nor professional fit.
@@ -6309,7 +6331,7 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 ## Practical entries
 
-These are selected examples, not a catalogue or a prescribed workflow. Bring the work, question and observed difficulty you actually have. If none fits, use the Table of Contents and the direct patterns.
+These are selected examples. Bring the work, question and observed difficulty you actually have. If none fits, use the Table of Contents and the direct patterns.
 
 You can ask an assisting agent: “Explain this and give me comments in the language of my work, without framework jargon.” Use the equations only when their assumptions fit; a short causal account can already settle the next action.
 
@@ -9371,7 +9393,7 @@ Find this framework in the [FPF Library DPF catalogue](https://github.com/ailev/
 
 ## Practical entries
 
-These are selected examples of using the language, not a catalogue or a coverage boundary. Bring the question from your work. If none fits, use the Table of Contents to find the relevant action, difficulty or result and open the pattern directly.
+These are selected examples of using the language. Bring the question from your work. If none fits, use the Table of Contents to find the relevant action, difficulty or result and open the pattern directly.
 
 You can ask an assisting agent: “Explain this and give me your comments in ordinary language, without framework jargon.” Describe the passage, what you need to do and what happens now. A short demonstration may communicate a rhythmic relation better than another label.
 
@@ -13355,13 +13377,15 @@ Copyright (c) Anatoly Levenchuk. This framework's original text and worked examp
 > Understand the Engineering Suite’s composition and boundaries, find a method for your working question, and see how methods from different fields contribute to one decision.
 
 - **Author:** Anatoly Levenchuk, with AI-assisted development and review
-- **Version:** 24 October 2026
+- **Version:** 27 October 2026
 - **Status:** Eternal alpha: a working reference, revised as the Suite and its applications develop.
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content; third-party material retains its own terms.
 - **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
 - **Suite scope:** [Constituent disciplines and their connections (Engineering DPF Suite — Constituent DPFs and their different contributions)](README.md#constituent-dpfs-and-their-different-contributions)
 
 Use this Reference while working on a problem. Section 0 explains the Suite's composition, specialized disciplines and their connections; the worked cases explain how that architecture affects use. The question index points to a pattern and the result it can help you obtain. The cases explain how to combine contributions when one field cannot answer the whole question. The Engineering Suite edition includes five direct DPFs: Systems Engineering, Maintenance Engineering and Management, Knowledge-Corpus Access Engineering, Semantic Integration Engineering and Control Architecture Design. Management describes the organizational specialization, including Organization Change Engineering; Human Capability Engineering has its own specialized Suite. Some other suppliers are independent DPFs or belong to Foundational Thinking. Following a useful result does not by itself decide a field's disciplinary membership.
+
+The engineering repertoire can form part of the Library’s [canon for a shared human–AI culture of thinking and acting](../../FPF-LIBRARY-REFERENCE.md#libraryreference13---a-canon-for-shared-humanai-culture). People and AI agents use its methods to connect reasoning with functioning systems and to develop their joint practice. Allocation to a human, agent or mixed team depends on the capability, authority and support required for the actual contribution. Engineering results and their use can in turn make further development possible. The [professional-contribution account](#engineeringreference08---connect-professional-contributions-to-the-required-result) explains how to connect broad role names with the required work and its provision.
 
 If you are new to the Suite, the [README (Engineering DPF Suite)](README.md) explains what a DPF is, what is available, and how to begin with colleagues or an AI assistant. Here, open the nearest question, then read the relevant pattern's Problem frame, Solution and example. The pattern's full conditions apply to your case.
 
@@ -13377,6 +13401,13 @@ Section addresses use `Engineering.Reference:n` and nested numbers. They identif
   - [Engineering.Reference:0.5 - The system-thinking long mantra across engineering contributions](#engineeringreference05---the-system-thinking-long-mantra-across-engineering-contributions)
   - [Engineering.Reference:0.6 - The elegance mantra and reducing repeated firefighting](#engineeringreference06---the-elegance-mantra-and-reducing-repeated-firefighting)
   - [Engineering.Reference:0.7 - Control architecture design](#engineeringreference07---control-architecture-design)
+  - [Engineering.Reference:0.8 - Connect professional contributions to the required result](#engineeringreference08---connect-professional-contributions-to-the-required-result)
+    - [Engineering.Reference:0.8.1 - Two questions behind the professional map](#engineeringreference081---two-questions-behind-the-professional-map)
+    - [Engineering.Reference:0.8.2 - From contributions to roles and positions](#engineeringreference082---from-contributions-to-roles-and-positions)
+    - [Engineering.Reference:0.8.3 - A product manager changes a maintenance service](#engineeringreference083---a-product-manager-changes-a-maintenance-service)
+    - [Engineering.Reference:0.8.4 - Whose capability must change?](#engineeringreference084---whose-capability-must-change)
+    - [Engineering.Reference:0.8.5 - Obtain the professional repertoire needed by this work](#engineeringreference085---obtain-the-professional-repertoire-needed-by-this-work)
+    - [Engineering.Reference:0.8.6 - Reconsider the arrangement when its grounds change](#engineeringreference086---reconsider-the-arrangement-when-its-grounds-change)
 - [Engineering.Reference:1 - Find a starting pattern](#engineeringreference1---find-a-starting-pattern) — System or method? Architecture, alternatives, evidence, organizational change, development advice, music and dance. What useful result should I obtain first?
   - [Engineering.Reference:1.1 - Begin before anyone asks for help](#engineeringreference11---begin-before-anyone-asks-for-help) — Ordinary work, successful adaptations, an unformulated objection, early cues, useful questions and attainable continuations.
   - [Engineering.Reference:1.2 - Understand a problem and prepare a recommendation](#engineeringreference12---understand-a-problem-and-prepare-a-recommendation)
@@ -13617,7 +13648,7 @@ In the engineering whole, the organizational construction constrains what a syst
 
 In the management whole, those same organizational relations determine which contributions can be promised, authorized, supported and continued. Management therefore includes their deliberate construction and revision as well as the use of an adequate existing arrangement. A changed direction or service commitment can reopen the organization design; the consequences of that design can require a different commitment. This organizational subject makes OCE a constituent of the Management assembly. Engineering work uses its full constructions through that specialization.
 
-[SEBoK's Enterprise Systems Engineering account](https://sebokwiki.org/wiki/Enterprise_Systems_Engineering) connects engineering principles to enterprise planning, design, improvement and operation, while distinguishing an enterprise from an organization. [Galbraith's organization-design practice](https://jaygalbraith.com/services/organization-design/) connects structures, processes, rewards and people practices to strategy and treats design as continuing work. OCE develops a bounded contribution within these related lines; it does not claim their complete subjects. The broader [AOM Organization Development and Change domain](https://www.aom.org/Divisions-and-Interest-Groups/Organization-Development-and-Change/) helps locate what remains outside.
+[SEBoK's Enterprise Systems Engineering account](https://sebokwiki.org/wiki/Enterprise_Systems_Engineering) connects engineering principles to enterprise planning, design, improvement and operation, while distinguishing an enterprise from an organization. [Galbraith's organization-design practice](https://jaygalbraith.com/services/organization-design/) connects structures, processes, rewards and people practices to strategy and treats design as continuing work. These external accounts retain their own uses of enterprise. OCE supplies the Library's organizational distinctions and develops a bounded contribution within these related lines; it does not claim their complete subjects. The broader [AOM Organization Development and Change domain](https://www.aom.org/Divisions-and-Interest-Groups/Organization-Development-and-Change/) helps locate what remains outside.
 
 A different organization model or realization Method can preserve this field when it still connects organizational knowledge, constructed relations, capability and observed consequences. Removing that connection would change the described subject. Changes in a particular assignment or operating condition instead reopen the affected result and its dependent uses; they need not invalidate the complete repertoire.
 
@@ -13667,7 +13698,7 @@ MDPE and RHY retain complete independent descriptions in the Library. Engineerin
 
 ### Engineering.Reference:0.5 - The system-thinking long mantra across engineering contributions
 
-A project can contain sound answers about a design, a production method, maintenance and information access yet still lack a workable whole. Each answer may rely on conditions that another answer removes. The **system-thinking long mantra** keeps the common target and its use connected to functioning, construction, ways of obtaining it, capable creators and their cooperation. FPF A.1.STM:4.1–4.3.1 explains why those questions belong together and how partial answers can be revised. [SYSE.Reference:1.1](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sysereference11---the-system-thinking-long-mantra-in-engineering) develops the connections inside Systems Engineering.
+A project can contain sound answers about a design, a production method, maintenance and information access yet still lack a workable whole. Each answer may rely on conditions that another answer removes. The **system-thinking long mantra** starts with intended receiving use and the wider functioning in which a system-of-interest would participate at its operating time. Those grounds come before inward reasoning about construction and backward reasoning about obtaining Methods, capable creators and their cooperation. Several projects can serve one product SoI. Work on an organization as a creator retains the product or products and their intended uses as its grounds, while fully engineering the organization and accepting its bounded contribution. A new contract or external consultant does not by itself change that SoI. An independently supplied tool or component can be its maker's SoI and a means or part in the receiving undertaking; retain the real use, decision and acceptance boundaries that justify the distinction. FPF A.1.STM:4.1–4.3.1 explains why those questions belong together and how partial answers can be revised. [SYSE.Reference:1.1](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sysereference11---the-system-thinking-long-mantra-in-engineering) develops the connections inside Systems Engineering.
 
 Across this Suite, the maintenance answer constrains more than a later service schedule. Access, detection, replacement and qualified return to functioning can change the construction that should be chosen. Conversely, a changed construction or operating condition can invalidate a failure model or intervention policy. MNT supplies the maintenance reasoning; the resulting conditions return to the engineering choice rather than remain an independent maintenance document.
 
@@ -13675,7 +13706,7 @@ Semantic integration similarly constrains what the system can do: compatible mes
 
 The creators' cooperation can require organizational or human-capability contributions from the specialized Suites described above. Those results bring their own conditions: an acquired ability does not itself grant authority, and an organizational assignment does not establish technical capability. A changed division of work can alter the feasible design; a changed design can require different cooperation. The project account has to accommodate both directions.
 
-The reminder's order helps teach these dependencies. It does not prescribe a succession of departments, documents or work stages. Begin with the consequential question, recover the supported answers it relies on, and compare alternatives that can be true together. Use the full supplying Methods where an answer is missing. Neither a repeated formula nor a diagram of links supplies the subject knowledge needed to make the answers fit.
+The reminder gives a direction of justification, while a difficulty can draw attention to any part of the work. B.5.PI explains how a suitable mantra can reveal an unexamined question before a complaint. A.1.STM:4.0 connects that proactive use with following a noticed difficulty to the project result it affects. Once the systemic project question is current, recover or reuse the intended use and wider functioning before justifying the construction or provision choice. Then compare alternatives whose answers can be true together. The actual order of departments, documents and Work follows its own conditions; the supplying Methods and subject knowledge make the proposed combination workable.
 
 ### Engineering.Reference:0.6 - The elegance mantra and reducing repeated firefighting
 
@@ -13695,7 +13726,7 @@ These questions connect through the result and the effort needed to obtain it. T
 
 **Return the change to work and work to the explanation.** [FPF A.3.1.MI](../../FPF-Spec.md#a31mi---introduce-a-method-into-practice-and-decide-what-to-keep-or-change) distinguishes the changed method, its introduction, actual performance and later use. Make the applicable instruction and support available, develop missing capability where needed, and examine what happens in the next performance. [OCE.10](../Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce10---choose-a-response-to-participation-or-working-culture-difficulties-in-the-target-organization) helps when access, workload or participation conditions explain a difficulty. A recurrence can reopen the configuration account; a new queue can reopen the capacity diagnosis; changed receiving needs can reopen which work is worth retaining. Preserve answers whose grounds still hold. Publishing a revised instruction alone establishes none of these performance results.
 
-This connected account concerns avoidable effort for a needed contribution. Development can instead create new knowledge, purposes and capabilities worth pursuing. The [system-thinking account](#engineeringreference05---the-system-thinking-long-mantra-across-engineering-contributions) connects a changed target to the wider project; the [method-development entry](#engineeringreference17---improve-a-method-or-an-organization) leads to work on the way of obtaining it. Reducing present effort is one possible contribution to that continuation.
+This connected account concerns avoidable effort for a needed contribution. Development can instead create new knowledge, purposes and capabilities worth pursuing. The [system-thinking account](#engineeringreference05---the-system-thinking-long-mantra-across-engineering-contributions) connects changes to a product or its creator with the intended use that justifies them; the [method-development entry](#engineeringreference17---improve-a-method-or-an-organization) leads to work on the way of obtaining it. Reducing present effort is one possible contribution to that continuation.
 
 ### Engineering.Reference:0.7 - Control architecture design
 
@@ -13706,6 +13737,133 @@ Systems Engineering supplies the wider system question. [SYSE.5](SYSTEMS-ENGINEE
 [CAD.5](CONTROL-ARCHITECTURE-DESIGN-PRINCIPLES-FRAMEWORK.md#cad5---choose-observations-and-internal-state-for-control) can be used independently to choose observations and retained state for a specified controller. It does not require a planner or multiple layers. [CAD.1–CAD.4](CONTROL-ARCHITECTURE-DESIGN-PRINCIPLES-FRAMEWORK.md#cadreference4---the-layered-planning-and-feedback-branch) develop a planning-and-feedback arrangement when separating those contributions is useful. A sufficient existing simple controller remains an alternative. The quantitative Methods principally cover sampled linear models with bounded uncertainty and specified feedback-law candidates, with a separate conditional continuous-time error-bound construction. They do not supply unrestricted controller synthesis, identification or physical qualification.
 
 [CAD.Reference:3.2](CONTROL-ARCHITECTURE-DESIGN-PRINCIPLES-FRAMEWORK.md#cadreference32---a-complete-joint-design-and-a-changed-delay) works through a joint design and a changed delay. The estimation error, tracking margin, input reserve and timing conditions describe the same loop; a result established for one observation or execution arrangement cannot simply be combined with a result established for another.
+
+### Engineering.Reference:0.8 - Connect professional contributions to the required result
+
+Use this account when a professional map or job title leaves unclear which work a result requires, how different specialties belong together, or what a new method or performer changes. The subject is the organization of professional contributions: their objects and results, the knowledge and methods they require, and their combination in actual work. Product management, organizational development and human capability development expose different parts of that subject. A familiar, sufficiently specified contribution can go directly to its full subject method.
+
+Begin with what must become obtainable: a functioning system, a useful and supportable offer, an organization's continuing performance, a person's acquired capability, or knowledge on which another decision can rely. Work back to the required contributions and forward through their receiving uses. [FPF C.32.MWA.PP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) supplies the full method for comparing methods, performance and provision. [OCE.3:4.1.1.1](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) explains when dependencies among decisions and contributions require organizational coordination. The professional account below makes the subject contributions and their relations recognizable before that arrangement is chosen.
+
+The useful result is an explained professional arrangement: what must be supplied and why, which knowledge and methods warrant it, how the contributions fit, who can perform them with what support, and what a changed condition would reopen. Recognizing a contribution is an entry to this work. Qualification of its method, performer, authority and joint provision supplies the grounds for relying on the arrangement.
+
+The examples help recover this common construction through different professional relations. The pump distinguishes the contribution from the target; Relay exposes whether separate contributions can actually be provided together; the human-development profile distinguishes a worthwhile capability direction, participation in learning and acquired capability. Use each case to identify the relation that selects the professional work, then return to the arrangement you are constructing. Understanding why a particular pump, service or programme works supplies a case-specific result. The broader result is being able to select and connect contributions when the objects, purposes or available means differ.
+
+#### Engineering.Reference:0.8.1 - Two questions behind the professional map
+
+Anatoly Levenchuk's Russian *Guide to Systems Engineering for Engineer-Managers* uses **archroles** for broad professional contributions to creating and developing systems. Its map crosses two questions. **What kind and scale of system are we working on?** The source distinguishes cyberphysical systems, organizations, clientele, human capability and an investor base. A component, a complete product and its providing organization also place work at different scales. **What contribution are we making to that target?** Developing its use concept, shaping its architecture, designing its functioning, realizing it and operating it have different immediate results.
+
+The first question selects the subject knowledge. Designing a pump requires knowledge of the relevant physical behavior, materials and operating conditions. Designing the organization that maintains pumps requires knowledge of work dependencies, commitments, decisions and actual cooperation. Designing how a technician acquires diagnostic ability requires knowledge of diagnosis and of learning. Similar architectural reasoning can help all three while leaving these professional requirements distinct.
+
+The second question differentiates work on the same target. A functional account of a pump explains what it does and how its functions interact. A constructive design proposes what carries that behavior. A manufacturing method explains how to obtain the proposed embodiment. Each constrains the others, but an answer about one leaves a different question about the others. The engineering line of the source map makes these contributions visible:
+
+| Professional contribution | Result needed from it | Knowledge and connection that make the result usable |
+| --- | --- | --- |
+| Visionary or concept work | A reasoned account of valuable use and a system that could support it. | The receiving activity, alternatives and constraints connect the proposed benefit to a feasible system concept. |
+| Architecture | Decisions about structures and characteristics that constrain several subsequent choices. | Knowledge of the system's interactions, alternatives and consequences establishes which constraints must be shared and which choices can remain local. |
+| Functional design, the source's applied methodologist | A synthesis of the functions, dynamics and behavior of the system being engineered, whether product or creator. | Subject knowledge explains the transformations, interactions and conditions that a proposed embodiment must support. |
+| Constructive design | Components and relations capable of carrying the selected functioning. | Knowledge of possible bearers connects function, architecture, realization, operation and maintenance. |
+| Realization engineering | A way to produce, integrate, deploy or change the system. | The selected construction, available means and acceptance conditions must permit an actual working result. |
+| Operation | The required functioning under actual operating conditions, with observations of what happens. | The use commitment, support and operating limits determine what can be sustained and which observations return to design. |
+| Internal-platform engineering | Working means and access for the other contributors. | Their actual work determines the platform's required contribution; the platform has its own use, architecture, realization and operation. |
+
+**Developer is a composite label in the source map.** Its band groups functional design, constructive design, realization and operation. The surrounding source also uses development for broader work before operation and for narrower team design. Recover the intended scope in each use. The label helps describe a combination; its presence does not add another independent contribution alongside those it contains.
+
+The source's applied methodologist has a particularly consequential boundary. Adding automatic stopping at excessive pressure changes a pump's functional behavior: sensing, the stopping condition and the interruption of flow must fit together. Casting a casing instead of machining it, while retaining the required pump behavior, changes realization and its compatibility with the design. If the immediate engineering subject is the production line, the line's own transformations become the functional-design subject. The products and intended uses that the line must serve still ground the required capability and its acceptance. [SYSE.5](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse5---develop-an-engineered-systems-functional-organization-and-bearer-alternatives) develops this functioning-and-bearer construction. A researcher or practitioner developing another method keeps that method's actual subject; the local source term does not name every kind of methodology.
+
+These contributions arise from different questions needed to obtain and sustain the target's functioning. Their unity comes from that shared result and their reciprocal constraints. A maintenance limitation can change the construction; an unavailable production method can change the architecture; an unaffordable operating arrangement can change the useful offer. [Engineering.Reference:0.5](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference05---the-system-thinking-long-mantra-across-engineering-contributions) develops those returns. Paragraph order can help teach the questions, while actual work begins with the unresolved contribution and returns wherever its grounds change.
+
+This map is useful within its engineering subject. Research can seek a warranted explanation without undertaking to construct a system. Cultural or artistic practice can have purposes and grounds that the engineering map does not exhaust. Even within engineering, an established supplier result can make fresh performance of one contribution unnecessary. Treat the map as a way to recover work, with a declared subject and useful variation, rather than an exhaustive register of professions.
+
+#### Engineering.Reference:0.8.2 - From contributions to roles and positions
+
+A **professional contribution** is work needed by a receiving result. A **discipline** connects knowledge about a field with reusable ways of investigating, acting and revising that knowledge. A **professional repertoire** is the set of methods and judgements a practitioner or practice is prepared to draw on. A **profession** is a sustained field of professional practice with a recognizable repertoire and expectations of competent work; its social recognition, entry requirements and occupational arrangements depend on its setting. A **specialization** narrows a contribution by its subject, scale, method or working conditions. These distinctions explain different connections to actual work.
+
+A profession can draw on several disciplines. An instructional designer needs learning methods and sufficient knowledge of what is to be learned; a product manager uses research, economic, engineering and operating contributions. A discipline can serve several professions: statistical inference can inform product inquiry, teaching research and reliability work. Using a financial result to choose a product does not make the whole financial discipline a constituent of product management. For a stronger claim that several knowledge and practice contributions form one discipline, [FPF C.20:4.1–4.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c20---composition-of-udiscipline-discipline-cal) requires the actual field boundary, assembly, knowledge–practice connections and continuity conditions.
+
+Knowledge makes professional methods selective. A theory of fluid flow constrains which pump design can work. Knowledge of learning constrains what a demonstration or exercise can establish about a person. Knowledge of financial claims and payment dates constrains what an attractive valuation can establish about funding. Practice can expose a false assumption, a missing relation or a useful new method. The professional field remains intelligible through that connection even as its tools and job titles change.
+
+A role description expresses the contribution expected in a situation. A job or organizational position combines continuing responsibilities under actual organizational arrangements. An assignment connects a performer to specified work. These relations are many-to-many: one position can combine several contributions; one contribution can need several specialists; one specialist can serve several undertakings; one method can be used across several professions. [FPF E.10.ROLE](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#e10role---recovering-what-role-means-in-the-current-claim) resolves a role statement when those meanings are being confused.
+
+Allocation adds conditions that the repertoire alone cannot supply. The selected person, team, service or AI configuration needs the relevant capability, information, means, time and permission. A capable analyst may lack authority to commit expenditure. A manager with that authority may need the analyst's result. The two contributions must meet at an actual decision. One person can carry both where capability, authority and available time fit; two titles do not provide two independent time budgets.
+
+[OCE.4](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce4---design-an-organizations-contribution-architecture) connects contribution paths, decisions, handovers and exceptions. OCE.5 determines whether and how continuing positions should carry that work; OCE.6 turns a selected design into an obtainable arrangement. C.32.MWA.PP:4.2 obtains the subject methods and usable joins; :4.5–4.8 compares whole alternatives and their joint burden. These methods allow an adequate existing arrangement, selective assistance, integrated performance, specialized performance and external provision to remain real alternatives.
+
+Use the receiving result to decide which professional distinction matters now. A pump may need a changed behavior and a new production method. The organization may need a different maintenance commitment. Its technician may separately choose to learn the diagnosis. Those are connected results with different holders, operations and evidence. A common employer, project name or diagram does not merge their structures. Conversely, preserving their distinctions need not create separate departments.
+
+The source's product-manager example combines visionary work with operational management of priorities and timing. It illustrates one professional combination. [Management.Reference:3.2–3.3](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-DPF-SUITE-REFERENCE.md) develops organizational and product repertoires at their own subjects. [HCE.Reference:4.1–4.3](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-ENGINEERING-DPF-SUITE-REFERENCE.md) explains the different professional contributions to a person's learning, a programme and its provider. These profiles use the same distinction between contribution and allocation while retaining the knowledge each practice requires.
+
+#### Engineering.Reference:0.8.3 - A product manager changes a maintenance service
+
+Consider the fictional company Relay. Its service reports equipment condition and recommends components for a customer to inspect. The customer now requests automatic spare-parts ordering. Relay's PM must prepare a justified offer that the company can provide alongside its existing commitments. The organization has identified who may approve expenditure and amend the agreement; the PM's title alone does not carry those decisions.
+
+The required result is a supportable service choice. [CUST.1](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/CUSTOMIZATION-AND-PRODUCTIZATION-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cust1---manage-client-variation-and-develop-repeatable-offerings) compares retaining recommendations, a bounded customer-confirmed option, Relay's own automatic service, partner provision, a narrower offer or refusal. Each option needs conditions for diagnosis, part compatibility, availability, delivery and support. A prototype ordering screen supplies only one contribution to that choice.
+
+The professional map reveals how the answers must affect one another. Concept work identifies the useful change for the customer. [SYSE.2](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse2---develop-linked-use-and-system-concepts) connects that use to a changed system concept: placing an order introduces an external action and its consequences. Functional design must connect the diagnosis, choice of part, stock information, authorization and fulfilment. [SYSE.5](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse5---develop-an-engineered-systems-functional-organization-and-bearer-alternatives) constructs and compares those arrangements; [SYSE.6](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse6---decide-and-reopen-the-engineering-architecture) settles consequential constraints. Realization and operation then need compatible contributions, including the means of obtaining supplier data.
+
+Management brings these engineering conditions back to the offer. A technically possible order can still exceed the service team's capacity or require a decision that no participant has authority to make. [Management.Reference:4.2](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-DPF-SUITE-REFERENCE.md#managementreference42---a-proposal-reaches-work-through-judgement-decisions-and-contributions) connects the proposal to judgement, effective decisions and available contributions. The PM can assemble and compare the proposal without personally performing every engineering operation or gaining every participant's authority.
+
+For the initial choice, suppose the diagnostic evidence covers a specified class of faults, the supplier's live stock feed meets the required freshness condition, and Relay has provided the checking and support capacity for four orders per day alongside existing commitments. The customer retains approval of each purchase and accepts that condition for the proposed service. The PM therefore proposes customer-confirmed ordering for the qualified fault class, within that capacity and stock condition, for the authorized participants to approve. Unattended ordering for all reported faults would require diagnostic, purchasing and execution grounds that this arrangement has not established. The proposal now names a useful bounded service and what must remain true for it to work.
+
+Assume for this case that a qualified AI configuration can analyze the supplied equipment information and prototype alternatives. This is a premise of the example, not a measurement of present AI capabilities. The PM can use those results while a subject specialist examines diagnosis and part compatibility, and the authorized participants settle the service commitment. A more capable integrated configuration could carry more work if it meets the same conditions. Merely creating several role-labelled agents would not establish the missing contributions or their independence.
+
+**Now the supplier withdraws live stock access before launch.** The agent can still give useful equipment recommendations, but the proposed ordering service can no longer support its former availability and delivery assumptions. Return the changed input to the dependent service choice. Keep analysis whose grounds still hold; reopen the ordering arrangement and the promise that relied on it.
+
+Manual confirmation is a real alternative only with real provision. Suppose each supplier confirmation takes 30 minutes, the customer needs four per day, and the available operator has one hour per day after existing commitments. The arrangement supports at most two such confirmations under those assumptions. Assigning the already-occupied PM an additional operator title supplies no missing hour. Relay can obtain additional capacity, find a suitable supplier, negotiate a different service, or retain its recommendation offer. With no additional provision and no accepted change to the request, it retains the supported recommendation service and returns the ordering proposal for revision. If an alternative is selected, qualify its changed execution where needed rather than transferring the old stock-dependent result.
+
+If a manager nevertheless requires the PM to retain the original delivery claim in the proposal, distinguish a request to make a new commitment from an existing obligation. Use [Engineering.Reference:21.3](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference213---examine-a-disputed-basis-for-requiring-work) to recover the factual basis, any current duty, the grounds of the objection and who can make a revision effective. Lost access does not itself cancel an existing obligation; an obligation does not restore access. Carry the decision into the actual commitment and provision, including a decision to keep the supported existing service.
+
+The map has helped locate the affected work: supplier access changed, so functional provision and the service promise changed; independent equipment analysis remained useful. No new professional title was needed to make that return. This example concerns one offering change. Questions about product research, pricing, commercial risk or a wider lifecycle require their corresponding professional methods and knowledge; naming an entrepreneurial or PM contribution leaves those questions to be answered.
+
+#### Engineering.Reference:0.8.4 - Whose capability must change?
+
+The *Person Engineering* guide distinguishes the person deciding about their own development from someone helping another person develop. One participant can occupy both positions. The referential distinction is whose change is being considered and from whose position the work is undertaken. In helping, recover the recipient's intended contribution and their own decisions; in self-development, establish what you need to be able to do and obtain suitable help. The helper's successful performance and the recipient's acquired ability are different results.
+
+Suppose Relay's analyst and an agent produce a suitable maintenance recommendation together. If the promised service includes that continuing support, the joint result may be sufficient. Now the customer asks for a particular technician to handle the relevant incidents on site when that assistance is unavailable. The promised performer and conditions have changed. The agent's answer can still help, but the technician must acquire and demonstrate the required contribution under those later conditions. Retain tools that will actually be available; independence from every aid is not an automatic learning objective.
+
+[HCD.1](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd1--derive-human-capability-demand-from-representative-later-work) derives that person's required contribution, and [HCD.2](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd2---compose-and-compare-human-capability-development-programmes-for-later-work) compares feasible ways to obtain it. The subject method for diagnosis and the method for helping someone learn it supply different work. The source's teaching team can combine subject specialists, instructional designers, tutors and providers. Those designing learning need enough subject understanding to distinguish good performance and useful correction; they can work with subject specialists without personally performing every subject operation. These are contributions to secure, rather than a prescribed set of staff posts. [HCD.7](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd7---arrange-providers-access-tools-and-ai-support-for-human-capability-development) obtains the needed help. [HCD.9](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd9---perform-deliberate-practice-with-feedback) connects the person's attempt, feedback and response, with another attempt when the correction requires one.
+
+An AI agent can also receive help, but the relevant change may be to instructions, retrieved knowledge, retained memory, tools or access. Model-parameter training is another mechanism with its own conditions. Locate the missing contribution, make the appropriate change and examine subsequent use; reading a text alone does not establish any particular persistent change. [FPF C.36.RP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36rp---sustain-and-renew-shared-ways-of-working) connects shared ways of working with learning, help and provision; [C.36.MC](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36mc---qualify-and-develop-a-method-culture) examines their continuing use. Changing a subject method, a teaching explanation, a human ability and an agent's configuration can affect one another without forming one compulsory learning sequence.
+
+Return to the needed result after any such change. A new capability can make a different allocation possible; lost support can require a smaller promise or another provider; evidence from performance can call the professional account itself into question. Keep the contribution whose grounds remain adequate and obtain the next missing answer from its subject discipline.
+
+#### Engineering.Reference:0.8.5 - Obtain the professional repertoire needed by this work
+
+A professional map becomes useful when it leads to methods and qualified results. Start at the receiving action: what must somebody be able to decide, do or continue? Identify what it consumes, then recover the professional question that obtains that input. Continue backward only while a consequential contribution is unexplained. An available, adequate result can terminate a branch.
+
+For a pump-maintenance offer, evidence about customer interruptions can justify a different service. That evidence does not determine the pump's behavior. The functional proposal needs physical and diagnostic knowledge; the proposed service needs feasible observation, action and support. If a technician is also to learn diagnosis, the correct diagnostic method supplies content for learning while HCD supplies the capability-development work. The same result can serve several receiving operations without turning all those operations into one profession.
+
+Search for the required change or result, rather than beginning with a fashionable occupational name. Read a promising method's actual account: its subject, inputs, operations, assumptions and result. The [common Library instruction](https://github.com/ailev/FPF/blob/main/USING-FPF.md) explains that search and source return. If a method is available but the performer cannot apply it, obtain learning, demonstration or support. If nobody can supply the needed way, return that missing contribution to the relevant subject inquiry through C.39. An extra assignment cannot repair a missing method.
+
+For each consequential join, establish what the receiving practitioner can use. A design specialist may need a range of loads and a permissible failure condition, rather than the researcher's interview notes. A finance specialist may need dated operating consequences, rather than an annual target. An instructional designer may need the criterion distinguishing a sound diagnosis from a plausible one, rather than a polished answer. Obtain the conversion or interpretation that makes the result usable. It may be supplied by one of those specialists or by their joint work.
+
+These dependencies explain where specialization helps. Separating work can preserve deep expertise, independent challenge and reuse across several projects. Integration can reduce repeated translation, loss of context and waiting. The useful boundary follows the nature of the dependency: stable, interpretable results can permit relatively independent work; recurrent changes to shared assumptions can require closer cooperation or a different division of work. [SYSE.44](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse44---divide-and-recombine-work-across-agents) compares divided and integrated performance and the work of recombination. OCE.3 and OCE.4 develop the organizational decision and authority relations.
+
+Compare complete ways of obtaining the same result. For example, a specialist can return a bounded diagnostic conclusion; a qualified integrated performer can carry inquiry through recommendation; or a provider can supply an accepted service result. The alternatives differ in preparation, information access, response time, exception handling, independence and continuing provision. An external result is adequate only if the recipient can use it under the needed conditions. A low-priced tool requiring scarce expert reconstruction can impose more total work than a more complete service.
+
+The choice also depends on which capabilities must remain with which participant. When a particular person's contribution matters, [A.2.2:2.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) keeps capability relative to its conditions and support; [A.13:4.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md) helps specify the agency characteristic relevant to a boundary of independence. Decide separately who may initiate, choose means, change shared state or accept a commitment. A wide capability and a wide mandate can coincide, but neither establishes the other.
+
+A usable arrangement must fit together in actual work. Obtain access, qualified contributors, windows of availability and effective commitments; preserve work already promised. Count the same person's concurrent demands together and shared preparation once where it is genuinely shared. Establish who receives an exception and can change the affected decision. C.32.MWA.PP:4.7 and :4.9 supply this construction and its realization. Stop when the present use has an explained obtainable arrangement or a precise unresolved contribution that prevents relying on it. The whole professional field need not be decomposed for a settled local question.
+
+#### Engineering.Reference:0.8.6 - Reconsider the arrangement when its grounds change
+
+Follow the changed condition through the relations it affects. The professional names can remain unchanged while the right allocation changes; a durable change in the knowledge and practice of a field can also justify revising the professional map itself.
+
+| What changes | Professional question to reopen | What remains usable while its grounds hold |
+| --- | --- | --- |
+| The promised result or its holder | Which contributions and criteria now establish that result? A joint answer and a named person's acquired capability need different work. | Subject knowledge or partial results still relevant to the new use. |
+| The subject method | Which operations, inputs and judgements changed, and what do their receiving uses now need? | Unaffected methods, evidence and professional contributions. |
+| The performer | Can this person, team, provider or AI configuration supply the contribution under the required conditions, including a consequential exception? | The method and target criteria when neither changed. |
+| Provision or authority | Is access, time, support or a required decision still obtainable; which promise depended on it? | Competence and technical results whose premises remain valid. |
+| The scale or interdependence of work | Which previously separate demands now compete, and which shared contribution has become worthwhile? | Local results that remain compatible with the new whole. |
+| The professional division itself | Does a sustained new problem, knowledge–practice connection or effective method require a different specialization or field boundary? | Contributions whose useful meaning survives the revision. |
+
+AI can change the size of work that one configuration can perform, the need for intermediate handovers and the cost of trying alternatives. It can also perform inquiry or coordination where the necessary information, means and mandate are available. Compare the resulting whole arrangement. Preserve a human's own performance where that is part of the required result or an applicable condition; elsewhere qualify the most suitable available means without presuming a permanent human–AI division.
+
+[SYSE.46](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse46---test-an-agent-and-its-support-in-representative-work) examines the actual configuration in representative work. Its result needs the task, model, tools, information, support, access and conditions of reliance. Different personas can share the same source error. Longer uninterrupted execution can still fail at receiving use. Conversely, an older failure does not establish the limits of a changed configuration.
+
+The June 2026 [MirrorCode paper](https://arxiv.org/html/2606.30182v1) supplies evidence of long-horizon reconstruction of specified software behavior using executable references and tests. Its gotree result was 2,000 of 2,001 tests for the reported run, not complete success. That task and its testing conditions support reconsidering some divisions of software work; they leave product usefulness, professional authority and a complete product-management result to their own evidence. The [current benchmark site](https://epoch.ai/MirrorCode) should be read with the exact study or configuration being compared. A claim that professions will disappear requires additional grounds about the broader work and its continuing organization.
+
+The return can therefore retain the profession while changing its repertoire, retain the repertoire while changing performers, or alter the division among professions. Diagnose which relation changed. A new title is useful when it makes a recurring contribution clearer; it cannot establish the contribution's knowledge, method or institutional conditions.
 
 ## Engineering.Reference:1 - Find a starting pattern
 
@@ -13766,7 +13924,7 @@ When the whole engineering result could come from developing people, obtaining e
 
 | Your question | Open | What you can obtain |
 | --- | --- | --- |
-| Which system are we changing, for which use, and who else is affected? | [Choose and Reopen the Project System-of-Interest (SYSE.1)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse1---choose-and-reopen-the-project-system-of-interest), [Recover the Systems and Conditions Needed for a Use Decision (SYSE.16)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse16---recover-the-systems-and-conditions-needed-for-a-use-decision), [Find Systems That May Bear Engineering Consequences (SYSE.17)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse17---find-systems-that-may-bear-engineering-consequences) | A useful project focus and the surrounding systems and consequences that the engineering decision must consider. |
+| Which product use grounds the work, which system are we changing, and who else is affected? | [Choose and Reopen the Project System-of-Interest (SYSE.1)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse1---choose-and-reopen-the-project-system-of-interest), [Recover the Systems and Conditions Needed for a Use Decision (SYSE.16)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse16---recover-the-systems-and-conditions-needed-for-a-use-decision), [Find Systems That May Bear Engineering Consequences (SYSE.17)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse17---find-systems-that-may-bear-engineering-consequences) | The product SoI and, when different, the immediate engineering subject, with the use conditions and consequences that the decision must consider. |
 | Which functions, components and interfaces should we choose? | [Develop an Engineered System's Functional Organization and Bearer Alternatives (SYSE.5)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse5---develop-an-engineered-systems-functional-organization-and-bearer-alternatives), [Decide and Reopen the Engineering Architecture (SYSE.6)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse6---decide-and-reopen-the-engineering-architecture) | Compared functional and architectural alternatives, a decision and its grounds. |
 | How should we obtain the result: build, buy, reuse, use a provider, or combine them? | [Choose How the Project Will Obtain a Needed Engineering Result (SYSE.24)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse24---choose-how-the-project-will-obtain-a-needed-engineering-result); [FPF C.38](../../FPF-Spec.md#c38---construct-comparable-ways-to-obtain-one-result) for the general comparison | Comparable whole arrangements, including the work and burden each leaves to the project. |
 | What must be built or changed so the chosen system can exist? | [Plan the Next System-Realization Action (Recursive Realization Network) (SYSE.3)](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse3---plan-the-next-system-realization-action-recursive-realization-network) | The first unsupported realization branch, its missing enabling condition, and a next planned action or earlier answer to revisit. |
@@ -14071,6 +14229,8 @@ Use [Semantic Integration Engineering (SIE)](SEMANTIC-INTEGRATION-ENGINEERING-PR
 ### Engineering.Reference:1.18 - Value investments, arrange finance and manage liquidity
 
 [Corporate Finance (FIN)](../Management%20DPF%20Suite/CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md) provides methods for valuing investments, arranging finance, preserving liquidity and managing financial exposure. It also explains the financial relations of the activity and constructs financing terms and connections between group entities. The resulting claims and payment paths return to the investment and operating choices they enable.
+
+When the proposed payment depends on an engineering result or its acceptance, [SYSE.8:4.4](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse844---connect-the-offering-to-conditional-finance) develops the receiving connection. Compare the same promise, configuration, evidence and funding dates; then return a changed term or technical arrangement to both accounts. Its replenishment case shows how a qualified temporary operating method can support a different advance-payment proposal, why delayed readiness removes that proposal's early funding, and when independently available finance permits retaining the original technical design. FIN.10 remains the owner of financing construction and participant terms.
 
 Choose the question you need to answer, then open the linked method and check its conditions of use.
 
@@ -14498,6 +14658,8 @@ Professional concerns help discover relevant characteristics, but inspect the ac
 
 Suppose the instrument maker repeatedly relies on the same manager to reconstruct missing inputs, find a laboratory interval and obtain an acceptance return. Management now wants the engineering organization to obtain that complete contribution with less exceptional intervention. This is a second project. Its changed system is the engineering organization; its result is a workable arrangement for obtaining contributions across the module teams, laboratory and acceptance work. The instrument remains the subject of the offering project. The integrator's ability to interpret a trace is a further question for human capability development.
 
+The second project's distinct work and closure do not make the organization a replacement for the instrument in the offering project's purpose. Compare organization changes by the contributions they make obtainable for the instrument and its use, together with the provider's other protected obligations. A tidier chart or cheaper local operation can leave the receiving work unsupported. [Management.Reference:3.5](../Management%20DPF%20Suite/MANAGEMENT-DPF-SUITE-REFERENCE.md#managementreference35---keep-the-created-system-in-management-decisions) connects this comparison to actual allocation, access and follow-up. The organization is a real subject of engineering; its contribution and the product's use retain their different criteria.
+
 Recover the organization's intended contribution through [OCE.1](../Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce1---identify-the-changed-organization-and-intended-contribution), then use [OCE.2](../Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce2---recover-current-organization-work-and-arrangement) to examine how representative work actually reaches its receiver, including informal help. A report may be complete while the next participant is still waiting: they may lack its location, version identity or notice that it is ready. Faster testing would leave that delivery difficulty unresolved. Recover the request, promise, production, recognizable return, acceptance and correction path together.
 
 The general questions transfer: what whole must work, what result is needed, which relations make it obtainable, and which consequence would defeat the arrangement? Their domain answers change. A fastening calculation addresses the instrument. Contribution design, position establishment and effective appointments address the organization. Similar titles such as “architect” in the two projects do not establish corresponding Methods. [FPF C.32.MWA](../../FPF-Spec.md#c32mwa---synthesize-an-architecture-account-of-methods-and-their-use) helps compare ways to organize Method, Work, capability and provider relations, including the burden an arrangement moves to other work. Use the OCE Methods for the organization decisions.
@@ -14743,6 +14905,8 @@ The recommendation goes to the person or organization making the choice. Missing
 A person may want to develop while a team needs reliable work now. Connect the desired contribution to its receiving use, the work and support that can obtain it, and an observation that can still change the next action. If the contribution is unsettled, [STR.5](../Management%20DPF%20Suite/STRATEGY-PRINCIPLES-FRAMEWORK.md#str5---generate-strategic-directions) helps relate personal interests, attainable capability and sustaining resources to a real receiving situation. A course or role title is a lead to examine.
 
 Keep the person's continuing aim, the team's promised result and the observation of each distinct. The aim can remain useful while a practice task, milestone or way of observing it changes. [STR.11](../Management%20DPF%20Suite/STRATEGY-PRINCIPLES-FRAMEWORK.md#str11---select-strategy-portfolio-commitments-and-assumptions) bounds the actual choice and commitment; [STR.14](../Management%20DPF%20Suite/STRATEGY-PRINCIPLES-FRAMEWORK.md#str14---reconcile-simultaneous-strategic-work-across-horizons-and-scales) compares arrangements when practice, support and ongoing work compete for the same people or time. When correcting one allocation is sufficient, the person authorized to change it can resolve that question without revising the overall strategy.
+
+[GOALS.6](../Management%20DPF%20Suite/GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md#goals6---make-a-professional-goal-workable-for-the-person-pursuing-it) develops the person’s relation to the goal, feasible pursuit and reconsideration. [GOALS.3](../Management%20DPF%20Suite/GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md#goals3---make-a-goal-set-feasible-across-commitments-and-shared-capacity) reconciles this pursuit with other commitments and shared support. The relevant human capability method supplies the learning operations and evidence when acquiring a capability is part of the goal.
 
 In this constructed case, Lena wants to learn to diagnose difficult software incidents. Her team needs the next responder to receive enough current evidence to continue an investigation without repeating completed work, while maintaining its customer-response commitments. Counting closed tickets establishes neither result.
 
@@ -15287,19 +15451,19 @@ Use this reminder to resume the explanation, then open the question that matters
 | Current difficulty | Contribution to obtain and use | Stop or return |
 | --- | --- | --- |
 | Several available ways could obtain the result now. | [FPF C.38](../../FPF-Spec.md#c38---construct-comparable-ways-to-obtain-one-result) constructs complete ways; [FPF C.11.CRC](../../FPF-Spec.md#c11crc---configuration-relative-contribution-comparison) adds a needed baseline/transition contrast; [FPF C.11](../../FPF-Spec.md#c11---decision-theory-decsn-cal) chooses on the stated evidence and preferences or selects a worthwhile probe. The [arithmetic case](#engineeringreference193---choose-and-perform-a-way-to-complete-the-current-task) consumes that choice through calculation and reporting 2082. | Stop at the adequate used answer. A changed record, working burden or access condition can change the chosen way. |
-| Nobody has noticed why the apparently good result fails in use. | [FPF B.5.PI](../../FPF-Spec.md#b5pi---initiate-inquiry-from-ongoing-work) follows an ordinary handover or demonstration; [FPF A.15.11](../../FPF-Spec.md#a1511---make-applicable-methods-noticeable-in-work) makes a useful comparison and response possible. [FPF B.1.5.EW](../../FPF-Spec.md#b15ew---recover-how-constituent-actions-enact-encompassing-work) recovers the encompassing work and what must continue simultaneously. | Identify the missing contribution, including a constituent ability, shared capacity or timely observation. A full procedure description does not supply those performances. |
+| Nobody has noticed why the apparently good result fails in use. | [FPF B.5.PI](../../FPF-Spec.md#b5pi---initiate-inquiry-from-ongoing-work) follows an ordinary handover or demonstration; [FPF A.15.11](../../FPF-Spec.md#a1511---make-applicable-methods-noticeable-in-work) makes a useful comparison and response possible. [FPF B.1.5.EW](../../FPF-Spec.md#b15ew---recover-how-constituent-actions-enact-encompassing-work) recovers the encompassing work and what must continue simultaneously. | Identify the missing contribution, including a constituent ability, shared capacity or timely observation. |
 | A current contribution may already suffice. | [FPF A.15.9](../../FPF-Spec.md#a159---use-or-request-a-bounded-result-from-another-practice) or [SYSE.9](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse9---use-or-request-specialist-engineering-results) obtains a bounded result with its source and applicability. [SYSE.42](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse42---use-a-selected-tool-and-apply-its-result) brings a proposed tool call's qualified return or actual effect into the receiving task. | Stop at the sufficient usable result; return missing intent, evidence, access or domain meaning precisely. |
 | The same supplied brief leads participants toward different interpretations or contributions. | [Understand the collaborator](#engineeringreference196---understand-a-collaborator-before-choosing-the-next-contribution): construct the alternatives that change the next work, obtain a useful distinguishing return, and revise the explanation or division through [SYSE.44](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse44---divide-and-recombine-work-across-agents). | Keep unresolved alternatives when evidence does not separate them; stop modeling when the supported action is the same. A reported plan supplies neither a completed check nor permission. |
 | Delayed consequences could change today's action. | [MMP.8.SD](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp8sd---construct-a-sequential-decision-model-from-information-and-consequences) constructs the decision model; [MMP.17](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp17---construct-a-surrogate-for-selected-model-responses) and, if learning is selected, [CMP.7](https://github.com/ailev/FPF/blob/main/DPFs/Foundational%20Thinking%20DPF%20Suite/COMPUTATIONAL-THINKING-DPF.md#cmp7---construct-a-learner-from-examples-and-feedback) supply a qualified approximation. [SYSE.10](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse10---assess-research-model-and-trial-results-for-an-engineering-decision) bounds reliance. [FPF A.15.7](../../FPF-Spec.md#a157---situation-responsive-work-steering-and-next-action-selection) or [FPF C.11](../../FPF-Spec.md#c11---decision-theory-decsn-cal) uses the comparison; [SYSE.47](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse47---construct-and-revise-an-agents-execution-procedure) binds it into execution. | Return a defeated current-state or error premise to the model/observation supplier. A predicted effect does not replace actual execution under [SYSE.42](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse42---use-a-selected-tool-and-apply-its-result). |
 | Repeated wrong decisions suggest another arrangement. | The [development case](#engineeringreference197---develop-the-arrangement-across-attempts) obtains allocation evidence, compares complete changes with [FPF C.38](../../FPF-Spec.md#c38---construct-comparable-ways-to-obtain-one-result), [FPF C.11.CRC](../../FPF-Spec.md#c11crc---configuration-relative-contribution-comparison) and [FPF C.11](../../FPF-Spec.md#c11---decision-theory-decsn-cal), and selects a trial by stability, recurrence, whole burden and retained runtime needs. [SYSE.50](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse50---construct-and-calibrate-an-agents-assistance-policy), [SYSE.52](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse52---prepare-working-material-and-tools-for-an-agents-next-step) and [SYSE.47](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse47---construct-and-revise-an-agents-execution-procedure) repair assistance choice, next input and control; [SYSE.51](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse51---construct-adaptive-control-of-reasoning-and-tool-effort) supplies effort allocation. Memory, division, operators or learning enter when their change is selected. | Use the selected construction and its actual suppliers. A shorter horizon or costly qualification can leave the manual way preferable; unavailable training leaves fixed-model repairs open. |
 | The needed operator or informative experience does not exist. | In Case C, an engineer uses [SYSE.48](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse48---construct-and-maintain-reusable-tools-and-procedures) to recover the operation from traces and task requirements, construct and test it. A.15.8.MS and A.3.1.MV supply discovery and repertoire maintenance; SYSE.26/.27 supply the supported interface and compatibility. In Case A3, [SYSE.49](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse49---construct-informative-tasks-and-feedback-environments-for-agent-work) constructs discriminating tasks and feedback with SYSE.33's provision/reset. | Use the returned operator or experience in its receiving work. Return missing result or feedback meaning to its actual domain supplier. |
 | The proposed change appears to help. | [SYSE.46](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse46---test-an-agent-and-its-support-in-representative-work) compares matched cases without optional support, with supplied support and with the agent's own selection. Separate support benefit from assistance choice, invocation and use; retain result, verification, stopping and total burden. | Return failed contributions to their constructors. Add delayed/shifted tests for the corresponding reliance; an unknown intervening update can leave attribution unresolved. |
-| A person's recognition, coordination or interpretation is missing. | [HCD.7](../Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd7---arrange-providers-access-tools-and-ai-support-for-human-capability-development) supplies feasible help; [HCD.12](../Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd12--test-transfer-to-unfamiliar-work-or-learning-from-a-new-source) and [HCD.13](../Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd13--test-human-capability-retention-and-dependence-on-tools-or-other-support) test the selected transfer and retention claims. [SOM.2](../Human%20Capability%20Engineering%20DPF%20Suite/SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md#som2---make-a-bodily-change-distinguishable), [SOM.4](../Human%20Capability%20Engineering%20DPF%20Suite/SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md#som4---build-and-recall-a-coordinated-bodily-change), [SOM.5](../Human%20Capability%20Engineering%20DPF%20Suite/SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md#som5---adapt-bodily-coordination-to-changing-support-and-load), [RHY.9](../EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md#rhy9---arrange-rhythmic-actions-and-timing-cues) and [RHY.13](../EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md#rhy13---test-transfer-retention-and-support-dependence-of-rhythmic-capability) supply bodily contrast, coordinated performance, timely cue and support-sensitive tests. | Keep experienced sensation, observed motion and technical telemetry distinct. A generated explanation supplies no bodily response. |
+| A person's recognition, coordination or interpretation is missing. | [HCD.7](../Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd7---arrange-providers-access-tools-and-ai-support-for-human-capability-development) supplies feasible help; [HCD.12](../Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd12--test-transfer-to-unfamiliar-work-or-learning-from-a-new-source) and [HCD.13](../Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd13--test-human-capability-retention-and-dependence-on-tools-or-other-support) test the selected transfer and retention claims. [SOM.2](../Human%20Capability%20Engineering%20DPF%20Suite/SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md#som2---make-a-bodily-change-distinguishable), [SOM.4](../Human%20Capability%20Engineering%20DPF%20Suite/SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md#som4---build-and-recall-a-coordinated-bodily-change), [SOM.5](../Human%20Capability%20Engineering%20DPF%20Suite/SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md#som5---adapt-bodily-coordination-to-changing-support-and-load), [RHY.9](../EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md#rhy9---arrange-rhythmic-actions-and-timing-cues) and [RHY.13](../EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md#rhy13---test-transfer-retention-and-support-dependence-of-rhythmic-capability) supply bodily contrast, coordinated performance, timely cue and support-sensitive tests. | Keep experienced sensation, observed motion and technical telemetry distinct. |
 | A successor must obtain and adapt the contribution. | [FPF A.15.8.MS](../../FPF-Spec.md#a158ms---configure-methodological-support-for-work) and [FPF A.3.1.MV](../../FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant) retain usable discovery and repertoire meaning; [FPF C.36.RP](../../FPF-Spec.md#c36rp---sustain-and-renew-shared-ways-of-working) preserves explanation and renewal across participants. | A changed source or lost support reopens affected uses. Retain independently useful contributions and an available fallback. |
 
 The MMP and CMP links open their existing source pattern bodies; they add no Suite member. In every row, the supplier's full conditions apply.
 
-These are conditional questions, not a project sequence. A design comparison, today's next action and development for later work are different decisions. Obtaining a contribution, performing several actions simultaneously, supporting a performer and describing a proposed Method composition are also different relations. A hyperlink or workflow arrow does not establish any of them.
+These are conditional questions, not a project sequence. A design comparison, today's next action and development for later work are different decisions. Obtaining a contribution, performing several actions simultaneously, supporting a performer and describing a proposed Method composition are also different relations.
 
 
 
@@ -15330,6 +15494,8 @@ The service case below adds an actual world change. Its current choice still end
 ### Engineering.Reference:19.5 - Case A: an agent must obtain an actual engineering result
 
 These are constructed teaching cases with supplied contracts and stipulated observations, not reports of deployed-agent performance. The task is to change a test-system configuration, return its observed state in a usable report and preserve enough information to resume after interruption.
+
+[GOALS.7](../Management%20DPF%20Suite/GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md#goals7---assign-and-continue-goal-directed-ai-work) connects the receiving result, effective mandate, actual execution configuration, recoverable continuation and completion evidence. In this application the following engineering methods supply the tool use, retained state and coordination needed to obtain that result; changed authority or technical conditions can require a different arrangement.
 
 An ordinary handover reveals that a persuasive report contains a predicted state rather than one read from the target. The domain owner supplies the permissible change, interface contract and acceptance condition. [SYSE.42](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse42---use-a-selected-tool-and-apply-its-result) grounds target and argument values, executes the permitted operation and uses the actual return. A response for another target fails the use even when its format is valid.
 
@@ -16285,7 +16451,7 @@ The historical answer is therefore about reporting availability after completion
 
 The engineer can now return two distinct results: the current source-reading and design answer, and the recovered earlier acceptance condition, with past compliance still unresolved if its observations are missing. If the acceptance schedule or approval history cannot be obtained, retain the current source-reading and design answer and name the historical question that remains open. Merely interpreting the same paragraph again cannot supply the missing agreement.
 
-For documentary recovery, [FPF A.3.1.DR](../../FPF-Spec.md#a31dr---recover-method-contributions-from-documentary-sources) explains how to obtain a bounded contribution from a package. A historical or qualitative research claim needs the source criticism appropriate to its method under [RMP.5](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp5---analyze-and-criticize-the-research-claim-under-its-method). Give the qualified contributor the dated question, sources available, receiving use and unresolved distinction. Ask for the supported answer and limits, or the exact missing source. A description of a research method supplies neither the contemporary record nor the specialist's completed judgement.
+For documentary recovery, [FPF A.3.1.DR](../../FPF-Spec.md#a31dr---recover-method-contributions-from-documentary-sources) explains how to obtain a bounded contribution from a package. A historical or qualitative research claim needs the source criticism appropriate to its method under [RMP.5](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp5---analyze-and-criticize-the-research-claim-under-its-method). Give the qualified contributor the dated question, sources available, receiving use and unresolved distinction. Ask for the supported answer and limits, or the exact missing source.
 
 
 ### Engineering.Reference:23.4 - Follow changed wording into practice
@@ -16347,7 +16513,7 @@ Begin with the [whole-task explanation](#engineeringreference19---make-an-availa
 
 A library maintainer must prepare an inspectable basis for choosing how to provide a small knowledge environment. A colleague will read complete relevant sections, follow their sources and reconstruct the selected editions. The proposed environment has an ordinary local reader and a reader reached through a constrained service.
 
-The inputs include identified FPF Library publications, the independently maintained [Spack 1.0.4 environment documentation](https://spack.readthedocs.io/en/v1.0.4/environments.html), and an attributed local note. Spack supplies a concrete account of requesting, selecting, installing and activating an environment; its documentation does not perform those operations for this library. The framework publications supply the engineering Methods used below. All catalogue ranges, local changes and reader capabilities in this case are **constructed teaching conditions**, not compatibility declarations by those publishers or observations of an installed service.
+The inputs include identified FPF Library publications, the independently maintained [Spack 1.0.4 environment documentation](https://spack.readthedocs.io/en/v1.0.4/environments.html), and an attributed local note. Spack supplies a concrete account of requesting, selecting, installing and activating an environment. The framework publications supply the engineering Methods used below. All catalogue ranges, local changes and reader capabilities in this case are **constructed teaching conditions**, not compatibility declarations by those publishers or observations of an installed service.
 
 The first question is what the colleague must be able to obtain and use. For this task, a title and search excerpt are insufficient: a relevant section's conditions and exceptions can change the provision decision. An implementation tutorial may be useful later without being necessary for today's comparison. Reading access, a compatible set of accounts, a running reader and authority to act on the advice therefore need different results.
 
@@ -18171,7 +18337,7 @@ Methods for designing, using and changing access to documentary knowledge.
 
 ## Practical entries
 
-These are selected examples of entry, not a catalogue or the coverage boundary. Bring the actual question. Use the index, a direct pattern or search across the publication when neither example fits. You can ask an assisting agent: “Explain this and comment in ordinary language, without framework jargon.”
+These are selected examples of entry. Bring the actual question. Use the index, a direct pattern or search across the publication when neither example fits. You can ask an assisting agent: “Explain this and comment in ordinary language, without framework jargon.”
 
 ### changed-reading - A search opens the wrong edition
 
@@ -19817,7 +19983,7 @@ Search for the maintenance difficulty or result you need. Dependencies identify 
 
 Maintenance methods connect a condition or failure account with the result someone needs, such as advice, a selected intervention, functioning evidence, return to use or a programme decision. Each connection consumes a particular result. A suitable spare supports readiness; readiness and an operating allowance support a feasible intervention; performed work identifies the configuration to be tested; functioning evidence supports the receiving operating decision.
 
-These are selected examples of the language at work, not a catalogue or a sequence for every request. Enter where the question starts, using adequate existing results. The [Table of Contents](#table-of-contents) provides direct pattern access, and the [Architectural Reference](#maintenance-engineering-and-management-principles-framework-architectural-reference) explains the shared conditions and boundaries. You can ask an assisting agent to explain a pattern or comment on your case in the language of your work, without framework jargon.
+These are selected examples of the language at work. Enter where the question starts, using adequate existing results. The [Table of Contents](#table-of-contents) provides direct pattern access, and the [Architectural Reference](#maintenance-engineering-and-management-principles-framework-architectural-reference) explains the shared conditions and boundaries. You can ask an assisting agent to explain a pattern or comment on your case in the language of your work, without framework jargon.
 
 The cases are constructed. Their equipment, operating, protection and measurement premises illustrate the reasoning; they do not supply a procedure, time standard or limit for actual equipment. Actual work uses competent practitioners and the applicable professional and operating sources.
 
@@ -21618,7 +21784,7 @@ Use the Readme to follow several methods through a receiving-use problem. Use th
 To construct a semantic integration from several contributions, use [SIE.13](#sie13---construct-a-semantic-integration-for-a-named-receiving-use): receiving need → required meanings and contributions → valid connections and joint conditions → next missing result → supplied receiving answer → affected return after change. Reuse adequate results and finish a sufficient local question directly; this connection is not a requirement to execute the full repertoire. The [worked construction](#sie135---archetypal-grounding) explains why these moves produce a usable whole.
 
 
-Start from the query, decision, or operation that needs a cross-source answer. The constructed connections below show how meanings, identity, executable rules, and receiving use constrain one another. They are selected examples, not a catalogue or a required sequence. Reuse supplied results when their use and conditions still match; open the [Table of Contents](#table-of-contents) for another question or the [pattern-selection guide](#siereference14---pattern-selection-and-first-returned-result) for a missing result.
+Start from the query, decision, or operation that needs a cross-source answer. The constructed connections below show how meanings, identity, executable rules, and receiving use constrain one another. Reuse supplied results when their use and conditions still match; open the [Table of Contents](#table-of-contents) for another question or the [pattern-selection guide](#siereference14---pattern-selection-and-first-returned-result) for a missing result.
 
 The [Architectural Reference](#semantic-integration-engineering-principles-framework-architectural-reference) explains the repertoire and its [architectural rationale](#siereference7---architectural-rationale). You can ask an assisting agent: “Explain this and give me your comments in the language of my work, without framework jargon.”
 
@@ -23485,436 +23651,3 @@ Reopen when a relied-on source, model, identifier, correspondence, composition, 
 - Applications, Systems Engineering, quality, safety, legal, MDM, Data Engineering, and Operations owners consume the bounded account and retain their own acceptance, authorization, operation, and outcome decisions.
 
 ### SIE.10:End
-
-## SIE.11 - Trace Semantic Change and Revalidate Affected Uses
-
-> **Type:** Method pattern
-> **Status:** Stable
-> **Normativity:** Normative method guidance within SIE; examples are constructed and non-normative.
->
-> **Primary working result:** qualified results for the semantic-integration uses affected by a changed premise; an `AffectedSemanticUseRevalidationAccount@Change` assembles them when a receiving use needs a common account.
-
-### SIE.11:1 - Problem Frame
-
-**Use this when** a relied-on source definition, model commitment, identifier meaning, mapping premise, or interface interpretation changes and the integration's continued use needs a decision. A familiar warning sign is an unchanged API field that now answers a different question.
-
-Start by comparing the earlier and later meaning at the receiving question. A compatible documentation move can finish with a reference repair. A changed meaning can require repair or renewed validation of the integration results that relied on it.
-
-The object is the affected semantic reliance and its consequences for receiving uses. The gain is a justified continuation, repair, narrowed use, or scoped unresolved result. To assert that all uses remain unaffected, establish adequate coverage of the relevant uses and their reliance.
-
-Use the applicable domain Method directly for a known operational change that does not alter a relied-on source or semantic premise. If one already identified use is the whole question, resolve that use directly with the relevant domain Method and A.10 reliance guidance. A.10.1 is needed when affected uses must be discovered across a scope.
-
-### SIE.11:2 - Problem
-
-A source update can be treated as harmless because the schema still parses, or as universally disruptive because its version changed. Either response misses the actual reliance. Some consumers use a definition that changed; others use a different proposition from the same source; still others are merely mentioned in nearby records.
-
-Indiscriminate revalidation consumes work without settling those differences. An incomplete search can create the opposite error: one repaired mapping is reported as proof that the entire integration remains valid.
-
-### SIE.11:3 - Forces
-
-| Force | Tension |
-| --- | --- |
-| Selectivity | Only affected reliance needs reopening, while hidden consumers can remain dependent on changed meaning. |
-| Continuity | Matching earlier results save work, while changed assumptions can invalidate them. |
-| Coverage | A local answer can finish promptly, while a wider no-impact claim needs wider support. |
-| Authority | An integrator can repair its mappings and interfaces, while source and receiving decisions retain their owners. |
-| Evidence effort | Additional inquiry can change a decision, while unavailable or low-value information can consume the work needed for repair. |
-
-### SIE.11:4 - Solution
-
-Follow the changed proposition through actual semantic dependencies to the results and receiving uses it can alter. Complete supported branches at their proper scope. Assemble a wider account only for a receiver that needs it.
-
-#### SIE.11:4.1 - Pattern-Use Unfolding
-
-1. **Compare the relied-on meaning.** Identify what the receiving question depended on in the earlier source or premise and what the later content says. Include changed applicability, subject grain, interval, assumptions, or limits where relevant. An inaccessible later definition leaves that comparison unresolved.
-2. **Finish a compatible repair when sufficient.** If content, applicability, and access remain compatible for the use, make the needed reference repair and retain matching results. A version or URL change alone does not require every downstream Method to run again.
-3. **Find affected uses when their scope is unsettled.** Apply A.10.1 to discover actual reliance within the question's scope, using source-side and receiver-side evidence or an index that adequately covers both. Distinguish a material dependency from a mention. Retain coverage gaps that limit the intended conclusion.
-4. **Select the integration result that the change can alter.** Use the domain returns below. Follow a further consumer only when the changed result can alter its action or claim. The physical proximity of files is not a dependency rule.
-5. **Repair or revalidate that result.** Apply its defining Method to the changed premise. Reuse earlier evidence whose actual conditions still match. Return a supported continuation, repair, permitted narrower use, or scoped gap. Source truth, master identity, product release, and application decisions go to the owners of those decisions.
-6. **Return the completed branch.** Give the receiver the result it needs, with the changed premise and remaining limits where those affect reliance. A completed direct result is sufficient for its own receiving question.
-7. **Combine results when a receiver needs the wider answer.** State the covered uses, their relevant results, unresolved uses or discovery gaps, and the continuation that those results support. A broader no-impact conclusion requires the corresponding coverage; completed local branches cannot supply unexamined ones.
-
-When additional evidence is being considered, apply `C.11.DUA` to compare its attainable contribution to the receiving decision with its cost, delay, downside, and displaced work. A gap can remain a qualified gap when further inquiry cannot support a worthwhile next action; that limitation does not warrant a stronger claim.
-
-#### SIE.11:4.2 - Domain Returns
-
-| Changed reliance | Integration result to revisit |
-| --- | --- |
-| A concept, relation, or model constraint | SIE.3 model adequacy and any affected SIE.4 correspondence. |
-| Identifier meaning, scheme, grain, or interval | SIE.5 identity disposition and the results that actually use it. |
-| Source-claim scope or interpretation | SIE.6 composition, conflict, or non-comparability result. |
-| A transformation premise | SIE.7 mapping and its affected outputs. |
-| Availability, permissions, freshness, or service conditions | SIE.8 realization choice or SIE.9 receiving interface, according to the changed condition. |
-| Receiving meaning or acceptance condition | SIE.9 interface contract and the corresponding SIE.10 validation. |
-
-This table locates the defining result; the actual dependency determines which returns are needed and their useful order.
-
-#### SIE.11:4.3 - Record the Result
-
-For a direct repair, use the result already needed by its consumer. For a common account, retain the following content at the scope the receiver needs:
-
-| Account position | Receiving content |
-| --- | --- |
-| Change and reliance | Earlier relied-on meaning, later meaning, and the affected question. |
-| Covered uses | Actual dependencies and the basis for the stated discovery scope. |
-| Direct results | Completed repairs, revalidation, permitted continuation, or narrowed uses under their defining Methods. |
-| Unresolved reach | Unexamined or inaccessible reliance, discovery gaps, and their effect on the conclusion. |
-| Continued use | What the receiver can now rely on and which changed conditions would reopen it. |
-
-The account summarizes its constituent results. It does not serve as a circular input that those results must await before they can be completed.
-
-#### SIE.11:4.4 - What Changes in Practice
-
-The maintainer can say which interface meaning changed, which mapping or identity result was revisited, and what can continue. A corrected local reference can finish immediately. A broader claim remains bounded by the uses actually discovered and assessed.
-
-### SIE.11:5 - Archetypal Grounding
-
-#### SIE.11:5.1 - Compatible Reference Repair
-
-A publisher moves a vocabulary definition to a new documentation address. The integrator can access both the relied-on content and its new location. The definition, applicability, and access needed by the mapping remain compatible.
-
-The integrator updates the reference used by that mapping. Its existing qualification still answers the unchanged question. This is the completed result for the reference-maintenance use; no multi-use account is needed.
-
-If the later definition cannot be inspected, the same evidence cannot support this conclusion. The result then names the inaccessible comparison and the reliance it leaves unresolved.
-
-#### SIE.11:5.2 - Changed Promise Horizon
-
-A provider changes `availableToPromise` from the reservation meaning used for present availability to a promise for a future horizon. The API field and its numeric type stay the same. The semantic-integration maintainer compares the two meanings and inspects the actual consumers.
-
-| Use | Reliance and result |
-| --- | --- |
-| Present-availability endpoint | Its mapping treated the quantity as answering “available now”. That premise changed. Repair the mapping and interface meaning, or withhold that answer until a qualified present-time source is supplied. SIE.10 checks the supported receiving result. |
-| Future planning view | It can potentially use the new quantity when it exposes the horizon and the receiving question agrees. Validate those conditions instead of assuming that every use must stop. |
-| Descriptive product catalogue | Its definitions and product descriptions do not consume the changed quantity. Where that independence is established, retain its matching result. |
-| A consumer with unavailable interpretation | The maintainer cannot determine how it uses the quantity. Return that scoped uncertainty; the other completed branches retain their own results. |
-
-If the service owner needs an integration-wide continuation decision, the account combines those results and the remaining uncertainty. It does not state that all uses are unaffected. The provider controls its source definition; the integrator controls the supplied semantic interface; each application owner determines whether the qualified answer is adequate for its decision.
-
-### SIE.11:6 - Bias-Annotation
-
-| Lens | Likely drift | Repair |
-| --- | --- | --- |
-| Governance | The integration maintainer appears to authorize the application's decision. | Return the qualified integration result to the receiving decision owner. |
-| Architecture | Every linked component is treated as an affected consumer. | Follow the changed proposition through dependencies that can alter results. |
-| Ontology/Epistemology | An unchanged field name is read as unchanged meaning. | Compare the actual definition, applicability, and receiving interpretation. |
-| Pragmatics | All validation restarts after every source version change. | Retain matching results and finish sufficient direct repairs. |
-| Didactics | A list of completed checks looks like complete coverage. | State which uses the evidence covers and preserve unresolved reach. |
-
-### SIE.11:7 - Conformance Checklist
-
-- [ ] The compared change concerns a premise used by an identified receiving question.
-- [ ] Compatible reference repair can complete without a wider account.
-- [ ] Discovery, where needed, supports the stated scope and distinguishes dependencies from mentions.
-- [ ] Each affected integration result uses its defining Method.
-- [ ] Reused evidence still matches its actual conditions.
-- [ ] Independently supported branches finish at their own scope.
-- [ ] A common account has a receiving use and preserves unresolved coverage.
-- [ ] A wider no-impact claim has support for the uses it covers.
-
-### SIE.11:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Repair |
-| --- | --- |
-| Schema compatibility as semantic compatibility | Compare the question answered by the field, including its horizon and applicability. |
-| Every reference occurrence requires revalidation | Establish whether the result relies on the changed proposition. |
-| One repaired branch clears the whole integration | Bound the conclusion by discovered and assessed uses. |
-| Summary required before its constituent decisions | Complete direct domain results first and summarize only when a receiver needs it. |
-
-### SIE.11:9 - Consequences
-
-Supported uses can continue while affected branches receive focused repair. Dependency evidence becomes useful because it points to a changed receiving result. Local completion no longer waits for an unnecessary integration-wide account.
-
-Finding hidden reliance and interpreting source changes can require domain and receiver participation. A wider assurance claim may remain unavailable while an actual consumer or later definition is inaccessible. The result preserves that limitation without erasing completed branches.
-
-### SIE.11:10 - Architectural Rationale
-
-The changed proposition, rather than the changed carrier, determines semantic impact. Direct domain Methods decide the affected result; discovery determines where those questions arise. Keeping those contributions distinct permits reuse, independent completion, and limits on wider conclusions.
-
-### SIE.11:11 - SoTA-Echoing
-
-The practice question is which receiving uses must change when one semantic premise has changed and the affected scope is still unsettled. In §5.2, both the present-availability endpoint and other consumers exist; knowing the changed field alone does not settle their reliance. The selected line combines A.10/A.10.1's premise comparison and scoped discovery with the integration-specific returns in §4.2.
-
-The serious alternative is a bounded full regression: identify the same receiving scope, update the tests to the new source meaning, and revalidate every registered use in it. This can be preferable when the suite is small and inexpensive or a reliable dependency analysis would cost more. It is not merely rerunning old tests against an unchanged schema.
-
-| Answer to the same multi-use horizon change | Work and evidence at the same scope | Selection and accepted trade-off |
-| --- | --- | --- |
-| Discover changed reliance and revalidate affected results | Compare the two meanings, inspect source-side and receiver-side dependencies, qualify coverage, and retest results that rely on the changed horizon. Keep applicable evidence for the independent catalogue. | **Adopt** A.10/A.10.1 in §4.1.1–3/5–7; **adapt** §4.2 and §5.2 to semantic model, mapping, interface, and validation results. This avoids repeating the catalogue's unrelated checks and lets supported branches finish. It spends effort establishing dependencies and leaves an inaccessible consumer unresolved. |
-| Revalidate every identified use in the same receiving scope | Make the same meaning and coverage comparison, then execute the appropriate receiving-use checks for every member, including those ultimately found independent. | Retain this alternative when those checks are cheaper or more dependable than selective impact analysis. It may reduce reliance on a detailed dependency model, but can repeat unaffected checks and delay a common release. It still cannot clear an unknown consumer or infer meaning from schema compatibility. |
-
-For the worked horizon case, the established catalogue independence and separable endpoint results justify selective revalidation. The accepted trade-off is the work needed to establish that independence and the explicit limit on the unknown consumer; no universal cost or completeness advantage is claimed. §4.1.7 prevents local completions from being mistaken for a wider no-impact result. For one already known use, the direct domain result remains sufficient under §1.
-
-[LOT4KG](https://lot.linkeddata.es/LOT4KG/) supplies a current candidate line for changes that propagate between an ontology, mappings, graph content, constraints, and validation. **Adapt** those relationships in §4.1.4–5 and §4.2 when a KG realization is selected. They help locate which integration result needs work; they do not choose source truth, application action, or a universal regression policy. For other realizations, the same return question is answered from their actual semantic dependencies. **Reject** a changed version alone as evidence that every use failed, and an unchanged carrier alone as evidence that every use passed.
-
-Reopen this comparison when one actual affected use was missed, when a dependency or coverage claim is defeated, or when the cost of qualifying selective impact exceeds the available full receiving-use regression. Reconsider only the affected discovery and checking choice in §4.1.3–5. Changed results still require their domain evidence whichever strategy is selected.
-
-### SIE.11:12 - Relations
-
-- A.10.1 governs affected-use discovery when the scope of reliance needs to be found.
-- SIE.2 supplies the source meaning, edition, authority, and access premises used in the comparison.
-- SIE.3–SIE.9 supply the domain results located in §4.2; SIE.10 supplies validation for the affected receiving claim.
-- SIE.12 supplies the module dependencies and material-change arrangements of an actual commons.
-- Domain source owners, MDM, SYSE, operational providers, and receiving applications retain their respective decisions.
-
-### SIE.11:End
-
-## SIE.12 - Govern Modular Semantic Commons without Universal Authority
-
-> **Type:** Method pattern
-> **Status:** Stable
-> **Normativity:** Normative method guidance within SIE; examples are constructed and non-normative.
->
-> **Primary working result:** a `ModularSemanticCommonsAccount@Community` describing how actual users maintain and rely on shared semantic modules, their dependencies, decisions, and releases.
-
-### SIE.12:1 - Problem Frame
-
-**Use this when** independently governed participants depend on shared semantic modules and need an arrangement for maintaining them. A typical failure is a changed shared term whose consumers cannot determine who could approve the change, which meaning their interface uses, or how to migrate.
-
-Start with one module and the uses that actually depend on it. Establish its scope, who can decide its content and release, and how its users can obtain an identifiable maintained edition. The first useful result is an agreement through which those participants can make and use a concrete module change.
-
-The object is the shared maintenance and reliance arrangement for semantic modules. The gain is continued reuse with explicit local commitments, contribution rights, dependencies, and change consequences. A compatibility claim covering additional users needs support for those users' relevant reliance.
-
-A team or a pair maintaining one interface can use its ordinary model and interface agreement when that suffices. A repeated file or shared repository alone does not establish a commons that needs this Method.
-
-### SIE.12:2 - Problem
-
-Reusable semantic assets acquire users outside their original project. A term, class, relation, or mapping then carries assumptions into interfaces maintained by other participants. Changes can break those assumptions even when the shared file remains available.
-
-One response is to require every participant to adopt one centrally controlled model. Another is to allow local changes without a recoverable relation to the shared meaning. Both can defeat useful reuse: the first can suppress necessary domain distinctions, while the second makes compatibility impossible to assess.
-
-### SIE.12:3 - Forces
-
-| Force | Tension |
-| --- | --- |
-| Shared meaning | Common modules reduce repeated work, while participants retain distinct purposes and source authority. |
-| Local development | Extensions can answer local questions, while consumers need to know which shared commitments still hold. |
-| Decision rights | Maintainers need power to release a module, while contact or repository access alone cannot establish that remit. |
-| Stability | Identifiable meanings support reliance, while mistakes and changed requirements need correction. |
-| Participation | Open contribution can improve coverage, while unresolved proposals still need a usable decision path. |
-
-### SIE.12:4 - Solution
-
-Define the smallest shared module arrangement that serves the actual users. Make its semantic scope, decisions, dependencies, and releases usable in their integration work. Preserve local modules and disagreement where convergence is unnecessary or unsupported.
-
-#### SIE.12:4.1 - Pattern-Use Unfolding
-
-1. **Identify the shared use.** Name the users and questions that depend on the module. Locate the semantic content they share and the local distinctions they still need. If the actual need is only one interface agreement, complete that agreement through the relevant SIE Methods.
-2. **Set module boundaries.** State the module's domain, concepts and relations, intended uses, material exclusions, and relation to local extensions. Use SIE.3 for content that needs model development and SIE.4 for qualified correspondences between different module meanings.
-3. **Establish identification and dependencies.** Choose namespaces or identification practices that let consumers recover the intended term or module meaning. Identify editions and the dependencies each supported use needs. A permitted version range must have a semantic compatibility basis for its claimed use.
-4. **Assign the decisions and communication.** State who may propose changes, decide module content, release an edition, resolve a disagreement under the community's rules, and communicate with users. Record the actual remit of each responsibility. A source owner retains its source meaning and issuance authority.
-5. **Make contribution workable.** Give a proposer enough guidance to supply the changed meaning, rationale, examples, affected modules, and known consumer consequences. Route the proposal to the people authorized to decide it. Keep an unresolved disagreement explicit and permit a scoped local extension or alternative module when it can serve its users.
-6. **Prepare the release for its consumers.** Identify material semantic changes and use SIE.11 for affected reliance. Provide the edition, access, dependency conditions, and migration or deprecation information needed by those users. Distinguish a clarification from a changed meaning; preserve a way to identify the earlier meaning when consumers still rely on it.
-7. **Notify and maintain at the agreed scope.** Give affected users notice that permits the action required by their dependency and the community agreement. Maintain a responsive contact and a workable path for corrections. An urgent correction may require immediate qualified publication and notification; describe the resulting limits.
-8. **Return the usable arrangement.** Show how the named participants can obtain a module, propose a change, decide and release it, and interpret the effect on their supported uses. An unresolved decision right or dependency limits the part of the commons that can be claimed as governed.
-
-These responsibilities can fit a small agreement for a small commons. Broader participation adds work only where additional semantic dependence or decision needs arise.
-
-#### SIE.12:4.2 - Record the Result
-
-| Arrangement position | Content used by participants |
-| --- | --- |
-| Shared module and users | Semantic scope, supported uses, and the participants who depend on it. |
-| Local relationship | Extensions, maintained correspondences, disagreements, and the commitments claimed across module boundaries. |
-| Identification and dependencies | Namespaces or equivalent identifiers, recoverable editions, access, and dependency or compatibility conditions. |
-| Decisions and communication | Proposal, content, release, dispute, and contact responsibilities at their actual remit. |
-| Change and continued use | Material-change assessment, notices, correction, migration, deprecation, and maintained access needed by consumers. |
-
-Refer to existing module definitions and working agreements when they supply this content. The account makes the arrangement recoverable; it need not reproduce every module or introduce a separate record for each responsibility.
-
-#### SIE.12:4.3 - What Changes in Practice
-
-A user can identify the meaning and edition its interface consumes and find the decision needed for a proposed change. Maintainers can release a scoped improvement while preserving the commitments they claim to retain. Participants can keep different local meanings through explicit module boundaries and correspondences.
-
-### SIE.12:5 - Archetypal Grounding
-
-#### SIE.12:5.1 - Equipment Classes Shared by Three Organizations
-
-Two manufacturers and a service partner exchange service observations using a shared equipment-classification module. Each manufacturer also has local classes needed for its own products.
-
-| Arrangement | Concrete use |
-| --- | --- |
-| Shared core | Describes the equipment categories needed to interpret the service observations. |
-| Local modules | Retain product-specific distinctions and identify their relation to the shared core. |
-| Correspondences | State the qualified relations between local and shared classes; different meanings remain visible. |
-| Content decision | The agreed maintainers decide changes to the shared module within its stated scope. |
-| Release decision | The participant authorized to release the module publishes an identified edition and its dependency conditions. |
-| Contact | A reachable participant receives questions, communicates decisions, and helps route disputes. |
-| Source authority | Each manufacturer retains the authority for its product descriptions and issued source claims. |
-
-A participant proposes changing a shared class from “equipment with a replaceable drive” to “equipment serviced through a replaceable drive module.” The second definition changes the classification criterion. Existing service queries can depend on the first meaning.
-
-For this constructed agreement, the maintainers retain the earlier class and introduce a distinct class for the new criterion. The illustrative identifier `equip:DriveReplaceable` continues to mean “equipment with a replaceable drive”; `equip:DriveModuleServiceable` means “equipment serviced through a replaceable drive module.” The second module edition contains both definitions and leaves the earlier edition accessible. It asserts no equivalence between the classes.
-
-The manufacturers' qualified product descriptions supply these discriminating cases:
-
-| Equipment | Earlier class | New class |
-| --- | --- | --- |
-| X: its drive can be replaced as a separate part; it has no replaceable drive service module. | Included: the drive is replaceable. | Excluded: module replacement is not its service arrangement. |
-| Y: its drive can be replaced separately, and the supported service arrangement also provides a replaceable drive module. | Included. | Included under the module-service criterion. |
-
-SIE.11 follows the changed classification need to the actual queries. Two consumer outcomes complete the illustrative transition:
-
-- The service partner changes its receiving question to module-replacement planning. It adopts `equip:DriveModuleServiceable`, updates the relevant correspondence and query, and verifies that Y is included and X excluded. The receiving owner accepts that scoped result; SIE.10 validates its integration premises.
-- Manufacturer A retains its spare-drive query against `equip:DriveReplaceable`. Its required meaning and the qualified X/Y results remain unchanged, so it retains matching evidence for that use. Adopting the new class is not a prerequisite for continuing this query.
-
-The participant authorized to release the module publishes the identified edition with those definitions, dependency conditions, and migration information. Contact supplies the notice; the content decision, product-source claims, and receiving decisions keep the separate remits shown above. The two completed consumer results do not establish migration by every other user.
-If the two manufacturers require incompatible local criteria, the commons can retain scoped local modules and their qualified correspondences. No broader equivalence is asserted merely to make the shared diagram simpler.
-
-#### SIE.12:5.2 - A Sufficient Interface Agreement
-
-Two providers agree to expose separately attributed `on hand` and `available to promise` values. They have no additional users maintaining a shared module.
-
-Their agreement identifies the meanings, source owners, interface responsibilities, and change conditions. SIE.3 and SIE.9 can supply the model and interface results. Those results complete the current need. A commons arrangement becomes useful if independently maintained shared modules and their users create a further maintenance problem.
-
-#### SIE.12:5.3 - Urgent Semantic Correction
-
-A shared mapping incorrectly interprets a quantity's unit, and a supported interface can return a wrong answer. The authorized maintainer corrects or withdraws the affected mapping according to the community's rules, identifies the affected edition, and notifies its consumers. The notice explains the correction and the supported continuation.
-
-The completed action is an urgent qualified correction with notification. Earlier users' unresolved reliance remains visible for SIE.11; the action cannot establish that every consumer has already migrated.
-
-### SIE.12:6 - Bias-Annotation
-
-| Lens | Likely drift | Repair |
-| --- | --- | --- |
-| Governance | A listed contact is treated as the owner of every semantic decision. | State content, release, dispute, communication, and source responsibilities at their actual remits. |
-| Architecture | A single large model replaces useful local modules. | Start with the shared uses and retain local distinctions through scoped dependencies and correspondences. |
-| Ontology/Epistemology | A stable label conceals a changed classification criterion. | Compare meanings and examples; keep earlier and replacement meaning identifiable. |
-| Pragmatics | A small interface acquires unnecessary community machinery. | Complete the local agreement when that is the actual shared need. |
-| Didactics | A version number is read as a guarantee of compatibility. | State the semantic basis and receiving scope of compatibility. |
-
-### SIE.12:7 - Conformance Checklist
-
-- [ ] Actual users and their shared-module reliance justify the arrangement.
-- [ ] The shared scope and local extensions preserve the commitments they claim to use.
-- [ ] Consumers can identify the model meaning, edition, access, and applicable dependencies.
-- [ ] Proposal, content, release, dispute, contact, and source responsibilities are distinguishable where they matter.
-- [ ] A material change has a usable decision and affected-consumer path.
-- [ ] Identification, notice, migration, and deprecation follow the chosen rules and actual use consequences.
-- [ ] A local interface can finish without creating an unnecessary commons.
-- [ ] Unresolved rights or reliance limit the corresponding claimed arrangement.
-
-### SIE.12:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Repair |
-| --- | --- |
-| Shared repository treated as governance | Establish the decisions and dependency conditions actual users need. |
-| Contact metadata treated as decision authority | Identify who may decide content and releases and at what scope. |
-| Silent meaning replacement | Expose the changed criterion, identification treatment, and consumer consequences. |
-| Mandatory convergence of incompatible meanings | Retain scoped alternatives and the correspondences that are actually supported. |
-| Announcement treated as completed migration | Distinguish notification from each affected consumer's result. |
-
-### SIE.12:9 - Consequences
-
-Shared modules can evolve while their users retain identifiable meanings and workable returns. Local development remains possible, and a community can decide changes without claiming authority outside its remit.
-
-The arrangement costs maintenance, communication, and change assessment. Those costs increase with real dependency and participation. Some proposals remain local or unresolved when shared convergence cannot be justified.
-
-### SIE.12:10 - Architectural Rationale
-
-A commons is useful through the semantic commitments its users share and the decisions they can actually make. Module boundaries preserve the scope of those commitments. Identifiable meanings and dependencies let users determine how a change affects their work; assigned rights let the relevant participants act on that result.
-
-### SIE.12:11 - SoTA-Echoing
-
-The practice question is how the three independently governed organizations in §5.1 can change their shared equipment classification while keeping supported service queries interpretable. The selected line is a scoped shared core with separately maintained local modules, explicit dependencies, identifiable meanings, and assigned content and release rights. It adapts the [OBO Foundry principles](https://obofoundry.org/principles/fp-000-summary.html) to these actual users.
-
-A serious alternative for these same users is a jointly qualified release bundle: publish the relevant shared core and local profiles as one identified, compatible combination. This also preserves source authority and can retain older supported editions. It offers one combination to qualify instead of asking every consumer to select compatible module editions; it need not impose a universal ontology.
-
-| Arrangement for the same equipment-class change | Comparable effort and gain | Selection and accepted trade-off |
-| --- | --- | --- |
-| Shared core with independently maintained local modules | Examine the same changed criterion, equipment counterexamples, mappings, and receiving queries. Qualify the affected module interfaces and state the editions each supported use can combine. An unchanged local module can remain on its supported basis. | **Adapt** §4.1.2–3/5–7 and §5.1. Separate module maintenance preserves the participants' local distinctions and lets a scoped change proceed without constructing another joint bundle. It requires explicit dependency and compatibility evidence; independent version numbers alone are insufficient. |
-| One jointly qualified bundle of the relevant core and profiles | Use the same meanings and cases and reuse unchanged component evidence, then qualify and identify the supported combination. Coordinate its release and continued support with the three participants. | Retain this alternative when consumers need a common deployment combination or the participants can qualify it more economically than separate compatibility claims. It simplifies edition selection but adds joint-release coordination, including when only one component changes. |
-
-For §5.1's independently owned local classifications, the modular arrangement is selected to preserve useful local change and scoped reuse. The accepted cost is maintaining compatibility and reliance evidence at the module interfaces. A joint bundle may be better when the shared receiving use actually requires it; fewer files or a central release number cannot decide the comparison. A pair needing only one interface remains the distinct sufficient-agreement case in §5.2, not the rival used to justify this commons.
-
-The source contributions change particular responsibilities:
-
-| Source and role | Operative move and transfer limit |
-| --- | --- |
-| OBO Foundry principles supply the selected commons-practice line. | **Adapt** actual users, collaboration, modular reuse, and maintained access in §4.1.1–2/5/8. OBO participation criteria keep their community scope; they do not prescribe the release arrangement of these three organizations. |
-| OBO [term stability](https://obofoundry.org/principles/fp-019-term-stability.html) constrains either arrangement. | **Adapt** §4.1.3/6 and §5.1 so a materially changed criterion remains distinguishable from the earlier meaning under the chosen identification rules. **Reject** silent replacement behind a familiar label. |
-| OBO [contact responsibility](https://obofoundry.org/principles/fp-011-locus-of-authority.html) supplies a communication contribution. | **Adapt** §4.1.4/7 to a reachable contact and mediation path. Assign content and release rights separately; contact alone establishes neither. |
-| OBO [change notice](https://obofoundry.org/principles/fp-013-notification.html) constrains continued reliance. | **Adapt** §4.1.6–7 to actual consumer action and the community agreement. A community-specific notice interval does not settle another commons' timing, and notification does not prove migration. |
-| The public [ISO/IEC 21838-1](https://www.iso.org/standard/71954.html) scope supplies a possible common top-level basis. | **Adapt** §4.1.2 only when that basis contributes needed coherence. It decides neither module maintenance nor the release and versioning arrangement compared above. |
-
-Reopen the arrangement comparison when one supported use requires a joint edition that separate compatibility claims cannot economically supply, when a mistaken module-dependency claim breaks a receiving query, or when changed participant rights prevent the selected release path. Reconsider the affected module combination and §4.1.3–7. A new local distinction alone does not require replacing the entire commons.
-
-### SIE.12:12 - Relations
-
-- SIE.3 develops or qualifies module content; SIE.4 establishes correspondences between different meanings.
-- SIE.5 retains identifier authority and grain when identity is actually a premise.
-- SIE.9 supplies the receiving interfaces that consume shared modules.
-- SIE.11 follows material semantic change to affected results and users; SIE.10 supplies their integration validation.
-- Domain authorities retain source meanings and claims. A.3.1.MI contributes Method introduction or revision when the community is changing how it works.
-
-### SIE.12:End
-
-
-## SIE.13 - Construct a Semantic Integration for a Named Receiving Use
-
-> **Type:** Method pattern
-> **Status:** Stable
-> **Normativity:** Normative method guidance within SIE; examples are constructed and non-normative.
->
-> **Primary working result:** a `SemanticIntegrationPackage@Use` whose required semantic contributions, implementation and evidence support one receiving use together, or a bounded partial result, unresolved question or stop that states what the receiver can now do.
-
-### SIE.13:1 - Problem Frame
-
-**Use this when** a query, decision or operation needs separately governed information to work together, but obtaining the individual meanings, correspondences or mappings still leaves the receiving answer unavailable. A team may already have good source inventories, a model, mapping rules and working endpoints. The remaining question is how to connect those results, obtain the missing contributions and make an answer usable under their joint conditions.
-
-The working object is one semantic integration for a named receiving use. Its whole result is the connected package described in [SIE.Reference:4](#siereference4---the-first-whole-result): a use contract, source premises, warranted semantic relations and claim composition, mapping behavior, realization and interface, with validation of the claimed use. Identity premises and model development enter where the answer depends on them. The package can reference existing results; it need not be one document, database or graph.
-
-Start with the action the receiver must be able to perform and the information that could change that action. Compare the available contributions with what that answer requires. The practical gain is a way to choose the next useful piece of work and know when the connected result is sufficient, rather than completing every SIE pattern in numerical order.
-
-**Ordinary non-use.** Use the individual Method directly when its result finishes the question: SIE.4 can settle one correspondence, SIE.8 can reject a prohibited realization, and SIE.10 can identify a decisive defect in a supplied interface. An already adequate package can be used without reconstructing it. SIE.13 is needed when those local results still have to be made usable together. It does not select product configuration, establish master-data authority, operate a pipeline, authorize a purchase or accept a physical inspection result.
-
-### SIE.13:2 - Problem
-
-Local correctness does not compose automatically. A relation may be true but too lossy for the intended substitution. A mapping may preserve a meaning while consuming an identity disposition for another configuration. Two sources may be individually fresh yet concern different periods. Separately feasible retrievals may compete for one request allowance. A correct response can still be read as the wrong kind of claim.
-
-The opposite failure is to treat the complete repertoire as a mandatory lifecycle. A practitioner repeats qualified source work, builds an ontology that already exists, or develops an excluded realization before answering a small question. This spends effort without supplying the missing connection.
-
-Neither a list of completed tasks nor a collection of approved descriptions establishes a usable integration. Someone must determine which contributions the receiving answer depends on, whether their conditions match, what remains to obtain, and how the supplied result reaches the receiver.
-
-### SIE.13:3 - Forces
-
-| Force | Working consequence |
-| --- | --- |
-| Sufficient answer and wider reuse | The present contract bounds construction; a useful local answer need not anticipate every future consumer. |
-| Source autonomy and combined meaning | Preserve source meanings and authority while establishing the relations the receiving use actually needs. |
-| Reuse and changed conditions | Reuse a qualified result where its premises still match; a familiar result under a different interval or permission can need reopening. |
-| Local feasibility and joint performance | Include shared limits and dependencies that no component can settle alone. |
-| Useful partial result and misleading omission | Narrow only under the receiving contract, keeping excluded or unresolved branches interpretable. |
-| Assurance and acquisition cost | Obtain evidence that can settle the current claim; a decisive rejection can finish without completing unrelated positive checks. |
-
-### SIE.13:4 - Solution
-
-Construct the integration by working backward from the receiving answer and forward through the contributions that can supply it. At each connection, establish what one result permits the next operation to do, under which conditions. Obtain or repair the missing contribution, bring its result back into the combination, and test the claimed receiving use. Revisit only dependencies affected by a changed premise.
-
-The organization is conditional. Several contributions may be available already; one result can expose a different question; and construction can end with a warranted stop. The sections below explain these moves, not a compulsory sequence of completed forms.
-
-#### SIE.13:4.1 - Establish what would let the receiver continue
-
-Name the receiver's question and the next action or judgement that the answer must support. Recover the required answer claims and the circumstances in which a partial, conflicting or unavailable answer is still useful. If these are unsettled, use [SIE.1:4](#sie14---solution) to obtain the receiving-use contract. Otherwise use the supplied contract and reopen only a condition that no longer fits.
-
-Distinguish the answer from its downstream authority. “These inspection observations concern this configured feature” can be a needed integration result; “release this product” remains an engineering or quality decision. This distinction determines which premises the integration must supply and which judgement remains with the receiving decision owner.
-
-Compare the current available result with that continuation. If it already suffices, return it with its applicable limits. If only one correspondence or one failed conversion matters, obtain that result from its Method and finish the bounded question. When the receiver still lacks a usable combination, retain the whole receiving need while identifying a smaller next contribution.
-
-#### SIE.13:4.2 - Derive the required contributions from the answer
-
-Take each answer claim that can change the receiving action and ask how it would be obtained. Follow it to the source meanings, represented claims, relations and transformations it relies on. For a query row, for example, recover why the selected records belong together, what each value means, which rule produces the output, and how an unavailable or incompatible input is represented. For a semantic exchange between organizations, recover the corresponding interpretation and use of each supplied statement.
-
-Use the following returns where that dependency occurs:
-
-| The receiving answer depends on… | Contribution to obtain or reuse | What returns to the construction |
-| --- | --- | --- |
-| A source's meaning, applicability or authority | [SIE.2:4](#sie24---solution) | Qualified source-local premises and the gaps that limit their use. |
-| A distinction the available model may not express | [SIE.3:4](#sie34---solution) | Sufficient model reuse, an extension or a different model, qualified for the required questions. |
-| A relation between source meanings | [SIE.4:4](#sie44---solution) | A warranted relation, difference or incompatibility, with its permitted operations and loss. |
-| Records concerning the same entity | [SIE.5:4](#sie54---solution) | An identity disposition at the required grain and interval, retaining source identifiers and authority. |
-| Several source claims contributing to an answer | [SIE.6:4](#sie64---solution) | A qualified composition, conflict, non-comparability or unresolved branch. |
-| Executable extraction or transformation | [SIE.7:4](#sie74---solution) | Rules tied to those premises, including selection, conversion, absence, errors, loss and trace. |
-| Obtaining and presenting the result in practice | [SIE.8:4](#sie84---solution), [SIE.9:4](#sie94---solution) and the implementation supplier | A feasible realization choice, the implementation obtained from its supplier, and a receiving interface with defined interpretations. |
-
-This is a dependency account, not a demand to perform every row. For example, two already distinguished subjects can retain separately attributed claims without a cross-source identity merge. A qualified existing model can supply the required distinction without new model construction. A supplied mapping may already carry the relevant source and correspondence references.
-
-For each required contribution, determine whether it is available under the needed conditions, unavailable, or not yet qualified. An inaccessible definition, a missing distinc
