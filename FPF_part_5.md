@@ -1,69 +1,4 @@
-## OPS.18 - Control Operating Quality and Reliability
-
-> **Status:** Stable
-
-
-### OPS.18:1 - Problem frame
-
-**Use this when** an operating result may no longer meet its requirement, observed service failures exceed the agreed allowance, a recurring process changes, a lot needs acceptance or an incident raises a containment, recovery or recurrence-prevention question.
-
-Begin with the result at risk, the affected population or configuration, and the action someone is authorized to take. Select the evidence method for that question. The first useful result is a decision about the affected work, service or output, together with the next action and the evidence and conditions needed to support it.
-
-This pattern governs operating decisions about quality and reliability. A monitoring account is one input. A qualified product requirement, clinical decision, statistical method or engineering acceptance result may be another. If the question is only how to define and reconcile observations, use OPS.15. If a current response policy and adequate evidence already settle the action, apply them directly.
-
-For example, twelve nonconforming items in a sample can trigger investigation under a process-monitoring rule. A lot-disposition decision still needs its own acceptance basis. Likewise, exhausting a software service's error budget can pause discretionary changes while urgent restoration continues under the responsible authority.
-
-### OPS.18:2 - Problem
-
-Different quality questions are often compressed into one status: the process looks stable, the customer objective was met, the lot passed or the service is restored. Each statement needs different evidence and supports a different action.
-
-A dashboard can therefore look satisfactory while the actual service remains impaired. The opposite failure reacts to every fluctuation as a process change, consuming effort and destabilizing work without a suitable monitoring basis.
-
-### OPS.18:3 - Forces
-
-| Force | Practical tension |
-| --- | --- |
-| prompt response and false signals | Earlier detection can help containment while unsuitable thresholds create unnecessary interventions. |
-| stability and acceptability | A stable process can repeatedly produce results that fail the requirement. |
-| aggregate service and local consequence | A good average can hide an affected customer group or a short severe incident. |
-| restoration and causal understanding | Service may be recoverable before the cause is fully established, while recurrence prevention still needs investigation. |
-| continuity and protected conditions | Urgent recovery work requires the capability, authority and protections of its actual operation. |
-
-### OPS.18:4 - Solution
-
-#### OPS.18:4.1 - Recover the result, requirement and available action
-
-State the operating result at risk: conforming output, correct responses, timely service, availability or restored operation. Recover the relevant population, configuration, period, requirement and consequence of failure. Name the authority for continuation, containment, acceptance and restart where those decisions differ.
-
-Use the actual requirement. A product specification, an agreed service objective and a statistical control limit answer different questions. A control limit describes variation under its model. A requirement states what the result must satisfy. Recover each from its appropriate basis.
-
-If a known violation already calls for a protective action, take that action under the current authority while obtaining the missing diagnosis or recovery result. A broad data analysis is unnecessary before a response already required by the observed condition.
-
-#### OPS.18:4.2 - Select the evidence branch
-
-| Current question | Evidence method | First operating use |
-| --- | --- | --- |
-| Has a recurring process changed from its established behavior? | A suitable statistical monitor with a qualified baseline, sampling rule and response policy. | Continue observation or investigate and contain the affected process/result. |
-| Is event-based service meeting its objective? | Good/eligible event definitions, observation coverage, window, permitted loss and a response policy. | Adjust continuation or change activity under the service decision. |
-| Should a particular lot or result be accepted? | Its qualified acceptance plan, defect definitions, sampling basis and relevant risks. | Accept, reject, segregate, rework or obtain the missing acceptance result. |
-| Can an impaired service be restored or restarted? | Evidence of the failure, containment or repair, and the required restart conditions. | Restore service under the appropriate authority and continue any unresolved investigation. |
-| What prevention does an incident or near miss need? | Reconstructed events, material explanations and sufficient support for feasible protective measures. | Select and verify prevention under :4.4, retaining the limits on the causal conclusion. |
-
-Branches can be complementary. Select each because its answer changes the current action. A favorable result from one branch cannot supply the evidence required by another.
-
-For recurring variation, recover whether observations are comparable, whether the baseline is appropriate and whether the selected model fits the data. Independence, changing sample size, seasonality, clustering or rare events can change the required monitor. A simple chart should yield to a qualified statistical method when its assumptions or detection performance are inadequate. Make that request usable: supply the defect/result definition, sampling and grouping, time order, baseline provenance, plausible dependence or drift, losses from false and missed signals, and the latest useful response. Ask for the population and model to which the return applies, detection and false-signal performance at specified changes, observation burden, and a rule the operator can execute. “Use EWMA” or a new control limit without those conditions is not the needed return.
-
-For an event-based service, define the good and eligible events from the recipient's experience. Check omitted events, important subgroups and observation delay. A fast failure can require a timely alert before an end-of-window aggregate is available.
-
-For acceptance, recover the lot or item, what counts as a defect, the sampling/inspection method, and the consequences of accepting unacceptable output or rejecting acceptable output. Obtain the qualified plan where it is missing. An operating practitioner can use a supplied plan without deriving its statistical design anew.
-
-#### OPS.18:4.3 - Interpret the observation within its evidence limits
-
-Calculate the selected quantity from its declared population. Use OPS.15 when event identity, coverage, time or missing observations need repair. Preserve any consequential uncertainty in the control decision.
-
-A process-monitoring signal supports the action specified by its policy; it does not identify the cause by itself. An observation within the limits can still violate a product requirement. A capability claim needs the relevant stable-process and specification basis.
-
-An error budget expresses permitted service loss for a stated objective and population. Compare observed loss with that allowance, then apply the authorized policy. Protected safety, human or clinical conditions remain applicable regardless of budget remaining.
+rmitted service loss for a stated objective and population. Compare observed loss with that allowance, then apply the authorized policy. Protected safety, human or clinical conditions remain applicable regardless of budget remaining.
 
 A sample acceptance result supports the named lot decision under its plan and risks. It does not establish that every item conforms, that the process is stable or that a known failure mechanism has been corrected.
 
@@ -224,7 +159,7 @@ The practice question is how to control operating quality and reliability from e
 | [SRE service objectives](https://sre.google/workbook/implementing-slos/), [error-budget policy](https://sre.google/workbook/error-budget-policy/) and [alerting on SLOs](https://sre.google/workbook/alerting-on-slos/) | Relate user-relevant observed loss to an agreed action and timely detection, instead of using infrastructure availability alone. | The service case adopts the loss calculation and policy relation. Local targets, exceptions, authority and restart evidence are supplied for the actual service. |
 | Ries, *The Lean Startup* (2011), chapter 11; [Lean Enterprise Institute, Five Whys](https://www.lean.org/lexicon-terms/5-whys/); [Google SRE, Postmortem Culture](https://sre.google/sre-book/postmortem-culture/) (2016) | Recover contributing conditions and assign supported prevention, instead of stopping at the first symptom or treating a question count as causal proof. | Sections 4.4 and 5.5 adapt incident reconstruction, knowledgeable participation, countermeasure selection and follow-up. The historical accounts and practice guidance do not prove a particular causal chain or a recurrence reduction; those claims need their own evidence. |
 
-The NIST handbook provides standing technical models; retrieval dates do not make them new methods. The SRE Workbook supplies software-service guidance and a dated 2018 policy example. Their contributions are adapted to the stated operating decisions.
+The NIST handbook provides standing technical models. The SRE Workbook supplies software-service guidance and a dated 2018 policy example. Their contributions are adapted to the stated operating decisions.
 
 For an individual known failure, immediate qualified containment can be the stronger response than developing a new statistical monitor. For recurring uncertain behavior, a designed monitor can reduce reactive disturbance and improve timely detection. Reopen the selected method when the population, baseline, loss consequence, detection need or authorized policy changes.
 
@@ -297,7 +232,7 @@ Identify the actual or intended Work whose relations matter to the decision. Che
 
 For actual Work, preserve each independently supported Work whole and identify any supported parts or episodes separately. Record precedence, succession, or overlap only as relations among the identified Work. For intended Work, keep the `WorkPlan` and its conditions distinct from performed Work. Shared performers, timestamps, resources, labels, or diagrams do not establish parthood.
 
-An admission–processing–inspection–delivery order can be real for one case while service coordination and improvement Work overlap it as separate wholes. Record both facts. Do not turn all concurrent activity into one process or all ordered activity into organization levels.
+An admission–processing–inspection–delivery order can be real for one case while service coordination and improvement Work overlap it as separate wholes. Record both facts.
 
 #### OPS.19:4.3 - Select the structures that can reverse the choice
 
@@ -305,7 +240,7 @@ Select only the subjects, Work, Methods, resources, commitments, accounts, autho
 
 Keep every process diagram, board, event log, financial model, and dashboard separate from what it represents. State what the representation preserves, what it omits, and which current decision uses it. Use `C.32.MWA` when a general synthesis across non-isomorphic practice structures is needed; its result is architecture evidence, not the operating decision returned here.
 
-Inspect a capable existing integrated account before assembling another. It may already preserve subjects, participants, production and coordination, resource calendars, promises and evidence. Reuse its supported results and add only a missing relation whose answer can reverse the choice. Count the cost of keeping that addition current, including specialist returns; a more elaborate cross-scale model is not inherently better.
+Inspect a capable existing integrated account before assembling another. It may already preserve subjects, participants, production and coordination, resource calendars, promises and evidence. Reuse its supported results and add only a missing relation whose answer can reverse the choice. Count the cost of keeping that addition current, including specialist returns.
 
 A compact working account can use these positions:
 
@@ -358,7 +293,7 @@ Send the result to `OPS.16` only when it changes a feasible Method trial or prot
 
 The practitioner should be able to state the conflict, alternatives, decision, and reopen condition in a brief account. Add structural detail only when it changes feasibility, consequence, authority, or evidence reach.
 
-Recognition is the ability to spot when a local operating choice is exporting harm or consuming another scope's protected condition. Assurance requires supported Work and relation claims, qualified consequences, current authority, and explicit evidence limits. A larger model, more measures, or a cleaner diagram supplies none of those by itself.
+Recognition is the ability to spot when a local operating choice is exporting harm or consuming another scope's protected condition. Assurance requires supported Work and relation claims, qualified consequences, current authority, and explicit evidence limits.
 
 What changes in practice: the operator stops asking which local measure should win and instead records which simultaneous results can reverse the choice, compares feasible arrangements, protects current conditions, and returns one authorized action or exact unresolved conflict.
 
@@ -380,7 +315,7 @@ The local utilization proposal starts all four ready packages and therefore cons
 
 Compare a capable bounded integrated arrangement: its transaction account identifies the package request, promise, result and receiver; its schedule distinguishes test, incident and coordination Work, the six rig-hours, specialist E27 and the repeat reserve. This arrangement already yields two packages plus the two-hour repeat. OPS.19 does not add that arithmetic or need a new enterprise model. If the same arrangement also carries the third package's qualified financial horizon and later agreement, the unresolved fourth-package disposition and E27's recovery protection, reuse its complete return.
 
-Where only the resource schedule is current, the needed addition is those exact receiving constraints. Their owners confirm the third package's supported deferral and the absence of qualified specialist relief; the fourth package remains unresolved. These facts defeat an extension and keep the Method trial closed. Mapping them to the schedule costs source consultation, horizon checking and later refresh. That cost is warranted here because the proposed extension would consume a protected condition, not because multiple diagrams are desirable.
+Where only the resource schedule is current, the needed addition is those exact receiving constraints. Their owners confirm the third package's supported deferral and the absence of qualified specialist relief; the fourth package remains unresolved. These facts defeat an extension and keep the Method trial closed. Mapping them to the schedule costs source consultation, horizon checking and later refresh. That cost is warranted here because the proposed extension would consume a protected condition.
 
 `OPS.19` returns a bounded cross-scale reconfiguration: preserve incident coverage and E27's recovery; complete the two selected packages and reserve the possible two-hour repeat inside six rig-hours; defer the third package to its qualified later slot; hold the fourth package's start and return its later disposition as unresolved because no qualified priority, acceptance-window, or financial premise selects it; and keep the Method trial closed until service recovery, support, permission, and trial conditions are current. Reopen if qualified relief and access become available, the financial horizon or acceptance premise changes, a qualified fourth-package disposition basis returns, or the incident or service result changes.
 
@@ -462,7 +397,7 @@ The competent comparator in section 5.1 is a constructed arrangement using those
 
 The integrated material, information and financial model of [Perez et al. (2023)](https://doi.org/10.1016/j.compchemeng.2023.108363) is another serious source line for coupled decisions. Its published scope does not make its complete optimization construction an implemented supplier here. A more detailed model can be worth its data and maintenance cost when resource interactions repeatedly change the schedule; it is not necessary for the simple arithmetic in this case. `C.32.MWA` supplies general structure selection and synthesis, while the operation retains its actual allocation, service obligations and authority.
 
-The full incremental burden of the OPS synthesis is recovering missing owner results, aligning their subjects and horizons, checking that one benefit has not displaced another protected use, and maintaining the resulting correspondence. It can lose to a mature integrated practice that already does this. TameFlow's distinct operational, financial, informational and human concerns and the historical constraint-accounting sources help expose moved burdens, but none establishes a universal financial objective or a school-wide advantage. Reopen when a missing relation reverses an actual decision, a source assumption ceases to fit, or a simpler incumbent preserves the same commitments, protections and truthful unresolved remainder at lower total effort.
+The full incremental burden of the OPS synthesis is recovering missing owner results, aligning their subjects and horizons, checking that one benefit has not displaced another protected use, and maintaining the resulting correspondence. It can lose to a mature integrated practice that already does this. TameFlow's distinct operational, financial, informational and human concerns and the historical constraint-accounting sources help expose moved burdens. Reopen when a missing relation reverses an actual decision, a source assumption ceases to fit, or a simpler incumbent preserves the same commitments, protections and truthful unresolved remainder at lower total effort.
 
 ### OPS.19:12 - Relations
 
@@ -485,7 +420,7 @@ The full incremental burden of the OPS synthesis is recovering missing owner res
 
 Use this Method when an operation must continue or change enacted practice across a bounded population of Operations practitioners. Typical signs are that a method's author or coach will leave, two shifts use the same carrier differently, an operating rule is visible but not followed independently, or a local improvement must survive handover without becoming a compulsory rollout.
 
-The first useful result is a bounded cultural account and a supported `continue`, `revise`, `branch`, `replace`, `stop`, or `unknown` decision. Name the Operations Management Discipline or smaller practice, practitioner population, operating setting, period and qualification window, and the exact admitted Method or status-preserved candidate/observed-practice input. State one testable cultural claim with its value, participants, applicability, positive and failed cases, current evidence and limits. Sufficient available grounds can finish the account; credible action-changing explanations remain visible, and a new intervention or observation is selected only for a useful attainable contribution.
+The first useful result is a bounded cultural account and a supported `continue`, `revise`, `branch`, `replace`, `stop` or `unknown` decision. Name the Operations Management Discipline or smaller practice, practitioner population, operating setting, period and qualification window, and the exact admitted Method or status-preserved candidate/observed-practice input. State the cultural claim with its participants, applicability, test and available evidence. Use an existing predicate when it answers the question; develop a new one only when the needed relation is missing. Sufficient grounds can finish the account. Retain credible action-changing explanations, and select a new intervention or observation only for a useful attainable contribution.
 
 Use `OPS.16` for one operating Method trial and local Method-change decision. Use `OPS.17` to compare or refresh a repertoire of operating Methods. Use `OPS.19` when simultaneous Work across cases or scales must first be reconciled. A publication, training event, tool rollout, local project decision, or one successful service episode stays with its direct owner unless a bounded population relation is also current.
 
@@ -497,15 +432,15 @@ Recognition concerns continuation across practitioners. Assurance supports the s
 
 Operations depend on practices that cross shifts, sites, providers, and generations of practitioners. Readiness checks, incident stops, acceptance rules, recovery routines, and case-specific judgment can disappear when one experienced person leaves, or persist only as a card that no longer guides actual Work.
 
-Visible activity can overstate continuity. Handover attendance establishes participation in that event; receiving enactment requires evidence of the receiver's independent operating Work. Retention after support ends and a causal service effect need their own observations. A carrier or usage count may help find those observations, but cannot replace them.
+Visible activity can overstate continuity. Handover attendance establishes participation in that event; receiving enactment requires evidence of the receiver’s operating Work under the conditions intended for that use. Keep support that belongs to the practice. Independence from a coach, retention after a specified interval or support change, and a causal service effect are stronger claims with their own evidence needs. A carrier or usage count may help locate those observations.
 
 The Operations question is practical and bounded: which relation concerning one practice is supported in this practitioner population, what may explain its positive and failed cases, and what continuation or change is justified now? A further intervention or observation earns its place from what it can change in that decision or warranted claim.
 
 ### OPS.20:2 - Problem
 
-A team wants useful operating practice to continue and harmful or stale practice to change. It often responds with training, publication, a required field, or a tool rollout because those actions are visible and easy to count. If the team cannot state the value, participants, applicability, positive case, and failed case for one cultural predicate, those activities cannot show what changed.
+A team wants useful operating practice to continue and harmful or stale practice to change. It often responds with training, publication, a required field or a tool rollout because those actions are visible and easy to count. To determine what changed, identify the relation actually claimed, its participants and applicability, and apply its test to the available evidence.
 
-Collapsing the practice, its description and the population claim also hides what remains unknown. A local successful use may be established while selection by another shift or retention after support ends is unresolved. The next observation must answer that remaining question.
+Collapsing the practice, its description and the population claim also hides what remains unknown. A local successful use may be established while selection by another shift or retention after support ends is unresolved. Obtain a further observation only when that remaining question matters to the receiving use.
 
 Intervention adds a further boundary. An Operations lead may be permitted to change one handover or local carrier without authority over another shift, professional practice, employment condition, safety decision, or wider field. The proposed intervention, performed Work, changed subject, later cultural observation, and later operating consequence must therefore remain separately inspectable.
 
@@ -514,7 +449,7 @@ Intervention adds a further boundary. An Operations lead may be permitted to cha
 | Force | Practical tension |
 | --- | --- |
 | continuity and change | Stable practice supports reliable handover, while stale practice can preserve yesterday's assumptions. |
-| carrier and enactment | Cards, descriptions, repositories, rules, and training make practice recoverable, while none proves independent enactment. |
+| carrier and enactment | Cards, descriptions, repositories, rules and training make practice recoverable, while enactment under the intended conditions still needs evidence of use. |
 | local use and population claim | One practitioner can use a Method correctly, while the relation claimed for a population needs its own participants and evidence. |
 | speed and retention | Receiving enactment can be observed soon, while retention and loss need later intervals. |
 | explanation and action | A visible failure invites immediate retraining, while access, recognition, authority, applicability, or Method fit may explain it better. |
@@ -541,21 +476,21 @@ An `OPS.16` return may supply either row exactly. An `OPS.17` repertoire may sup
 
 #### OPS.20:4.2 - Select one value and one testable cultural predicate
 
-Choose the relation that can change the current decision. State the value, participant meanings, participants, applicability condition, positive test, and discriminating negative or failed case before naming the relation as obtaining.
+Choose the relation that can change the current decision. Recover its value, participants and applicability, then apply the existing predicate’s test. If no suitable predicate expresses the needed relation, develop its meaning and a discriminating positive and failed case before relying on it. The examples below illustrate these distinctions.
 
 | Predicate family | Operations question | Example positive and discriminating negative |
 | --- | --- | --- |
 | generation | Did the named practitioners originate a distinguishable operating variation during the stated interval? | A source-traceable variation and its generating Work are recoverable; the negative is a relabelled carrier with no changed practice claim. |
-| receiving enactment or another transmission relation | After the source practitioner or coach is absent, does the receiver independently perform eligible Work using the admitted Method or honestly bounded observed practice? | An eligible case is handled under the exact rule and stop; the negative is a completed handover followed by an unsupported start. |
+| receiving enactment or another transmission relation | Does the receiver perform eligible Work using the admitted Method or honestly bounded observed practice under the intended conditions of support? | An eligible case is handled under the rule and stop with the permitted help; the negative is a completed handover followed by an unsupported start. Test without the source practitioner or coach only when the later use requires that independence. |
 | recognition | Does the named population identify the practice or result as the one meant by the local term in applicable cases? | Practitioners distinguish the practice from its serious rival; the negative is agreement on the label with incompatible case judgments. |
 | selection | Does a named selecting participant or population choose the value under an explicit applicability rule? | Actual eligible decisions designate and use the selected value; the negative is a mandatory field with no corresponding Work. |
 | memory | Can the population or its identified memory arrangement recover the value and its applicability at the named interval? | Practitioners recover the current rule and stop from identified carriers; the negative is an archive entry that directs a stale or unsupported action. |
-| retention | Does the same predicate remain supported after the qualification interval and relevant support change? | Independent positive cases recur after the stated interval; the negative is use only while the author or coach is present. |
+| retention | Does the same predicate remain supported after the stated interval under the conditions being claimed? | Positive cases recur under those conditions; a failed case no longer meets the predicate. A claim of retention after support ends specifically needs observations after that change. |
 | loss | Has a previously supported relation ceased for the named participants and interval? | Eligible cases now fail the earlier predicate under otherwise applicable conditions; the negative is only a missing carrier record with no observation of practice. |
 
-Begin with the receiving practice's existing adoption or incident account. If it already identifies the eligible cases, actual independent use, failure and observation interval needed for this decision, reuse it. Add a cultural predicate only to distinguish a claim that could otherwise alter continuation, extension or withdrawal. The added observation and maintenance burden belongs in that choice.
+Begin with the receiving practice’s existing adoption or incident account. If it already identifies the eligible cases, actual use and help, failure and observation interval needed for this decision, reuse it. Add a distinction only when it could change continuation, extension or withdrawal. Include its observation and maintenance burden in the choice.
 
-Use the lightest truthful claim. Apply `A.6.RCD` only when a reusable or local compound predicate is needed; open `A.6.REL` occurrence identity only when a later use must distinguish relation occurrences. Other cultural claims remain explicit gaps unless independently tested.
+Use the lightest truthful claim. Apply `A.6.RCD` only when a reusable or local compound predicate is needed; open `A.6.REL` occurrence identity only when a later use must distinguish relation occurrences. State a missing cultural result when it limits the receiving decision.
 
 #### OPS.20:4.3 - Separate the practice, carriers, Work, claims, and consequences
 
@@ -585,7 +520,7 @@ Use `A.22` only when one selected organization of identified constituents and ob
 
 Retain credible non-equivalent explanations whose different consequences could change the continuation or warranted claim. Do not invent another explanation to fill a fixed count. Common rivals include:
 
-- the carrier and visible rule are sufficient for independent use;
+- the carrier and visible rule are sufficient under the intended support conditions;
 - case replay, coaching, local authority, or a forum is needed for unfamiliar cases;
 - practitioners cannot recognize applicability even though they can recover the content;
 - required support or permission is absent;
@@ -596,6 +531,10 @@ For a needed comparison, state the consequences that differ and what an attainab
 If the observations cannot distinguish the explanations, retain `unknown` for that explanatory question. An independently supported current continuation or local response can finish while the explanation remains unresolved. An unavailable contrast withholds only its dependent claim; it creates no study commitment or omission record.
 
 #### OPS.20:4.6 - Compare alternatives and bound the intended action
+
+When the current arrangement leaves a receiving operation unavailable, use `C.36.MC:4.5–4.6` to obtain the missing contribution. Start with the recipient’s actual decision, inputs and intended support. Follow the available explanation through its operations and conditions to the needed result; ask its source or a competent practitioner for a missing reason or operation. Compare the receiving condition with the demonstrated one, preserve the dependencies that still apply and change the affected operation, allocation or support. Follow that alternative back to its required inputs, participants and resources and forward to the receiving result.
+
+If the recipient needs a capability change, use the development or technical method appropriate to that holder. A person may need explanation, practice, feedback and variation; an agent may need an obtainable source, procedure, retrieval, retained state or tool. Establish the time and support needed for the selected change. A familiar operation may need only a reminder. Keep a precise gap or restrict the offered use when the needed provider is unavailable.
 
 Compare the alternatives that remain serious for the named population:
 
@@ -640,7 +579,7 @@ Return a contradicted admitted-Method or lineage claim to its specific maintaine
 
 #### OPS.20:4.9 - Keep the first account small
 
-A compact account states the bounded practice and population, honest subject status, one cultural claim with its evidence, positive and failed cases, and the continuation the current basis supports. Keep the relevant uncertainty, limits, operating consequences and grounds a later recipient needs in that same result. Add credible action-changing explanations, intervention details or later observations only when the actual claim or selected work needs them. An unselected experiment creates no empty field or separate no-experiment explanation.
+A compact account states the bounded practice and population, subject status, selected cultural claim, applicable test, evidence and supported continuation. Keep the uncertainty, limits, operating consequences and grounds needed by its recipient. Develop new predicate cases, explanations, intervention details or later observations only when the current claim or selected work needs them.
 
 What changes in practice: an Operations lead can retain a supported bounded practice, repair a particular gap, or stop an unsupported branch without counting publication, attendance, fields or tool use as adoption. A selected worthwhile test still distinguishes its actual Work and results from unknown transmission, selection, retention or causality.
 
@@ -669,17 +608,17 @@ Return `revise` for the unsupported provider-unavailability branch and retain th
 
 Now suppose the next receiving use requires the provider-unavailability decision to be made independently. The current evidence does not support that extension. Select a provider-unavailability decision replay only if a qualified facilitator, participants, protected interval, and current permission for that additional replay are available and its result can change whether the extension is allowed. No unsupported operational start is part of that probe. The proposal completes the decision to test; a claimed tested extension still needs its actual result and independent later use. If the trial is unavailable or not worthwhile, withhold that extension while preserving the supported familiar branch. Reopen the affected result when the Method, description, population, authority, protection or receiving condition changes.
 
-A capable adaptive SRE approach would also investigate the unsupported provider start, listen to the receiving coordinators and retain the useful familiar branch rather than mandate wider rollout. Compare the decisions, not the labels. OPS adds the explicit receiving-enactment predicate only if the existing adoption account cannot distinguish the two supported familiar decisions from the failed unfamiliar decision, the unobserved Late shift and unobserved retention. If it already can, it suffices. Maintaining that distinction costs eligible-case observation, follow-up and communication; a further provider replay adds design, facilitation and displaced-service cost. None of those costs is justified merely by wanting a more complete culture account.
+A capable adaptive SRE approach would also investigate the unsupported provider start, listen to the receiving coordinators and retain the useful familiar branch rather than mandate wider rollout. OPS adds the explicit receiving-enactment predicate only if the existing adoption account cannot distinguish the two supported familiar decisions from the failed unfamiliar decision, the unobserved Late shift and unobserved retention. If it already can, it suffices. Maintaining that distinction costs eligible-case observation, follow-up and communication; a further provider replay adds design, facilitation and displaced-service cost.
 
 #### OPS.20:5.2 - A hospital keeps the cultural claim on the candidate branch
 
-A public-hospital emergency-flow team carries proposed handover way `ED-Handover-Readiness-CA1` only through its `A.3.1.MR` candidate account. A checklist, training event, mandated field, and observed clinical handovers establish neither a Method edition nor Method enactment. The bounded population is the licensed transfer coordinators for one named emergency unit and shift over four weeks; clinical practitioners, patients, and other units are not silently joined to it.
+A public-hospital emergency-flow team carries proposed information-checking way `ED-Handover-Readiness-CA1` from OPS.16:5.2 through its `A.3.1.MR` candidate account. Its operations compare available information with qualified handover requirements and return missing information or changed clinical conditions to their responsible owners. Method admission remains unestablished. The bounded population is the licensed transfer coordinators for one named emergency unit and shift over four weeks; clinical practitioners, patients and other units are not silently joined to it.
 
-The testable value is the status-preserved readiness practice described by the candidate account, and the primary predicate is receiving use of that observed practice without a Method-culture claim. A positive case is an eligible transfer in which a coordinator independently performs the described information check and records a truthful stop when qualified clinical or support information is absent. The negative is a completed mandatory field followed by transfer Work with no recoverable check. The candidate account, checklist, field, training Work, actual clinical Work, patient case, and population claim remain separate.
+The value being examined is the practice described by the candidate account, and the primary predicate is its receiving use under the stated support conditions, without a Method-culture claim. A positive case is an eligible transfer in which a coordinator performs the described information comparison and preserves the required return when information is missing or a clinical condition has changed. A negative case is a completed mandatory field followed by transfer Work with no recoverable check. The candidate account, checklist, field, training Work, actual clinical Work, patient case and population claim remain separate.
 
-Credible explanations are that the checklist and field make the practice recoverable, or that qualified case discussion and local permission are needed because changing clinical priority defeats a fixed check. Retain a current bounded receiving-use account when existing eligible-case evidence supports it, without asserting Method admission or wider culture. A new comparison of ordinary handover and qualified case replay is selected only if it can change the receiving decision and warrants feasible licensed participation, support, time and burden. Any intervention stops until current clinical and administrative authority permits it and preserves consent, privacy, safety, staffing, worker health and medical priority.
+The support question is whether the checklist and field make those operations recoverable under the intended receiving conditions, or whether the coordinators also need qualified case discussion to recognize when the information check must return to clinical judgement. Retain a bounded receiving-use account when existing eligible-case evidence supports it. Select a comparison of ordinary handover and qualified case replay only if it can change that decision and warrants feasible licensed participation, support, time and burden. Any intervention stops until current clinical and administrative authority permits it and preserves consent, privacy, safety, staffing, worker health and medical priority.
 
-The return can be a qualified current continuation, `revise` for the candidate account, or `unknown` for the unsupported population relation. It cannot become Method adoption, Method retention, or clinical effectiveness. Return observations to the candidate account and its later `A.3.1` identity question when that question is current; clinical decisions and protections remain with their qualified owners. Missing evidence for a wider claim creates no new clinical experiment merely to finish the account.
+The return can be a qualified continuation, a revision of the candidate account, or `unknown` for the unsupported population relation. It establishes neither Method admission nor clinical effectiveness. Return observations to the account and to a separate `A.3.1` identity question only when that question is needed; clinical decisions and protections remain with their qualified owners.
 
 #### OPS.20:5.3 - An AI-assisted software operation separates tool use from selection
 
@@ -695,7 +634,7 @@ If the provider or model changes to an unqualified edition, the current branch s
 
 | Recurring bias | Likely drift | Working repair |
 | --- | --- | --- |
-| rollout bias | Publication, training completion, access, or a configured tool becomes population adoption. | Derive one predicate with named participants, positive and failed cases, and later evidence. |
+| rollout bias | Publication, training completion, access or a configured tool becomes population adoption. | Apply the needed population predicate to actual receiving use; develop a new predicate only when the existing one cannot express the claim. |
 | label and school bias | A familiar community name, such as SRE or Kanban, substitutes for the practice being continued. | Recover the actual Method or candidate and the population claim needed here. |
 | carrier bias | A maintained carrier is taken as evidence that the practice continues. | Recover receiving Work and the population predicate separately from access. |
 | mandate bias | A required field or policy is read as selection and enactment by every practitioner. | Test actual eligible decisions and retain unsupported, copied, or bypassed cases. |
@@ -709,8 +648,8 @@ If the provider or model changes to an unqualified edition, the current branch s
 - [ ] The Operations Management Discipline result or smaller practice boundary, operating System or service, setting, place, period, and qualification window are explicit.
 - [ ] The practitioner population identifies the participants meant by transmitting, receiving, recognizing, selecting, remembering, retaining, generating, or losing.
 - [ ] The input is either an exact admitted Method plus relied-on description and bounded evidence, or an exact status-preserved candidate or observed-practice account with no Method, MethodDescription, or enactment inflation.
-- [ ] One value and cultural predicate have participant meanings, applicability, a positive test, and a discriminating negative or failed case.
-- [ ] Other cultural predicates remain explicit gaps unless independently tested.
+- [ ] The selected value and cultural predicate have recoverable participants, applicability and a test. A new predicate has the positive and failed cases needed to distinguish its meaning.
+- [ ] A missing cultural result is explicit when it limits the receiving decision. Support and independence conditions match the claim actually made.
 - [ ] The world-side claim, claim episteme, evidence and reliance, and observations at named intervals remain separate.
 - [ ] Each observation is used for the subject and claim it supports in section 4.3.
 - [ ] A selected structure or architecture is opened only when its organization changes the decision.
@@ -724,9 +663,9 @@ If the provider or model changes to an unqualified edition, the current branch s
 
 | Misuse | Working repair |
 | --- | --- |
-| “Everyone attended, so the Method was transmitted.” | Observe independent eligible Work after the author or coach is absent. |
+| “Everyone attended, so the Method was transmitted.” | Observe eligible receiving Work under its intended support conditions; require independence only for a use that needs it. |
 | “The field is mandatory, so the population selected the practice.” | Test whether actual eligible decisions designate and use the value rather than merely complete the field. |
-| “The repository has stable editions, so the culture retained the Method.” | State the retained value, participants, interval, applicability, positive case, and failed case; test practitioner retention separately. |
+| “The repository has stable editions, so the culture retained the Method.” | Apply the retention predicate to the named practitioners, interval and support conditions; repository persistence and retained practice have different evidence. |
 | “The service improved, so the intervention changed culture.” | Keep service evidence, cultural observation, and any causal claim separate. |
 | “The school is popular, so its Method fits this operation.” | Use the school as a dated source or alternative and compare the exact operating move and conditions. |
 | “The operations lead owns the process and may change every shift.” | Recover the actual assignment, permission, or authority predicate and its scope. |
@@ -743,7 +682,7 @@ The cost is narrower language and the evidence required by the actual claims. Re
 
 ### OPS.20:10 - Rationale
 
-Cultural continuation is a relation question about identified values and participants, not a property inferred from a framework name or artifact count. By making the positive and failed cases explicit, practitioners can see whether the next action should change access, recognition, support, authority, applicability, or the Method itself.
+Cultural continuation concerns identified values and participants. Relating the claim to its applicable test and actual cases helps determine whether the next action should change access, recognition, support, authority, applicability or the Method itself.
 
 Credible action-changing explanations help prevent a ritual intervention. Carrier sufficiency and replay-plus-authority dependence can call for different observations, but distinguishing them is not required for every bounded continuation. A small reversible probe is selected when its attainable contribution warrants its burden, without claiming control of the whole practice or unsupported causality.
 
@@ -751,7 +690,7 @@ Keeping the Method, description, carrier, Work, claim, evidence, and consequence
 
 ### OPS.20:11 - SoTA-Echoing
 
-The question is how to continue a useful operating practice among its receiving practitioners, and when to change its support or scope. A strong comparator is adaptive SRE practice, not compulsory rollout. Google's [organizational-change account, especially “Common Tooling Adoption in SRE”](https://sre.google/workbook/organizational-change/) describes attention to differing receiving needs, changes in staffing and support when an arrangement failed, migration cost and voluntary uptake. It also permits specialized solutions where a common one does not fit. These are practitioner case observations, not universal causal estimates.
+The question is how to continue a useful operating practice among its receiving practitioners, and when to change its support or scope. A strong comparator is adaptive SRE practice. Google's [organizational-change account, especially “Common Tooling Adoption in SRE”](https://sre.google/workbook/organizational-change/) describes attention to differing receiving needs, changes in staffing and support when an arrangement failed, migration cost and voluntary uptake. It also permits specialized solutions where a common one does not fit. These are practitioner case observations, not universal causal estimates.
 
 Apply that capable approach to PumpWorks. It can keep the familiar practice, investigate the unsupported provider start, improve receiving support and avoid extending an arrangement whose local value does not justify migration. OPS adopts those moves. Its residual contribution is a more exact decision claim when “adoption” leaves the matter ambiguous: which practitioners independently enact which admitted practice in which eligible cases and interval, and which failed observation defeats the proposed extension? Sections 4.2–4.3 and 5.1 distinguish receiving enactment from participation, institutional selection, carrier availability and longer retention. Two correct familiar decisions and one failed unfamiliar decision support the bounded familiar branch, not both shifts or six-week retention.
 
@@ -763,7 +702,7 @@ Reopen when a new eligible failure, changed support, authority, population or in
 
 ### OPS.20:12 - Relations
 
-`C.20` supplies the current Discipline result when one is needed. `C.36` governs the general cultural-evolution case, including generation, transmission, recognition, selection, memory, retention, loss, and intervention distinctions. `C.36.MC` supplies the general admitted-Method and candidate branches, testable-predicate intervention route, rival hypotheses, authorization boundary, interval observations, and bounded return. OPS.20 adds the Operations practitioner population, exact operating input, operating authority, service and reliability conditions, consequences, and repertoire return.
+`C.20` supplies a Discipline result when one is needed. `C.36` governs generation, transmission, recognition, selection, memory, retention, loss and intervention distinctions. `C.36.MC` supplies the admitted-Method and candidate branches, predicate use, receiving explanation and adaptation, human and technical support, authorization and bounded return. Its :4.5–4.6 develops the missing receiving contribution when recognition of a gap is not yet enough. OPS.20 retains the Operations practitioner population, operating input, authority, service and reliability conditions, consequences and repertoire return.
 
 `OPS.16` can supply the admitted-Method or candidate/observed-practice input with its existing status and evidence. `OPS.17` can supply repertoire alternatives and lineage claims; `OPS.19` can supply a practice variation or operating consequence. OPS.20 establishes the receiving population claim and decision; intervention authority and later observations are obtained for the work or claim that needs them.
 
@@ -918,11 +857,11 @@ This demands discussion and some knowledge of the receiving work. Detailed compa
 
 Direction, observation, ambition and response are connected because each can defeat the others: a useful purpose can be measured badly, a sound measure can receive an arbitrary target, and a meaningful target can be used as an unsupported promise. The construction keeps these joins visible while allowing an adequate supplied result to enter directly.
 
-A fixed quota is simpler when a stable, meaningful requirement and its use are already settled. A peer comparison can reveal opportunities that an internal baseline misses. A non-numerical contribution can guide work whose useful result is poorly represented by a count. Choose among them by the receiving decision and evidence, rather than making any one a universal management system.
+A fixed quota is simpler when a stable, meaningful requirement and its use are already settled. A peer comparison can reveal opportunities that an internal baseline misses. A non-numerical contribution can guide work whose useful result is poorly represented by a count. Choose among them by the receiving decision and evidence.
 
 ### OPS.21:11 - SoTA-Echoing
 
-Bjarte Bogsnes, *Implementing Beyond Budgeting*, second edition (2016), chapter 4, printed pp.142–159, develops translation from direction to local contributions, indicator selection, target difficulty, peer comparison and the possibility of working without numerical targets. Those historical practice accounts inform §§4.1–4.5. This pattern retains their constructive questions while making comparison limits, shared provision and the first supported action explicit. The book supplies neither a universally correct stretch level nor evidence that one scorecard works for every operation.
+Bjarte Bogsnes, *Implementing Beyond Budgeting*, second edition (2016), chapter 4, printed pp.142–159, develops translation from direction to local contributions, indicator selection, target difficulty, peer comparison and the possibility of working without numerical targets. Those historical practice accounts inform §§4.1–4.5. This pattern retains their constructive questions while making comparison limits, shared provision and the first supported action explicit.
 
 The [shared source discussion](#opsreference191---operating-aims-and-performance-sources) qualifies this line with the later study of budgets and forecasts. Keep a budget or reporting rhythm when its function remains useful. Reopen the selected construction when ordinary use shows that the aim no longer guides a useful contribution, the comparison conceals changed conditions, or its actual consequences again suppress the information needed for action.
 
@@ -993,7 +932,7 @@ Use the following questions to explain the consequential difference, following t
 4. **What did the participants do with the information and means available then?** Examine promised and necessary actions, requests for support, timely warning, available alternatives and actual follow-through. Use what was reasonably available at the time; knowledge obtained later does not prove that an earlier choice was unreasonable.
 5. **What did the result require from other work, and can it continue?** Include shared assistance, displacement, quality losses, deferred obligations and consumed protection. Helpful cooperation can reduce one team's local count while improving the joint result; taking another team's resource does not create additional capacity.
 
-For a consequential explanation, compare a plausible rival. More completions could follow from a simpler work mix, overtime, transferred work or a better method. Use available evidence to distinguish them far enough for the decision. A modeled counterfactual remains conditional; a plausible story is not a measured contribution. Preserve unresolved attribution instead of assigning every residual to effort or competence.
+For a consequential explanation, compare plausible alternatives that remain live under the available grounds and could change the decision. More completions might follow from a simpler work mix, overtime, transferred work or a better method. Use evidence to distinguish them far enough for the required conclusion; an established condition or sufficient bound can settle a narrower response. A modeled counterfactual remains conditional. Preserve unresolved attribution instead of assigning every residual to effort or competence.
 
 #### OPS.22:4.4 - Form a judgement that the affected participants can examine
 
@@ -1005,7 +944,7 @@ Give affected participants a real opportunity to correct consequential facts and
 
 A single score may be required by an existing system. Explain the translation and preserve the separate findings that the score cannot carry. Do not let the score silently determine every later development, recognition and reward decision.
 
-#### OPS.22:4.5 - Choose and enact the response under the actual authority
+#### OPS.22:4.5 - Select the needed response and identify who can act
 
 Use the findings to choose the smallest adequate response. Examples include correcting a report, completing deferred service, retaining a useful action, changing an assignment or provision, revising an irrelevant aim, improving a method, or obtaining a needed capability-development result. Select the method for that change rather than asking people to try harder regardless of the cause.
 
@@ -1017,7 +956,7 @@ For an unwelcome forecast, obtain the authorized operating response while preser
 
 #### OPS.22:4.6 - Observe the response and reopen the affected judgement
 
-Name the action, responsible participant and next useful observation. Establish whether the promised assignment, protection or consequence change occurred and whether the receiving work improved. A revised form or policy statement does not establish changed practice.
+When this work includes carrying out a response, identify its action, responsible participant and the observation needed to judge it. Establish whether the promised assignment, protection or consequence change occurred; a claim that the receiving work improved needs its corresponding evidence. An assessment or proposal for another decision maker can finish with the supported findings, proposed response and any missing authority or provision. It does not claim that the response has occurred.
 
 Keep sound earlier findings when new evidence changes only one part. Later returns can invalidate a quality conclusion; a recovered resource decision can alter attribution; a changed recipient need can reopen the next aim. Use the retained original basis to explain the change. End this assessment when it supports its receiving decision at warranted confidence, leaving any specific dependent question explicit. Continue normal operating attention without requiring an indefinite inquiry into every cause.
 
@@ -1054,7 +993,7 @@ Participants with less authority may bear burdens absent from the official accou
 - Shared contributions and displaced work affect the judgement where they change the whole result.
 - Affected participants can correct consequential facts; unsupported attribution and rankings remain qualified.
 - The assessment, reward decision and capability inference retain their distinct grounds.
-- The response is actually performed and its useful consequence is checked at an appropriate occasion.
+- The assessment or proposal supplies its receiving decision; when the work includes an actual response or claims its useful effect, the corresponding performance and consequence are established.
 
 ### OPS.22:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -1100,17 +1039,17 @@ PumpWorks must continue weekly evidenced controller releases while field inciden
 
 `OPS.1` selects `PumpWorks-ControlServiceOps` as the operating System rather than the whole company, controller product, field installation, or coordination software. It states the continuing evidenced-release and incident-response results, exact demand and commitments, unlike subjects and units, boundary, authority and evidence gaps, and a control-relevant concern caused by unlike rates.
 
-`OPS.2` selects a case view for `FieldIncident-I73`, a process view for recurring release validation, a project/programme view for the time-bounded provider-platform migration, a queueing view for rig demand, and conditional control views. It preserves correspondences to the same subjects and commitments rather than calling the Work one true mode.
+`OPS.2` selects a case view for `FieldIncident-I73`, a process view for recurring release validation, a project/programme view for the time-bounded provider-platform migration, a queueing view for rig demand, and conditional control views. It preserves correspondences to the same subjects and commitments.
 
 `OPS.3` distinguishes `ReleaseCandidate-R42`, `FieldIncident-I73`, `SafetyQuestion-S19`, `ProviderChange-P8`, test-rig requests, Work items, queue membership, resource access, records, events, state claims, and direct relations. Ticket, trace, commit, test result, service log, and dashboard remain claim-bearing records and representations under their limits.
 
 `OPS.4` maintains a current account of incident impact, release evidence, missing test `T9`, safety-return gap, provider-access conflict, release authority, service consequence, next permissible Work, and refresh conditions. Participants may see different authorized views, while subject and claim correspondence remains recoverable.
 
-`OPS.5` considers `ReleaseCandidate-R42`, `FieldIncident-I73`, `SafetyQuestion-S19`, `ProviderChange-P8`, and competing test-rig requests separately. It admits only demand whose identity, evidence, permission, authority, access, commitment, and explicit-start conditions obtain; defers or rejects other demand with reasons and reconsideration conditions; and returns `SafetyQuestion-S19` to the competent safety authority. A high rank, rig request, weekly horizon, or selected release candidate creates neither capacity, permission, Work, nor release.
+`OPS.5` considers `ReleaseCandidate-R42`, `FieldIncident-I73`, `SafetyQuestion-S19`, `ProviderChange-P8`, and competing test-rig requests separately. It admits only demand whose identity, evidence, permission, authority, access, commitment, and explicit-start conditions obtain; defers or rejects other demand with reasons and reconsideration conditions; and returns `SafetyQuestion-S19` to the competent safety authority.
 
-`OPS.6` continues the admitted `FieldIncident-I73` case under its current incident Method. It refreshes incident, deployed-controller, telemetry, `T9`, rig-access, provider, safety, and release evidence; separates chooser, responsible performer, authorities, next Work, performance, records, and case state; and returns either an evidenced progressed incident state or the exact unmet condition. A ticket move, agent run, recommendation, or code change does not by itself establish progression or release.
+`OPS.6` continues the admitted `FieldIncident-I73` case under its current incident Method. It refreshes incident, deployed-controller, telemetry, `T9`, rig-access, provider, safety, and release evidence; separates chooser, responsible performer, authorities, next Work, performance, records, and case state; and returns either an evidenced progressed incident state or the exact unmet condition.
 
-`OPS.7` relates the incident age and weekly evidenced-release horizon to service consequence, dependencies, current evidence, reversibility, recovery burden, and the existing commitments. It returns a bounded priority and commitment disposition by the respective authorized Systems. Age does not dictate rig queue rank, and the horizon creates no release permission.
+`OPS.7` relates the incident age and weekly evidenced-release horizon to service consequence, dependencies, current evidence, reversibility, recovery burden, and the existing commitments. It returns a bounded priority and commitment disposition by the respective authorized Systems.
 
 The wider operating question now concerns readiness, usable rig time and their coupling to the release decision. Across five eight-hour rig-access windows, the constructed log records 20 hours of test execution, 4 of setup, 4 of unavailability and 12 with no eligible job. At the final snapshot, twelve matters appear on local boards; four ready test packages require eight rig-hours. Snapshot membership and interval history remain different observations.
 
@@ -1162,7 +1101,7 @@ The application can enter or stop after any matching pattern and reuse current i
 | current account | Qualified patient/case claims, evidence, uncertainty, permissions, disagreements, next decisions, and refresh. | Shared visibility grants no treatment authority and proves no medical outcome. |
 | admission | `OPS.5` returns a bounded operating admission disposition for exact patient and clinical-case subjects from current authorized clinical and operating inputs, or names the missing specialist condition. | Waiting age is not clinical priority; Operations supplies no treatment, consent, privacy, medical-safety, labor, or statutory authority. |
 | case continuation | `OPS.6` states the next permissible clinical or operating Work, responsible performer, permission, stop or fallback, and evidence needed before the case-state claim changes. | A bed-board move, record transition, selected action, or elapsed wait proves no treatment, patient change, or clinical resolution. |
-| aging and commitment | `OPS.7` relates waiting age, deterioration evidence, service horizon, dependencies, consequences, and current commitments for the separately authorized priority and commitment decisions. | It does not equate age with triage or supply queue redesign, staffing/capacity, treatment efficacy, privacy, legal permission, medical safety, or patient outcome. |
+| aging and commitment | `OPS.7` relates waiting age, deterioration evidence, service horizon, dependencies, consequences, and current commitments for the separately authorized priority and commitment decisions. | Age and the service horizon inform the priority decision under the current clinical and operating basis. |
 | queues and buffers | OPS.8 coordinates a queue for a supplied clinical/service class and keeps patients awaiting other inputs visible in the wider account. | Queue membership does not supply clinical eligibility, triage, consent or treatment permission. |
 | current constraint | OPS.9 distinguishes insufficient qualified service from delayed prerequisites, returns or timing using an admissible professional observation or probe. | A long wait or occupied bed is not a diagnosis or permission to change clinical work. |
 | capacity and variability | OPS.10 compares usable resource windows, staffing/capability inputs, arrivals and recovery under the supplied service requirement. | A nominal bed count is not every care class's capacity; clinical and labor premises remain qualified inputs. |
@@ -1171,7 +1110,7 @@ The application can enter or stop after any matching pattern and reuse current i
 | service commitments | OPS.13 relates the promised service to usable rooms, qualified team time, existing appointments and an urgent-case reserve. | The responsible parties decide any changed promise; clinical eligibility and priority remain supplied inputs. |
 | operating consequences | OPS.14 compares the actual payments and displaced service of feasible staffing or timing alternatives. | The hospital's service purpose and protected conditions govern the choice alongside cash consequences. |
 | decision-specific account | OPS.15 recovers the due cases, transferred or still-waiting cases, completion events and the service definition. | A completed-visit measure and a due-cohort service measure answer different questions. |
-| method improvement | OPS.16 keeps proposed handover way `ED-Handover-Readiness-CA1` on its source-traceable candidate-account branch, separates a prospective observation plan from actual clinical and coordination Work, and returns revision plus a later identity question. | No admitted Method, enacted candidate whole, causal improvement, or clinical-effectiveness result is inferred; identity, clinical priority, consent, privacy, safety, staffing, and worker health retain their owners. |
+| method improvement | OPS.16 keeps `ED-Handover-Readiness-CA1` on its candidate-account branch, identifies the proposed information-checking operations and uses observed missing information or changed clinical conditions to revise their applicability. | Method admission and clinical effectiveness remain unestablished; clinical priority, consent, privacy, safety, staffing and worker health retain their qualified owners. |
 | method repertoire | OPS.17 compares recurring subprocedures with conditional case planning when new patient or support facts alter the next action. | The selected operating method preserves the required clinical decisions and case conditions. |
 | quality and reliability | OPS.18 connects missed service or recurring operating failures to a permitted response and actual continuation evidence. | Clinical outcomes, product acceptance and operating service evidence retain their own qualified methods. |
 | simultaneous operating Work | OPS.19 reconciles patient cases, queues, rooms and qualified team time, service commitments, support burden, and recovery conditions for one bounded operating change. | Bed occupancy or diagnostic throughput cannot substitute for missing clinical priority, consent, safety, staffing, or authority. |
@@ -1188,7 +1127,7 @@ OPS.15 makes the service report answer the recipient's question. For a separate 
 
 OPS.17 selects conditional case planning where changed clinical or home-support facts make the fixed next step inadequate; the recurring qualified subprocedure remains usable inside the case. OPS.18 selects the operating response to a missed service requirement and checks continuation conditions after the intervention. Those results coordinate the service; clinical assessment and treatment evidence come from the responsible practitioners.
 
-OPS.16 can keep the proposed handover way pre-admission while observations distinguish missing readiness information from changing clinical facts. OPS.19 can reconfigure only the operating relations supported by current clinical, staffing, service and recovery inputs. OPS.20 can finish a qualified current cultural account within its licensed population and candidate branch; any new receiving-use probe must warrant its obtainable work under current authority. A checklist, training event, occupied bed or improved local count establishes none of the retained specialist results.
+OPS.16 can revise the proposed information-checking way while preserving the distinct return for a changed clinical condition. OPS.19 can reconfigure only operating relations supported by current clinical, staffing, service and recovery inputs. OPS.20 can finish a qualified receiving-use account within its licensed population and candidate branch; any new probe must warrant its obtainable work under current authority.
 
 
 ## OPS.Application:3 - APP-OPS-03 — AI-assisted software-operation probe
@@ -1199,9 +1138,9 @@ OPS.16 can keep the proposed handover way pre-admission while observations disti
 | views | Case view for user issue, process view for recurring validation/release, queueing view for tool/context capacity, project view for a migration, conditional control view for observation/intervention loops. | Software engineering assurance, security, model capability, provider authority, and human authority retain their owners. |
 | subjects | Issue, agent episode, candidate change, Work item, tool access, trace event, test result, human decision, and release record remain distinct. | An event trace does not establish performed Work, causal effect, or complete state. |
 | current account | Current candidate/evidence correspondence, uncertainty, permissions, next decision, bounded context and concurrency, refresh and handoff recovery. | A successful model run, visible trace, or automated loop proves no release, transfer, safety, or effectiveness. |
-| admission | `OPS.5` uses current context and tool capacity, bounded concurrency, integration burden, evidence needs, and established authority to decide which exact issue, episode, diagnostic, test, or change Work may start. | A model score, available agent, free context window, generated change, or scheduled episode does not by itself establish admission, permission, performed Work, integration, or release. |
-| case continuation | `OPS.6` handles an admitted issue under the software Method, selects or returns the next permissible Work, and reports issue or candidate progression only after performance evidence supports it. | A successful episode, green local test, trace, loop, or generated patch does not by itself establish issue progression, software assurance, a security result, integration, or release. |
-| aging and commitment | `OPS.7` relates issue age, user and service consequence, dependencies, evidence, integration load, recovery burden, bounded concurrency, and promised horizon to a local priority or commitment disposition. | It supplies no model capability, provider authority, agenthood, causal effectiveness, security, release permission, fulfilled service, queue, or capacity result. |
+| admission | `OPS.5` uses current context and tool capacity, bounded concurrency, integration burden, evidence needs, and established authority to decide which exact issue, episode, diagnostic, test, or change Work may start. | — |
+| case continuation | `OPS.6` handles an admitted issue under the software Method, selects or returns the next permissible Work, and reports issue or candidate progression only after performance evidence supports it. | — |
+| aging and commitment | `OPS.7` relates issue age, user and service consequence, dependencies, evidence, integration load, recovery burden, bounded concurrency, and promised horizon to a local priority or commitment disposition. | — |
 | queues and buffers | OPS.8 distinguishes ready issues or test packages from matters awaiting inputs, and states the tool-access and protection conditions for the selected service. | Episode counts and board columns are not one interchangeable queue or delivered-result population. |
 | current constraint | OPS.9 tests generation speed, acceptance capacity, missing evidence and rework as different explanations of lost accepted results. | A local benchmark or faster artifact generation does not establish whole-service improvement. |
 | capacity and variability | OPS.10 compares usable tool/provider, test and acceptance capacity with burst, retry and recovery load. | Token/context limits, accessible hours and qualified human acceptance are different constraints; a scenario is not a service promise. |
@@ -1993,7 +1932,7 @@ The practice question is how to distinguish an effective organizational change f
 
 One alternative is “use the latest row as the current state”. Its advantage is low handling effort. It fails when recording time is taken as effective time without the governing rule—for example, by treating a future appointment as already effective or delayed reporting as a delay in the relation itself. Under a different rule, registration can constitute the relation. Sections 4.2–4.4 and the paired registration cases retain the rule that determines which interpretation applies. The practitioner can still use an adequate latest account directly; a timeline is added only when it resolves an action-changing difference.
 
-The May laboratory's relation/record discussion and the later ADM source pack's effective-condition distinctions supply failure reasoning and synthesis inputs. A.6.REL supplies the general method for relation change and optional occurrence identity. [FPF B.1.5.EW][EW] supplies the explanation of constituent and encompassing work applied in §5.4. This is a selected practical comparison, not empirical proof that one temporal database design is best.
+The May laboratory's relation/record discussion and the later ADM source pack's effective-condition distinctions supply failure reasoning and synthesis inputs. A.6.REL supplies the general method for relation change and optional occurrence identity. [FPF B.1.5.EW][EW] supplies the explanation of constituent and encompassing work applied in §5.4.
 
 Reconsider the instruction when a governing relation uses an additional constitutive condition, when repeated episodes cannot be distinguished for the required history, or when a new record arrangement changes what evidence a handler can obtain.
 
@@ -2922,8 +2861,6 @@ If the provider instead confirms failure before any credit, treasury can use its
 
 Provider dashboards favor events inside the provider's control. Recipients may experience a failure after every internal task has succeeded. Observe the condition relevant to the recipient's use without assuming that one person's feedback represents every user or future attempt.
 
-Use evidence adequate for the actual promise, uncertainty and receiving decision.
-
 ### ADM.9:7 - Conformance Checklist
 
 **Recognition.** The result names the beneficiary's promised usable condition, actual provider action and evidence of effect. A partial or unknown result identifies what remains and who can act.
@@ -3535,7 +3472,7 @@ Choose the change justified by that comparison. A correct policy with a defectiv
 
 #### ADM.14:4.6 - Exercise the changed control in its receiving use
 
-For a selected change, exercise a supported case, a known violating case and the relevant uncertainty or unavailable-check branch. Include a changed subject or post-check change when it can defeat reliance. Use the qualified domain procedure for the actual assurance claim.
+Reuse adequate results where the control claim, relevant conditions and receiving use still match. For the claims affected by a selected change, exercise the supported, violating, uncertain or unavailable-check cases needed to settle the remaining questions. Include a changed subject or post-check change when it can defeat reliance. Use the qualified domain procedure for the actual assurance claim.
 
 Confirm that the intended decision receives the correct result and that the failure response reaches someone able to act. A desk comparison supports the design account; a trial of the real implementation supports only the behavior actually observed.
 
@@ -3571,7 +3508,7 @@ Digital implementations favor conditions that are easy to count. Inspect whether
 
 **Recognition.** The control account identifies its purpose and governing source, the competent rule owner, needed claim, qualified checking contribution, consuming decision and failure response.
 
-**Assurance for reliance.** Use the qualified procedure to examine a valid, violating and relevant unavailable or changed-subject case at the point of use. Establish that the proposed repair changes the intended contribution under actual authority, preserves protected conditions and gives the participant an actionable return. A policy signature and a technical test remain evidence for different claims.
+**Assurance for reliance.** Reuse adequate matching results and use the qualified procedure to examine the affected valid, violating and relevant unavailable or changed-subject cases at the point of use. Establish that the proposed repair changes the intended contribution under actual authority, preserves protected conditions and gives the participant an actionable return. A policy signature and a technical test remain evidence for different claims.
 
 ### ADM.14:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -5165,7 +5102,7 @@ A chart view can show possible position descriptions; a process view recurring r
 
 The small set needs no Archive or Front. `C.17` may characterize diversity or novelty after the three concepts exist. If later exploration retains many variants and lineage across decisions, that new use can invoke `C.18`.
 
-If the authorized decision-maker must decide before provider and capacity evidence arrives, the honest result is a narrowed choice between functional repair and stream/enabling plus named probes. Selection supplies design constraints; realization and observation must establish the proposed configuration.
+If the authorized decision-maker must decide before provider and capacity evidence arrives, return the comparison with each candidate's supported and unresolved conditions. Make only the bounded choice those grounds permit, or return the specific missing result; propose a probe only when its attainable answer warrants the full burden and its required conditions can be met. Selection supplies design constraints; realization and observation must establish the proposed configuration.
 
 **Change the setting and the available evidence.** In a member-governed standards association, the comparable difficulty may be late cross-language evidence in an amendment packet. Missing volunteer activity logs leave the source of delay uncertain, but permitted packet revisions and two contributor accounts show repeated requests for clarification. Retaining language specialists with an explicit clarification return is an incumbent repair. A shared editorial group is another candidate only if volunteers can contribute in compatible windows and the relevant body can establish the proposed arrangement. Suppose the bylaws reserve acceptance to voting members. Giving that decision to a paid coordinator would violate the authority condition; concentrating clarification in one language could also suppress other language groups' concerns. Retain those decisions, compare a bounded editorial contribution with the distributed repair, and carry the unresolved delay explanation forward. The same constructive reasoning yields different arrangements because authority, participation and receiving use differ.
 
@@ -5949,7 +5886,7 @@ The question is how to make E27's provider-artifact integration possible in the 
 
 **Adopt** that reuse in section 4.0 and step 1. The OCE coordination adds value when establishing a changed contribution requires several owner-specific results to fit together and the existing service instruction does not obtain that combination. **Adapt** the same action-specific reasoning into step 8: compare the results' holders, resources and windows for the common contribution, obtain a changed result only from the owner entitled to supply it, and preserve supported partial work. Section 5's delayed federation/rig-window case demonstrates that return.
 
-Compare total effort for the same integration result. A maintained service instruction costs preparation, owner inquiry, provision, exception handling and upkeep; reusing it while the assignment and dependencies remain stable avoids reconstructing those settled answers. Explicit coordination adds recovery of cross-owner dependencies, joint timing inquiry, waiting and rechecking after changes. Accept that cost when no current instruction supplies the needed combination and failure would otherwise be discovered at integration. It can avoid a wasted attempt while returning a precise remaining dependency, but neither saved time nor successful capability is guaranteed. If the service arrangement already coordinates the same results and changed-condition returns, it is sufficient; OCE adds no mandatory second case, record or approval.
+Compare total effort for the same integration result. A maintained service instruction costs preparation, owner inquiry, provision, exception handling and upkeep; reusing it while the assignment and dependencies remain stable avoids reconstructing those settled answers. Explicit coordination adds recovery of cross-owner dependencies, joint timing inquiry, waiting and rechecking after changes. Accept that cost when no current instruction supplies the needed combination and failure would otherwise be discovered at integration. It can avoid a wasted attempt while returning a precise remaining dependency. If the service arrangement already coordinates the same results and changed-condition returns, it is sufficient; OCE adds no mandatory second case, record or approval.
 
 An appointment letter or completed account mistaken for complete readiness remains a failure example in sections 2 and 8. Waterson's human–AI function-allocation work helps reveal relevant dependencies during design; it is not the method that establishes this appointment, access or authority. Reopen the selection when coordination overhead exceeds the consequence it prevents, a service instruction covers the changed contribution adequately, or a needed relation lacks a usable governing rule.
 
@@ -6165,7 +6102,7 @@ Compare answers for the same weekly inspection-software contribution, product fa
 
 The OCE construction is selected when the unresolved question crosses product and organization authority or includes a consequential shared or independent relation. **Construct** the explicit organization-only, product/service-only, joint and bounded-mismatch comparison in steps 5–9 using `C.32.CONWAY` and the two owners' domain methods. It asks, for example, whether preserving independent acceptance and a shared rig is better than paying for a product redesign or organization migration. The partial-correspondence continuation in section 5 retains a wider knowledge boundary and shows why one observation revises only the organization, while changed calibration dependencies require both owners to decide again.
 
-The extra work is recovery of two architecture accounts, consultation, investigation of alternatives and maintenance of shared assumptions. Accept it when it can avoid transferring an unresolved burden to the other side or distinguish a feasible mismatch from an infeasible alignment. This is a deliberate effort/coverage trade-off, not a claim that four-form comparison is cheaper for ordinary software changes. Compare preparation, migration, recurring operation and later revision together; reuse DORA or another established practice when it already supplies the same qualified alternatives and decisions. More candidate descriptions alone produce no benefit.
+The extra work is recovery of two architecture accounts, consultation, investigation of alternatives and maintenance of shared assumptions. Accept it when it can avoid transferring an unresolved burden to the other side or distinguish a feasible mismatch from an infeasible alignment. This is a deliberate effort/coverage trade-off, not a claim that four-form comparison is cheaper for ordinary software changes. Compare preparation, migration, recurring operation and later revision together; reuse DORA or another established practice when it already supplies the same qualified alternatives and decisions.
 
 The wider comparison retains the contingent research line in section 11.2; DORA's software guidance supplies no universal institution or product-domain rule. **Reject** universal mirroring as the decision rule, while retaining it as the failure example in section 8. Reopen when added coordination does not change a decision, a sufficient narrower method becomes available, or a new product, provider or operating condition changes the accepted burden or correspondence.
 
@@ -6598,7 +6535,7 @@ Keep improvement at the right scale. A platform defect returns to its platform o
 
 #### OCE.9:4.7 - When stronger assurance is needed
 
-For a consequential capability reliance, use A.2.2 and A.10 to qualify the capability and evidence rather than extrapolating from the demonstration. If the account asserts precise dated Work or a change attributed to the intervention, independently establish the performer through A.13 and the Work/change claim through A.15.1 and A.3.4; add assignment-bound attribution only when it is used. When Method enactment is claimed, identify the Method enacted in the actual Work.
+For a consequential capability reliance, use A.2.2 to qualify the capability and evidence rather than extrapolating from the demonstration. Use A.10 when the source-to-use account remains implicit or must remain replayable. If the account asserts precise dated Work or a change attributed to the intervention, independently establish the performer through A.13 and the Work/change claim through A.15.1 and A.3.4; add assignment-bound attribution only when it is used. When Method enactment is claimed, identify the Method enacted in the actual Work.
 
 A claim that this intervention caused the improvement requires the relevant causal-use qualification through C.28. Ordinary observation can support a narrower continuation or repair without making that causal claim.
 
@@ -6686,11 +6623,11 @@ A sponsor can choose an easy demonstration or hide exceptional assistance. Inclu
 
 ### OCE.9:9 - Consequences
 
-The organization obtains or reuses a small contribution with inspectable limitations, and any next repair becomes specific. New realization can require participant time, suitable practice, support, displaced service and observation; those costs are not justified by the OCE name. In section 5.1.2, adequate implementation ends the work, while lost support warrants the same ten-hour repair under either approach only on the accepted service trade-off. A narrower result or deferral can be more useful than an unsupported declaration that the whole change is implemented.
+The organization obtains or reuses a small contribution with inspectable limitations, and any next repair becomes specific. New realization can require participant time, suitable practice, support, displaced service and observation. In section 5.1.2, adequate implementation ends the work, while lost support warrants the same ten-hour repair under either approach only on the accepted service trade-off. A narrower result or deferral can be more useful than an unsupported declaration that the whole change is implemented.
 
 ### OCE.9:10 - Rationale
 
-A complete small contribution exposes dependencies that isolated deliverables conceal. Exercising its failure return reveals who can challenge, decide and recover when the nominal path breaks. Repeated use tests whether the contribution depends on temporary assistance. Returning observations to the relevant organization, platform, Method or learning question allows development at several scales without merging their results. Competent implementation can already do this work. OCE.9 selects that constructive line and makes the organizational contribution, remaining crossing and bounded capability return explicit; it does not earn another round of implementation. The supported arrangement in section 5.1.2 is sufficient until a relied-on support condition changes. Its continuation adopts the same focused repair and full burden that competent implementation supplies.
+A complete small contribution exposes dependencies that isolated deliverables conceal. Exercising its failure return reveals who can challenge, decide and recover when the nominal path breaks. Repeated use tests whether the contribution depends on temporary assistance. Returning observations to the relevant organization, platform, Method or learning question allows development at several scales without merging their results. Competent implementation can already do this work. OCE.9 selects that constructive line and makes the organizational contribution, remaining crossing and bounded capability return explicit. The supported arrangement in section 5.1.2 is sufficient until a relied-on support condition changes. Its continuation adopts the same focused repair and full burden that competent implementation supplies.
 
 The same action can help perform an encompassing contribution at that moment; it need not merely produce an input for a later task. This explains why knowing the separate steps can leave an intermediate interpretation or coordination unperformable. B.1.5.EW supplies the general recovery, while OCE.9 uses it to obtain a complete organizational contribution. Follow only the connections relevant to this difficulty, retaining external support and sequence relations in their own meanings.
 
@@ -6862,7 +6799,7 @@ Sponsor-centred inquiry can turn valid objections into resistance. Fear of conse
 - Rival explanations that change action have been considered and uncertainty remains visible. A new contrast is selected only for a worthwhile attainable contribution, including design effort, delay and displaced work; a response supported across the rivals can finish without it.
 - A sufficient current response is used directly. Any remaining intervention has a supported mechanism, suitable Method, owner, protection and stop; its comparison includes whole participant and support work, later use and any accepted disadvantage.
 - A claimed performed intervention uses actual observations of use, non-use, burden and receiving consequences. A recommendation, current continuation or selected probe is not reported as a newly performed intervention.
-- A cultural claim includes transmission, recognition and later use within a named population and window.
+- A cultural claim identifies its relation, population and window, with supporting evidence for that claim. A claim that working practice has changed or continued includes the later-use observations in step 4.5.
 - A stronger causal or professional claim is not inferred from a local participation result.
 
 ### OCE.10:8 - Common Anti-Patterns and How to Avoid Them
@@ -7002,7 +6939,7 @@ Return the actual overlap and service consequences, not merely the plan. An hone
 
 #### OCE.11:4.7 - Stronger assurance follows the receiving claim
 
-Use the direct operating and professional governors for service capability, safety, fatigue, security, legal authority or reliability. A.10 governs the evidence used; C.11 governs a precise choice claim. If the account asserts dated Work, performer or transformation claims, qualify them through A.13, A.15.1 and the relevant change governor rather than inferring them from an allocation table.
+Use the direct operating and professional governors for service capability, safety, fatigue, security, legal authority or reliability. Use A.10 when the source-to-use account remains implicit or must remain replayable; C.11 governs a precise choice claim. If the account asserts dated Work, performer or transformation claims, qualify them through A.13, A.15.1 and the relevant change governor rather than inferring them from an allocation table.
 
 For an ordinary bounded coordination decision, retain only the facts that change the allowed overlap, stop, recovery or hand-back. The Method does not require a portfolio office, a universal capacity model or a new record for every observation.
 
@@ -7266,7 +7203,7 @@ The account can overvalue formal courses, the current manager's knowledge or an 
 
 The learning and work plans constrain each other early enough to expose a missing receiving opportunity or incompatible allocation. Adequate existing provision can be retained. The arrangement can also cost more than current competent delivery because it intentionally develops another performer. Its value depends on that further result and its actual use, not on having arranged training.
 
-The Method does not guarantee promotion, employment, instructional effectiveness or a lasting culture. It makes the conditions and separate decisions obtainable and revisable at the scope of the transition.
+The Method makes the conditions and separate decisions obtainable and revisable at the scope of the transition.
 
 ### OCE.18:10 - Rationale
 
@@ -7339,7 +7276,7 @@ The practitioner needs to assemble the consequences that can change the decision
 
 Choose the consequence questions from the receiving decision, obtain or reuse observations at their supported scope, compare them without hiding conflicting effects, and state the next usable result or gap.
 
-Recognition needs only a consequential unanswered question. Assurance depends on how the comparison will be used. An ordinary count under an agreed procedure can support a bounded descriptive claim. A patient-effect estimate, a causal claim, a general reliability claim or an assertion about a whole population requires the corresponding professional method and evidence. More polished reporting does not strengthen the underlying claim.
+Recognition needs only a consequential unanswered question. Assurance depends on how the comparison will be used. An ordinary count under an agreed procedure can support a bounded descriptive claim. A patient-effect estimate, a causal claim, a general reliability claim or an assertion about a whole population requires the corresponding professional method and evidence.
 
 #### OCE.13:4.1 - Start with the decision and what could change it
 
@@ -7494,7 +7431,7 @@ Participant evidence can expose what records omit, but contributors may face une
 
 The practitioner obtains a result that can support a specific next decision without concealing displaced work or overstating causation. A useful local contrast can survive an unresolved wider question, and a missing observation becomes an actionable request rather than a vague demand for more study.
 
-The cost includes participants and providers as well as analysis: comparability, access, interpretation, reconciliation, return, displaced work and continued support while waiting. An existing competent result can avoid a new inquiry. An extension may instead justify greater effort for an earlier or better-supported choice, as in PumpWorks; neither its narrower scope nor its OCE label proves economy. A late or inaccessible result can make a narrower return, permitted deferral or separately authorized precaution the better continuation.
+The cost includes participants and providers as well as analysis: comparability, access, interpretation, reconciliation, return, displaced work and continued support while waiting. An existing competent result can avoid a new inquiry. An extension may instead justify greater effort for an earlier or better-supported choice, as in PumpWorks. A late or inaccessible result can make a narrower return, permitted deferral or separately authorized precaution the better continuation.
 
 ### OCE.13:10 - Rationale
 
@@ -7825,7 +7762,7 @@ A sufficient current Method or result can finish the use directly. Otherwise the
 
 Recognizable schools and recipes make communication cheap but hide unlike functions: diagnosis, participation, strategy, process guidance, determinant analysis, evaluation, training, reinforcement, structural change, resource provision, and cultural work. A complete sequence is often applied when one bounded repair would do.
 
-A useful OCE Method result therefore preserves what each item is for, its candidate or admitted status, situation claims, mechanism hypotheses, implementation outcomes, organization results, and adaptation triggers. The harder situation is a competent current practice that obtains today's result with help, while a changed receiving contribution exposes a missing reusable move. The practitioner must decide whether to keep that adequate supported continuation, repair its conditions, or develop a different procedure. Naming the desired fields in a procedure does not make that choice or construct its actions.
+A useful OCE Method result therefore preserves what each item is for, its candidate or admitted status, situation claims, mechanism hypotheses, implementation outcomes, organization results, and adaptation triggers. The harder situation is a competent current practice that obtains today's result with help, while a changed receiving contribution exposes a missing reusable move. The practitioner must decide whether to keep that adequate supported continuation, repair its conditions, or develop a different procedure.
 
 ### OCE.15:2 - Problem
 
@@ -8485,7 +8422,7 @@ This makes diagnosis by case comparison practical. A preserved result under a ne
 
 ### OCE.17:11 - SoTA-Echoing
 
-The practice question is how to keep a needed OCE result obtainable when its apparent continuation changes. The serious current alternative is competent, case-sensitive implementation support that can inquire, adapt explanation and participation, obtain qualified help and reassess later use. The selected line retains that strength: use sufficient current provision directly, then compare only a missing OCE contribution under the actual case, access and timing conditions. It does not claim that adding an OCE label improves an otherwise identical operation.
+The practice question is how to keep a needed OCE result obtainable when its apparent continuation changes. The serious current alternative is competent, case-sensitive implementation support that can inquire, adapt explanation and participation, obtain qualified help and reassess later use. The selected line retains that strength: use sufficient current provision directly, then compare only a missing OCE contribution under the actual case, access and timing conditions.
 
 **Recover the practice being continued.** Identify operative Methods across descriptions, instruments and practitioners, and examine repeated Work in unlike settings. Sections 4.1–4.2 and the cases show how exposure, support, use and continuation can differ.
 
@@ -8902,7 +8839,7 @@ These questions connect the pattern-specific answers. Reuse a qualified local re
 
 Participants can stop with a useful bounded answer, preserve meaningful alternatives and commit only what the present basis supports. A qualified negative result can save work; a small preparation can keep a larger choice open; and a timely signal can change one commitment without discarding independent results.
 
-The language requires comparison effort, source qualification and attention to shared conditions. It does not remove uncertainty or guarantee a superior outcome. Some questions remain blocked by unavailable evidence, capability or authority, and a worthwhile current course can coexist with that limit.
+The language requires comparison effort, source qualification and attention to shared conditions. Some questions remain blocked by unavailable evidence, capability or authority, and a worthwhile current course can coexist with that limit.
 
 ## STR.Reference:11 - Architectural Rationale - Why a connected repertoire?
 
@@ -9008,7 +8945,7 @@ Use this when plausible answers about a worthwhile contribution, its obtaining w
 
 The first useful move is to take the proposed choice or the answer that just changed and ask what it relies on and what relies on it. Recover the actual contribution, way and commitments implicated by that question. The result is a connected strategic judgement, a worthwhile next inquiry or construction, or a specific reason not to commit yet.
 
-Use a direct STR Method when its current result already answers the question. Do not reconstruct an entire strategy to interpret one settled signal, apply a known eligibility rule or make a sufficiently supported bounded choice. STR.14 handles an identified conflict among simultaneous strategic work; this Method also helps form a coherent proposal before such a conflict is known. It does not supply missing professional capability, evidence or authority.
+Use a direct STR Method when its current result already answers the question. Do not reconstruct an entire strategy to interpret one settled signal, apply a known eligibility rule or make a sufficiently supported bounded choice. STR.14 handles an identified conflict among simultaneous strategic work; this Method also helps form a coherent proposal before such a conflict is known.
 
 ### STR.18:2 - Problem
 
@@ -9054,7 +8991,7 @@ Compare the assembled account with its serious alternative at the same scope. Re
 
 When a condition changes, identify the claim it defeats or leaves uncertain and trace the dependent choice. For example, loss of data access can block one diagnostic option without invalidating observed customer difficulty; an improved device can remain useful while a service proposal lacks incident cover. Revise the affected way or commitment, retain independent evidence and return to the responsible decision holder. The account can finish with that bounded judgement; unresolved wider ambitions do not force another cycle now.
 
-Recognition does not establish assurance. Incompatible answers justify using this Method, but a claim about demand, technical performance, financial viability or a participant's authority needs its own support. Preserve those qualifications in the whole judgement. An attractive diagram of connections does not supply them.
+Recognition does not establish assurance. Incompatible answers justify using this Method, but a claim about demand, technical performance, financial viability or a participant's authority needs its own support. Preserve those qualifications in the whole judgement.
 
 ### STR.18:5 - Archetypal Grounding
 
@@ -9109,7 +9046,7 @@ The framework's [source-use account (STR.Sources:1)](#strsources1---source-use-a
 
 The serious smaller alternative is a competent direct strategic comparison that already exposes its purposes, obtaining ways, constraints and authority. Reuse it. The additional move is warranted when apparently adequate partial answers fail to establish their joint use: SensorCo's successful preparation, feasible resource allocation and authority for a later trial answer different questions. Connecting them prevents an unsupported commitment without forcing another experiment or a complete annual-planning exercise.
 
-This is a grounded methodological synthesis with conditional worked applications, not a claim of comparative organizational effectiveness. Reopen when an adequate existing Method supplies the whole judgement more simply, a new source changes a consequential supplier, or actual use exposes a missing join or unnecessary burden. Naming the whole does not establish a cognitive or learning advantage for its mnemonic.
+This is a grounded methodological synthesis with conditional worked applications, not a claim of comparative organizational effectiveness. Reopen when an adequate existing Method supplies the whole judgement more simply, a new source changes a consequential supplier, or actual use exposes a missing join or unnecessary burden.
 
 ### STR.18:12 - Relations
 
@@ -10224,7 +10161,7 @@ Grouping by contribution makes comparisons fair without requiring every strategi
 
 **How should alternatives survive exploration?** Adapt the set-based line synthesized in [Toche, Pellerin and Fortin's 2020 review](https://doi.org/10.1017/dsj.2020.16) and the bounded margin-based comparison in [Al Handawi and colleagues' 2024 study](https://research.chalmers.se/en/publication/542239). The serious rival is early commitment, which reduces carrying cost. Sections 4.3–4.4 retain alternatives only when their future contribution warrants that cost and use material feasibility information to narrow them. The review notes implementation gaps; the later demonstration concerns a simulated aeroengine component. Their transfer to strategic options is a reasoned adaptation, not a universal superiority claim.
 
-For **finding an unknown way**, recover the desired change, seek an existing or neighboring Method, explain a candidate obtaining relation and refine it only far enough for the receiving decision. The synthesis separates problem discovery, way generation, comparison and execution. Sections 4.2 and 5.3 make that search usable without treating every idea as supported or requiring novelty when an adequate Method exists. Neighboring search is a useful source of candidates, not a claim that all Methods necessarily originate outside the practice.
+For **finding an unknown way**, recover the desired change, seek an existing or neighboring Method, explain a candidate obtaining relation and refine it only far enough for the receiving decision. The synthesis separates problem discovery, way generation, comparison and execution. Sections 4.2 and 5.3 make that search usable without treating every idea as supported or requiring novelty when an adequate Method exists.
 
 For **developing material into further possibilities**, the pattern combines variation, examination and usable continuation. Two computational demonstrations provide bounded comparisons: [DGM's fixed-task branching, v3 §3](https://arxiv.org/html/2505.22954v3#S3), and [POET's problem generation and target-tested transfer, v3 §§3 and 6](https://arxiv.org/html/1901.01753v3). Sections 4.4–4.5 give a separate entry when problems and ways change together. The strategic method is a synthesis; neither computational demonstration validates its use for human creativity. Scores and archive policies do not perform generation, and neither source makes novelty a guarantee of a useful strategic result.
 
@@ -10364,7 +10301,7 @@ Before starting, state the bounded claim: each participating client will choose 
 
 If both deliveries meet these conditions, the result supports considering the same limited offer next month. If delivery exceeds the allowance, revise the format or decline continuation; willingness to pay does not fix capacity. If inputs prevent delivery, return that limitation rather than reporting a successful test. Two sessions support only these bounded claims, not a population conversion rate.
 
-The rival is using those four hours to improve diagnostic guidance for existing clients. This test is sensible only if the bounded answer can improve the coming offer enough to justify that sacrifice. It is not a universal recommendation to every professional.
+The rival is using those four hours to improve diagnostic guidance for existing clients. This test is sensible only if the bounded answer can improve the coming offer enough to justify that sacrifice.
 
 #### STR.7:5.3 - A demonstration, a manual service or a working mechanism?
 
@@ -10695,7 +10632,7 @@ Enterprise examples can also make formal reorganization seem inevitable. Compare
 
 The strategic comparison receives a supported feasibility claim, a narrower option or a specific missing contribution. Realization work can target the limiting condition, and already adequate means remain usable.
 
-The account does not eliminate uncertainty. Some dependencies will need qualified external answers or observation of representative work. Keep the strategic return bounded so that it neither promises unrealized capability nor expands into every supporting profession's full task.
+Some dependencies will need qualified external answers or observation of representative work. Keep the strategic return bounded so that it neither promises unrealized capability nor expands into every supporting profession's full task.
 
 ### STR.8:10 - Rationale
 
@@ -10817,7 +10754,7 @@ Financial option valuation belongs to its qualified method and inputs. This patt
 
 #### STR.9:4.6 - Return the comparison at its supported scope
 
-State the preferred option or retained set under the chosen basis, the reason it beats the serious rival, the reversal conditions and the unresolved limits. A qualified recommendation, an infeasibility result or a worthwhile next inquiry can be complete.
+State the supported comparison under the chosen basis, any justified preference over a serious rival, the reversal conditions and the unresolved limits. A retained set, qualified recommendation, infeasibility result or worthwhile next inquiry can be complete.
 
 Use STR.7 only when an attainable experiment could improve the choice enough to warrant its burden. STR.10 examines commitment consequences that remain unresolved, and STR.11 supports the separately authorized choice. Keep comparison, selection and actual resource commitments distinct.
 
@@ -10913,7 +10850,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 - The comparison identifies holding regions, reversals and material common failures.
 - Future exercise has a responsible chooser, attainable timing and a carrying or switching cost.
 - A dominance claim is supported under its stated rule and is not treated as selection.
-- The return states why an option beats a serious rival and what could change that conclusion.
+- The return states the supported comparison, any justified preference over a serious rival, and what could change that conclusion.
 
 ### STR.9:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -12233,7 +12170,7 @@ At a proposed connection between branches, make the receiving action explicit:
 
 To test a claimed dependency, remove the supplying result in thought while keeping the other conditions fixed. Identify the specific receiving operation that becomes impossible or inadequate. If existing knowledge still supports the product, the new research is not a prerequisite for that product. Its scientific worth can remain a separate reason to fund it. If an unknown operation is indispensable to the product promise, either construct it, commission an appropriately bounded inquiry, use another way, or narrow the promise. A research schedule cannot guarantee discovery.
 
-For each real dependency, explain why the supplied result meets the receiver's conditions. A general method account may need a subject model, permitted data, an interpretation and a preparation arrangement before it can be used. Perform that connection on a representative piece of material. A matching title is not enough. Retain a gap when the necessary operation remains unknown, but continue every branch whose grounds do not depend on it.
+For each real dependency, explain why the supplied result meets the receiver's conditions. A general method account may need a subject model, permitted data, an interpretation and a preparation arrangement before it can be used. Perform that connection on a representative piece of material. Retain a gap when the necessary operation remains unknown, but continue every branch whose grounds do not depend on it.
 
 Distinguish development of content from its first use and its later improvement. An AI-produced explanation might help a practitioner perform a familiar operation immediately. A new reusable method requires its own construction and grounds; a new capability requires evidence about the subject that acquired it. Include the actual context, tools, interpretation, checking and repair needed by the chosen AI use in its demand.
 
@@ -12469,7 +12406,7 @@ Use these questions to examine the construction, not as a separate form required
 - Does the comparison retain protected conditions, meaningful characteristic scales, uncertainty, displaced work and the actual accepted trade-off?
 - Can the next performer identify what is now authorized and what remains conditional?
 - Does a changed shared contribution reopen its affected uses without needlessly stopping independent branches?
-- After success, can the organization identify a worthwhile next development question without mistaking routine repetition for a new capability?
+- Where further development is intended, can the organization identify a worthwhile next development question after success without mistaking routine repetition for a new capability?
 
 These questions can establish the intelligibility and conditional coherence of the proposal. Empirical effectiveness, safety, research truth, learning transfer and actual organizational capability need their own evidence.
 
@@ -12491,9 +12428,9 @@ These questions can establish the intelligibility and conditional coherence of t
 
 The organization obtains a portfolio it can reason about and take into action through bounded decisions. Shared support becomes an explicit contribution with costs and receivers. Independent research and cultural work can remain visible without invented sales dependencies. A resource change can lead to a precise reconstruction rather than an indiscriminate cut.
 
-The construction costs joint attention and qualified estimates. It can expose that a desired combination is currently unavailable. Sharing can create common failure and maintenance obligations; separate provision can create repetition and divergence. Neither cost disappears because the portfolio is well explained.
+The construction costs joint attention and qualified estimates. It can expose that a desired combination is currently unavailable. Sharing can create common failure and maintenance obligations; separate provision can create repetition and divergence.
 
-The result supports a start and subsequent reconsideration. It supplies no guarantee that research will produce a preferred answer, clients will buy, a participant will learn, or the organization will acquire the intended capability.
+The result supports a start and subsequent reconsideration.
 
 ### STR.16:10 - Architectural Rationale
 
@@ -13091,7 +13028,7 @@ Its [complete Mara case](#mdpe2551---a-complete-constructed-case-the-evening-tha
 
 - **Situation:** An attractive arrangement or movement candidate works in a rendering or isolated demonstration, but its live performer and coordination demands remain unsettled.
 - **Question:** Which candidate can serve the intended performance, and which relation must be repaired before relying on it?
-- **First useful result or blocker:** Candidate dispositions tied to a performer-involving comparison, or the unavailable performer or condition that prevents that comparison.
+- **First useful result or blocker:** Candidate dispositions grounded in a comparison adequate for the receiving use, or the missing performer, condition or observation that prevents the required conclusion.
 - **Start with:** [MDPE.9](#mdpe9---generate-and-compare-music-or-dance-performance-candidates) with the intended use from [MDPE.1](#mdpe1---frame-a-music-or-dance-work-practice-style-or-medium-project). If the candidate is already selected, enter at the limiting capability in [MDPE.10](#mdpe10---develop-and-test-music-or-dance-performing-capability) or the uncertain interaction in [MDPE.3](#mdpe3---configure-and-coordinate-a-music-or-dance-performing-whole).
 - **Stop or return:** Stop when the present creation or performance decision has the result it needs. A changed venue, instrument, performer, or receiving use reopens the contribution that depends on that condition.
 
@@ -13163,7 +13100,7 @@ combinations as examples of those result relations.
 
 | Waiting question | Contributions used together | Useful result and next branch |
 | --- | --- | --- |
-| Can this material work in the intended performance? | `MDPE.1` supplies the brief; `MDPE.9` compares candidates through performer-involving trials. Use `MDPE.10` for a limiting capability and `MDPE.3` for coordination in the performing whole. `MDPE.11` guides interpretation or live shaping, `MDPE.5` integrates production and presentation, and `MDPE.12` obtains the comparison the choice needs. | A candidate choice needs a trial-supported disposition; a performance claim needs the relevant observed occurrence. Demonstrated capability or a configured whole can enable the next trial without establishing its result. Failure returns to the contribution that prevents the intended use; one commissioned work need not open style-development work. |
+| Can this material work in the intended performance? | `MDPE.1` supplies the brief; `MDPE.9` compares candidates using applicable grounds and performer-involving trials when needed. Use `MDPE.10` for a limiting capability and `MDPE.3` for coordination in the performing whole. `MDPE.11` guides interpretation or live shaping, `MDPE.5` integrates production and presentation, and `MDPE.12` obtains the comparison the choice needs. | A candidate choice needs grounds adequate for its receiving use; a performance claim needs the relevant observed occurrence. Reuse sufficient existing grounds. An untested construction can finish a design task while performer capability, integration or reception remains unestablished. Failure returns to the contribution that prevents the intended use; one commissioned work need not open style-development work. |
 | Will the practice remain usable with other performers or in changed conditions? | `MDPE.6` decides what the receiving use must preserve or change. `MDPE.17` tests enactment by receivers, using `MDPE.10` or `MDPE.23` when capability is limiting. `MDPE.18` supplies memory and lineage evidence; `MDPE.19` returns a qualified continuation account or decision and tests reproduction when that inquiry is selected. | A receiving-use decision can permit a bounded adaptation. A receiving trial supports transmission only at its tested scope. Current evidence may suffice for bounded continuation; a stronger delayed or replacement-performer claim needs its appropriate Work evidence. |
 | Which change can make a style-development arrangement work? | `MDPE.8` and `MDPE.1` bound the subject; `MDPE.21` compares arrangements for producing and reproducing the intended distinctions. `MDPE.22` addresses support, `MDPE.13` selection, and `MDPE.14` conflicts. `MDPE.15` tests a selected change; `MDPE.16` maintains useful alternatives. `MDPE.20` adds a forecast only if it changes a decision, and `MDPE.24` tests a proposed new whole only if the project boundary depends on that claim. | A selected architecture, observed local change, or continuation decision is useful before wider cultural uptake is known. `MDPE.7` integrates the available results when they still leave a choice of next work. |
 
@@ -13181,7 +13118,7 @@ During one performance a dancer may control muscular effort, execute a movement 
 coordinate with a partner, enact a dance style, contribute to a social event, and participate in reproducing a
 practice. A musician may control an effector, produce an attack or sustained tone, shape a phrase, coordinate
 with an ensemble, enact a musical style, perform for a receiving situation, and contribute to a practice at the
-same time. These are not steps in one lifecycle.
+same time.
 
 Distinguish these five views, and any others the case needs, when they change action:
 
@@ -13349,7 +13286,7 @@ work; `MDPE.23` asks what the named performer, partner, listener, teacher, or re
 In a constructed lesson case, a learner succeeds with the teacher's cue and fails after that cue disappears.
 Before reteaching the whole task, compare return to the familiar cue with a change in task difficulty or partner
 conditions. Cue-dependent expression, missing skill, fatigue, and a changed interaction imply different next
-moves. The first useful result is the bounded capability or recognition limit and a discriminating next trial.
+moves. The first useful result is the supported capability or recognition limit and next action; select another discriminating trial only when a material uncertainty remains and its attainable contribution warrants it.
 The contextual-inference sources below motivate this probe; they do not choose one universally superior
 schedule. A direct lesson Method such as TOCA may provide the selected exercise and feedback. Attendance, a teacher's
 approval, and delayed transfer answer different questions.
@@ -13390,8 +13327,7 @@ the human team's practice-development decisions. The Jason Barnes material disti
 prosthesis control, and their combined performing result. Test the musical task in the combined configuration before using a component benchmark to support a
 performance claim. `MDPE.3` integrates the participants and
 interfaces; `MDPE.10` selects human practice, control learning, calibration, or co-adaptation as appropriate;
-`MDPE.12` limits the result to the tested material and conditions. Candidate movements produced by AI similarly need
-performer interpretation and embodied trials before they support a Dance result.
+`MDPE.12` limits the result to the examined material and conditions. For AI-generated movement, establish the performer interpretation and embodied consequences needed by the receiving Dance claim. The material or score can be a useful composing result before those performance consequences are established.
 
 Choose this profile when those differences change action. A purely acoustic ensemble can use the Music profile
 without machine-specific development work. Transfer from a robotic Music case to Dance remains a separate
@@ -13607,11 +13543,7 @@ Neither imposes a project sequence or a Method hierarchy.
 
 ## MDPE.Reference:14 - Source reliance and conditions for reconsideration
 
-Each pattern records the sources that change its move, result, test, or return and states what those sources do
-not establish. Academic attention, institutional endorsement, press coverage, standardization, popularity of a
-label, and availability of an artifact do not by themselves show current practice, effectiveness, prevalence,
-transmission, or retention. When direct evidence is sparse, use an explicit expert estimate and its revision
-condition.
+Each pattern records the sources that change its move, result, test or return and states the limits of those contributions. Academic attention, institutional endorsement, press coverage, standardization, label popularity and artifact availability can support their own claims; current practice, effectiveness, prevalence, transmission and retention need the corresponding grounds. When direct evidence is sparse, an informed expert estimate can support a bounded decision if its basis, uncertainty and revision condition are adequate. Otherwise retain the unknown and choose a supported narrower response, attainable inquiry or stop.
 
 Refresh only the affected pattern, relation, practical entry, or source use when a direct source changes, a new
 Music-or-Dance Method alters the recommended move, an FPF result used below changes, or representative reader and
@@ -13621,7 +13553,7 @@ boundary.
 
 ## MDPE.Reference:15 - External result use
 
-Use the named FPF Core contribution for the result requested by a pattern. The direct returns to C.36.P, C.39 and E.23.CDI:4.2.1 use the Core contributions published with this FPF Library edition. Their applicability depends on the receiving question and available inputs; a PatternID alone does not establish the needed result. FPF remains an external supplier to this DPF, and does not depend on it.
+Use the named FPF Core contribution for the result requested by a pattern. The direct returns to C.36.P, C.39 and E.23.CDI:4.2.1 use the Core contributions published with this FPF Library edition. Their applicability depends on the receiving question and available inputs. FPF remains an external supplier to this DPF, and does not depend on it.
 
 The assurance and currentness use in MDPE.16 and MDPE.20 is qualified against `FPF@2026-09-07-EA03-ASSURANCE-CURRENTNESS`: B.3.3 supplies assurance criteria, B.3.4 evidence applicability and G.11 currentness. This qualification covers that receiving use, not every Core contribution named in this framework. When using another Core edition, reconsider a changed criterion or premise that can alter that use; preserve a sufficient result whose conditions remain applicable.
 
@@ -13634,7 +13566,7 @@ The assurance and currentness use in MDPE.16 and MDPE.20 is qualified against `F
 | `C.36.P`, `C.39`, `A.2.2`, and `C.2.8` | Recover the subject of a claim in Application:5.2; construct a missing way to obtain a contribution in MDPE.25; distinguish a recoverable explanation, its operations and relations, and what a learner can perform in Application:5.3. | These Core contributions supply generic claim recovery and Method development. They do not supply the Music-or-Dance technique, stylistic distinction or demonstrated capability. | Reconsider the affected recovery, construction or learning claim when its subject, receiving result or relied-on explanation changes. |
 | `E.24.PUB` | Distinguish publication of a claim-bearing episteme edition, such as an accompanying programme note, from the performance and recording in `MDPE.5`. | A master released only for listening uses its direct Music/distribution Method; release does not by itself make the audio artifact an episteme. | Recheck the relied-on episteme-publication result when its edition, audience, use or availability changes. |
 
-Systems Engineering, Human Capability Development, Organization Change Engineering, Operations Management and Embodied Rhythmics can supply domain results when a pattern names the receiving use and the result is available and current for it. Use the direct Systems Engineering, teaching, organization, operations, rhythm, Music or Dance Method when it already supplies that result. Generic Method development is supplied by FPF Core, including C.39, rather than by a separate Method Engineering DPF. A shared Suite or a sibling product name does not establish compatibility, authority or availability.
+Systems Engineering, Human Capability Development, Organization Change Engineering, Operations Management and Embodied Rhythmics can supply domain results when a pattern names the receiving use and the result is available and current for it. Use the direct Systems Engineering, teaching, organization, operations, rhythm, Music or Dance Method when it already supplies that result. Generic Method development is supplied by FPF Core, including C.39, rather than by a separate Method Engineering DPF.
 
 A working move whose usefulness survives removal of all Music-and-Dance distinctions can be a candidate Core contribution. Its origin in a Music-or-Dance case does not by itself establish that contribution. The bounded FPF amendment proposal identifies the recurring situation, changed action, first useful result, what remains after subtracting the contribution of current FPF, evidence, and reopen condition. [FPF E.4.DPF](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#e4dpf---domain-and-local-principle-frameworks-whether-and-how-to-author-and-publish) explains this domain-to-Core return, and [FPF E.4.FPF](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#e4fpf---fpf-edition-assembly-publication-forms-carriers-and-access-routes) governs the separate Core construction and publication decision. The domain observation does not become a Core result until that separate FPF decision accepts it, and FPF does not acquire a reverse dependency merely because the discovery began here.
 
@@ -13745,8 +13677,7 @@ If two subjects can change independently, keep two questions or state their rela
 *the dance* or *the music*.
 
 State whether the subject and relation exist now, are proposed for possible future realization, are known only
-through a qualified source, or remain unavailable. A persuasive brief, score, choreography, model, course, or
-platform page does not by itself bring the proposed practice into existence.
+through a qualified source, or remain unavailable.
 
 #### MDPE.8:2.3 - Recover the Work and Method that matter
 
@@ -13774,7 +13705,7 @@ A style name, press attention, official listing, course, archive, platform count
 
 #### MDPE.8:2.5 - Keep live alternatives and uncertainty visible
 
-Retain competing subjects or explanations that would change the next Work. State at least two live alternatives when more than one survives. When the project cannot yet form
+Retain competing subjects or explanations that would change the next Work. When the project cannot yet form
 alternatives, state the material uncertainty—for example, individual capability versus partnered coordination,
 a changed artifact versus a changed Method, or local recurrence versus wider recognition—and an observation that could resolve it and change the next Work. Alternatives that answer different decisions remain separate questions.
 
@@ -13854,7 +13785,7 @@ At one party, muscles and sensing function, a dancer executes movements, partner
 couples dance several styles, organizers run the event, and participants reproduce a social-dance culture. These
 descriptions can all be true at once. A project that wants to improve a turn therefore asks whether the changed
 subject is body capability, a figure Method, partnered timing, floor organization, teaching, or the style's wider
-recognition. The answer selects the subject to change, not a first stage in a lifecycle.
+recognition.
 
 #### MDPE.8:4.4 - *The Call*
 
@@ -14107,7 +14038,7 @@ The local practice remains the primary subject, unfamiliar-partner use remains t
 conditions and the six-week resource boundary remain in force. The next commitment is to the revised learning
 task and its bounded receiving comparison, not to a wider showcase or a claim that the style has developed.
 If the required instruction or additional time cannot be supplied within that commitment, the teachers return
-the narrowed proposal for a funding or scope decision instead of extending the project implicitly. This
+the narrowed proposal for a funding or scope decision. This
 constructed return changes the brief while preserving the observations already obtained.
 
 #### MDPE.1:4.2 - *The Call*
@@ -14136,7 +14067,7 @@ if the project is still confusing the commissioned work with a repeatable practi
 
 | Check | Failure it prevents | Repair |
 | --- | --- | --- |
-| One primary subject is selected | A style, genre, mood, product, or event label decides nothing. | Choose artifact/occurrence, practice, style-development line, or medium/support System. |
+| One primary subject is selected | Work for one subject is funded while the needed result concerns another. | Choose artifact/occurrence, practice, style-development line, or medium/support System. |
 | Linked subjects retain their identities | One document becomes a universal brief. | State each result and the relation by which another part of the project uses it. |
 | Proposal and realization are separate | Publishing the brief is treated as creating the result. | Name realization Work and the first world-side observation. |
 | Preservation and variation are explicit | The project either freezes a practice or erases its distinction. | State what must survive and what may change for the receiving use. |
@@ -14229,13 +14160,12 @@ conditions.
 
 For engineering purposes, use *style* as an ordinary name for a reproducible cultural distinction or family of
 distinctions. Recover the world-side Methods, Work, capabilities, Systems, memories, and relations that matter in
-the current project. Do not turn the word *style* into one entity that creates, decides, remembers, or acts.
+the current project.
 
 ### MDPE.21:2 - Solution
 
 Design the local architecture that makes the intended distinctions producible, performable, recognizable,
-selectable, transmissible, and recoverable. These are concurrent concerns in a living practice, not stages that
-every project performs in one order.
+selectable, transmissible, and recoverable. These are concurrent concerns in a living practice.
 
 #### MDPE.21:2.1 - Begin with a representative recurrence
 
@@ -14291,12 +14221,11 @@ new distinction. Typical examples are:
 - an archive retains records while embodied capability, instruments, venues, or teaching Methods disappear;
 - one school stabilizes a useful practice but its authority, access, or incentives suppress valuable variants.
 
-Name the observed relation and the consequence it has for Work. Do not call a whole population, market,
-platform, or culture “the bottleneck” when the project has not identified a changeable relation.
+Name the observed relation and the consequence it has for Work.
 
-#### MDPE.21:2.4 - Develop several architecture candidates
+#### MDPE.21:2.4 - Compare consequential architecture candidates
 
-Develop materially different candidates before selecting an intervention. For example:
+Compare credible materially different arrangements, including retaining the current one when feasible. Develop another candidate when its possible contribution can change the supported choice. Useful directions include:
 
 | Candidate emphasis | Change considered | What it may reveal |
 | --- | --- | --- |
@@ -14311,21 +14240,15 @@ A useful candidate states the Systems and Methods it changes,
 the Agents whose Work or capability is involved, the direct signal, contact, access, teaching-use, observation-use, selection, or other relations changed, the authority and
 consent needed, the expected effect, and the earliest observation that could defeat it.
 
-#### MDPE.21:2.5 - Select a bounded change and specify its first test
+#### MDPE.21:2.5 - Select a bounded change and any needed test
 
 Choose an architecture change by its expected contribution to the intended recurrence, feasibility and full burden, including the linked relations that must change together. A project can change a class, tool, event, repertoire, recording practice, platform
 feature, recognition task, or relation among them. It cannot decide by itself that a wider population has
 recognized, selected, transmitted, or retained the result.
 
-Specify the representative Music or Dance Work that would test the candidate. The test must vary at least one
-condition that the style-development claim must survive: performer, partner, ensemble, teacher, venue,
-instrument, repertoire item, audience, medium, or time. Name the observations of the intended difference and
-unwanted side effects, and the next decision they can change.
+Use the available grounds for the proposed recurrence. If a material condition remains unestablished, specify an obtainable representative Music or Dance test whose contribution warrants its burden. Vary a condition that the claim must survive but existing evidence does not cover: performer, partner, ensemble, teacher, venue, instrument, repertoire item, audience, medium or time. Name the observations of the intended difference and unwanted side effects, and the next decision they can change.
 
-The architecture decision can close with the chosen arrangement and this specified test. Carrying out the
-selected change and test is further Work, using `MDPE.15` or the applicable direct Method. A claim about tested
-recurrence requires observations of the relevant later Work. Keep project choice, performed intervention,
-observed change, and later distributed uptake as separate claims.
+The architecture decision can close with a justified arrangement, its limits and a selected test when needed. Carrying out a change or test is further Work, using `MDPE.15` or the applicable direct Method. A claim about tested recurrence requires observations of the relevant later Work. Keep project choice, performed intervention, observed change and later distributed uptake as separate claims.
 
 ### MDPE.21:3 - First Useful Result
 
@@ -14335,10 +14258,10 @@ A style-production and reproduction decision can be recorded compactly:
 > - **Continuity and variation:** [what must remain recognizable; what may or should vary].
 > - **Current reproduction:** [the Methods, Agents, Systems, and relations that now reproduce the practice].
 > - **Defeating relation:** [the observed relation that pulls later Work toward another result].
-> - **Architecture candidates:** [at least two materially different changes considered].
+> - **Architecture candidates:** [the consequential alternatives considered, including the current arrangement where applicable].
 > - **Selected local change:** [the Methods, Systems, and direct signal, contact, access, teaching-use, observation-use, selection, or other relation to change; the Agent authorized to decide].
 > - **Expected Work effect:** [what should become possible or more reliable in representative Work].
-> - **First test:** [representative Work, varied condition, observation, and decision it can change].
+> - **Grounds and any selected test:** [available evidence; missing consequential condition; representative Work, observation and decision when a new test is needed].
 > - **Outside the claim:** [population-wide recognition, selection, spread, retention, or causal effect not yet observed].
 > - **Stop or reopen:** [missing authority, capability, support, evidence, or adverse effect that defeats the choice].
 
@@ -14443,7 +14366,7 @@ variants, performers, conditions, or generations is part of the intended result.
 | Source or practice line | Contribution used here | Boundary |
 | --- | --- | --- |
 | [FPF `C.36 — Cultural Evolution and Cultural-Evolution Engineering`](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36---cultural-evolution-and-cultural-evolution-engineering) | General separation of local intervention from distributed generation, transmission, recognition, selection, retention, and loss. | It does not supply the Music-and-Dance architecture, direct domain Methods, cases, or representative tests. |
-| Music-and-Dance eco-evo-devo synthesis (unpublished source note) | Music-and-Dance eco-evo-devo synthesis; developmental machinery, ecology, recognition, selection, memory, conflicts, and candidate new-whole tests. | The intake provides hypotheses and cases, not a universal ontology, measured prevalence, or proof that one architecture works. |
+| Music-and-Dance eco-evo-devo synthesis (unpublished source note) | Music-and-Dance eco-evo-devo synthesis; developmental machinery, ecology, recognition, selection, memory, conflicts, and candidate new-whole tests. | The note provides hypotheses and cases, not a universal ontology, measured prevalence, or proof that one architecture works. |
 | [Vanchurin et al., *Toward a theory of evolution as multilevel learning*](https://doi.org/10.1073/pnas.2120037119) | A model source for learning-like dynamics across scales and downward effects. | The cultural and engineering transfer remains a working hypothesis; it does not prescribe a project Method. |
 | [Mauch et al., *The evolution of popular music: USA 1960–2010*](https://doi.org/10.1098/rsos.150081) | An empirical example of feature change and large-scale musical-style analysis. | Recorded-pop measurements do not establish the production, teaching, performance, recognition, or retention architecture of every music practice. |
 | [Urban Dance Showcase information](https://www.urbandance.eu/show/infos/) | A provider-described connection between camp participation and a showcase event. | The undated description is not a current price or schedule. It establishes neither a travelling workshop network, video-mediated reproduction effects, nor provider effectiveness; :4.2 is a separate constructed architecture case. |
@@ -14583,7 +14506,7 @@ actual participants and extent. Then name the separate, existing relation by whi
 result, or another continuity-bearing contribution supports later recovery. An assignment, roster, archive, or
 configuration record alone does not establish performed Work, recovery, or cultural memory.
 
-No single row establishes a whole. A popular name can lack constitutive relations. An archive can supply memory but
+A popular name can lack constitutive relations. An archive can supply memory but
 no current performance capability. A network can persist but remain only an exchange relation among existing
 organizations. A platform can select variants without becoming either the artistic practice or the whole that
 performs it.
@@ -14637,8 +14560,7 @@ A project-boundary decision can be kept in this compact form:
 > - **Needed observation:** [only when the result remains open].
 > - **Reopen condition:** [new construction, loss of persistence, changed identity rule, or contrary evidence].
 
-The record describes a decision about actual wholes. It does not create either whole, make a label into a kind,
-or turn evidence and models into world-side construction.
+
 
 ### MDPE.24:4 - Worked Cases
 
@@ -14694,7 +14616,7 @@ editions, including the months between them. The following arrangement is alread
 | Actual construction | From the joint arrangement's start, the three units function as integrated components of Series Operations under the adopted production rule: the scheduling unit commits the shared teacher-time pool and joint calendar; North and South production accept those allocations, realize the local events and return cancellations and remaining capacity to that same unit. A local unit cannot independently spend time already allocated elsewhere. These obtaining component relations and connected operations constitute the assembly under `A.14`, `B.1` and `C.13`; agreements describe the rule but are not themselves the components. |
 | Identity through change | The continuing Series Operations organization retains one live commitment-and-allocation process joining a scheduling unit and at least two local production units. Staff or a unit may be replaced through transfer of live commitments and operating control; a scheduled suspension with that continuity preserved does not end the whole. Dissolving the joint allocation process and returning to independent local production ends this organization, even if the brand survives. |
 | Composition-grounded characteristic | The integrated organization can check both cities' remaining capacity and make one executable reallocation of the shared teacher-time pool. Neither local producer can do that alone; the scheduling unit cannot realize an edition alone. In this constructed case a withdrawn North session has been reallocated to an available South session through the common process and carried out there. |
-| Acting eligibility | The connected scheduling and production operations change bookings, resource use and realized sessions while the organization continues under its identity rule. This supplies the operational organization required for `U.System`; a name, archive or claim of influence would not. |
+| Acting eligibility | The connected scheduling and production operations change bookings, resource use and realized sessions while the organization continues under its identity rule. This supplies the operational organization required for `U.System`. |
 
 A larger assembly also needs a particular construction rule. In this case, the regional arts-season organization
 already uses a rule for integrating continuing production units beneath its season office. Each unit must expose
@@ -14800,22 +14722,15 @@ The costly errors lie at both extremes:
 - generation continues without a receiving decision, so an archive of variants replaces comparison and later
   Work cannot tell what to retain, revise, branch, or reject.
 
-The first useful result is a small set of materially different candidates, each kept under its actual kind and
-tried in proportion to the decision, with observations, evidence limits, and one next treatment.
+The first useful result is a small set of materially different candidates, each kept under its actual kind, with grounds adequate for the receiving decision, evidence limits and one next treatment. A new trial is needed only for a consequential claim that the available construction and evidence do not settle.
 
-Use the applicable composition, arrangement, orchestration, choreography, improvisation, live-coding, editing,
-generative, co-creative, constraint-design, or other domain Method to make candidates. `MDPE.9` adds the shared engineering move of challenging the incumbent answer, involving the intended
-performer, and returning bounded dispositions.
+Use the applicable composition, arrangement, orchestration, choreography, improvisation, live-coding, editing, generative, co-creative, constraint-design, or other domain Method to make candidates. `MDPE.9` adds the shared engineering move of challenging the incumbent answer, examining consequences for the intended performer and use, and returning bounded dispositions.
 
-Do not use this pattern when a direct domain Method already returns the same candidates, trials, comparison and
-next decisions; when only one settled work is needed; or when the gap is performing capability (`MDPE.10`) or
-configuration (`MDPE.3`).
+Do not use this pattern when a direct domain Method already returns adequate candidates, comparison and next decisions; when only one settled work is needed; or when the gap is performing capability (`MDPE.10`) or configuration (`MDPE.3`).
 
 When the question is a broader branching development, use `C.40` to connect usable material, an actual professional
-changing operation, examination and worthwhile continuation. It does not supply an unknown specialist operation
-merely by naming generation. Use `C.18` for the retained exploration, archive or front account; `C.19` for deciding
-which lines in a live pool warrant further work or retention; and `C.11` for accountable local choice. A pool
-policy or archive account does not produce the next musical or movement variant.
+changing operation, examination and worthwhile continuation. Use `C.18` for the retained exploration, archive or front account; `C.19` for deciding
+which lines in a live pool warrant further work or retention; and `C.11` for accountable local choice.
 
 ### MDPE.9:1 - The Recurring Difficulty
 
@@ -14829,8 +14744,7 @@ cost and performer agency remain hidden. A teacher can vary visible figures whil
 relation—or preserve the figure while losing the weight change that made it work. A camera can make a phrase look
 clear while contact, effort, timing, or navigation fails for the dancers.
 
-Ask which materially different candidates expose the current assumption and which observation involving a
-performer will change the next creation decision.
+Ask which materially different candidates expose the current assumption and which available grounds settle the next creation decision. If a consequential uncertainty remains, identify an obtainable observation that could change that decision.
 
 Each candidate keeps its domain kind. Depending on the case, a candidate may be musical or movement
 material; a score, choreography, prompt, or another description used in performance Work; or a specification of
@@ -14856,7 +14770,7 @@ Then state the incumbent assumption in a form that another candidate can challen
 - a symmetric duet rule is easier to perform and read;
 - the most popular take is the best concert arrangement.
 
-A genre label or request to “be more creative” is not a testable incumbent assumption.
+
 
 #### MDPE.9:2.2 - Produce materially different candidates
 
@@ -14865,20 +14779,18 @@ configuration, or distinguishing relation needed for the current comparison.
 
 A candidate is materially different when the difference could change the receiving decision. Change rhythm,
 attack, instrumentation, form, partner relation, body organization, spatial relation, interface, generative rule,
-constraint, recovery mechanism, or another relevant feature. Renaming a copy or changing an irrelevant parameter
-does not add useful diversity.
+constraint, recovery mechanism, or another relevant feature.
 
 Prefer a few candidates that pull the decision in different directions over many near-duplicates. Preserve a
-branch when its trade-off or stepping-stone value may matter later; do not force every difference back into one
-revised identity.
+branch when its trade-off or stepping-stone value may matter later.
 
 For movement made from a physical relation or scientific image, use [MDPE.29](#mdpe29---compose-movement-from-a-physical-relation-or-scientific-image) to construct phrases, transformations and their composition. For a rhythmic part made from a seed, use [MDPE.30](#mdpe30---construct-a-rhythmic-part-from-a-seed-phase-and-action-rule) to place it against the accompaniment, construct the hand and sound allocation and adapt it when the receiving entry or phrase span changes.
 
 For performers who already know the constituent material, [Build and adapt a whole rhythmic performance from learned sections](#mdpe947---build-and-adapt-a-whole-rhythmic-performance-from-learned-sections) explains how to choose the form's sections, connect them and change the arrangement when phrase density, duration or participants change.
 
-#### MDPE.9:2.3 - Choose a proportionate performer-involving trial
+#### MDPE.9:2.3 - Use adequate grounds and select a needed trial
 
-For each serious candidate, choose the cheapest Work that can expose the relied-on consequence:
+For each serious candidate, identify the consequence on which the receiving decision relies. A construction, calculation or score comparison can settle a structural or design question; existing observations can settle a performance consequence within their actual conditions. When those grounds suffice, use them. Otherwise select the least burdensome obtainable comparison that can establish the needed consequence, or return the unsupported claim and missing input:
 
 - notation, rendering, or simulation can expose range, balance, geometry, latency, or feasibility;
 - a listening pass can expose timbre, masking, form, or perceptual distinction;
@@ -14887,18 +14799,14 @@ For each serious candidate, choose the cheapest Work that can expose the relied-
 - a pair, social-floor, battle, class, installation, or audience probe can expose relations that isolated studio
   Work cannot.
 
-Use the intended performer or performing Agent where practical. A justified proxy can answer a narrower question,
-but state what it cannot show.
+When a performer-dependent consequence needs testing, use the intended performer or a representative performing Agent. A justified proxy can answer a narrower question; state what it cannot show.
 
 When a candidate is a constraint specification, identify the participants, relations, and conditions it proposes.
-Observe the later Work to establish whether those relations held. Producing the rule card does not produce the duet
-relation.
+Observe the later Work to establish whether those relations held.
 
 #### MDPE.9:2.4 - Separate observation from judgement
 
-Keep the trial, observation, and decision apart. A dancer's felt control, partner report, audio recording, motion
-trace, rehearsal interruption, listener discrimination, model score, or audience response can each bear on a
-claim. None automatically supplies the whole judgement.
+Keep the construction, any trial, its observations and the decision apart. A dancer's felt control, partner report, audio recording, motion trace, rehearsal interruption, listener discrimination, model score or audience response can each bear on a claim within its conditions.
 
 Interpret the observations for the named use. A candidate can be novel but unusable, technically feasible but
 artistically wrong, effective for one body but unsafe for another, or valuable only as a branch. Avoid collapsing
@@ -14919,13 +14827,13 @@ practice recognized or retained the candidate.
 
 ### MDPE.9:3 - First Useful Result
 
-Use one short comparison table:
+Return the candidate comparison in the form its receiving use needs. This optional table keeps the contribution, grounds and disposition together:
 
-| Candidate | Material difference and producing Method | Performer-involving trial and observation | Disposition, limit, and next condition |
+| Candidate | Material difference and producing Method | Comparison grounds and any needed trial | Disposition, limit, and next condition |
 | --- | --- | --- | --- |
-| [identified material, description, or constraint specification] | [difference that challenges the incumbent assumption; direct Music or Dance Method] | [performer, Work, conditions, observation, and proxy limit if any] | [retain / revise / branch / reject for the named use; evidence limit; next action or stop] |
+| [identified material, description, or constraint specification] | [difference that challenges the incumbent assumption; direct Music or Dance Method] | [construction or applicable evidence; performer, Work, conditions, observation and proxy limit when used] | [retain / revise / branch / reject for the named use; evidence limit; next action or stop] |
 
-Above the table, state:
+Keep the following information with the comparison:
 
 > - **Receiving use and decision:** [what later Work or commitment will use the result].
 > - **Intended performer:** [performing Agent, ensemble, robot, hybrid, or other admitted System].
@@ -14933,7 +14841,7 @@ Above the table, state:
 > - **Comparison grounds:** [characteristics that can change the decision without being collapsed into one score].
 > - **Reopen condition:** [changed performer, use, configuration, evidence, or live alternative].
 
-Use the candidate dispositions within their stated trial and receiving-use limits.
+Use the candidate dispositions within their stated comparison and receiving-use limits.
 
 ### MDPE.9:4 - Worked Cases
 
@@ -14999,7 +14907,7 @@ musical conditions and the Agent responsible for the development decision return
 
 One duet rule says that dancer P changes travel direction only after dancer Q produces a readable pressure-change
 event. Another permits either dancer to initiate while the other preserves contact through the response. The
-cards describe candidate constraints; they do not make pressure, initiation, contact, or response occur.
+cards describe candidate constraints.
 
 During partnered-improvisation trials, the dancers use the cards and observers record whether the proposed
 relations obtained and remained readable. One rule may be revised because the pressure event is ambiguous; the
@@ -15022,7 +14930,7 @@ Suppose two prepared players want a compact piece using Nelson's learned materia
 | Intensify the exchange and bring the players together | Use selected koraippu patterns, shorten each player's turn through the learned stages, then perform the unison transition. | The exchange becomes a collective passage that leads to the ending's preparation. Choose actual complete patterns, not arbitrary cuts through a turn. |
 | Make the impending return recognizable | Perform the selected preparation, periya mōrā and final kōrvai. The duo can perform these together. | The final kōrvai's three statements let the other musicians synchronize their return to the song. |
 
-This outline follows Nelson's two-player example. To obtain a usable rehearsal outline, attach the chosen notation, identify each player and enter each part's start, end and repetitions against the continuing cycle. Count setups, closing figures and preparation as well as the principal compositions. Convert the resulting beat total to duration at the intended beat tempo. If the whole exceeds the available time, remove an optional section or a complete permitted group of patterns, then recompute the joins and duration. Merely adding the nominal lengths of the named compositions leaves their connecting work unaccounted for.
+This outline follows Nelson's two-player example. To obtain a usable rehearsal outline, attach the chosen notation, identify each player and enter each part's start, end and repetitions against the continuing cycle. Count setups, closing figures and preparation as well as the principal compositions. Convert the resulting beat total to duration at the intended beat tempo. If the whole exceeds the available time, remove an optional section or a complete permitted group of patterns, then recompute the joins and duration.
 
 **Choose the transition from the phrase's actual density.** Here the reference is an eight-beat cycle whose beat tempo continues through the change. A pulse is a subdivision of that beat, not another name for a syllable. Nelson's chapter 8 kōrvai occupies 96 counted pulse units in both its simpler and filled versions. Changing how many pulses fit inside a beat changes the statement's duration; filling a phrase can also change the number of syllables inside a pulse.
 
@@ -15045,7 +14953,7 @@ With more players of unequal preparation, allocate demanding solos to those who 
 
 **Return the arrangement to performance.** [RHY.8](https://github.com/ailev/FPF/blob/main/DPFs/EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md#rhy8---specify-and-transform-performable-rhythmic-variants) supports local transformations and their timing. [RHY.9](https://github.com/ailev/FPF/blob/main/DPFs/EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md#rhy9---arrange-rhythmic-actions-and-timing-cues) supplies allocation, usable cues and recovery while the passage continues. Use [MDPE.3](#mdpe3---configure-and-coordinate-a-music-or-dance-performing-whole) when the assembled piece needs a joint configuration and trial.
 
-In that trial, play through the selected transitions and the final return, not only the separate sections. A missed shared entry can require a better cue or allocation; an unperformable filled phrase can require the simpler material or capability development through MDPE.10. A correctly counted plan supplies neither observation. Retain, revise or branch the arrangement under MDPE.9 according to the actual trial and receiving use.
+In that trial, play through the selected transitions and the final return, not only the separate sections. A missed shared entry can require a better cue or allocation; an unperformable filled phrase can require the simpler material or capability development through MDPE.10. Retain, revise or branch the arrangement under MDPE.9 according to the actual trial and receiving use.
 
 ### MDPE.9:5 - Checks and Common Repairs
 
@@ -15054,7 +14962,7 @@ In that trial, play through the selected transitions and the final return, not o
 | One receiving decision is named | Generation has no stopping condition. | State what later Work or commitment will use the comparison. |
 | Candidate kinds remain visible | Material, score, rule, Work, and occurrence collapse into “version”. | Identify each candidate under its actual kind and state how performance Work uses it. |
 | Difference can change the decision | Near-duplicates inflate diversity. | Challenge the incumbent assumption through a relevant relation or characteristic. |
-| Intended performer is involved | Rendering or model score hides embodied and instrumental consequences. | Use representative Work or state the narrower proxy claim. |
+| Performer-dependent consequences have adequate grounds | A rendering or model score may leave bodily and instrumental consequences unresolved. | Use applicable representative observations; obtain a new trial when the receiving claim needs it, or return the narrower result and missing grounds. |
 | Observation and judgement stay separate | One response silently becomes the whole evaluation. | State the observation, interpretation, use, uncertainty, and limit. |
 | Every candidate has a scoped disposition | An archive substitutes for a decision. | Retain, revise, branch, or reject for the named performer, conditions, and use. |
 | Local disposition stays local | A trial is reported as cultural recognition or selection. | Use `C.36` and later population evidence for those claims. |
@@ -15150,7 +15058,7 @@ The first usable result is the selected material, its transformations, the full 
 
 When reusing either case, change the seed, retained relation or receiving conditions deliberately. Recompute a physical constraint when mass, contact, height or timing changes. Reconstruct transitions when a transformation changes the state from which the next phrase begins. If the wanted artistic relation survives a different realization, compare that realization rather than treating the original body action as mandatory.
 
-The joint use of PHY, SOM, RHY and HCD is conditional on the difficulty: physical modeling, bodily regulation, rhythmic coordination and human learning supply different results. Use an adequate direct dance or teaching method when it already supplies the needed result. The examples need no new universal hierarchy of those methods, and no single success judgement can substitute for physical correctness, usable movement and the intended artistic effect.
+The joint use of PHY, SOM, RHY and HCD is conditional on the difficulty: physical modeling, bodily regulation, rhythmic coordination and human learning supply different results. Use an adequate direct dance or teaching method when it already supplies the needed result.
 
 ### MDPE.29:5 - Archetypal Grounding
 
@@ -15170,7 +15078,7 @@ Compare three candidates:
 | Place the familiar 0.2-second flight from 0.4 to 0.6 s | The 0.5 s apex and available flight duration | Keep as a separate branch if actual flight matters. It changes the full-second rise-and-return contour. |
 | Keep the body supported and assign the contour to a small hand path | The full-second contour, midpoint summit and following low interval | Select for this brief, which values the visible contour rather than flight itself. |
 
-The selected variant is a changed choreography, not proof that supported hand motion is physically equivalent to an airborne body. If the brief requires actual flight, this selection is unavailable; return to timing, means or the brief.
+If the brief requires actual flight, this selection is unavailable; return to timing, means or the brief.
 
 **Selected phrase.** Use a comfortable supported position with no partner contact and no required weight transfer. For the score, let H be an individually chosen familiar hand-height change and W a familiar sideways reach. Coordinates are relative to the hand's low home position, not prescribed anatomical dimensions. The other hand remains at home.
 
@@ -15192,7 +15100,7 @@ Now make phrase B by changing the vertical path into a diagonal: during each ris
 
 #### MDPE.29:5.2 - Case B — Use relativity to generate a spatial duet, not to explain the dancers' bodies
 
-**Situation and source choice.** A maker wants a duet whose spatial organization becomes unfamiliar while its phrasing remains recognizable. The source is the distinction between proper length and a moving frame's simultaneous length measurement. In the ideal relativistic calculation L = L_0 sqrt(1 − v²/c²); a half-length corresponds to v/c = sqrt(3)/2, approximately 0.866. This is a mathematical source relation. No dancer approaches that speed, and a viewer walking to another seat does not perform that Lorentz measurement.
+**Situation and source choice.** A maker wants a duet whose spatial organization becomes unfamiliar while its phrasing remains recognizable. The source is the distinction between proper length and a moving frame's simultaneous length measurement. In the ideal relativistic calculation L = L_0 sqrt(1 − v²/c²); a half-length corresponds to v/c = sqrt(3)/2, approximately 0.866. This is a mathematical source relation.
 
 Take only an artistic operation from it: halve one chosen spatial dimension while preserving the other dimension and the times of arrival. The choice is explicit, so the scientific source can be explained accurately even if the finished dance no longer resembles a textbook diagram.
 
@@ -15206,7 +15114,7 @@ Take only an artistic operation from it: halve one chosen spatial dimension whil
 | 6 s | (−W,H), left-high |
 | 8 s | (−W,0), left-low |
 
-Use the same smooth interpolation q(u) = 3u² − 2u³ on each two-second segment. The selected phrase therefore draws a rectangle with brief zero-speed arrivals, then is ready to repeat. This is one deliberately chosen organization, not a claim that all phrases consist of poses.
+Use the same smooth interpolation q(u) = 3u² − 2u³ on each two-second segment. The selected phrase therefore draws a rectangle with brief zero-speed arrivals, then is ready to repeat.
 
 Produce C by replacing every x coordinate with x/2. Keep the y coordinates and all five arrival times. Its width becomes W instead of 2W; horizontal path speed and acceleration scale by one half for the same interpolation, while the vertical segments remain unchanged. This construction retains ordering, closure and the two-second arrivals. It is not uniform shrinking.
 
@@ -15231,7 +15139,7 @@ A front-view trace can confirm the designed geometry; a performer report can inf
 
 ### MDPE.29:6 - Bias-Annotation
 
-The source tradition emphasizes deliberate phrase generation and manipulation. That is a useful method for this problem, not a description of every dance's origin or value. The hand-trace cases make geometry and joins inspectable with little bodily demand. They do not make small supported hand movement the preferred form of dance, nor do they establish how a performer or audience will experience the result.
+The source tradition emphasizes deliberate phrase generation and manipulation. The hand-trace cases make geometry and joins inspectable with little bodily demand.
 
 ### MDPE.29:7 - Conformance Checklist
 
@@ -15256,7 +15164,7 @@ A useful score can finish the composing question. Claims about performance capab
 
 ### MDPE.29:9 - Consequences
 
-The maker obtains material that can be varied and connected, together with reasons for the chosen composition. This makes revisions more selective: a changed physical premise can return the realization for repair while leaving an artistic relation available through another means. Composing still requires artistic judgement and investigation; the method supplies neither a unique best piece nor audience agreement.
+The maker obtains material that can be varied and connected, together with reasons for the chosen composition. This makes revisions more selective: a changed physical premise can return the realization for repair while leaving an artistic relation available through another means. Composing still requires artistic judgement and investigation.
 
 ### MDPE.29:10 - Architectural Rationale
 
@@ -15268,9 +15176,9 @@ MDPE.9 compares creative alternatives, and MDPE.11 governs the relation between 
 
 | Source and use | Adopted or adapted contribution | Boundary and alternative |
 | --- | --- | --- |
-| Coates and Demers, *Physics and Dance*, Yale University Press, 2019, ISBN 9780300195835, “Choreographic Studies”, pp. 177–180 | Adapt the developed construction: generate phrases from sources, investigate changes in energy, time and space, compose through sequence, transition, overall rhythm and viewer placement. Retain the freedom to pursue compelling movement beyond literal illustration. | This is a source-backed choreographic technique, not a demonstrated universal optimum or an account of all dance traditions. Direct use of an adequate existing phrase or another appropriate compositional technique can be sufficient. |
+| Coates and Demers, *Physics and Dance*, Yale University Press, 2019, ISBN 9780300195835, “Choreographic Studies”, pp. 177–180 | Adapt the developed construction: generate phrases from sources, investigate changes in energy, time and space, compose through sequence, transition, overall rhythm and viewer placement. Retain the freedom to pursue compelling movement beyond literal illustration. | This is a source-backed choreographic technique. Direct use of an adequate existing phrase or another appropriate compositional technique can be sufficient. |
 | MDPE.9 and MDPE.11 | Use the former to compare alternatives for the intended work, and the latter to distinguish fixed material from interpretation during performance. | Their contributions remain independently usable; a successful comparison still needs actual generated material. |
-| PHY, SOM, RHY and HCD, selected by the difficulty | Use physical modeling, bodily investigation, temporal coordination or human learning where the composition needs the result. | A correct model, ease report, timing result and learned capability answer different questions. No compulsory sequence of all four frameworks is implied. |
+| PHY, SOM, RHY and HCD, selected by the difficulty | Use physical modeling, bodily investigation, temporal coordination or human learning where the composition needs the result. | A correct model, ease report, timing result and learned capability answer different questions. |
 
 The worked scores and quantitative comparisons here are constructions of this framework. The cited book supplies their methodological basis, not observations of their effectiveness. Reconsider the selected technique when another source or practical result changes the available way to obtain the intended composition.
 
@@ -15318,7 +15226,7 @@ Construct the part as a relation between rhythmic material, the receiving musica
 
 #### MDPE.30:4.1 - Recover the seed and place it in the receiving music
 
-Represent the cycle with its number of unit pulses and the positions of its onsets. Include the gap from the last onset back to the next cycle's first one. Establish the seed's musical purpose: it might preserve a known figure, explore a spacing property or provide material for a changed arrangement. A geometric property by itself does not select a good part for every musical use.
+Represent the cycle with its number of unit pulses and the positions of its onsets. Include the gap from the last onset back to the next cycle's first one. Establish the seed's musical purpose: it might preserve a known figure, explore a spacing property or provide material for a changed arrangement.
 
 Fix the origin from the receiving work, such as an accompaniment entry or shared phrase boundary. State the sound or silence that matters there and at other consequential landmarks. To try a phase shift of s pulses in an n-pulse cycle, replace each onset position p with (p + s) modulo n. Compare the resulting positions with those landmarks. Moving every onset while leaving the accompaniment fixed changes the musical relation; merely renaming the coordinates does not.
 
@@ -15342,11 +15250,11 @@ After changing the span, return to the accompaniment, entry and performing deman
 
 #### MDPE.30:4.4 - Try the receiving part and retain the usable result
 
-Try the selected arrangement with the tempo, reference cues, instruments and partners that the next use will retain. Listen for the wanted entries and silences and observe the actions needed to sustain them. A wrong sound caused by unintended contact may call for a different realization or practice; a wrong first hand dictated by odd attack count calls for a changed rule. The diagnosis follows the relation that failed.
+Compare the selected arrangement with the tempo, reference cues, instruments and partners required by the next use. Reuse adequate observations where those conditions still apply. When an unresolved performing consequence matters, try the part under those conditions: listen for the wanted entries and silences and observe the actions needed to sustain them. A wrong sound caused by unintended contact may call for a different realization or practice; a wrong first hand dictated by odd attack count calls for a changed rule. The diagnosis follows the relation that failed.
 
-The usable result identifies the onset pattern and fixed origin, hand/action rule, instruments and audible differences, receiving accompaniment, demonstrated conditions and selected alternative. Timing geometry, a Method for generating or performing it, understanding the construction and acquiring the performance remain different results. The [style and acquisition account](#mdpeapplication53---connect-style-method-structure-and-acquisition) explains this distinction when teaching the operation.
+The useful result identifies the onset pattern and fixed origin, hand/action rule, instruments and audible differences, receiving accompaniment, selected alternative and grounds for the claimed use. A completed score can finish the construction; a demonstrated performing use additionally needs the corresponding observations and conditions. Timing geometry, a Method for generating or performing it, understanding the construction and acquiring the performance remain different results. The [style and acquisition account](#mdpeapplication53---connect-style-method-structure-and-acquisition) explains this distinction when teaching the operation.
 
-`MDPE.9` can use the generated alternatives, `MDPE.3` their performed combination and `MDPE.10` a missing capability. For broader rhythmic comparison, transformation or coordination, use Rhythmics RHY.7, RHY.8 and RHY.11 or the applicable specialist method. Stop at the playable part and bounded receiving result when no wider practice-development decision is waiting.
+`MDPE.9` can use the generated alternatives, `MDPE.3` their performed combination and `MDPE.10` a missing capability. For broader rhythmic comparison, transformation or coordination, use Rhythmics RHY.7, RHY.8 and RHY.11 or the applicable specialist method. Stop at the constructed part or supported receiving result when it answers the current question.
 
 ### MDPE.30:5 - Archetypal Grounding
 
@@ -15397,7 +15305,7 @@ sound:   x . x . . x . .
 
 Eight is even, so this hand allocation repeats at the next cycle. The first two audible attacks are right-hand strokes and the last is left-hand: it is the chapter-32 smooth-toggle seed. The audible spacing and silence at 6 remain; the timbral organization and movement demand change. Instead of three audible strokes with alternation between them, the performer maintains eight alternating pulse motions. That can help one performer and burden another. Silent movement is not a silent instruction to skip the movement.
 
-In the constructed return, the percussionist first sounds an unintended stroke at 4. The ensemble slows the passage, separates audible from silent motions, then returns to the same receiving tempo and accompaniment. Once the required sound pattern and entry are demonstrated under those conditions, it selects this version for that use and retains the two-cycle version for the earlier arrangement. If the performer cannot obtain the required silent motion reliably in the available preparation time, choose a playable allocation or change the instrumentation, entry demand or rehearsal commitment. A correct table supplies no missing capability.
+In the constructed return, the percussionist first sounds an unintended stroke at 4. The ensemble slows the passage, separates audible from silent motions, then returns to the same receiving tempo and accompaniment. Once the required sound pattern and entry are demonstrated under those conditions, it selects this version for that use and retains the two-cycle version for the earlier arrangement. If the performer cannot obtain the required silent motion reliably in the available preparation time, choose a playable allocation or change the instrumentation, entry demand or rehearsal commitment.
 
 #### MDPE.30:5.4 - Extend the phrase while preserving a chosen action relation
 
@@ -15413,9 +15321,9 @@ new positions:   0 1 2 3 4 5 6 7 8 9 10 11
 new motion:      R l R l R l r L r L r  l
 ```
 
-The result has right-hand attacks at 0, 2 and 4 and left-hand attacks at 7 and 9. Its cyclic gaps are 2, 2, 3, 2, 3. Five attacks replace three, the span becomes twelve, and the selected hand blocks and three-pulse transitions remain. Inserting an even number of pulses preserves the parity of the shifted hand motions. This is an explicit preservation claim about this construction, not proof that every stylistic or perceived quality survived.
+The result has right-hand attacks at 0, 2 and 4 and left-hand attacks at 7 and 9. Its cyclic gaps are 2, 2, 3, 2, 3. Five attacks replace three, the span becomes twelve, and the selected hand blocks and three-pulse transitions remain. Inserting an even number of pulses preserves the parity of the shifted hand motions.
 
-The new part still needs its relation to the revised accompaniment and the performer's capability. If the accompaniment actually keeps an eight-pulse landmark, the twelve-pulse construction is not an adequate replacement merely because the arithmetic works. Retain the eight-pulse part or reconsider the joint arrangement. If twelve pulses are intended, try the new part with those receiving landmarks and compare the audible transition, effort and entry rather than declaring a score of five attacks more complex or better in every sense.
+The new part still needs its relation to the revised accompaniment and the performer's capability. If the accompaniment actually keeps an eight-pulse landmark, the twelve-pulse construction is not an adequate replacement merely because the arithmetic works. Retain the eight-pulse part or reconsider the joint arrangement. If twelve pulses are intended, try the new part with those receiving landmarks and compare the audible transition, effort and entry.
 
 ### MDPE.30:6 - Bias-Annotation
 
@@ -15429,7 +15337,7 @@ The equal-pulse representation makes spacing and alternation calculable. It does
 - The action allocation and instruments produce the wanted sound relation over the needed repeated span.
 - A changed span preserves the selected relation by a stated construction and is compared with the receiving accompaniment.
 
-Inspecting the score can settle those structural questions. A claim that the performer can use the part requires a receiving trial with the assistance and conditions that will actually remain. A bounded successful trial supports that use; broader reliability or learning claims require their own grounds.
+Inspecting the score can settle those structural questions. A claim that the performer can use the part requires adequate receiving-performance evidence with the assistance and conditions that will actually remain. Reuse matching observations or obtain a receiving trial when needed. Broader reliability or learning claims require their own grounds.
 
 ### MDPE.30:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -15442,11 +15350,11 @@ Inspecting the score can settle those structural questions. A claim that the per
 
 ### MDPE.30:9 - Consequences
 
-The arranger obtains a playable candidate whose geometric, timbral and action relations can be explained and changed separately where the music permits. A phase or rule change may solve the problem with the same seed. The cost is considering the combined repeated span and the actual performing demand; mathematical compactness and more attacks do not by themselves mean a better musical result.
+The arranger obtains a constructed part whose geometric, timbral and action relations can be explained and changed separately where the music permits. A phase or rule change may solve the problem with the same seed. The cost is considering the combined repeated span and the actual performing demand.
 
 ### MDPE.30:10 - Architectural Rationale
 
-Rhythmic material becomes a part through its place in the music and the actions that produce it. Keeping these relations together explains why one unchanged onset polygon can support different performances and why a changed receiving condition returns to a particular construction. The method combines specialized generation and allocation with a musical choice; its purpose is the usable part, not an exhaustive catalogue of rhythmic shapes.
+Rhythmic material becomes a part through its place in the music and the actions that produce it. Keeping these relations together explains why one unchanged onset polygon can support different performances and why a changed receiving condition returns to a particular construction. The method combines specialized generation and allocation with a musical choice.
 
 ### MDPE.30:11 - SoTA-Echoing
 
@@ -15523,7 +15431,7 @@ Four errors recur:
 Performing capability is also multiscale. During one occurrence, a musician may use bodily control, anticipation,
 rhythm, phrasing, instrument interaction, ensemble coordination, and concert practice at once. A social dancer may
 use posture, weight transfer, timing, figure vocabulary, partner response, floor navigation, and participation in
-the event at once. These concurrent contributions are not a lesson sequence. Training may proceed through
+the event at once. Training may proceed through
 first–then activities, but representative Work tests their joint functioning.
 
 Capability belongs to an independently identified System. In practitioner prose, use the narrower useful name—
@@ -15553,17 +15461,16 @@ whole-level capability only when that whole is independently identified and the 
 
 Start from the candidate or performance family, not from a curriculum. State the material, performer
 configuration, receiving conditions, required result, measures or qualitative distinctions, protected conditions,
-representative Work, and currentness window.
+representative Work, and any qualification window or currentness condition required for this use.
 
 Set the target from the capability the receiving Work requires and the present decision needs to establish. “Know Balboa” is too broad. “This pair can keep a
 continuous movement carrier while placing a partner-readable weight event through the selected phrase and tempo
 range” can be tested. If the receiving phrase also requires changing free-leg accents, retain that demand: the pulse must remain regular and each chosen accent must arrive at its intended place. “This robot can produce the selected dynamic and timing range for the named repertoire and
 gesture condition” can be tested.
 
-When a style label or copied example leaves the target unclear, compare the distinction that should survive a change, the operations that produce it, what the performer understands, and what the performer can enact with the intended support. [MDPE.Application:5.3](#mdpeapplication53---connect-style-method-structure-and-acquisition) develops this application of E.23.CDI:4.2.1. Its comparison can select clearer description, Method development, learning or changed provision; another lesson is not the answer to every missing connection. Return the resulting demand and supported contribution to the capability target here.
+When a style label or copied example leaves the target unclear, compare the distinction that should survive a change, the operations that produce it, what the performer understands, and what the performer can enact with the intended support. [MDPE.Application:5.3](#mdpeapplication53---connect-style-method-structure-and-acquisition) develops this application of E.23.CDI:4.2.1. Its comparison can select clearer description, Method development, learning or changed provision. Return the resulting demand and supported contribution to the capability target here.
 
-`MDPE.9` can supply candidate demands; `MDPE.3` can supply a performing configuration. Neither establishes
-capability.
+`MDPE.9` can supply candidate demands; `MDPE.3` can supply a performing configuration.
 
 #### MDPE.10:2.3 - Find the limiting contribution and protected trade-offs
 
@@ -15594,11 +15501,7 @@ recovery, or another protected result.
 | equipped performer | human practice, device design, sensing and control calibration, co-adaptation, interface and safety Work | person, device, and combined-configuration capabilities remain separate |
 | hybrid or collective | allocation, coordination, interface, communication, rehearsal, adaptation, and support Methods | the group label does not identify a capability holder by itself |
 
-Choose teaching and attentional interventions by performer, material, limitation, and outcome. Current Music
-evidence does not support one universal internal-versus-external focus cue. Current Dance evidence does not support
-one universally superior teacher-led or learner-led pedagogy. Demonstration, correction, exploration, reflection,
-peer feedback, choice, and deliberate return of attention to an automatized detail are candidate moves to test,
-not a mandatory order.
+Choose teaching and attentional interventions by performer, material, limitation and outcome. The cited Music review by Hohagen and Immerz (2024) reports mixed findings for internal and external focus cues; the cited Dance review by Silang, Zhou and Gao (2026) finds an uneven basis for comparing teacher-led and learner-led pedagogy. Use those scoped findings to select among demonstration, correction, exploration, reflection, peer feedback, choice and deliberate return of attention to an automatized detail. Evaluate the selected contribution against the actual learning target.
 
 For partnered movement, [MDPE.26](#mdpe26---construct-and-change-a-partnered-movement-organization) derives practice from the relation that fails in joint performance: obtaining bodily support and articulation, making a cue usable, allocating attention or entering a different movement organization. Begin with an attainable joint attempt and return local practice to the passage it is meant to enable.
 
@@ -15632,7 +15535,7 @@ The broader claim that all memory and reasoning work through the same COIN mecha
 dependence appears across several memory and decision domains, so the hypothesis is worth testing when it yields a
 better learning or transfer experiment. In robot and AI work,
 domain randomization, curriculum design, context-aware retrieval, and held-out-distribution tests are direct
-machine-learning Methods; a shared word *context* does not establish the same mechanism as human motor learning.
+machine-learning Methods.
 
 #### MDPE.10:2.6 - Perform development Work and test transfer
 
@@ -15643,17 +15546,14 @@ Completion shows that development Work occurred. It does not establish changed c
 the change. A before/after comparison is meaningful only when holder, configuration, measures, envelope, and
 qualification windows remain comparable. Make a causal claim only when its own evidence supports it.
 
-Then perform the representative transfer Work. Choose a test that exposes the target and protected
-conditions, comparing the contribution of its observations with its full burden. Where robustness changes the decision, vary one relevant condition: phrase or repertoire, tempo or
-rhythmic density, partner or ensemble, venue or floor, instrument or device, software or model, assistance or cue,
-fatigue or interruption, failure recovery, or delay before reassessment.
+Use existing practice or other-check observations when they expose the target and protected conditions in representative receiving Work and meet the capability claim's evidence requirements. Otherwise obtain the missing representative transfer evidence, comparing the contribution of a test with its full burden. Where robustness changes the decision, vary a relevant condition: phrase or repertoire, tempo or rhythmic density, partner or ensemble, venue or floor, instrument or device, software or model, assistance or cue, fatigue or interruption, failure recovery, or delay before reassessment. If adequate evidence cannot be obtained, return the supported narrower capability or the unestablished claim.
 
 A reversible artistic experiment can support a narrower claim than a
 safety-relevant public performance.
 
 ### MDPE.10:3 - First Useful Result
 
-Record the result in a compact capability statement:
+Return the capability and its grounds in the form needed by the receiving use. This optional compact account can help:
 
 > - **Capability holder:** [performer or configured performing whole].
 > - **Music-or-Dance Work family:** [the receiving Work].
@@ -15662,14 +15562,13 @@ Record the result in a compact capability statement:
 > - **Limiting contribution:** [the contribution selected for development].
 > - **Development Method and Work:** [what was done, by whom, with which provider or tool].
 > - **Practice contexts:** [cues, feedback, transition history, and variation when these affect transfer].
-> - **Representative transfer Work:** [task, configuration, conditions, and observations].
+> - **Representative receiving evidence:** [task, configuration, conditions and observations, reused or newly obtained].
 > - **Supported capability:** [what the holder can now do and the evidence used].
 > - **Unsupported conditions:** [where the result must not be generalized].
 > - **Receiving decision:** [what can now proceed, change, or stop].
 > - **Reopen condition:** [changed holder, material, configuration, context, measure, evidence, or time window].
 
-If transfer cannot be tested, name what is missing and which decision it blocks. “Needs more practice” is not a
-useful result.
+If required transfer evidence is unavailable, name what is missing and which decision it blocks.
 
 ### MDPE.10:4 - Worked Cases
 
@@ -15808,7 +15707,7 @@ Choose subsequent difficulty from the intended use: a changed accent sequence, i
 
 If the receiving performance requires no teacher count, move feedback after the phrase and try intervals without that extra cue. The pair keeps the music and partner contact; the drummer keeps the instrument and any accompaniment belonging to the target. Use a new required accent sequence to test choice, and a relevant tempo or reference change to test continued synchronization. Include a later attempt when retained capability matters. Judge pulse regularity, accent placement and character, continuation and protected bodily or partner conditions together.
 
-A useful result may authorize the studied phrase and range, identify one still unavailable phase or support exchange, or return a required technique. It cannot be improved merely by dropping the required accents. Transfer to another activity begins by recovering its supporting action, variable articulation, available means and feedback, then carrying out its representative joint task. Structural similarity justifies trying a corresponding teaching construction; actual skill transfer requires the receiving performance.
+A useful result may authorize the studied phrase and range, identify one still unavailable phase or support exchange, or return a required technique. Transfer to another activity begins by recovering its supporting action, variable articulation, available means and feedback, then carrying out its representative joint task. Structural similarity justifies trying a corresponding teaching construction; actual skill transfer requires the receiving performance.
 
 ### MDPE.10:5 - Checks and Common Repairs
 
@@ -15821,7 +15720,7 @@ A useful result may authorize the studied phrase and range, identify one still u
 | Development Method fits the holder | Human training language is copied into robot, AI, equipped, or collective cases. | Use the direct holder-specific Method and evidence. |
 | Practice prepares later contexts | Repetition in one context masquerades as transfer. | Vary relevant contexts, cues, transition history, and delayed use where the claim requires it. |
 | Context inference remains a hypothesis | Apparent forgetting receives one automatic explanation. | Use return-to-context and discriminating probes; retain rivals. |
-| Representative Work is performed | Activity, credentials, or exercise success replace capability. | Test the target and protected conditions in receiving-like Work. |
+| Receiving capability has representative grounds | Activity, credentials, or exercise success can leave the receiving capability unestablished. | Use adequate existing receiving-like Work observations or test the missing target and protected conditions. |
 | Causation is not invented | Improvement is credited automatically to teacher, exercise, model, or device. | Keep Work, before/after evidence, capability, and causal claim separate. |
 | Result has limits and a reopen rule | One success becomes universal mastery. | State envelope, unsupported conditions, and currentness trigger. |
 
@@ -15930,8 +15829,7 @@ using the result, the first configuration assumption, and the consequence if tha
 
 Identify the concrete use, such as a social-dance phrase, concert set, improvisation constraint, installation interaction, recording occurrence or rehearsal family.
 
-`MDPE.9` can supply a candidate. `MDPE.10` can supply current capability evidence. Neither selects or realizes the
-performing whole.
+`MDPE.9` can supply a candidate. `MDPE.10` can supply current capability evidence.
 
 #### MDPE.3:2.2 - Choose the performing boundary
 
@@ -15950,7 +15848,7 @@ A pair can be the whole when the current claim concerns pair-level coordination.
 instrument or prosthesis can be the whole for a named Work family. An ensemble can be the whole when joint timing
 and result production matter. An AI model is not automatically the performer because it generated input material.
 
-Apply the general holon and Systems Engineering criteria rather than assuming systemhood from a group label.
+Apply the general holon and Systems Engineering criteria.
 
 #### MDPE.3:2.3 - Select architectural views by the failure they expose
 
@@ -15966,7 +15864,7 @@ Use only views that can change the current decision:
 | Participation and decision rights | Who performs, leads, follows, conducts, controls, authorizes, refuses, interrupts, or changes the Method. |
 | Material and description use | How scores, choreography, recordings, prompts, generated material, rule cards, and cue sheets enter Work without becoming performers. |
 
-Relate these views consistently to the same entities and actual relations where the decision joins them. The views need not be trees or isomorphic. A configuration description does not establish that the described constituents and relations obtain.
+Relate these views consistently to the same entities and actual relations where the decision joins them. The views need not be trees or isomorphic.
 
 #### MDPE.3:2.4 - Name load-bearing relations and interfaces
 
@@ -15977,7 +15875,7 @@ venue-to-listener audibility, or emergency-stop access.
 
 Treat *interface* as a prompt to recover the concrete object or relation. In one case it is a connector or physical
 boundary; in another a functional port; in another a protocol or API description; in another a direct interaction
-predicate. The shared word does not make them instances of one useful kind.
+predicate.
 
 Keep proposals and actual relations separate. A score can describe timing, a rule card can describe contact, and a
 protocol can describe messages. Only actual Work and observation can establish that performers used them and the
@@ -15993,8 +15891,7 @@ arrival articulates it. The foot-touch time, acoustic event, partner-readable ev
 p-centre can differ. In Music, a physical attack, acoustic onset, perceived beat centre, gestural cue, and software
 timestamp can likewise differ.
 
-Choose the observation that bears on the performance relation. A waveform onset can support one claim; it does not
-define rhythm, partner intelligibility, or musical timing for every use.
+Choose the observation that bears on the performance relation.
 
 #### MDPE.3:2.6 - Establish and challenge the first uncertain relation
 
@@ -16008,11 +15905,11 @@ probe may expose actuation noise, control delay, or emergency stop. Test the who
 repeating component qualification.
 
 Include correction and recovery. State who or what senses deviation, what action can restore the relation, and the
-condition that stops Work safely. A perfect-run description is not performance readiness.
+condition that stops Work safely.
 
 ### MDPE.3:3 - First Useful Result
 
-Record the configuration in a compact basis:
+Return the configuration and its relied-on conditions. Use this compact account when it helps the receiving work, including only applicable entries:
 
 > - **Music-or-Dance Work:** [selected material, occurrence or Work family, and receiving use].
 > - **Performing whole:** [whole selected for this Work, with its actual construction and coordination].
@@ -16027,8 +15924,7 @@ Record the configuration in a compact basis:
 > - **Fallback and stop:** [correction, recovery, or refusal condition].
 > - **Reopen condition:** [changed material, performer, component, relation, venue, configuration, or evidence].
 
-The basis describes the actual or proposed configuration. It is not the performing whole, does not make relations
-obtain, and does not produce a performance occurrence.
+
 
 ### MDPE.3:4 - Worked Cases
 
@@ -16203,7 +16099,7 @@ Use an already workable passage directly when it meets the receiving use. Use MD
 
 ### MDPE.26:2 - Problem
 
-A figure can specify foot positions while leaving the support, preparation, body travel and partner information needed to perform it unresolved. Separate mastery of two passages can likewise leave their transition unavailable. Repeating their labels or adding musical complexity does not supply those missing conditions.
+A figure can specify foot positions while leaving the support, preparation, body travel and partner information needed to perform it unresolved. Separate mastery of two passages can likewise leave their transition unavailable.
 
 The practitioner needs to connect the wanted effect to means both people can use together. A repair of one contribution can impair another: a smaller step can improve support yet miss a required accent; watching the feet can stabilize movement while hiding the partner's next cue. The whole receiving passage determines which local repair is useful.
 
@@ -16219,7 +16115,7 @@ The practitioner needs to connect the wanted effect to means both people can use
 
 ### MDPE.26:4 - Solution
 
-Construct backward from the movement the pair needs and forward from what both can presently do. Use the failed connection to select the next inquiry or repair, then return it to the shared passage. The order below explains those dependencies; it does not require repeating an adequate construction at every performance.
+Construct backward from the movement the pair needs and forward from what both can presently do. Use the failed connection to select the next inquiry or repair, then return it to the shared passage.
 
 #### MDPE.26:4.1 - Start from the continuation the participants want
 
@@ -16258,7 +16154,7 @@ The floor and footwear belong to these conditions. If a previously usable step n
 
 #### MDPE.26:4.4 - Make attention available for the next consequential change
 
-Select what must be noticed during the next attempt: for example, the partner's readiness for a transfer or the entrance of a musical voice that calls for a change. Keep a viable supporting movement while foregrounding that cue. Try whether the participant detects it, chooses a usable response and continues the passage. Merely reporting that the basic movement feels automatic does not establish that this combined task works.
+Select what must be noticed during the next attempt: for example, the partner's readiness for a transfer or the entrance of a musical voice that calls for a change. Keep a viable supporting movement while foregrounding that cue. Try whether the participant detects it, chooses a usable response and continues the passage.
 
 If attention to a foot detail makes the partner's response disappear from notice, return temporarily to the simpler shared passage. Work on the foot detail in a portion where the interaction remains manageable, and then restore the partner or musical decision. If the cue is inaccessible, change its presentation or the interaction arrangement before prescribing more concentration. If it is perceived but its meaning is unfamiliar, clarify and practise the choice.
 
@@ -16284,7 +16180,7 @@ Start with a supported joint attempt whenever that is already feasible. Move tem
 
 Next, vary the choice within the range already made available. The partner can offer either of two familiar continuations; the performer must notice which is available and respond while the supporting passage continues. Retain feedback on the failed contribution, then try again without an extra cue if the receiving use requires that independence. MDPE.10:4.6 supplies the detailed practice for pulse–accent interference; MDPE.10:4.2 supplies A–B–A comparisons when learned movement organizations become confused across contexts.
 
-Finally, try a consequential change of musical passage or partner, and later return to the task if retained capability is the claim. Change conditions in an order that lets the participants understand the difficulty. Distinguish understanding the construction, performing with the present help and retaining its use under changed conditions. A correct explanation supplies only the first of these.
+Use a consequential change of musical passage or partner when the receiving capability claim extends to that variation, and a later return when retained capability is claimed. Existing representative observations may suffice. Change conditions in an order that lets the participants understand the difficulty. Distinguish understanding the construction, performing with the present help and retaining its use under changed conditions. A correct explanation supplies only the first of these.
 
 ### MDPE.26:5 - Archetypal Grounding
 
@@ -16338,7 +16234,7 @@ Recognizing a likely cause selects the next attempt; it does not establish that 
 
 ### MDPE.26:9 - Consequences
 
-The pair gains a usable movement organization or a specific missing contribution, rather than a larger collection of figure names. Learning can focus on support, signal interpretation, transition or combined responsiveness according to the observed difficulty.
+The pair gains a usable movement organization or a specific missing contribution. Learning can focus on support, signal interpretation, transition or combined responsiveness according to the observed difficulty.
 
 This can require time, a competent teacher, an accessible place and a willing partner. A smaller adequate passage can finish the current task. Changed partners, music or bodily conditions can reopen a particular relation without invalidating everything already demonstrated.
 
@@ -16447,7 +16343,7 @@ Open only positions that can change the performance or receiving decision:
 | Obtaining conditions | Which body, instrument, partner, timing, space, latency, safety, access, or participation conditions actually bear on Work now? |
 
 A candidate from `MDPE.9` remains material, a description, or a constraint specification under its actual kind.
-Its prior disposition neither makes it available nor makes a relation obtain.
+
 
 #### MDPE.11:2.3 - Distinguish preservation, variation, and generation
 
@@ -16466,8 +16362,7 @@ to variation in another use.
 #### MDPE.11:2.4 - Perform Work under the direct Method and steer only live branches
 
 Perform using the applicable domain Method. Several Methods may function simultaneously at different scales: a
-dancer can use balance and timing, partner interaction, and an Urban Kiz performance Method in the same Work. That
-simultaneity is not a first–then procedure and does not show that one Method contains the others.
+dancer can use balance and timing, partner interaction, and an Urban Kiz performance Method in the same Work.
 
 When current sound, movement, partner response, audience response, code behavior, equipment state, or safety can
 change the next action, use current FPF situation-responsive steering. The performer selects from
@@ -16523,7 +16418,7 @@ Use the stated traces to support the next decision within their limits.
 
 The documented NDT production developed choreography, costumes, props, light, sound, stage choices, touring
 constraints, and film or archive arrangements before the premiere. Those are prepared material, descriptions,
-configurations, and constraints; they are not the premiere occurrence.
+configurations, and constraints.
 
 For the performance question, identify the dancers and other performers, direct Dance Methods, prepared movement and production material, relations that obtained, and what interpretation and material the premiere Work realized. `MDPE.5` identifies the occurrence and presentation; `MDPE.12` handles later observation and judgement.
 
@@ -16536,7 +16431,7 @@ In a **constructed case**, live coder Ivo and vocalist Nara perform a repeating 
 percussion layer attacks at pulses 0, 2, 4 and 6; pulse 0 marks the start of each cycle. Their score permits Ivo
 to remove or restore an interior percussion attack while retaining the cycle duration, pulse spacing and first
 attack. The chosen system activates a queued code change at the next cycle boundary. That activation rule is a
-condition of this example, not a claim about every live-coding tool.
+condition of this example.
 
 Nara lengthens an answer into pulse 6, where the low attack now obscures its ending. Ivo hears that collision
 and chooses the permitted removal of attack 6, leaving attacks 0, 2 and 4. During cycle 22, at pulse 5, he edits
@@ -16557,7 +16452,7 @@ activation boundary, reopen the technical timing account. If it changes on time 
 fails, reopen the material or interpretation choice. An ordinary saved pattern, excerpt and performer note that
 already supports those decisions is sufficient; no second performance record is required.
 
-Field sources describe several practices, not one universal live-coding Method.
+
 
 
 #### MDPE.11:4.3 - Social dance
@@ -16567,8 +16462,7 @@ and balance can change the next contribution. The dancer may preserve pulse and 
 path, figure, timing nuance, or articulation.
 
 The result names what was preserved, what changed, the partner relation that informed the change, and which trace
-or report can support the next teaching or practice question. The teacher's later judgement is not the partner
-relation during Work.
+or report can support the next teaching or practice question.
 
 When familiar figures do not supply a wanted movement quality or a usable transition, [MDPE.26](#mdpe26---construct-and-change-a-partnered-movement-organization) develops the bodily means and their connection to partner response and musical material. It explains how to prepare the next organization's entry conditions, continue when the partner responds differently, and derive the missing practice from the failed relation.
 
@@ -16604,7 +16498,7 @@ For a **partnered Balboa fragment**, continuous support and weight organization 
 
 At the full transfer, the previously free leg becomes the support. The pulse must continue through that exchange; later free-leg articulation belongs to the newly available leg. The action therefore preserves a temporal function through changing body-part roles. It cannot be implemented by freezing one leg as permanent timekeeper. If a large tap pulls the torso into premature loading, shorten or redirect that free-foot action while preserving its required accent. If the smaller action becomes inaudible when sound is required, select another available articulation or return the technique question. The partner's response checks usable weight arrival and continuation; sound locates an audible accent, and observation of loading checks a different event.
 
-The cases share a way of coordinating: prepare and articulate a chosen event while continuing the supporting action, then assess both against the intended time. Their differences explain the required adaptations. Brushes need available contact, stroke and sound control; partnered movement needs viable support, timely role exchange and a partner-readable continuation. The common Method can guide these choices without claiming that drum practice teaches leg control or that a force peak measures the partner's experience. These are source-informed constructions, not reported outcomes of a joint training trial.
+The cases share a way of coordinating: prepare and articulate a chosen event while continuing the supporting action, then assess both against the intended time. Their differences explain the required adaptations. Brushes need available contact, stroke and sound control; partnered movement needs viable support, timely role exchange and a partner-readable continuation. The common Method can guide these choices. These are source-informed constructions, not reported outcomes of a joint training trial.
 
 ##### MDPE.11:4.5.3 - Keep freedom when the passage changes
 
@@ -16623,8 +16517,8 @@ material–description–constraint boundary becomes unclear.
 
 | Check | Failure it prevents | Repair |
 | --- | --- | --- |
-| Material, description, and occurrence stay distinct | “The choreography was performed, so choreography is the performance.” | Name material, bearer, performer, Work, realized result, and occurrence separately. |
-| Proposed and obtaining constraints stay distinct | A rule card creates the duet relation by wording. | Observe whether the stated relation obtained among named participants. |
+| Material, description, and occurrence stay distinct | A score revision is substituted for a needed change in its performed interpretation. | Name material, bearer, performer, Work, realized result, and occurrence separately. |
+| Proposed and obtaining constraints stay distinct | Proposed contact is treated as observed coordination. | Observe whether the stated relation obtained among named participants. |
 | Preservation and variation are explicit | “Improvised freely” hides the Method and boundary. | State preserved distinctions, allowed change, current facts, performer authority, and stop. |
 | Direct domain Method remains primary | A generic pattern replaces music, dance, live-coding, partnering, or control practice. | Use `MDPE.11` only for material–Work integration. |
 | Simultaneous Methods are not a lifecycle | Multi-scale enactment becomes a fictitious sequence. | Keep simultaneous Methods separate from any teaching or Work unfolding. |
@@ -16648,8 +16542,8 @@ Use a direct field Method when it supplies the same result with less burden. Kee
 ### MDPE.11:7 - Relations
 
 - `MDPE.9` can supply material, a description, or a constraint specification for the performer's Work.
-- `MDPE.10` and `MDPE.3` can supply capability and configuration. They do not produce the Work or realized result.
-- `MDPE.5` identifies and presents the performance occurrence; `MDPE.12` observes and compares it. Neither is the realized interpretation or generated material.
+- `MDPE.10` and `MDPE.3` can supply capability and configuration.
+- `MDPE.5` identifies and presents the performance occurrence; `MDPE.12` observes and compares it.
 - `MDPE.18` governs usable cultural memory and lineage when direct traces enter later continuation Work.
 - Direct Music and Dance Methods govern subject Work. Current FPF governs general steering, Work, Method,
   description, evidence, and publication distinctions.
@@ -16720,7 +16614,7 @@ Start with a short passage the pair can already perform, including its ending an
 | Movement ended, but a handhold drew the partner back or kept them waiting. | Practice ending the contact and making departure available. Distinguish a courteous optional offer from a continued demand. | Include release and each person's onward action in the next complete attempt. |
 | Both were ready to leave, but the exit was blocked by the arrangement. | Change the floor or exit provision through its organizer, using MDPE.5. | Try the exit with representative traffic; individual repetition cannot supply missing space. |
 
-Feedback names the observed failure and lets the learner retry its missing contribution. Then restore the whole passage. Change one condition that matters: continuous music, an earlier requested finish, an unfamiliar partner or another available exit. Ask the participants what they perceived and compare that with their actions. A partner who followed the teacher's gesture has not yet shown that the participant's own ending was usable.
+Feedback names the observed failure and lets the learner retry its missing contribution. Then restore the whole passage. When the receiving use requires a changed condition, use adequate existing observations or try that condition: continuous music, an earlier requested finish, an unfamiliar partner or another available exit. Ask the participants what they perceived and compare that with their actions. A partner who followed the teacher's gesture has not yet shown that the participant's own ending was usable.
 
 ### MDPE.27:5 - Archetypal Grounding
 
@@ -16755,15 +16649,15 @@ During learning, check the learner's own cue and action rather than an unnoticed
 
 ### MDPE.27:9 - Consequences
 
-Ending becomes something the participants can perform, not only a convention they can recite. The teacher can correct the failed connection, and an organizer can see when the obstacle belongs to floor or exit provision.
+Ending becomes something the participants can perform. The teacher can correct the failed connection, and an organizer can see when the obstacle belongs to floor or exit provision.
 
 The method may interrupt an intended artistic form or require time to settle and leave. Those consequences are made explicit instead of concealing continued participation inside a promised graceful finish. Its cooperative construction does not resolve deliberate restraint or supply missing specialist disengagement skills.
 
 ### MDPE.27:10 - Architectural Rationale
 
-The finishing decision governs further voluntary action, while physical support constrains how disengagement can be performed. Separating these questions permits prompt acknowledgement without pretending that every bodily configuration can stop in the same way.
+The finishing decision governs further voluntary action, while physical support constrains how disengagement can be performed. Separating these questions permits prompt acknowledgement.
 
-The connected account also preserves a useful distinction for teaching: a cue error calls for communication practice, an unavailable halt for movement construction, and a blocked path for a provision change. Repeating one etiquette instruction after all three failures would obscure their different causes.
+The connected account also preserves a useful distinction for teaching: a cue error calls for communication practice, an unavailable halt for movement construction, and a blocked path for a provision change.
 
 ### MDPE.27:11 - SoTA-Echoing
 
@@ -16771,7 +16665,7 @@ Primary community guidance supplies the participation conditions. [WSDC's Social
 
 The method connects those participation conditions to the stopping and transition construction in MDPE.26, the actual provision in MDPE.5, and the attempt–correction–return logic in MDPE.10. This changes practice from rehearsing an attractive final movement to rehearsing the complete voluntary ending. The case illustrates that construction; it does not report a tested teaching intervention.
 
-A description of the sequence lets a reader recognize and prepare the use. Evidence that a particular pair can perform it requires the joint attempt, including the changed condition and the partner's experience. A different support relation, communication channel or floor arrangement reopens the affected contribution. Preserve a usable ending where those conditions remain the same.
+A description of the sequence lets a reader recognize and prepare the use. Evidence that a particular pair can perform it requires an adequate joint attempt and the partner's experience under the conditions claimed. Include changed-condition evidence when that extension is needed; reuse observations that already meet it. A different support relation, communication channel or floor arrangement reopens the affected contribution. Preserve a usable ending where those conditions remain the same.
 
 ### MDPE.27:12 - Relations
 
@@ -16856,7 +16750,7 @@ If repeated events suggest that the participation arrangement itself excludes pe
 
 Use consensual role-play when the learner wants to practise the invitation, answer and subsequent choice. Both participants know the purpose and can stop. Do not recruit unsuspecting people to create refusals for an exercise. Begin with the whole interaction so that a polite sentence does not hide continued bargaining, blocked departure or an unavailable next action.
 
-Compare a successful attempt with the specific failed connection. Demonstrate or discuss the missing operation, let the learner retry it, and restore the whole encounter. Change an answer, timing, partner or available support that affects the decision. The learner chooses the continuation; the teacher does not supply an unnoticed cue or require an immediate second invitation. MDPE.10 and HCD.6/HCD.9 provide the general construction of a representative task, help, attempt, feedback and return. The participation conditions and distinctions in this application supply the domain criteria.
+Compare a successful attempt with the specific failed connection. Demonstrate or discuss the missing operation, let the learner retry it, and restore the whole encounter. Vary an answer, timing, partner or available support when that receiving condition needs to be established and existing observations do not settle it. The learner chooses the continuation; the teacher does not supply an unnoticed cue or require an immediate second invitation. MDPE.10 and HCD.6/HCD.9 provide the general construction of a representative task, help, attempt, feedback and return. The participation conditions and distinctions in this application supply the domain criteria.
 
 Keep three kinds of evidence separate. An observer can describe the answer, continued pressure, available space and action actually taken. The learner can report their interpretation, wanted activity and experienced disappointment. Later experience can show whether the action remains available at a real event, with its different uncertainty and emotional significance. A role-play that evokes no disappointment can still teach the outward interaction; it leaves emotional use untested.
 
@@ -16884,7 +16778,7 @@ Expectations about sociability, visible disappointment or repeated invitations v
 
 For assurance of this use, establish separately that the invitation ended without continued pressure and that the inviter obtained a wanted action, or identify the contribution still missing. Name the support actually used. A clear sentence without disengagement establishes too little; a supported action need not establish independent capability.
 
-For a learning claim, inspect the complete agreed attempt and the changed condition that matters. For an emotional claim, use suitable evidence about that experience; neither a smile nor compliant action supplies it. The method's limit remains explicit if the wanted continuation is unavailable.
+For a learning claim, inspect adequate evidence from the complete agreed attempt and any changed condition included in the claim. For an emotional claim, use suitable evidence about that experience; neither a smile nor compliant action supplies it. The method's limit remains explicit if the wanted continuation is unavailable.
 
 ### MDPE.28:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -17057,8 +16951,7 @@ For example, test whether dancers can change direction safely at expected floor 
 hear a timing cue at event volume, whether the audience can see the live coding rather than only projected output,
 or whether a recorded form preserves the rhythmic event used by a later learner.
 
-The probe returns an observation and a production decision. It does not establish artistic value, audience
-recognition, or later cultural effect.
+The probe returns an observation and a production decision.
 
 #### MDPE.5:2.5 - Perform the Music-or-Dance Work and state what actually became available
 
@@ -17075,7 +16968,7 @@ After the boundary, state separately:
 - any later release or publication Work, and what it made available to whom;
 - deviations, failed relations, unsupported claims, and the next decision.
 
-An artifact is not the performed Work occurrence. Publishing an artifact does not recreate that Work. Availability does not
+Availability does not
 establish attention, response, recognition, selection, or cultural continuation.
 
 If the intended Music-or-Dance Work did not occur or could not serve the intended use, return the missing
@@ -17154,7 +17047,7 @@ whole-scene recognition, long-term safety or cultural continuation.
 For the next party the organizer retains the six-pair floor limit, marked passage, slot orientation and tested
 speaker direction at the stated volume. The cost is less simultaneous participation, so waiting pairs need
 access between tracks. The decision reopens if the room layout, music, sound, attendance arrangement or incident
-reports change the relied-on relation. A successful small trial does not settle every later event condition.
+reports change the relied-on relation.
 
 #### MDPE.5:4.4 - Algorave guidance without performed local Music Work
 
@@ -17214,16 +17107,16 @@ intended use creates the integration problem.
 | [Kloosterman and van Kempen, NDT production case](https://doi.org/10.1016/j.ccs.2026.100710), *Tell Your Mom You Love Your Skin* | Obtaining Dance-production case with choreographic, costume, technical, venue, rehearsal, film, archive, and touring relations. | One well-resourced production does not define all Dance production or establish artistic superiority. |
 | [Algorave guidelines](https://github.com/Algorave/guidelines/blob/master/README_en.md) | Direct community event-programming Method that returns an event programme and production brief covering setting, sound, visible process, programme diversity, affordability, access, conduct, and community contact. | The result does not supply a performer Method, local technical rehearsal, performed Music Work, audience recognition, or later cultural continuation. |
 | [Shimon project](https://gtcmt.gatech.edu/shimon) | Bounded robot performance separated from human production and later practice development. | Concert presentation does not establish robot-held authority, a style, or cultural continuation. |
-| Yamaha, [*Seven Ways to Ensure a Smooth Sound Check*](https://hub.yamaha.com/proaudio/livesound/seven-ways-to-ensure-a-smooth-sound-check/) (2022) | Current practitioner guidance for an input list, stage plot, performer–engineer communication, console scene, monitor and house mix, room listening, and show checklist. | A successful soundcheck does not identify or preserve every artistic relation or establish the performed Music Work and its receiving use. |
+| Yamaha, [*Seven Ways to Ensure a Smooth Sound Check*](https://hub.yamaha.com/proaudio/livesound/seven-ways-to-ensure-a-smooth-sound-check/) (2022) | practitioner guidance for an input list, stage plot, performer–engineer communication, console scene, monitor and house mix, room listening, and show checklist. | A successful soundcheck does not identify or preserve every artistic relation or establish the performed Music Work and its receiving use. |
 | World Swing Dance Council, [*Social Etiquette for Swing Dancers*](https://worldsdc.com/social-etiquette/), and Country Dance and Song Society, [*Community Culture and Safety Toolkit*](https://cdss.org/wp-content/uploads/resources/ccs-toolkit/CCS-Toolkit-Full.pdf), especially Part 5 (2024) | Maintained social Dance, Music, and song-event guidance for venue access, floor, acoustics, sound, capacity, staffing, equipment safety, responsibilities, and contingencies. | These checks prepare a containing event; they do not establish one pair's performed Dance Work, partner-readable timing, artistic value, or whole-community safety. |
-| Los Angeles Department on Disability, [*Accessible Public Meetings and Events Toolkit*](https://resources.disability.lacity.gov/guidance/events) | Current direct guidance for performer and audience accommodations, captions, transcripts, audio description, accessible media, technical tests, and later correction of recorded or streamed material. | Accessibility provisions do not by themselves establish that the intended musical, movement, or participatory relation survived, nor that recipients recognized or valued it. |
+| Los Angeles Department on Disability, [*Accessible Public Meetings and Events Toolkit*](https://resources.disability.lacity.gov/guidance/events) | direct guidance for performer and audience accommodations, captions, transcripts, audio description, accessible media, technical tests, and later correction of recorded or streamed material. | Accessibility provisions do not by themselves establish that the intended musical, movement, or participatory relation survived, nor that recipients recognized or valued it. |
 | FPF `A.15.1`, `A.15.7`, `A.22`, `E.24.PUB` | Work grounding; bounded live steering; selection of a structure by its constituents, obtaining relations, applied constraints and use; publication of claim-bearing episteme editions. | These results supply no Music or Dance production choice. |
 | Systems Engineering, Operations Management, and direct production Methods | Configurations, services, operating results, specialist evidence, and direct Work. | Local success does not establish artistic or participatory fit; `MDPE.5` does not absorb these Methods. |
 
-These current practices supply different specialist results. The table shows which Music-or-Dance integration
+These practices supply different specialist results. The table shows which Music-or-Dance integration
 question can remain after those results are available:
 
-| Current direct practice | Result already supplied | Remaining integration failure | MDPE.5 move that remains |
+| direct practice | Result already supplied | Remaining integration failure | MDPE.5 move that remains |
 | --- | --- | --- | --- |
 | Live Music soundcheck and Algorave event programming | Input list, stage plot, checked signal and monitor conditions, plus a programme and production brief | These results do not show that a selected performer's Work preserves the intended sound, visible-process, or audience relation in the assembled conditions. | `MDPE.5:2.3–2.5` selects and probes that relation, then records the performed Work and receiving use separately. |
 | WSDC social-floor guidance and CDSS Dance-event preparation | Slot orientation, adaptation, partner attention, refusal and stopping, plus venue, floor, access, sound, capacity, staffing, equipment, and contingency questions | These results do not show that pair Work remains readable, participatory, and safe at the intended density. | `MDPE.5:2.4` tests the load-bearing floor–sound–pair relation in representative conditions. |
@@ -17236,11 +17129,9 @@ Reconsider how to integrate the results if a direct field Method offers the same
 
 ### MDPE.5:7 - Relations
 
-- `MDPE.1` supplies a compatible project focus and intended use; it does not produce the Music-or-Dance Work
-  occurrence.
+- `MDPE.1` supplies a compatible project focus and intended use.
 - `MDPE.9`, `MDPE.10`, and `MDPE.3` can supply candidates, capability, and the performing whole.
-- `MDPE.11` supplies interpretation or material realized during Work; that result is not the performed Work
-  occurrence or its presentation.
+- `MDPE.11` supplies interpretation or material realized during Work.
 - `MDPE.12` receives the performed Music-or-Dance Work occurrence, artifacts, and conditions for observation
   and comparison.
 - `MDPE.13` concerns recurring recognition-and-selection arrangements; one presentation does not establish one.
@@ -17266,7 +17157,7 @@ the relevant Music or Dance results.
 A compact first move is:
 
 > For decision **D**, observe subject **S** under conditions **C** with observer or instrument **W**, compare it
-> with **K**, and do not use the result to claim **L**.
+> with **K**, and retain any material limit on the resulting claim.
 
 For example: “To decide whether to retain this Balboa exercise, ask the partner when weight transfer became
 readable, align that report with video and sound, compare three articulation variants, and do not treat partner
@@ -17274,7 +17165,7 @@ readability as evidence of whole-style recognition.”
 
 The first useful result names the decision, the world-side subject, the indication being used, the observer or
 instrument, the direct observation Method, the conditions and representation, the comparison basis, the resulting
-judgement, and the claim that remains unsupported.
+judgement, and any unsupported claim that matters to that decision.
 
 Use direct listening, movement-analysis, participant-observation, motion-capture, sensing, judging, ethnographic,
 corpus, historical, audience-study, or other domain Methods for their own results. Use this pattern only when
@@ -17548,7 +17439,7 @@ A competent manual comparison of this pair already supplies the answer; no autom
 account is needed. A larger compatible corpus may warrant the source's rhythm-aware approach, with its material
 restrictions retained. The source treatment excludes grace-note detail, polyphony and meter changes; this grid
 also does not capture expressive timing. Reopen the representation choice when one of those distinctions matters.
-Neither sequence similarity nor the corrected correspondence decides artistic value or audience recognition.
+
 
 
 ##### MDPE.12:4.3.1 - Score study and memory with timed vocal groups
@@ -17559,7 +17450,7 @@ In its *Marriage of Figaro* example, each underlined group occupies one minim. `
 
 The stanza makes the phrase's expansion available for study: a one-bar opening is followed by a two-bar development and a three-bar continuation, resolving at the start of bar seven. Use the recurrence and grouping to explain or recall that passage. Keep the score available for pitch, articulation and the sounding or silent parts of each group. Return to it when preparing the actual instrumental passage or comparing a changed version.
 
-If a revision changes a cell's duration or replaces part of its sound with a rest, obtain the new timing from the score and revise the timed stanza where necessary. A retained mnemonic word alone does not establish that its cell is unchanged. Then reconsider the larger grouping. For example, a longer cell can move the following entry even when all the spoken labels remain the same. Use the article directly when it already answers the score-study question; MDPE.23 applies when a learner's recognition or performance still needs a separate judgement.
+If a revision changes a cell's duration or replaces part of its sound with a rest, obtain the new timing from the score and revise the timed stanza where necessary. Then reconsider the larger grouping. For example, a longer cell can move the following entry even when all the spoken labels remain the same. Use the article directly when it already answers the score-study question; MDPE.23 applies when a learner's recognition or performance still needs a separate judgement.
 
 #### MDPE.12:4.4 - Institutional visibility versus actual practice
 
@@ -17632,7 +17523,7 @@ instead of inventing a source or blocking every bounded action.
 
 - `MDPE.5` supplies a performance occurrence, actual conditions, and direct artifacts.
 - `MDPE.11` supplies enacted material or material changed during Work for the observation and comparison here.
-- `MDPE.10` supplies a capability claim only after representative Work; one fluent rehearsal is insufficient.
+- `MDPE.10` supplies a capability claim from representative receiving Work evidence adequate for that claim. A fluent rehearsal supports only the conditions and capability it actually exposes.
 - `MDPE.23` develops and tests recognition capability; `MDPE.13` designs recurring recognition-and-selection
   arrangements.
 - `MDPE.19` and `MDPE.20` can use compatible observations for continuation and possible-trajectory decisions while
@@ -17704,7 +17595,7 @@ Useful recognition tasks include:
 
 These tasks can rely on different capabilities. A dancer can hear that two rhythms differ yet be unable to locate
 the event that changes partner timing. A teacher can name a style but fail to distinguish its enacted movement from
-a costume cue. A classifier can label audio without understanding, authority, or cultural participation.
+a costume cue.
 
 Three failures are especially costly:
 
@@ -17738,7 +17629,7 @@ State:
 - the cost of false positive, false negative, delay, or uncertainty; and
 - the later decision that a demonstrated capability can change.
 
-Do not begin from a style name alone. “Recognize Urban Kiz” is incomplete. A usable task might be: distinguish two
+“Recognize Urban Kiz” is incomplete. A usable task might be: distinguish two
 movement-and-partner-interaction variants while music, clothing, and teacher cues vary, because a festival teaching
 decision depends on whether learners can preserve the intended difference.
 
@@ -17785,7 +17676,7 @@ Choose the direct domain Method from the failure. Examples include:
 - interleaving neighbouring styles or variants when discrimination is the goal; and
 - training machine recognizers on varied carriers and performers while protecting a held-out transfer set.
 
-Variation is not valuable by sheer quantity. Vary contexts expected in later Work or needed to distinguish rival
+Vary contexts expected in later Work or needed to distinguish rival
 explanations. Preserve protected conditions such as safety, consent, fatigue bounds, accessibility, and cultural
 source integrity.
 
@@ -17987,7 +17878,7 @@ Compare development Methods by their expected gain, burden, protected conditions
 | --- | --- | --- |
 | [Heald, Lengyel, and Wolpert, *Contextual inference underlies the learning of sensorimotor repertoires*](https://doi.org/10.1038/s41586-021-04129-3) and [*Contextual inference in learning and memory*](https://doi.org/10.1016/j.tics.2022.10.004) | Context-sensitive creation, expression, and updating of memories; discriminating return and cue-variation probes. | The first model is sensorimotor; one identical computation for every memory and every agent remains an open hypothesis. |
 | [Makarome, *South Indian Konnakkol in Western Musicianship Teaching*](https://ir.upsi.edu.my/files/docs/2020/2114_2114.pdf), especially p. 38 | Distinguishes beat-position syllables from retained phrase groupings under displacement; supplies the distinction used in :4.3. | The timed example here is constructed. The article's teaching experience and feedback do not establish this learner's recognition or performance. |
-| Context-dependent recall and transfer (unpublished source note) | Multidance switching and blending cases, rival explanations, and human and ML probes. | The intake supplies hypotheses and source leads, not a general Method or an established cross-domain result. |
+| Context-dependent recall and transfer (unpublished source note) | Multidance switching and blending cases, rival explanations, and human and ML probes. | The note supplies hypotheses and source leads, not a general Method or an established cross-domain result. |
 | Balboa, Brushes, Pulse, and P-Center (unpublished source note) | Continuous carrier, articulation, several timing centres, partner feedback, and interleaved recognition tasks. | It does not prove one universal exercise order or transfer to all performers. |
 | [Wood et al., *The Global Jukebox*](https://doi.org/10.1371/journal.pone.0275469); comparison methods in `MDPE.12:6` | Recordings, coding guides and coder training make selected musical distinctions available for comparison; reliability differs by characteristic. | Agreement on a coded feature does not establish its recognition or meaning for a different population. |
 | [Whitehead et al., *Capturing spontaneous interactivity*](https://doi.org/10.3389/fpsyg.2024.1465595) | Compare kinematic coordination measures with the improvising dancers' reports; their disagreement can change the recognition task or observation method. | These observations do not establish audience recognition of the proposed style distinction. |
@@ -18062,7 +17953,7 @@ Do not use this pattern merely to judge one performance under an adequate existi
 | **variant** | One musical or movement form, interpretation, occurrence, artifact, Method, teaching line, or event form being compared with alternatives. The word does not assert one common physical kind. |
 | **recognition** | An Agent or sensing System distinguishes a relevant difference under stated conditions. Exposure, a label, applause, or a metric does not by itself establish recognition. |
 | **selection** | A local decision or a distributed cultural relation changes which variants are programmed, taught, funded, amplified, copied, used, or retained. A project choice and population-level cultural selection are different results. |
-| **recognition-and-selection arrangement** | The people, organizations, technical Systems, Methods, authority, access, evidence, and feedback relations that make encounter, recognition, and selection possible for one bounded use. A rulebook or diagram can describe this arrangement but does not make it operate. |
+| **recognition-and-selection arrangement** | The people, organizations, technical Systems, Methods, authority, access, evidence, and feedback relations that make encounter, recognition, and selection possible for one bounded use. |
 | **observation plan** | The subjects, conditions, observers or instruments, comparison basis, time horizon, and decision that later observations must support. It is not evidence that the predicted effect already occurred. |
 
 
@@ -18106,7 +17997,7 @@ Name:
 
 For example: “The festival team must decide how social-floor, battle, workshop, and short-video uses will recognize and select urban-kiz movement variants without making camera visibility the whole-practice objective.”
 
-If the practice boundary is unclear, use `MDPE.8`. If the variants do not yet exist, use `MDPE.9`. Availability of variants does not establish their recognition or value.
+If the practice boundary is unclear, use `MDPE.8`. If the variants do not yet exist, use `MDPE.9`.
 
 #### MDPE.13:3.2 - Describe the current arrangement with several views
 
@@ -18136,11 +18027,11 @@ Examples of **feedback hypotheses** include:
 - a recommendation System may amplify already visible material and make popularity appear self-validating;
 - expert criteria may preserve subtle lineage distinctions while freezing one historical interpretation.
 
-For each hypothesis, identify the affected Agent or practice, the predicted change, a plausible rival explanation, and an observation that could distinguish them. Use `MDPE.12` for the resulting comparison and `C.28` only when a causal claim needs stronger support.
+For each consequential hypothesis, identify the affected Agent or practice and predicted change. Retain a serious rival when it changes the explanation or choice. Use adequate available observations; obtain a discriminating comparison through `MDPE.12` when the remaining distinction can change the receiving decision enough to warrant its burden. A supported action shared by the remaining hypotheses can finish the choice while the causal explanation stays unresolved. Use `C.28` when a causal claim needs its own support.
 
 #### MDPE.13:3.4 - Create materially different alternatives
 
-Do not compare the incumbent arrangement with a cosmetic rewrite. Change at least one load-bearing relation: who recognizes, who chooses, which evidence matters, how access is allocated, how alternatives remain available, or how feedback and contest work.
+Change at least one load-bearing relation: who recognizes, who chooses, which evidence matters, how access is allocated, how alternatives remain available, or how feedback and contest work.
 
 Examples of **arrangement families** include:
 
@@ -18257,8 +18148,8 @@ FPF `C.36` already distinguishes generation, transmission, recognition, selectio
 | `A.22`, `C.30`, `C.30.AD` | Support several structures and one architecture description for the bounded arrangement. | A view or description does not make the arrangement operate. |
 | `C.11`, `C.28` | Support local choice among formed alternatives and stronger treatment of causal claims when needed. | A `ChoiceResult` does not implement the design or establish cultural selection. |
 | `MDPE.12`, `MDPE.23` | Supply bounded observation and demonstrated recognition capability. | Observation and capability do not confer authority or make a selection decision. |
-| [Algorave guidelines](https://github.com/Algorave/guidelines/blob/master/README_en.md), checked 2026-08-25 | Supply the direct community event-programming Method and its event-programme-and-production-brief result: setting, sound, visible process, programme diversity, affordability, access, conduct, and community contact. | The direct result does not supply the additional recognition-and-selection arrangement, a performed local event, audience recognition, or cultural continuation. |
-| [Renata Peçanha on Brazilian Zouk](https://zoukology.com/renata-history/) and [Pavel Sobiray on Street Tango](https://tangonuevo.ru/stc7eng), checked 2026-08-25 | Supply bounded cases of deliberate variation, teaching, criticism, events, participant response, and continuation. | Creator and practitioner accounts do not establish whole-field prevalence, superiority, causal effect, or authority. |
+| [Algorave guidelines](https://github.com/Algorave/guidelines/blob/master/README_en.md) | Supply the direct community event-programming Method and its event-programme-and-production-brief result: setting, sound, visible process, programme diversity, affordability, access, conduct, and community contact. | The direct result does not supply the additional recognition-and-selection arrangement, a performed local event, audience recognition, or cultural continuation. |
+| [Renata Peçanha on Brazilian Zouk](https://zoukology.com/renata-history/) and [Pavel Sobiray on Street Tango](https://tangonuevo.ru/stc7eng) | Supply bounded cases of deliberate variation, teaching, criticism, events, participant response, and continuation. | Creator and practitioner accounts do not establish whole-field prevalence, superiority, causal effect, or authority. |
 
 Recheck the design when the practice boundary, event or platform architecture, recognition task, participant population, authority, or observed feedback changes enough to alter the choice.
 
@@ -18413,13 +18304,13 @@ Use `C.17` when a characteristic claim needs support and `C.11.CRC` when the dec
 
 #### MDPE.6:3.5 - Decide whether to probe again
 
-When a feasible observation could alter this choice, name the most useful rehearsal, partner trial, instrument comparison, recognition task, safety check or other direct probe. State what result would change the choice and what the probe costs. Explain an inquiry limit when it matters to the receiver. A settled choice with no relevant inquiry alternative needs neither an invented test nor a statement waiving one.
+When a feasible observation could alter this choice, name the most useful rehearsal, partner trial, instrument comparison, recognition task, safety check or other direct probe. State what result would change the choice and what the probe costs. Explain an inquiry limit when it matters to the receiver.
 
 Probe again only when the observation can remove or create a survivor, break a tie, show that the current set should be rejected, or reveal that the question belongs elsewhere. Do not keep probing merely because uncertainty remains. If the observation would change only the implementation of an already-selected option, close this choice and plan the later Work separately.
 
 #### MDPE.6:3.6 - Return the receiving-use decision
 
-Return, in plain language:
+Return the receiving-use decision in plain language. This optional form collects the applicable grounds and limits:
 
 ```text
 chooser and receiving use:
@@ -18456,11 +18347,11 @@ The antiphonal response is a must-condition. Use as obtained fails it. Branching
 
 The decision is **revise before use**. It identifies the arrangement, failed relation, proposed repair, concert-use limit, and reopen condition. It neither edits the score nor authorizes rehearsal or release.
 
-Direct source: Matthew McCloskey, Gabrielle Curcio, Amulya Badineni, Kevin McGrath, and Dimitris Papamichail, [*Automated Arrangements of Multi-Part Music for Sets of Monophonic Instruments* (2023)](https://arxiv.org/abs/2301.12084), checked 2026-08-25.
+Direct source: Matthew McCloskey, Gabrielle Curcio, Amulya Badineni, Kevin McGrath, and Dimitris Papamichail, [*Automated Arrangements of Multi-Part Music for Sets of Monophonic Instruments* (2023)](https://arxiv.org/abs/2301.12084).
 
 #### MDPE.6:4.2 - Dance: keep a translated phrase as a distinct branch
 
-Stopgap's `Translation` Method begins with movement made by one dancer and a receiving dancer with different physicality. Dancers observe effort, spine, focus, direction, rhythm, and detail; they find a correlative version rather than imitate one conventional shape. The direct Work can return translated versions and a choreography decision. It does not settle every later identity, partner cue, permission, or cultural claim.
+Stopgap's `Translation` Method begins with movement made by one dancer and a receiving dancer with different physicality. Dancers observe effort, spine, focus, direction, rhythm, and detail; they find a correlative version rather than imitate one conventional shape. The direct Work can return translated versions and a choreography decision.
 
 In this constructed case, Ada, a wheelchair dancer, originates `Phrase-P3`: an eight-pulse curved travelling phrase whose change of focus invites the partner's answering turn. Bo, a standing dancer, develops `Phrase-P3-T` through translation with Ada. Direction, pulse and the exchange of focus remain usable, while Bo's weight changes, elevation and contact geometry differ. The standing version is a receiving translation, not a norm against which Ada's movement is an approximation.
 
@@ -18471,13 +18362,13 @@ The choreographer compares two usable treatments:
 - maintain C as the one taught and rehearsed version, retaining the earlier material as source documentation; this saves explanation and rehearsal time but removes the contrast between Ada's rolling travel and Bo's changing elevation from the block;
 - maintain P3 and P3-T as conditioned branches, with their different contact and cue instructions; this preserves that contrast but requires two descriptions, a separate partner briefing for each and fifteen additional rehearsal minutes when the cast changes.
 
-For this block the choreographer chooses the branches. Exploring how the same invitation changes through these two performers is part of the intended teaching and artistic result, and the partner and rehearsal time are available. The gain earns the stated cost; a generic appeal to diversity would not settle it. The resulting descriptions name the originating movement, the translation, their common exchange and their different execution conditions. They do not assert a historical lineage beyond this construction or make the versions interchangeable.
+For this block the choreographer chooses the branches. Exploring how the same invitation changes through these two performers is part of the intended teaching and artistic result, and the partner and rehearsal time are available. The gain earns the stated cost. The resulting descriptions name the originating movement, the translation, their common exchange and their different execution conditions. They do not assert a historical lineage beyond this construction or make the versions interchangeable.
 
-The next receiving decision would change if the programme contracted to one short demonstration in which only the common exchange mattered, or if the extra partner rehearsal displaced a required ensemble run. C would then be sufficient if its supported conditions still held. The choreographer need not preserve two active branches merely because two versions exist. In the present choice another trial of the already-supported exchange would not change that trade-off; a newly reported difficulty in one contact transition could.
+The next receiving decision would change if the programme contracted to one short demonstration in which only the common exchange mattered, or if the extra partner rehearsal displaced a required ensemble run. C would then be sufficient if its supported conditions still held. In the present choice another trial of the already-supported exchange would not change that trade-off; a newly reported difficulty in one contact transition could.
 
 The decision is **branch** for the stated block. Permission, maintenance authority and the later description and rehearsal Work remain separate from this choice. The example is an authored application of the reciprocal Translation approach, not a reported Stopgap production or a universal rule for bodies.
 
-Direct source: [Stopgap, *Inclusive Choreography — Translation*](https://www.stopgapdance.com/inclusive-choreography/), text checked 2026-10-04. The page supplies the translation approach; the dancers, phrases, alternatives and receiving decision above are constructed.
+Direct source: [Stopgap, *Inclusive Choreography — Translation*](https://www.stopgapdance.com/inclusive-choreography/). The page supplies the translation approach; the dancers, phrases, alternatives and receiving decision above are constructed.
 
 
 #### MDPE.6:4.3 - Stop when the direct Method already returns the whole answer
@@ -18608,7 +18499,7 @@ Use `MDPE.6` to decide whether to reuse a result before receiving Work. When sou
 | **source contribution** | A causal claim that named source content, provider Work, or a provider arrangement contributed to the receiving result. Source use and later resemblance are not enough by themselves. |
 | **received Method variant** | The Method identified through receiving Work, including the preserved, changed, added, or absent relations that matter to the receiving use. It may be useful without being identical to the source Method. |
 
-A performing whole can include Agents and technical Systems without making every constituent an Agent.
+
 
 ### MDPE.17:1 - Problem
 
@@ -18616,7 +18507,7 @@ Methods do not travel as files. Descriptions, demonstrations, scores, recordings
 
 The receiving Method can also change productively. A dancer with another physicality may preserve effort, timing, focus, or partner dialogue through a different visible form. A musician can preserve rhythmic or ensemble relations through another instrument, notation, control interface, or improvisational vocabulary. A robot or AI Agent may use different sensing and control while meeting the same bounded performance demand. Treating literal imitation as the only success criterion can destroy the first useful receiving variant.
 
-At the same time, one successful performance is weak evidence. It may depend on continuous teacher cues, one memorized example, one partner, one tool version, one room, or one context that triggers recall. The performer may already have had the capability; the named source may have contributed little; delayed retention may fail; another context may elicit an old conflicting pattern.
+A successful performance supports what was observed under its conditions. Broader transfer or retention claims may remain weak: the occurrence may depend on continuous teacher cues, one memorized example, one partner, one tool version, one room or one context that triggers recall. The performer may already have had the capability; the named source may have contributed little; delayed retention may fail; another context may elicit an old conflicting pattern.
 
 Useful transmission therefore requires more than delivery. Provider and receiving Agents perform the required Work; the receiving Work enacts the received Method, and observation Work obtains evidence proportionate to the intended claim.
 
@@ -18662,7 +18553,7 @@ Describe the arrangement in ordinary actor-and-action language:
 
 The same Agent can occupy several positions. Keep the source, receiving performance and obtained observations distinct where their claims differ, but determine Work identity from the actual occurrence: one Work may enact several Methods. Separate occurrences or constituent Work need their own grounds; position labels do not supply them. A performer can teach themself from a recording. A founder can also teach. An organizing team can receive an event-programming Method while musicians receive performance Methods. A model-development team can configure a robot while the robot later performs Music Work.
 
-Do not draw a source-to-receiver arrow and treat it as causal transmission. A graph can display supported relations, but each relation still needs its own evidence.
+
 
 #### MDPE.17:3.3 - Choose what should persist and what may change
 
@@ -18673,11 +18564,11 @@ Name the **transmission-relevant relations** for this receiving use. Examples in
 - human–technical performance: sensing, control, actuation, model use, correction, stop authority, or division of initiative; and
 - teaching or event practice: exercise, correction, turn-taking, participation, conduct, access, programme, or feedback relations.
 
-Do not preserve a style label instead of these relations. State which differences are acceptable, which are desired innovations, and which would make the receiving Method unsuitable for the stated use.
+State which differences are acceptable, which are desired innovations, and which would make the receiving Method unsuitable for the stated use.
 
 #### MDPE.17:3.4 - Design support and context variation for the claim
 
-Choose direct teaching, rehearsal, reconstruction, learning, evaluation, or control Methods. Then design a probe proportionate to the claim.
+Choose direct teaching, rehearsal, reconstruction, learning, evaluation or control Methods. Reuse available receiving observations when they meet the claim's conditions and evidence requirements. Design a proportionate probe only for a material unanswered part; return its precise limit when the required observation is unavailable.
 
 | Claim | Useful probe family |
 | --- | --- |
@@ -18688,7 +18579,7 @@ Choose direct teaching, rehearsal, reconstruction, learning, evaluation, or cont
 | **source contribution** | use a source-specific contrast, withdrawal, alternative source, incorrect demonstration, or other causal comparison suited to the case and qualify it through `C.28`; |
 | **correction and adaptation** | introduce or observe a relevant error signal and inspect how the next action or receiving variant changes. |
 
-Variation is not automatically better. Use it when it can reveal cue dependence, transfer, or generalization for the current decision. A constant-practice condition can be adequate for another claim. Preserve task, exposure, fatigue, order, and support differences that could explain the result.
+Use variation when it can reveal cue dependence, transfer, or generalization for the current decision. A constant-practice condition can be adequate for another claim. Preserve task, exposure, fatigue, order, and support differences that could explain the result.
 
 For human motor learning, context-sensitive expression is one possible explanation when a previously demonstrated performance becomes unavailable. Compare it with lost support, a changed demand, fatigue and intervening learning. Return to the reference condition only when a safe, commensurable comparison can distinguish live explanations and change the next teaching or receiving-use action at worthwhile cost. A performance that was never demonstrated, or a known configuration failure, calls for its own learning or repair work rather than an automatic return test.
 
@@ -18708,7 +18599,7 @@ Observe what the receiving Agent does, not merely what was delivered. Keep these
 
 Do not discard a positive receiving-enactment result merely because source contribution remains undecided. Report: “The receiving Agent performed representative Work that enacted variant V under conditions K; source S was used; S's causal contribution was not tested.” That is more useful than either claiming transmission or calling the whole attempt a failure.
 
-If the observed Work does not enact an admitted Method and only a candidate explanation is available, return the observations to Method recovery rather than inventing a Method from one occurrence.
+If the observed Work does not enact an admitted Method and only a candidate explanation is available, return the observations to Method recovery.
 
 #### MDPE.17:3.6 - Preserve the received variant and decide how to continue
 
@@ -18716,7 +18607,7 @@ Name what the receiving Method variant preserves, changes, adds, omits, or leave
 
 When the received variant and its supported limits suffice for the intended use, retain the arrangement. If a remaining limitation or worthwhile improvement calls for change, select a repair by its expected contribution to the receiving use and its full burden. Examples include another carrier, clearer demonstration, different exercise, reduced cueing, more representative partner or material variation, a corrected MethodDescription, changed tool or instrument configuration, added feedback, or a source-specific comparison. Select further work only when its attainable contribution warrants its cost and delay. Stop or narrow the proposed receiving use when the required conditions cannot be met.
 
-Return:
+Return the supported receiving-use result and its limits. The following optional form collects the claims used; include only applicable entries:
 
 ```text
 receiving Agent, use, and representative Work:
@@ -18789,7 +18680,7 @@ At one event, two receiving claims are possible:
 - the performer changes code or an algorithmic process during a bounded Music performance under the selected live-coding Method; and
 - the organizing team programs and runs the event under the selected event-programming Method.
 
-One successful set does not establish that the organizing team can perform event-programming Work under the Method in changed conditions, and a well-run event does not establish performer capability. Test each through representative Work. For performer transfer, change a relevant musical material, tool, or venue condition. For organizer transfer, change a programme or access condition while preserving the community requirements. Record source use separately; the causal contribution of the manual and guidelines still needs its own evidence.
+One successful set does not establish that the organizing team can perform event-programming Work under the Method in changed conditions, and a well-run event does not establish performer capability. Ground each claimed capability in adequate representative Work. Where transfer is claimed and existing evidence does not suffice, vary a relevant musical material, tool or venue condition for performers, or a programme or access condition for organizers while preserving the community requirements. Record source use separately; the causal contribution of the manual and guidelines still needs its own evidence.
 
 #### MDPE.17:4.3 - Robot or AI Agent: copied values are inputs, not transmission results
 
@@ -18933,7 +18824,7 @@ To obtain evidence for this decision:
 
 1. name the decision, subject, population, place, period, and intended use;
 2. identify the world-side Work, Methods, people, artifacts, and events at issue before interpreting their records;
-3. build one source-to-claim table with limits;
+3. connect each relied-on claim to its source and limits;
 4. compare lineage alternatives only where evidence leaves more than one live;
 5. identify embodied, performative, technical, and present-use gaps; and
 6. return the evidence that the decision may use and the limits of that use.
@@ -18957,7 +18848,7 @@ Do not use this pattern merely to manage an archive (`C.18`), test receiving ena
 
 Identify the subject of the memory or lineage claim: for example, a person or organization, material, Method, MethodDescription, Work, capability, performance, event, artifact, population or cultural relation.
 
-A score, onset list, geometric rhythm representation, video, or motion trace is an episteme or artifact about a world-side musical or movement subject. It does not replace the rhythm, movement, performance Work, or performer–environment relations it represents.
+A score, onset list, geometric rhythm representation, video, or motion trace is an episteme or artifact about a world-side musical or movement subject.
 
 ### MDPE.18:1 - Problem
 
@@ -19009,11 +18900,11 @@ For every relied-on source, ask:
 - Which part of the source is used?
 - What access, consent, attribution, editing, preservation, or future-use conditions apply?
 
-Do not infer a Method from one work record. When several grounded Work occurrences or heterogeneous sources may support a reusable Method, use `A.3.1.MR`; use `RMP.10` only when a larger specialist reconstruction programme is needed. Process mining can help when an event log has defensible event, case, activity, object, and correlation choices. A frequent path is neither a norm nor a Method by itself, and logs usually omit embodied and tacit Work.
+When an already recoverable way of doing supplies the needed result, use it with `A.3.1`'s Method identity and applicability conditions. Use `A.3.1.DR` when documentary meaning or Method status remains unresolved. Use `A.3.1.MR` to recover a provisional candidate account from observations or other direct evidence, including evidence not yet admitted as Work. One occurrence can open a hypothesis; Method admission still requires `A.3.1`'s identity and reusable applicability grounds. Use `RMP.10` only when a larger specialist reconstruction programme is needed. Process mining can help when an event log has defensible event, case, activity, object and correlation choices. A frequent path is neither a norm nor a Method by itself, and logs usually omit embodied and tacit Work.
 
-#### MDPE.18:3.3 - Build the source-to-claim table
+#### MDPE.18:3.3 - Connect the relied-on claims to their sources
 
-Use a compact table:
+Make the source-to-claim relation recoverable in the form the receiving use needs. This compact table is optional:
 
 | Source and retained part | Supported claim | Limit | Decision use |
 | --- | --- | --- | --- |
@@ -19038,7 +18929,7 @@ Do not force one genealogy over every subject. Ask which **lineage dimension** c
 
 Keep two or more alternatives only when sources support them and the difference matters. Useful alternatives include derivation from one line, mixture of several lines, independent convergence, deliberate branching, revival from records, or ecological evocation under similar constraints. A neat tree is a representation choice; test whether the relations are actually tree-like before using it.
 
-If sources support only one bounded attribution and no serious rival, do not invent a second history to look balanced. State the supported claim and the unresolved gaps.
+State the supported claim and the unresolved gaps.
 
 #### MDPE.18:3.5 - Expose what records cannot carry
 
@@ -19060,7 +18951,7 @@ Return only the information needed by the receiving decision. The following prom
 
 ```text
 decision, user, subject, population, place, period, receiving use:
-source-to-claim rows:
+source-to-claim links:
 supported lineage relations by dimension:
 live alternatives and why they matter:
 embodied, performative, technical, and present-use gaps:
@@ -19080,9 +18971,9 @@ A festival workshop team must choose an attribution note and a small set of move
 
 | Source and retained part | Supported claim | Limit | Decision use |
 | --- | --- | --- | --- |
-| Tarraxo Agency home page, checked 2026-08-25 | The organization describes development and promotion of Tarraxo projects, artists, festivals, workshops, and performances. | Self-description; no independent origin, prevalence, effectiveness, or continuation result. | Describe the organization and event line as its own claim. |
-| Gwany and Liliana practitioner profile, checked 2026-08-25 | The profile attributes creation to Gwany, dates the partnership, and reports teacher-training Work. | Source-attributed creator and training claims, not adjudicated sole origin. | Credit the claim to the profile rather than state it as complete history. |
-| TOCA Method page, checked 2026-08-25 | One teaching MethodDescription emphasizes touch, observation, control, awareness, connection, musicality, drills, isolation, and placement. | Commercial practitioner source; no proof of effectiveness, receiving capability, or universal Tarraxo essence. | Select these distinctions for a bounded teaching trial. |
+| Tarraxo Agency home page | The organization describes development and promotion of Tarraxo projects, artists, festivals, workshops, and performances. | Self-description; no independent origin, prevalence, effectiveness, or continuation result. | Describe the organization and event line as its own claim. |
+| Gwany and Liliana practitioner profile | The profile attributes creation to Gwany, dates the partnership, and reports teacher-training Work. | Source-attributed creator and training claims, not adjudicated sole origin. | Credit the claim to the profile rather than state it as complete history. |
+| TOCA Method page | One teaching MethodDescription emphasizes touch, observation, control, awareness, connection, musicality, drills, isolation, and placement. | Commercial practitioner source; no proof of effectiveness, receiving capability, or universal Tarraxo essence. | Select these distinctions for a bounded teaching trial. |
 
 Angolan antecedents, predecessor relations, independent corroboration, and current receiving capability remain open. The workshop can publish the qualified note and test the selected Method. `MDPE.17` becomes current only when receiving enactment or source contribution is the next question.
 
@@ -19167,7 +19058,7 @@ FPF supplies evidence discipline, cultural-evolution distinctions, archive and c
 | Hyafil and Baumard, [evoked and transmitted culture models](https://doi.org/10.1371/journal.pone.0264509) | Offers vertical transmission, horizontal diffusion, and ecological or evoked alternatives when quantitative data and assumptions fit. | The model does not turn artifacts into cultural traits or establish one local lineage. |
 | [Process Mining Manifesto](https://www.tf-pm.org/resources/manifesto) and [*Process Mining Handbook*](https://doi.org/10.1007/978-3-031-08848-3) | Supplies conditional event-log discovery, conformance, enhancement, monitoring, and prediction Methods. | Event and object identities are modelling choices; logs omit tacit Work, and frequent paths are not Methods. |
 
-Case sources: [Tarraxo Agency](https://www.tarraxo-agency.com/), [Gwany and Liliana](https://www.tarraxo-agency.com/team/gwany-liliana/), [TOCA Method](https://tocamethod.com/?lang=en), Blackwell et al. [*Live Coding: A User's Manual*](https://livecodingbook.toplap.org/book/), Algorave [guidelines](https://github.com/Algorave/guidelines/blob/24b2ad588f7f0110e8b7d5e3c57736e6056c4270/README_en.md), Serpentine [*The Call*](https://www.serpentinegalleries.org/whats-on/holly-herndon-mat-dryhurst-the-call/), and [Street Tango Concept](https://tangonuevo.ru/stc7eng). Mutable pages were checked 2026-08-25; their use remains limited to the claims stated above.
+Case sources: [Tarraxo Agency](https://www.tarraxo-agency.com/), [Gwany and Liliana](https://www.tarraxo-agency.com/team/gwany-liliana/), [TOCA Method](https://tocamethod.com/?lang=en), Blackwell et al. [*Live Coding: A User's Manual*](https://livecodingbook.toplap.org/book/), Algorave [guidelines](https://github.com/Algorave/guidelines/blob/24b2ad588f7f0110e8b7d5e3c57736e6056c4270/README_en.md), Serpentine [*The Call*](https://www.serpentinegalleries.org/whats-on/holly-herndon-mat-dryhurst-the-call/), and [Street Tango Concept](https://tangonuevo.ru/stc7eng).
 
 ### MDPE.18:9 - Relations
 
@@ -19207,7 +19098,7 @@ Typical situations include:
 - a festival, competition, platform, or school keeps a style name visible while the Work that once reproduced it has changed or disappeared; and
 - a robotic or AI Music project retains code and recordings while the hardware, runtime, calibration, operator capability, or performance Method can no longer be assembled.
 
-The gain is not a label such as *alive*, *viable*, or *lost*. The gain is a usable account of what sustains reproduction, what dependence matters to the intended horizon, and whether continuation, a targeted change, inquiry or local retirement warrants its burden.
+The gain is a usable account of what sustains reproduction, what dependence matters to the intended horizon, and whether continuation, a targeted change, inquiry or local retirement warrants its burden.
 
 Use direct repertoire, teaching, rehearsal, preservation, reconstruction, instrument-maintenance, software-maintenance, event-production, community-stewardship, deprecation, or retirement Methods without this pattern when they already return the needed continuation decision. Use `MDPE.19` when the project still confuses a record, one occurrence, one bearer, or one provider decision with continuation of a practice.
 
@@ -19274,7 +19165,7 @@ State what must still be possible, for whom, where, and over what horizon. Inclu
 
 Prefer a claim that can fail. “Keep Tarraxo alive” is too broad. A testable promise is: “during the next season, at least two teacher-organizer pairs can run a social Tarraxo practice in which dancers use the admitted timing, partner-response, and improvisation Method with varied partners and music, even when the present lead teacher is absent.”
 
-If the project cannot name representative Work or continuity discriminators, return that gap to `MDPE.1`, `MDPE.18`, or the direct Music or Dance Method. Do not manufacture a reproduction test from a genre label.
+If the project cannot name representative Work or continuity discriminators, return that gap to `MDPE.1`, `MDPE.18`, or the direct Music or Dance Method.
 
 #### MDPE.19:3.2 - Describe the current continuation arrangement
 
@@ -19290,7 +19181,7 @@ Recover only the contributors and relations that could change the promise. Usefu
 | Recognition and selection | Which audience, teacher, curator, competition, platform, or practitioner population can recognize the relevant differences, and which choices affect later opportunities? |
 | Authority | Who may change the class, repertoire, event, support service, publication, or technical configuration? |
 
-Do not call every item a carrier. State the relation: a teacher develops capability; a score describes material; a venue enables an event; a maintainer keeps an instrument usable; an organizer schedules Work; an audience or jury recognizes a difference; a performing Agent performs Work, and that Work enacts a Method.
+State the relation: a teacher develops capability; a score describes material; a venue enables an event; a maintainer keeps an instrument usable; an organizer schedules Work; an audience or jury recognizes a difference; a performing Agent performs Work, and that Work enacts a Method.
 
 Mark a **continuation-critical relation** when losing or changing it could defeat the stated promise. The first useful result can be as small as “the practice currently depends on one Agent who both teaches the Method and organizes the only recurring event; neither contribution has a tested replacement.”
 
@@ -19324,7 +19215,7 @@ Varying context is especially important when literal repetition can conceal cue 
 
 #### MDPE.19:3.5 - Change the selected relation and test the claimed reproduction
 
-When a change is warranted, target the continuation-critical relation supported by the current account or a completed test. A supported fragile continuation or authorized local retirement need not first manufacture a failure experiment. Examples of targeted changes include:
+When a change is warranted, target the continuation-critical relation supported by the current account or a completed test. Examples of targeted changes include:
 
 | Observed weakness | Relation-specific intervention |
 | --- | --- |
@@ -19359,7 +19250,7 @@ A useful return fits in one paragraph:
 
 > The class-and-social practice currently depends on the lead teacher-organizer. In the absence trial one assistant supplied the needed correction, but neither assistant completed the event provision. The school will retain that corrector, prepare the other assistant for organizing Work over the next six sessions, and then try the combined arrangement with varied partners and music. The gap concerns provision in this arrangement; it does not require both assistants to become complete replacement teachers. Until representative reproduction succeeds, the school retains the qualified dependence claim.
 
-Include the evidence limits, deciding Agent, authority, affected Agents, cost, and recheck condition when they change the decision. The decision is not the practice, the intervention Work, or the later cultural result.
+Include the evidence limits, deciding Agent, authority, affected Agents, cost, and recheck condition when they change the decision.
 
 ### MDPE.19:4 - Worked Cases
 
@@ -19591,7 +19482,7 @@ When an assignment itself changes the
 decision, record the `A.2.1` assignment species and direct predicate, actual holder and other participants,
 assigned local system-role kind, and relevant extent. If performed Work attribution matters, use `F.6` and name
 the Work-facing contribution separately. Otherwise name the direct Work, capability, authority, access, participation, or
-resource relation. Creating a role label or an assignment does not make the needed Work occur.
+resource relation.
 
 ### MDPE.22:1 - Problem
 
@@ -19625,7 +19516,7 @@ The project must connect an environment change to one actual Music-or-Dance resu
 
 ### MDPE.22:3 - Solution
 
-Choose one intended Music-or-Dance result, recover the surrounding relation that blocks or distorts it, compare several bounded environment changes, realize one change through the relevant engineering or management Method, and observe actual practice before deciding what to keep.
+Choose one intended Music-or-Dance result, recover the surrounding relation that blocks or distorts it, and compare the consequential available changes and the current arrangement. Develop another alternative when it can change the choice. Realize the selected change through the relevant engineering or management Method, and use actual practice observations to decide what to keep.
 
 In continuing programmes, environment Work, Music-or-Dance Work, observation, and revision can overlap.
 
@@ -19640,7 +19531,7 @@ Begin with the Work or cultural relation that should change. Examples include:
 - several alternatives survive a selection event; or
 - practitioners can return an archive result to a current teaching, performance, attribution, or restoration decision.
 
-State the practitioner population, place, period, affected Systems, success observation, and evidence limit. Do not start with “build a community,” “launch a platform,” or “create an ecosystem.” Those phrases do not say what Music-or-Dance result should improve.
+State the practitioner population, place, period, affected Systems, success observation, and evidence limit.
 
 #### MDPE.22:3.2 - Recover the current supporting relation
 
@@ -19729,8 +19620,7 @@ Call an arrangement *functioning* only when the relations required by its stated
 difference an intervention *effect* only when the admitted `C.28` result supports that causal use. Neither word is
 required for a complete failed or inconclusive result.
 
-A positive local observation establishes no culture-wide adoption, source contribution, attractor, new level, or
-new cultural whole. Use `MDPE.24` when treating the practice as a new whole could change the project subject, architecture, or another development decision. Use `MDPE.20` for competing
+Use `MDPE.24` when treating the practice as a new whole could change the project subject, architecture, or another development decision. Use `MDPE.20` for competing
 future trajectories.
 
 A compact return can read:
@@ -19740,7 +19630,7 @@ A compact return can read:
 > partner-responsive Work with varied partners; eight completed it and four still required teacher cues. The event
 > relation obtained and the mixed receiving result was observed under the changed arrangement. Causal contribution
 > was not tested. Suppose two further protected trials have available participants and a useful window, and their expected contribution warrants the design, teaching and participant burden; the project selects them to address the
-> remaining cue dependence. This is not formation of a city scene or durable cultural continuation.
+> remaining cue dependence.
 
 ### MDPE.22:4 - Worked Cases
 
@@ -19811,7 +19701,7 @@ Recognize a complete first result when a practitioner can point to:
 
 1. one intended Music-or-Dance Work or cultural relation;
 2. one surrounding relation that blocked or distorted it;
-3. several meaningfully different environment changes;
+3. the consequential environment alternatives considered and the grounds for the selected change;
 4. one authorized environment-change Work occurrence;
 5. whether the intended surrounding relation now obtains;
 6. later Music-or-Dance observations, including failure or worsening; and
@@ -19901,13 +19791,13 @@ status alone.
 | Related result | Use here |
 | --- | --- |
 | `E.10.ROLE`, `A.2.1`, and `F.6` | Recover ambiguous role wording, an obtaining assignment species and occurrence, and performed-Work attribution only when those distinctions change the support decision. None establishes agency, capability, authority, or Work. |
-| `MDPE.21` | Supplies the selected style-development architecture and first support relation worth testing. It does not make the environment change occur. |
+| `MDPE.21` | Supplies the selected style-development architecture and the support relation to establish or retain. |
 | `MDPE.12` and `MDPE.13` | Supply compatible observations about performance, recognition, and selection when they identify an environmental blocker or distortion. |
 | `MDPE.17` | Supplies receiving-enactment and transmission limits that can expose missing provider, access, teaching, or context relations. |
 | `MDPE.18` and `MDPE.19` | Supply memory, lineage, continuation, and fragile-support evidence when the environment change concerns archive use, restoration, or sustained reproduction. |
-| `MDPE.14` | Returns a decision about a conflict among simultaneous Work, selected structures, holon positions, slower constraints, or representation uses exposed by the environment change. One tested change does not settle that wider decision. |
+| `MDPE.14` | Returns a decision about a conflict among simultaneous Work, selected structures, holon positions, slower constraints, or representation uses exposed by the environment change. |
 | `MDPE.16` | Preserves alternatives and stepping stones that the environment change might otherwise remove. |
-| `MDPE.20` and `MDPE.24` | Use the tested local environment-change result when forecasting trajectories or testing a new cultural whole. The result establishes neither trajectory nor new whole. |
+| `MDPE.20` and `MDPE.24` | Use the tested local environment-change result when forecasting trajectories or testing a new cultural whole. |
 | `C.36` and `C.36.P` | Supply the general cultural relations and boundary discipline. |
 | Systems Engineering, Organization Change Engineering, Operations Management, Organization Administration, Human Capability Development, and direct domain Methods | Use each for its supporting-System, organization, recurring Work, service, human learning, or specialist result; capable Agents perform the Work. |
 | `C.28` and `C.11.DUA` | `C.28` governs a causal contribution used by the decision. `C.11.DUA` appraises a questioned demand for further inquiry: what obtainable inquiry could change the decision, and whether that contribution warrants its full work, delay and cost. |
@@ -19922,11 +19812,11 @@ status alone.
 >
 > **Primary working result:** a **bounded practice-conflict decision**. It names two or more Music-or-Dance
 > results that cannot all be improved by the same local change, states the relation that makes the conflict
-> relevant, compares materially different responses, and returns one of four outcomes: a supported selected
-> change, a deliberately preserved tension, different variants for different uses, or a worthwhile observation
-> needed before choosing. New inquiry is selected when its attainable contribution warrants its full burden
-> or when an applicable obligation requires it. The result is a decision, not performed reconfiguration Work or proof of
-> improvement.
+> relevant, compares materially different responses, and returns a supported selected change, a deliberately
+> preserved tension, different variants for different uses, a worthwhile observation needed before choosing,
+> or rejection of the current set for the proposed use. New inquiry is selected when its attainable contribution
+> warrants its full burden or an applicable obligation requires it. The result is a decision; performed
+> reconfiguration and observed improvement require their own grounds.
 
 ### MDPE.14:0 - Use This When
 
@@ -20142,13 +20032,11 @@ burden. Keep any applicable safety, permission or evidence obligation even when 
 optional value.
 
 For every alternative, state the changed subject and relation, expected gain, protected result, new burden,
-realization conditions, and observation that could defeat it. A new drawing or name is not a new alternative
-unless it changes Work or a decision.
+realization conditions, and observation that could defeat it.
 
 #### MDPE.14:3.5 - Compare with domain criteria and vetoes
 
-Use `A.19.CPM` for explicit comparison and `C.11` for local choice. Keep the Music-and-Dance criteria visible,
-for example:
+Compare the responses using their Music-and-Dance criteria; use `A.19.CPM` when the receiving use needs an admitted-profile comparison under a declared comparator, and `C.11` for local choice. Relevant domain criteria include:
 
 - performer effort, attention, injury risk, expressive control, and sustainable capability;
 - partner or ensemble information, consent, coordination, and room for variation;
@@ -20165,7 +20053,7 @@ organizer, maintainer, partner, or source community must show that burden.
 
 #### MDPE.14:3.6 - Return one bounded response
 
-The deciding Agent returns one of four useful results:
+The deciding Agent returns one of five useful results:
 
 | Result | Meaning |
 | --- | --- |
@@ -20173,6 +20061,9 @@ The deciding Agent returns one of four useful results:
 | **deliberately preserved tension** | Keep the current arrangement because the tension is productive or every feasible change is worse; state operating limits and a recheck condition. |
 | **split use** | Maintain different variants or arrangements for different receiving conditions rather than forcing one compromise. |
 | **next discriminating observation** | Select a worthwhile obtainable observation that can change the choice or satisfy an applicable obligation, naming its subject, conditions, expected differences, full burden and stop. |
+| **reject current set** | Stop the proposed use when no current response, including retaining the arrangement or splitting uses, meets its required conditions and no obtainable worthwhile observation could rescue one. Name the failed condition and preserve independently supported uses. |
+
+For example, every current floor arrangement may fail a required consent, permission or equipment condition, with no available separate setting and no unknown fact whose resolution could change that result. Reject this proposed use. If further work is selected, name the missing arrangement or provision to construct. An unresolved comparison or an unknown condition alone does not establish that all responses fail.
 
 The result is not permission, performed Work, or an observed improvement. Establish authority and permission
 separately. A capable Agent performs the selected change through Work that enacts the applicable direct Music,
@@ -20189,7 +20080,7 @@ evidence status — observed difference | hypothesis | association | causal cont
 cross-scope residual and candidate-frame references, when that branch applies:
 Music-or-Dance relations, criteria, vetoes, and candidate families added:
 comparison result and local-choice result:
-decision — selected change | preserved tension | split use | next observation:
+decision — selected change | preserved tension | split use | next observation | reject current set:
 direct Method for selected change, when applicable:
 protected results, moved burdens, and rollback:
 decision-changing reopen condition:
@@ -20201,7 +20092,7 @@ if further inquiry is selected: its decision use or obligation, attainable obser
 When compatible later observations become available, use `MDPE.12` or the applicable observation Method to
 compare the local and protected results under representative Work. Obtain new observations only for a selected
 worthwhile inquiry or applicable obligation. Keep moved burden and changed selection conditions visible.
-A completed conflict decision need not invent a later trial or an empty observation-plan field.
+
 
 A later observation revises this decision only when it changes the same conflict, candidate, comparison,
 residual, moved burden, or test. Use `C.28` only when the decision depends on claiming that the change caused the
@@ -20247,7 +20138,7 @@ configuration. These contributions remain different.
 
 Visible head gesture can improve communicative legibility while timing, mechanical noise, or musical
 plausibility crosses an accepted limit near tempo transitions. Robot–instrument configuration, gesture-control
-relations, musical Work, and observer Work matter together; no universal scale stack follows.
+relations, musical Work, and observer Work matter together.
 
 Candidate trials include reducing gesture amplitude near difficult transitions, separating communicative motion
 from actuation timing, or accepting bounded timing deviation under a musical criterion that values legibility.
@@ -20339,7 +20230,7 @@ Recognize a complete first result when the practitioner can answer:
 2. Which conflict branch applies, and what relation supports it?
 3. If the conflict crosses declared scopes, which residual and candidate-frame work is reused from `C.30.ILC` and `C.32.MLAO`? Otherwise, which named participants, structures and local conflict guide the response?
 4. Which Music-or-Dance relations, candidate families, criteria, vetoes, and trials change the decision?
-5. What comparison and choice were made, or which observation is still needed?
+5. What comparison and choice were made, which current set was rejected and why, or which worthwhile observation is still needed?
 6. When change Work is selected, which capable Agent will perform it and which direct Method will it enact? For every result, what would reopen the decision?
 
 Assure the result by checking that:
@@ -20367,7 +20258,7 @@ Assure the result by checking that:
 | “The camera shows the whole conflict.” | State the represented subject, preserved and hidden distinctions, and receiving use. |
 | “The judging categories are explicit, so agreement and cultural fit will improve.” | Test reliability by criterion and keep practitioner, format, improvisation, and cultural-continuity relations visible. |
 | “The platform spread the clip, so it transmitted the Dance.” | Separate discovery, attribution, lesson structure, receiving enactment, transfer, and later continuation. |
-| “We generated options, so the problem is solved.” | Use the applicable comparison and choice Methods or return one discriminating observation. |
+| “We generated options, so the problem is solved.” | Compare the actual responses and return the supported choice, warranted rejection of the current set, or a worthwhile obtainable discriminating observation. |
 | “The best weighted score wins.” | Preserve vetoes, incomparability, uncertainty, and non-compensable harms. |
 | “The trial worked, so the culture improved.” | Keep local observation separate from later recognition, selection, transmission, and retention. |
 
@@ -20464,13 +20355,13 @@ The gain is an attainable arrangement that preserves the required participation,
 
 **First useful move.** Start with the episode in which an improvement has made a valued receiving activity worse. Identify what each affected person needs to obtain and one relation the group can change.
 
-Use a direct teaching, rehearsal, production or event method when it already supplies the needed result and no consequential connection remains unresolved. Use MDPE.20 for a forecast without a waiting arrangement change. This method does not require a new competition, school, study or cultural institution.
+Use a direct teaching, rehearsal, production or event method when it already supplies the needed result and no consequential connection remains unresolved. Use MDPE.20 for a forecast without a waiting arrangement change.
 
 ### MDPE.25:2 - Problem
 
 The progression from informal participation to schools, qualifications and competitions is one possible development. It is not a law that every community must follow, nor a claim that every competition rewards display at the expense of interaction.
 
-Each activity has its own useful results. Participants may want an enjoyable evening, teachers a learnable progression and sustainable work, skilled performers challenging partners and visible achievement, organizers a viable recurring event, and tradition bearers continued access to a meaningful repertoire. The same person can have several of these interests. Their practical compatibility must be established; an invitation to discuss them supplies no missing time, teaching capacity or decision power.
+Each activity has its own useful results. Participants may want an enjoyable evening, teachers a learnable progression and sustainable work, skilled performers challenging partners and visible achievement, organizers a viable recurring event, and tradition bearers continued access to a meaningful repertoire. The same person can have several of these interests. Their practical compatibility must be established.
 
 The group needs a way to make those contributions work together for the intended occasion and its continuation. Improving one contribution can preserve the relation that caused the difficulty: a better-taught course can still occupy the only social floor, and a more consistent judging panel can still reward a result that does not serve the intended participation.
 
@@ -20521,13 +20412,13 @@ Follow the connections far enough to find a changeable relation:
 
 Write the causal claim at the scope the evidence permits. An observed association can direct the next inquiry without establishing that a school or contest caused a population change. A source account of one city and period does not establish the present local relation.
 
-Keep an action-changing rival when it would require a different repair. Do not manufacture an extra investigation if available evidence already selects a sufficiently robust response.
+Keep an action-changing rival when it would require a different repair.
 
 #### MDPE.25:4.3 - Construct an arrangement by working backward from its receiving use
 
 First identify what the desired occasion needs to receive. Then ask which available contribution can supply it, and what must change where they do not join.
 
-If the social floor needs partners who can notice and respond to a pause, replace or supplement an uninterrupted sequence drill with practice in noticing a cue, choosing a continuation and recovering when the expected response does not arrive. Use the same musical and spatial conditions that matter to the receiving use, or explain the transfer from a simplified setting. A teacher must possess the corresponding instructional method; writing “provide coaching” does not supply it.
+If the social floor needs partners who can notice and respond to a pause, replace or supplement an uninterrupted sequence drill with practice in noticing a cue, choosing a continuation and recovering when the expected response does not arrive. Use the same musical and spatial conditions that matter to the receiving use, or explain the transfer from a simplified setting. A teacher must possess the corresponding instructional method.
 
 If recognition is selecting a different result, decide whether to change the evaluation task, its observation conditions, the consequence of its result, or the relationship between activities. Four responses can be materially different:
 
@@ -20536,7 +20427,7 @@ If recognition is selecting a different result, decide whether to change the eva
 3. Add a separate opportunity for experiments, with its own stated conditions, so an unfamiliar variant need not first win under criteria designed for the established repertoire.
 4. Keep distinct event or teaching branches where their desired results cannot be met in one setting, and deliberately preserve a useful connection between them.
 
-These are alternatives and can combine. They are not a maturity ladder. Random pairing by itself does not establish enjoyable partnering, fair access or an unbiased assessment.
+These are alternatives and can combine. Random pairing by itself does not establish enjoyable partnering, fair access or an unbiased assessment.
 
 When continuity matters, state the retained distinction and allowed variation. “Preserve the tradition” is insufficient if nobody can say whether the concern is musical phrasing, a partnering relation, historical attribution, a repertoire or the social occasion. [MDPE.Application:5.3](#mdpeapplication53---connect-style-method-structure-and-acquisition) supplies a way to compare the stylistic distinctions, the Method's organization and what a performer can acquire.
 
@@ -20546,7 +20437,7 @@ Follow each serious candidate through the complete occasion. Compare it with ret
 
 Count a shared room or teaching contribution once, but include simultaneous demands and the work of making it available. A second room helps only if it has a floor, sound, staff and affordable access. Moving advanced practice to another day can preserve social time while excluding people who cannot attend twice. Asking skilled participants to welcome newcomers can create a valuable connection and an unpaid burden.
 
-Do not require one scalar score. Preserve conditions whose violation would defeat the promised use. Then compare the remaining differences in effort, access, desired achievement, continuity and opportunities for development. State a trade-off instead of reporting that “everyone wins.”
+Do not require one scalar score. Preserve conditions whose violation would defeat the promised use. Then compare the remaining differences in effort, access, desired achievement, continuity and opportunities for development.
 
 A technically suitable proposal can remain unattainable because its provider or affected participant does not agree. Negotiate the actual task, compensation or allocation with the person who can change it. If that fails, use a feasible smaller arrangement, retain independent activities or return the unsolved provision problem. More facilitated discussion is useful only if it can change such a result.
 
@@ -20568,7 +20459,7 @@ Use observations that can decide whether the arrangement should continue. A clas
 
 Look for the original gain and the new complications. A separate advanced room may retain expert participants while removing them from the shared floor. A novel award may attract performers while inviting them to optimize for the award's newest visible cue. A shorter class may preserve social time but leave an essential entry condition untaught.
 
-Return to the failed connection. Retain the parts whose receiving conditions still hold. Do not undo successful teaching merely because a second room became unaffordable.
+Return to the failed connection. Retain the parts whose receiving conditions still hold.
 
 #### MDPE.25:4.7 - Renew the criteria as well as the selected repertoire
 
@@ -20582,13 +20473,13 @@ Try the consequential receiving use when the available basis does not decide amo
 
 Preserve the historical account when the present canon changes. A formerly excluded variant can become common without making the earlier repertoire worthless or erasing its contributors. State where a new rule applies; adoption by one event does not settle the whole field.
 
-Finish when the supported arrangement or bounded decision supplies the current use. Reopen it when a receiving failure, changed resource, new participant group or useful excluded variant defeats a relied-on condition. The continuing possibility of renewal does not require perpetual assessment of a satisfactory evening.
+Finish when the supported arrangement or bounded decision supplies the current use. Reopen it when a receiving failure, changed resource, new participant group or useful excluded variant defeats a relied-on condition.
 
 #### MDPE.25:4.8 - What must hold together
 
 Its constituent methods characterize the situation, construct and compare arrangements, obtain support or acquisition, enact a selected local change, examine receiving results and revise the affected arrangement or criterion. Characterization supplies the conditions that arrangement comparison consumes. A proposed teaching change must supply what receiving performance needs; an access change must make its provider obtainable. Parallel activities join only if their simultaneous resource demands and receiving conditions hold. A failed trial returns the affected contribution to development, while qualified independent uses continue.
 
-Its useful result is a supported local arrangement or qualified proposal, with the required contributions obtainable to the extent asserted, or a precise unsolved connection and a usable narrower continuation. A claimed realized change additionally requires the performed work and resulting observations. Calling a proposal useful does not establish implementation.
+Its useful result is a supported local arrangement or qualified proposal, with the required contributions obtainable to the extent asserted, or a precise unsolved connection and a usable narrower continuation. A claimed realized change additionally requires the performed work and resulting observations.
 
 The method preserves the declared participation purpose, material limits, honest result meanings and the ability to revise an inadequate criterion. Different schedules and providers can be variants when they preserve those bases. Changing the purpose from accessible social participation to selecting a stage spectacle changes the comparison's basis; similarity of the activities does not make their methods interchangeable.
 
@@ -20644,7 +20535,7 @@ Visible recognition can hide less visible contributions. A winning performer, te
 
 For assurance of a proposed arrangement, follow its actual joins, resource limits, affected interests and changed condition. For assurance of an implemented result, inspect the performed receiving use and the evidence for each claimed change. Classroom success, an altered timetable, participant satisfaction, retained membership and a cultural trajectory are different results. They need the evidence appropriate to the claim; none stands in for all the others.
 
-Reject an account that merely lists teaching, competitions and culture. It must explain the decision, why the selected actions fit together, what happens when a needed contribution is unavailable and which complication returns the work to development.
+The account must explain the decision, why the selected actions fit together, what happens when a needed contribution is unavailable and which complication returns the work to development.
 
 Before relying on the result, answer the questions that bear on the proposed continuation:
 
@@ -20712,7 +20603,7 @@ Use [MDPE.21](#mdpe21---design-how-a-music-or-dance-style-is-produced-and-reprod
 
 > **Type:** DPF pattern body
 >
-> **Primary working result:** a **local practice-change result account** for one already-selected Music-or-Dance change. The account identifies the decision used, performed Work, changed subject or failed attempt, direct result, bounded trial observations and limits, and the later-evidence question.
+> **Primary working result:** a **local practice-change result account** for one already-selected Music-or-Dance change. The account identifies the decision used, performed Work, changed subject or failed attempt, direct result, bounded trial observations and limits, and any later-evidence question still needed by the receiving use.
 
 ### MDPE.15:0 - Use This When
 
@@ -20802,7 +20693,7 @@ A capable Agent performs Work that enacts the applicable direct Method to make t
 
 The load-bearing relations differ. The decision selecting the change must still apply; its authority and permission relations must obtain; and the needed capability, resources, and safety conditions must be present when change Work begins. That Work can produce a changed subject, a new variant, a partial change, or a failed attempt. Reidentification compares the starting and later subject. The same Work can enact change and observation Methods, or a separately identifiable trial can contribute to, overlap or follow another Work occurrence. An effect claim additionally needs a suitable comparison or causal Method; a result account relies only on the observations and relations actually obtained. Later cultural continuation remains a different question.
 
-When the applicable Method contains branches, joins, returns, cycles, or several live continuations, represent that unfolding with `A.22.CGUS`. A causal graph used through `C.29` represents causal claims or hypotheses; `C.28` governs the evidence needed for their intended use. The graph does not command action. An acausal constraint model can preserve relations without choosing a calculation or action direction.
+Explain the alternatives and conditions that matter to the local change. Use `A.22.CGUS` when their unfolding structure or its qualification needs to be recovered, keeping a sufficient ordinary continuation answer. A causal graph used through `C.29` represents causal claims or hypotheses; `C.28` governs the evidence needed for their intended use. An acausal constraint model can preserve relations without choosing a calculation or action direction.
 
 #### MDPE.15:4.1 - Admit one selected and still-feasible change
 
@@ -20810,7 +20701,7 @@ Identify:
 
 - the decision source, selected option, `DecisionSubject`, and applicable direct authority relation;
 - the practice-developing Agent that can perform the change Work, the declared `A.2.1` assignment species and
-  obtaining occurrence when assignment changes the decision, and the `F.6` Work attribution when that Work occurs;
+  obtaining occurrence when assignment changes the decision, and `F.6` when precise assignment-bound attribution of the performed Work is needed;
 - permission, consent, safety, access, and resource conditions for the Work;
 - the changed practice subject and its starting configuration;
 - the intended direct result and present use;
@@ -20846,7 +20737,7 @@ Use `A.15.2` when a `U.WorkPlan` is needed. Make the following clear:
 - the observations and evidence to retain; and
 - the next decision that may use the result.
 
-Use `C.24` only when tool or call planning is current. A useful plan remains an episteme and never establishes that Work occurred.
+Use `C.24` only when tool or call planning is current.
 
 #### MDPE.15:4.4 - Perform the change Work under the direct Method
 
@@ -20923,7 +20814,7 @@ Local Music-or-Dance practice-change result account:
   supported effect, if any:
   protected characteristics, losses, and residual conflict:
   retained alternatives and rollback or source return:
-  later-evidence question:
+  later-evidence question, when the receiving use still needs it:
   next decision and reopen condition:
 ```
 
@@ -20936,19 +20827,19 @@ If the change cannot lawfully proceed, return an unavailable-change statement na
 - any safe partial result already obtained; and
 - an observable retry condition.
 
-#### MDPE.15:4.9 - Keep the later cultural question open
+#### MDPE.15:4.9 - Return any needed later cultural question
 
 One local change can supply a Method or repertoire input to `MDPE.17`, an observation to `MDPE.12`, a revision to `MDPE.14`, or evidence to `MDPE.7`. It does not establish that another practitioner can perform representative Work that enacts the Method, that a population recognizes or selects the variant, or that the variant is retained. State any later question that the receiving use still needs.
 
 #### MDPE.15:4.10 - What Changes in Practice
 
-Before this pattern, a project can show a new score, phrase, class, rule, tool, or technical result and say the practice improved. After it, the project can identify the decision, actual Work, changed subject or failed attempt, direct result, bounded trial evidence, moved burden, and the cultural claim that remains open. Failed and partial changes become reusable evidence instead of disappearing from the development story.
+Before this pattern, a project can show a new score, phrase, class, rule, tool, or technical result and say the practice improved. After it, the project can identify the decision, actual Work, changed subject or failed attempt, direct result, bounded trial evidence, moved burden, and any needed cultural claim that remains open. Failed and partial changes become reusable evidence instead of disappearing from the development story.
 
 ### MDPE.15:5 - Worked Cases and Boundaries
 
 #### MDPE.15:5.1 - Music arrangement: perform the selected revision, then rehearse it
 
-Here *then* names an actual relation in this case: the revised arrangement must exist before that edition can be rehearsed. It is not a universal order for change Work and trial Work.
+The revised arrangement must exist before that edition can be rehearsed.
 
 `MDPE.6` contains a source-grounded constructed replay in which an automated monophonic arrangement preserves rhythm, durations, rests, bar lines, playable ranges, and rhythmic entries, while a rehearsal exposes a masked antiphonal relation. The lawful choice is *revise before use*: adjust dynamics and one voice allocation.
 
@@ -20958,11 +20849,11 @@ The result account can state that the arrangement artifact changed and that the 
 
 #### MDPE.15:5.2 - Dance translation: preserve source and receiving branches
 
-The `MDPE.6` Dance replay uses Stopgap's direct inclusive-choreography contribution to frame a selected *branch* response for a phrase under changed physicality. The change subject is not an abstract choreography. It is the identified receiving phrase or its description, related to a source phrase and intended pair.
+The `MDPE.6` Dance replay uses Stopgap's direct inclusive-choreography contribution to frame a selected *branch* response for a phrase under changed physicality. The change concerns the identified receiving phrase or its description, related to a source phrase and intended pair.
 
 Choreography or translation Work performed by a capable Agent under the stated authority, permission, consent, and source-use conditions produces a receiving branch while retaining source return. During the pair trial, the dancers perform representative Dance Work while a named observer performs observation Work and records effort, elevation, contact geometry, timing, partner-readable cueing, and intended expressive use. The result can support the changed phrase branch and its bounded use. It does not erase the source, make both phrases one identity, establish another dancer's capability, or prove scene-level recognition.
 
-If the selected branch lacks permission to alter the identified source material, create the receiving variant, or change the named source-to-receiving relation, return unavailable change even when the branch is technically performable. If the branch also calls for making a selected source or lineage-account episteme edition available, name the edition, audience, and bounded use; check separately whether the publication activity is permitted. Perform that activity under its applicable direct Method and, when it is claimed as dated Work, use `A.15.1` and `F.6` for Work and attribution. Apply `E.24.PUB` only to the distinct availability occurrence. Missing permission blocks the publication activity and the claimed availability, not an otherwise permitted alteration.
+If the selected branch lacks permission to alter the identified source material, create the receiving variant, or change the named source-to-receiving relation, return unavailable change even when the branch is technically performable. If the branch also calls for making a selected source or lineage-account episteme edition available, name the edition, audience and bounded use; check separately whether the publication activity is permitted. Perform that activity under its applicable direct Method. For a claimed dated Work occurrence, establish the performer's `A.13` core and independently admit the Work through `A.15.1`; add `F.6` when precise assignment-bound attribution is needed. Apply `E.24.PUB` only to the distinct availability occurrence. Missing permission blocks the publication activity and the claimed availability, not an otherwise permitted alteration.
 
 #### MDPE.15:5.3 - Recognition arrangement: a rule change is not recognition or selection
 
@@ -20986,11 +20877,11 @@ Context-inference and transfer hypotheses can justify the trial design, but they
 
 In a **constructed partial attempt**, Amal selects a twenty-minute class exercise in which Noor, Li and Teo will each use the same pause-and-response phrase with two different partners. The aim is to carry the cue relation across a partner change while keeping the same recording and floor conditions. The three participants had agreed to the exercise, and Amal prepares the rotation instructions. Teo is then unavailable. Noor and Li still agree to practise together; Amal teaches and observes rather than silently taking an additional partnering role that would remove that observation.
 
-The performed class uses the new cue explanation and produces readable responses within the Noor–Li pair, but no partner change occurs. Updating the rotation sheet did not create the missing third participant. The direct results are the revised teaching description, the performed fixed-pair practice and its bounded observations. The selected varied-partner arrangement was only partly implemented; transfer across partners remains unobserved. Amal retains the usable fixed-pair phrase and chooses to narrow the next rehearsal to that pair. If varied-partner use is still needed for the later event, the next development decision must obtain a willing, capable third participant and a suitable session, or choose another feasible arrangement. Repeating the same pair does not repair the missing receiving condition, and nobody acquires an obligation to participate from the plan.
+The performed class uses the new cue explanation and produces readable responses within the Noor–Li pair, but no partner change occurs. The direct results are the revised teaching description, the performed fixed-pair practice and its bounded observations. The selected varied-partner arrangement was only partly implemented; transfer across partners remains unobserved. Amal retains the usable fixed-pair phrase and chooses to narrow the next rehearsal to that pair. If varied-partner use is still needed for the later event, the next development decision must obtain a willing, capable third participant and a suitable session, or choose another feasible arrangement.
 
 #### MDPE.15:5.6 - Direct-Method stop
 
-If a direct composition, choreography, arrangement, translation, teaching, rehearsal, instrument, software, robot-control, event-production, curation, or recognition-arrangement Method already returns the selected change, performed Work, changed subject or failed attempt, direct result, trial observations, limits, and later-evidence question, use it and stop. This pattern adds value only when those domain results are otherwise collapsed or omitted.
+If a direct composition, choreography, arrangement, translation, teaching, rehearsal, instrument, software, robot-control, event-production, curation, or recognition-arrangement Method already returns the selected change, performed Work, changed subject or failed attempt, direct result, trial observations, limits, and any later-evidence question needed by the receiving use, use it and stop. This pattern adds value only when those domain results are otherwise collapsed or omitted.
 
 ### MDPE.15:6 - Bias Annotation
 
@@ -21057,22 +20948,22 @@ Both fields repeatedly change materials, embodied or instrumental Methods, perfo
 | Shimon project sources maintained by `MDPE.14` | Distinct engineering change, robotic performance, observation, and human-led practice-development roles. | They do not support an unreported local change occurrence, robot-held development authority, Dance transfer, or cultural continuation. |
 | [COIN sensorimotor study](https://doi.org/10.1038/s41586-021-04129-3) and [contextual cues and transition statistics](https://doi.org/10.1016/j.isci.2026.116281), discussed in the Architectural Reference's learning section | A reason to test retrieval and transfer under changed cues and representative contexts rather than count repetitions in one setting. | Human motor-learning evidence does not automatically transfer to every cognitive, robotic, or AI learner and does not establish transfer in the current case. |
 
-Mutable web-source claims are dated to 2026-08-26. Recheck only a claim that depends on a changed source, configuration, direct result, or current FPF relation. A new source does not reopen unrelated local-change accounts.
+Recheck only a claim that depends on a changed source, configuration, direct result, or current FPF relation.
 
 ### MDPE.15:12 - Relations
 
 - `C.11`, `MDPE.6`, `MDPE.7`, a bounded `MDPE.13` change decision, or a direct decision Method may supply the selected-change input.
-- `MDPE.14 → MDPE.15` is a conditional selected-change and constraint input. `MDPE.14` returns the practice-conflict decision and representative-trial conditions; a capable Agent performs the selected change through Work that enacts the applicable direct Method, and `MDPE.15` returns the local practice-change account.
+- `MDPE.14 → MDPE.15` is a conditional selected-change and constraint input. `MDPE.14` returns the practice-conflict decision and any selected trial conditions; a capable Agent performs the selected change through Work that enacts the applicable direct Method, and `MDPE.15` returns the local practice-change account.
 - `MDPE.16 → MDPE.15` is a conditional alternative-preservation constraint. The local trial does not silently delete branches, source return, stepping stones, or archive records.
 - `MDPE.15 → MDPE.16` is revision feedback when an actual trial changes live membership, performer feasibility, retained use, stepping-stone value, or the supported reason for suspension or removal.
 - `E.10.ROLE` only recovers ambiguous role wording. `A.2.1` governs an obtaining assignment occurrence and its declared species; `F.6` governs attribution when an Agent performs dated Work under that assignment. None supplies agency, capability, authority, permission, consent, resources, or successful Work.
 - `A.15.2` governs a WorkPlan when one is needed; `C.24` governs tool or call planning only when that question is current; `A.15.1` governs performed Work; `A.3.4` governs bounded actual change.
 - `A.15.7` governs bounded next-action steering when current facts change a live branch under an already-admitted Method. It is neither the prior choice nor a universal improvisation Method.
-- `MDPE.15 → MDPE.7` is a conditional evidence input. The local result can change the next development choice; it does not make that choice.
+- `MDPE.15 → MDPE.7` is a conditional evidence input. The local result can change the next development choice.
 - `MDPE.15 → MDPE.14` is revision feedback only when observations change the same conflict, candidate, comparison, residual, moved burden, or representative test.
 - `MDPE.15 → MDPE.17` can supply an actual changed Method or repertoire variant with its conditions for receiving enactment. It can also supply a MethodDescription as source content. The description or a failed change attempt alone does not establish an actual changed Method or receiving enactment.
 - `MDPE.12` may use later observations under its own comparison question. `MDPE.10` and Human Capability Development own capability-development and transfer results.
-- `C.36`, `MDPE.17`, `MDPE.19`, and `MDPE.20` own later transmission, cultural continuation, retention or loss, and trajectory claims. One local change establishes none of them.
+- `C.36`, `MDPE.17`, `MDPE.19`, and `MDPE.20` own later transmission, cultural continuation, retention or loss, and trajectory claims.
 
 ### MDPE.15:End
 
@@ -21275,7 +21166,7 @@ A selected trial belongs to its direct Method. Keep branch availability, trial p
 
 Before removing or collapsing a branch, state the present use from which it is removed; the evidence, constraint, or decision supporting removal; whether the reason is reversible; the source, lineage, minority, recovery, contrast, or stepping-stone value that would be lost; which affected Agents and Systems bear the loss; whether archive-only retention is useful; and the condition that could reopen membership.
 
-Do not call an alternative eliminated merely because it is not today's winner. Do not keep it live merely because deletion feels irreversible.
+
 
 #### MDPE.16:3.9 - Keep the result usable
 
@@ -21296,7 +21187,7 @@ Source return or archive relation when needed:
 Stop or reopen condition:
 ```
 
-Include upkeep and trial fields only when those actions are selected. Keep a limitation or retained reason with the substantive availability result only when it changes a later recipient's choice.
+Use the entries needed by the particular availability claim. Include upkeep and trial fields only when those actions are selected, and association or causal fields only when such a claim is relied on. Keep a limitation or retained reason with the substantive availability result only when it changes a later recipient's choice.
 
 This result can supply live candidates to a current `C.11 OptionSet`, constraints to a local intervention, or inputs to direct repertoire, archive, curation, teaching, production, and engineering Methods. Each receiving Method specifies its admissible inputs and characteristic result; a capable Agent performs Work that enacts it to obtain that result.
 
@@ -21364,8 +21255,7 @@ For party programming, the alternatives are event arrangements: the playlist, te
 participant capability, consent and timing jointly matter. A booked milonga event is available through those
 operating relations, not through the existence of a track with that name. For one dancer's development, retain
 the specified coordination or partner-response variants through capability practice and appropriate receiving use.
-Split the sets when their decisions differ. Ballet, university, press or competition visibility alone does not
-establish that either set serves the adults in this project.
+Split the sets when their decisions differ.
 
 
 
@@ -21377,7 +21267,7 @@ When the local challenge changes to responsive partnering, the small phrase beco
 
 The receiving decision now keeps three different uses: the compact social response, the prepared display, and the tested responsive combination. Ren removes the challenge's large-change entry condition and observes from close enough to see the response. This changes eligibility and observation; it does not retroactively turn the earlier contest into a test of social capability. The retained small phrase supplied something the display branch alone lacked, while the display phrase supplied a challenge its practitioners still valued.
 
-Retention has a price. The participants permit internal teaching use of their short recordings, the teacher can explain the three uses, and Ren allocates four minutes of the event's existing briefing to the revised judging task. These resources are obtained, not assigned to an unnamed volunteer. Existing capability and observations can remain sufficient without scheduled renewal trials. If maintaining three versions begins to displace needed practice, compare that loss with the actual social, display and combination uses. A programme that now needs only the compact response can retain it live and keep the other descriptions as archive material. If a required performer leaves, the combination loses its supported availability until another pair can realize it; changing the entry rule does not restore that capability. Keeping these project alternatives makes a later choice possible, but does not establish population-level cultural retention.
+Retention has a price. The participants permit internal teaching use of their short recordings, the teacher can explain the three uses, and Ren allocates four minutes of the event's existing briefing to the revised judging task. Existing capability and observations can remain sufficient without scheduled renewal trials. If maintaining three versions begins to displace needed practice, compare that loss with the actual social, display and combination uses. A programme that now needs only the compact response can retain it live and keep the other descriptions as archive material. If a required performer leaves, the combination loses its supported availability until another pair can realize it; changing the entry rule does not restore that capability. Keeping these project alternatives makes a later choice possible, but does not establish population-level cultural retention.
 
 ### MDPE.16:5 - Recognition and Assurance
 
@@ -21443,7 +21333,7 @@ Costs and limits:
 | Source or maintained result | Use here | Limit |
 | --- | --- | --- |
 | Current FPF `C.17`, `C.18`, `C.19`, `G.5`, `C.11`, `A.10`, `C.28`, `C.29`, and `C.36` | Characterization, generation, archive/front stewardship, pool policy, selected-set declaration, local choice, evidence, causal-use bounds, representation, and cultural relations. | Do not supply Music-or-Dance alternatives, upkeep Work, checked availability, performer-facing trials, or domain selection pressures. |
-| `MDPE.9` and its direct sources | Performance-candidate kinds, performer-involving comparison, and branch or rejection dispositions. | A performance-candidate set serves a bounded performance comparison; continued availability for later development uses is a separate decision. |
+| `MDPE.9` and its direct sources | Performance-candidate kinds, comparison grounds, performer-involving trials when needed, and branch or rejection dispositions. | A performance-candidate set serves a bounded performance comparison; continued availability for later development uses is a separate decision. |
 | Chédin et al., [co-designing movement-generation models with Voguing and Dancehall dancers](https://doi.org/10.1145/3772318.3791515) and [repository copy](https://ualresearchonline.arts.ac.uk/id/eprint/26884/) | Practitioner collaboration, repertoire curation, model/interface variants, dancer improvisation, and the different value of high- and low-fidelity outputs in the reported case. | Does not establish a universal fidelity curve, style authority, or prevalence claim. |
 | Ableton Live 12, [Comping](https://www.ableton.com/en/live-manual/12/comping/) | Direct Music-production Method for retaining and auditioning takes while preserving source material. | A tool lane is not a universal alternative kind, repertoire, or development decision. |
 | Timing examples in the [Dance profile](#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Continuous carrier, discrete articulation, several perceived timing centers, partner-readable timing, and candidate teaching and movement variants. | Supplies Method-design input, not a demonstrated universal Balboa repertoire or cultural-retention result. |
@@ -21548,7 +21438,7 @@ The opposite failure is an unbounded scenario list. If trajectories name no mech
 
 ### MDPE.20:3 - Solution
 
-Name the practice, population, horizon and receiving decision; recover the available evidence or qualified expert basis; construct the serious trajectories and their distinguishing implications; then return the preparation, continuation, change or stop that this basis supports. Keep drift or no stable attractor among the possibilities when relevant. Select further observation only when its contribution warrants its full cost and delay and it is obtainable. An empirical update uses the observation actually obtained; an adequate current forecast is not an unfinished experiment plan.
+Name the practice, population, horizon and receiving decision; recover the available evidence or qualified expert basis; construct the serious trajectories and their distinguishing implications; then return the preparation, continuation, change or stop that this basis supports. Keep drift or no stable attractor among the possibilities when relevant. Select further observation only when its contribution warrants its full cost and delay and it is obtainable. An empirical update uses the observation actually obtained.
 
 
 
@@ -21564,7 +21454,7 @@ State:
 - the Agent's authority and the separate permissions needed for any proposed intervention; and
 - the conditions under which no forecast is worth further effort.
 
-Do not forecast “the future of dance” when the decision concerns whether one school should test two teaching arrangements during the next season. Do not use one local population as though it were every practitioner carrying the same label.
+Do not use one local population as though it were every practitioner carrying the same label.
 
 #### MDPE.20:3.2 - Recover present practice without turning one trace into prevalence
 
@@ -21583,7 +21473,7 @@ Use only current results that can change the trajectories or decision. Possible 
 
 A lineage story, archive count, enrolment figure, streaming trace, competition result, platform impression, press corpus, university syllabus, or expert estimate may be useful evidence for a named claim. None alone establishes enacted prevalence or continued reproduction.
 
-When direct evidence is too costly or absent, use the best available expert estimate with its basis, uncertainty, and update condition. Do not demand an infeasible population study merely to avoid making a bounded decision.
+When direct evidence is too costly or absent, an informed expert estimate can support the bounded decision when its stated basis and uncertainty are adequate. State what would revise it. If no adequate estimate is available, retain the unknown and compare supported narrower or reversible responses, attainable inquiry and stop.
 
 #### MDPE.20:3.3 - Choose structures and representations for the forecast question
 
@@ -21614,7 +21504,7 @@ Build a set of serious, materially different trajectories. Use only mechanism fa
 - **transmission, retention, and loss:** variants reproduce with transformation, remain locally available, split across populations, or cease to be enacted; and
 - **drift, branching, or no stable attractor:** change has no stable basin under the selected horizon, or several branches remain viable.
 
-Keep serious rivals whose differences matter to the forecast or its receiving use. The same preparation can be warranted across remaining trajectories; do not invent an action-changing rival merely to force another probe.
+Keep serious rivals whose differences matter to the forecast or its receiving use. The same preparation can be warranted across remaining trajectories.
 
 For each trajectory, state the mechanism claim, conditions, expected direction or distribution, uncertainty, and observations that would be surprising under it. Use `A.3.3` only when an actual state-space and transition-law claim is made. Use `C.28` only when the decision relies on a causal contribution.
 
@@ -21631,7 +21521,7 @@ First decide whether a further observation is needed for the receiving judgement
 - what result would retain, narrow, reject, replace, or add a trajectory; and
 - what decision may change.
 
-Prefer a selected observation that can discriminate among mechanisms over one that merely adds compatible evidence. Ground relied-on observations through `A.10`; state characteristics and temporal limits through `C.16` and `C.27`. An inconclusive observation is a complete empirical result with its limits. A qualified current forecast or preparation/stop decision can also be complete without commissioning an observation.
+Prefer a selected observation that can discriminate among mechanisms over one that merely adds compatible evidence. Preserve its source, currentness, interpretation and limits for the relied-on claim. Use `A.10` when that source-to-use account is unresolved or must remain replayable, `C.16` when measurement construction or interpretation is needed, and `C.27` for a remaining action-changing temporal-claim adequacy question. An inconclusive observation is a complete empirical result with its limits. A qualified current forecast or preparation/stop decision can also be complete without commissioning an observation.
 
 #### MDPE.20:3.6 - Choose the supported response and obtain observations when selected
 
@@ -21639,7 +21529,7 @@ During ongoing Work, use `A.15.7` to select the next action. Use `C.11` for a bo
 
 Possible next Work includes observing one discriminating event; running a bounded trial under changed context, representation, teaching, network, event, or selection conditions; preparing for two trajectories because both remain consequential; keeping alternatives available through `MDPE.16`; selecting a reversible response through `MDPE.14`; changing a support arrangement through `MDPE.22`; or stopping because no remaining distinction changes current Work.
 
-For an intervention, name the changed subject, intended receiving use, authorized Agent, affected Agents and Systems, expected local result, possible cultural consequences, and observation that could defeat the relied-on causal claim. Project selection does not establish later cultural selection. Do not call a proposed probe a test result or a future observation obtained.
+For an intervention, name the changed subject, intended receiving use, authorized Agent, affected Agents and Systems, expected local result, possible cultural consequences, and observation that could defeat the relied-on causal claim.
 
 #### MDPE.20:3.7 - Include the forecast's possible influence
 
@@ -21728,7 +21618,7 @@ A team sees tools, live-code performances, a manifesto, events, recordings, teac
 
 The forecast distinguishes tool accessibility, performer capability, live-performance recognition, event operations, publication, community reproduction, and dependence on named organizers and venues. Observations include independent new performers, repeated events without the original team, transformed but recognizable Methods, audience and curator recognition, and survival under changed tools or venue conditions.
 
-If the question becomes whether these relations constitute a new cultural whole rather than a branch or event format, use `MDPE.24`. A coined name, manifesto, or successful series alone does not answer either question.
+If the question becomes whether these relations constitute a new cultural whole rather than a branch or event format, use `MDPE.24`.
 
 #### MDPE.20:4.5 - Constructed feedback: teaching can change what selection recognizes
 
@@ -21736,11 +21626,11 @@ In the [shared-practice case](#mdpe2551---a-complete-constructed-case-the-evenin
 
 Compare two explanations before committing the programme. In a **fixed-preference account**, observers can already distinguish the relevant partner recovery, but continue to value visible display more highly for this event. Better instruction or a closer view need not change their selection; separate display and social opportunities may remain useful. In a **learning-and-selection feedback account**, observers initially miss the small recovery relation or judge it through the display task. Teaching the contrast and making it observable can change which variants they recognize as successful; changed eligibility then gives those variants more encounters, from which performers may construct further variations. This is a conditional loop, not a prediction that teaching inevitably reforms taste or a whole scene.
 
-The accounts suggest different longer-term programmes, but both support the present bounded move: preserve the social task, explain what its challenge recognizes, keep the prepared-display achievement available for its own use, and avoid spending a whole season on a presumed change of taste. Sol's existing clinic and Ren's already allocated briefing can supply this preparation. Another research session is not needed to authorize it. No attendee is required to prefer social recovery or take an instructional role.
+The accounts suggest different longer-term programmes, but both support the present bounded move: preserve the social task, explain what its challenge recognizes, keep the prepared-display achievement available for its own use, and avoid spending a whole season on a presumed change of taste. Sol's existing clinic and Ren's already allocated briefing can supply this preparation. No attendee is required to prefer social recovery or take an instructional role.
 
 In a constructed return, the same observers first reject the small variation under the inherited entry rule. After the recovery contrast is demonstrated, close viewing makes its timing visible and partner reports make comfortable continuation available to judgement. They now admit it under the revised rule. Some still prefer the larger display. Ren therefore drops the forecast that these observers' recognition and selection will remain wholly unchanged. He retains uncertainty about their preferences and about the contribution of teaching, viewing position, explicit criteria and the changed invitation: these changed together. The result supports continuing the bounded challenge and a distinct display opportunity; it does not establish that teaching caused a stable population preference or that the admitted variation will persist.
 
-The feedback account itself can fail in use. If observers recognize the small response but the performers cannot reproduce it with receiving partners, more publicity or a revised rubric will not supply that capability. Return to the relevant practice task and preserve the recognition result at its scope. If adequate observation and explanation leave display preference intact, the fixed-preference account remains consequential and the programme may keep different occasions. If a costly expansion really depends on identifying a mechanism, use the specialist theory-to-observation construction to specify competing generative assumptions, observations that separate them and an obtainable comparison. Do not commission it when the supported programme decision remains the same under both accounts.
+The feedback account itself can fail in use. If observers recognize the small response but the performers cannot reproduce it with receiving partners, more publicity or a revised rubric will not supply that capability. Return to the relevant practice task and preserve the recognition result at its scope. If adequate observation and explanation leave display preference intact, the fixed-preference account remains consequential and the programme may keep different occasions. If a costly expansion really depends on identifying a mechanism, use the specialist theory-to-observation construction to specify competing generative assumptions, observations that separate them and an obtainable comparison.
 
 ### MDPE.20:5 - Recognition and Assurance
 
@@ -21818,7 +21708,7 @@ Costs and limits:
 | Heald, Lengyel, and Wolpert, [Contextual inference underlies the learning of sensorimotor repertoires](https://doi.org/10.1038/s41586-021-04129-3) | Supplies a testable human sensorimotor model of context-sensitive creation, expression, and updating of multiple motor memories. | Wider Music, Dance, cognition, robot, AI, and cultural use remains a rival-bearing hypothesis. |
 | Marjieh et al., [Characterizing the Interaction of Cultural Evolution Mechanisms in Experimental Social Networks](https://arxiv.org/abs/2502.12847) | In controlled singing networks, topology differences diminished when selection or reproduction bias was removed; use the result to construct and update rival trajectories involving topology, selection, and reproduction together. | The source population and Work are controlled melody choice and singing, not a universal cultural law, a Dance scene, or evidence that the same interaction governs another population. |
 
-Use source editions and case conditions that can change the current trajectories, observation, or decision. A newer or more popular model does not displace a better-grounded local hypothesis by status alone.
+Use source editions and case conditions that can change the current trajectories, observation, or decision.
 
 ### MDPE.20:9 - Relations
 
@@ -21849,7 +21739,7 @@ Use this pattern when Music-or-Dance observations have accumulated but the next 
 
 `Reject current set`, `probe again`, and `another question is current` are possible `ChoiceResult` forms. The last form says that the present issue is not resolved by choosing among this `OptionSet`; it names the question that now needs an answer. Refusal of the present set and waiting for a stated revisit condition are not additional development-Work options merely because they can be written in the same list.
 
-Start with one current `DecisionSubject` and only the live options that answer the same development question. Bring in results from other MDPE patterns or direct Methods only when they can change this choice. The pattern is not a final checklist over the whole DPF.
+Start with one current `DecisionSubject` and only the live options that answer the same development question. Bring in results from other MDPE patterns or direct Methods only when they can change this choice.
 
 State the current choice:
 
@@ -21947,7 +21837,7 @@ Possible inputs include:
 | `MDPE.12` observations | which technical, bodily, partner, audience, recognition, or cultural claims change the comparison |
 | `MDPE.13` arrangement result | whether recognition-and-selection design or local implementation is current |
 | `MDPE.6` changed-condition choice | whether one result can be used, revised, branched, stopped, probed, or whether another question is current |
-| `MDPE.14` practice-conflict decision | which selected change, preserved tension, split use, next observation, moved burdens, and residuals remain |
+| `MDPE.14` practice-conflict decision | which selected change, preserved tension, split use, next observation or rejection of the current set follows, with moved burdens and residuals |
 | `MDPE.15` local-change result | what actually changed or failed, the observations that support that result, and which later question remains |
 | `MDPE.16` use-bounded alternative-availability result | which branches, stepping stones, repair needs, or tests remain live for the named later use |
 | `MDPE.17`–`MDPE.20` cultural results | whether receiving enactment, lineage, continuation, loss, or trajectory evidence changes the present project choice |
@@ -22033,7 +21923,7 @@ State rollback or safe-stop treatment when the selected Work can damage a bearer
 
 #### MDPE.7:4.8 - Return the next-development decision account
 
-Return a readable account containing:
+Return the choice and the grounds and conditions needed to use it. This optional form collects applicable entries; intended-Work fields apply when Work is selected:
 
 ```text
 Next Music-or-Dance development decision account:
@@ -22052,7 +21942,7 @@ Next Music-or-Dance development decision account:
   revisit, stop, rollback, or retry condition:
 ```
 
-If `ChoiceResult = probe again`, the next bounded development Work can be the named probe when authority and capability obtain. If `ChoiceResult = another question is current`, name that question and its applicable pattern or direct Method; do not wrap the question change in an invented Work decision.
+If `ChoiceResult = probe again`, the next bounded development Work can be the named probe when authority and capability obtain. If `ChoiceResult = another question is current`, name that question and its applicable pattern or direct Method.
 
 #### MDPE.7:4.9 - What Changes in Practice
 
@@ -22085,7 +21975,7 @@ not supply a multi-dancer fidelity ranking or the new project's dispositions. Us
 `MDPE.9:4.1` when a new performer comparison is needed. A maintained alternative account can then record the
 locally selected branches, their proposed uses and the evidence about availability.
 
-Before choosing another dancer-involving comparison, a model or interface repair, or maintenance Work for the low-fidelity stimulus branch, establish that the relevant branch is available for the named practitioner use: its output or bearer can be obtained; a capable and permitted Agent can use it; and the required model, interface, configuration, access, and upkeep relations obtain. If only the account survives, choose reconstruction or upkeep Work, or let `C.11` return `reject current set`; stopping is not disguised as another development-Work option.
+Before choosing another dancer-involving comparison, a model or interface repair, or maintenance Work for the low-fidelity stimulus branch, establish that the relevant branch is available for the named practitioner use: its output or bearer can be obtained; a capable and permitted Agent can use it; and the required model, interface, configuration, access, and upkeep relations obtain. If only the account survives, choose reconstruction or upkeep Work, or let `C.11` return `reject current set`.
 
 The project team or other named `DecisionSubject` makes the next decision only under an independently supported authority relation. Release, cultural recognition, and transmission need separate results. A new model score that cannot change the performer-facing decision is not a reason to postpone the choice.
 
@@ -22107,11 +21997,11 @@ An eight-player ensemble must choose a five-minute item for one concert. Its fam
 
 The director nevertheless chooses A. Testing B would use twelve player-hours plus ninety minutes of directing and replace the full-programme run. The intended gain concerns one optional five-minute item, while the complete programme still benefits from coordinated transitions. On the director's stated musical and preparation judgement, the possible improvement does not warrant that lost rehearsal. This does not show that B is inferior or that its test would be uninformative. It supports the present choice under one-concert conditions, retaining B's description as a candidate rather than claiming it as a live performed branch.
 
-If the ensemble later books a twenty-concert tour, the repeated use can change the comparison: the same learning and trial cost may become worthwhile. Reopen that decision with the actual bookings, available performers and preparation window. A longer horizon does not itself demonstrate B's quality or authorize spending. The first decision remains complete without an extra experiment to establish that no conceivable inquiry would help.
+If the ensemble later books a twenty-concert tour, the repeated use can change the comparison: the same learning and trial cost may become worthwhile. Reopen that decision with the actual bookings, available performers and preparation window. A longer horizon does not itself demonstrate B's quality or authorize spending.
 
 #### MDPE.7:5.7 - Direct-decision and live-branch stops
 
-Use a direct artistic, rehearsal, teaching, event, curation, operations, strategy, or engineering decision Method when it already supplies the bounded options, comparison, chooser, authority, intended Work, and revisit condition. Use `A.15.7` when a current fact changes only the next action inside ongoing Work under an admitted Method. `MDPE.7` adds no value by renaming either result as practice development.
+Use a direct artistic, rehearsal, teaching, event, curation, operations, strategy, or engineering decision Method when it already supplies the bounded options, comparison, chooser, authority, intended Work, and revisit condition. Use `A.15.7` when a current fact changes only the next action inside ongoing Work under an admitted Method.
 
 ### MDPE.7:6 - Bias Annotation
 
@@ -22177,7 +22067,7 @@ Music and Dance choices must preserve body, instrument, partner, ensemble, rhyth
 | Timing examples in the [Dance profile](#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Partner-readable timing, continuous carrier, articulation, p-centers, bodily criteria, and concrete next-trial questions. | It is Method-design input, not a demonstrated capability result, authority source, or universal teaching sequence. |
 | Shimon project sources maintained by `MDPE.14` | Configured robotic Music performance, distinct human practice-development roles, and unlike technical, gesture, attention, noise, and musical criteria. | The sources do not establish one general robot-development choice Method, Dance transfer, robot-held authority, or cultural continuation. |
 
-Mutable web-source claims are dated to 2026-08-26. Recheck the affected choice only when a source, configuration, direct result, option, authority relation, or intended use on which it relies changes.
+Recheck the affected choice only when a source, configuration, direct result, option, authority relation, or intended use on which it relies changes.
 
 ### MDPE.7:12 - Relations
 
@@ -22278,8 +22168,7 @@ readability, safety, performer burden, available time, and what another observat
 one unfamiliar-partner transfer trial and keeps the present event block for one month. It does not buy the larger
 slot yet.
 
-Video views, applause, one event, and the changed configuration do not establish transmission, continuation,
-cultural selection, or a new whole.
+
 
 The case stops without `MDPE.17`, `MDPE.19`, or `MDPE.24`: no second receiving group, delayed reproduction, or
 independently persistent whole is yet part of the decision. If the team asks whether another receiving group can
@@ -22386,7 +22275,7 @@ Ask the analogous question of a recording or notation: what must the receiving p
 
 ### MDPE.Application:2.6 - Keep the useful result when the next question changes
 
-Return selectively. An impossible physical requirement reopens the model, means or brief; an unnoticed cue reopens recognition and presentation; recognized but unavailable action reopens practice or selection; an unclear artistic relation reopens composition or its intended effect. Preserve a valid calculation when changing the choreography, and preserve useful movement material when abandoning an inaccurate analogy. A single rating of “successful workshop” would erase these different results.
+Return selectively. An impossible physical requirement reopens the model, means or brief; an unnoticed cue reopens recognition and presentation; recognized but unavailable action reopens practice or selection; an unclear artistic relation reopens composition or its intended effect. Preserve a valid calculation when changing the choreography, and preserve useful movement material when abandoning an inaccurate analogy.
 
 For an actual teaching design, select the learners, accessible encounters, support and evidence with HCD, and use MDPE.17 when the claim concerns transmission of a dance method. Later work on [embodied physics learning](https://doi.org/10.1080/10508406.2021.2023543) and [formative assessment](https://doi.org/10.1080/10508406.2025.2569583) treats learners' movement, language and cultural experience as resources for expressing and revising ideas. This reinforces asking participants to explain their meaning rather than assigning it from a gesture. It does not make this application an evaluated curriculum or guarantee transfer from artistic activity to scientific understanding. The constructive source here remains Coates and Demers' book; the fixed-score cases in [MDPE.29](#mdpe29---compose-movement-from-a-physical-relation-or-scientific-image) develop one of its composition branches in greater detail.
 
@@ -22434,7 +22323,7 @@ Use [MDPE.30](#mdpe30---construct-a-rhythmic-part-from-a-seed-phase-and-action-r
 
 ### MDPE.Application:4.5 - Return the useful part and its limits
 
-[MDPE.30:4.4](#mdpe3044---try-the-receiving-part-and-retain-the-usable-result) connects the score to a receiving trial and retains the actual conditions of use. Application 5.3 develops the related distinction between a method's structure, understanding its description and acquiring performing capability.
+[MDPE.30:4.4](#mdpe3044---try-the-receiving-part-and-retain-the-usable-result) returns the constructed part or supported receiving use and selects a receiving trial when needed. Application 5.3 develops the related distinction between a method's structure, understanding its description and acquiring performing capability.
 
 ## MDPE.Application:5 - Participation, learning, recognition and renewal in music and movement practices
 
@@ -22491,7 +22380,7 @@ The following entries recover different uses of recurring labels. They are not a
 
 An event can advertise several forms under an umbrella while teachers distinguish them more narrowly. For example, an organizer may include authentic kizomba, urban kiz, tarraxo, semba, compa and an afro-animation segment under a local event label. That programme is not evidence that the names denote disjoint movement kinds, that every name denotes the same kind of subject, or that every community accepts the umbrella. Recover the exact programme and the claim before using such a list.
 
-Write the shortest ordinary sentence that preserves the needed distinctions and the useful action. Then return to that action. Do not require a learner or organizer to complete an ontology form before booking a room or trying a clearly specified phrase.
+Write the shortest ordinary sentence that preserves the needed distinctions and the useful action. Then return to that action.
 
 #### MDPE.Application:5.2.4 - Apply the restoration to a cross-combination
 
@@ -22588,7 +22477,7 @@ For the current learning question, name the particular relations and operations 
 | Coordinate the response in time | The learner recovers the timing relation | The response occurs within the local receiving criterion | Develop coordination or change support; another verbal explanation alone may be insufficient. |
 | Adapt after an unfamiliar response | The learner reconstructs why the original continuation no longer fits | A changed partner or condition yields a usable recovery | Work on the missing adaptation and return to the whole interaction. |
 
-The table is an optional explanation of the gap. It is not a universal scale, required student record or diagnosis from a single failure. Select the contributions that matter to the particular use.
+The table is an optional explanation of the gap. Select the contributions that matter to the particular use.
 
 #### MDPE.Application:5.3.6 - A worked acquisition contrast
 
@@ -22782,7 +22671,7 @@ Consider a constructed case: a character uses a key on Tuesday, but the supplied
 
 If an LLM drafts scenes, **NSTD.7** connects these same decisions to generation: selected sources and constraints, content plan, ordering plan, wording, source comparison and evaluation before deciding the intended use. When fidelity remains in doubt, change the supplied access condition and inspect whether the generated scene responds, or ask a reader to reconstruct it without the prompt. A fluent scene that silently invents another key returns to planning or source qualification. The author remains responsible for accepting the scene. Publication rights require their own determination.
 
-The result can be one usable scene, a repaired sequence or an unresolved source question. There is no need to construct an entire fictional universe before obtaining that result.
+The result can be one usable scene, a repaired sequence or an unresolved source question.
 
 #### NSTD-LEARNING - Teach selection and use of methods across unfamiliar cases
 
@@ -22817,7 +22706,7 @@ The reader needs enough subject knowledge to identify the relevant material, or 
 
 ### NSTD.Reference:1.1 - From material to narrative objects and relations
 
-Narrative studies investigates how accounts of events and experiences are formed, interpreted and used. Narrativization is the constructive practice developed here: making a sustained, sequential account of a situation, experience, argument, design or imagined world. Its readers may seek understanding, orientation, imaginative experience, a reason to continue, or a basis for discussion and action. The publication draws from several traditions within narrative studies. It does not claim one theory of everything those traditions study.
+Narrative studies investigates how accounts of events and experiences are formed, interpreted and used. Narrativization is the constructive practice developed here: making a sustained, sequential account of a situation, experience, argument, design or imagined world. Its readers may seek understanding, orientation, imaginative experience, a reason to continue, or a basis for discussion and action. The publication draws from several traditions within narrative studies.
 
 The difficulty begins before sentence order. A collection of letters, observations or draft scenes does not arrive with an uncontested list of events, participants and meaningful connections. Someone must decide what counts as the same occurrence, which change matters, how accounts refer to it, and what relationship is being proposed. Even an established event can mean different things to its participants. An institution's account of a successful relocation and a resident's account of losing a neighbourhood can concern the same move while asking different questions about it. Their relation must be worked out; choosing the more fluent account does not settle it.
 
@@ -22851,7 +22740,7 @@ The combined practice makes a narrative revisable at the right level: the reader
 
 ### NSTD.Reference:1.4 - Interpretation, invention and research boundaries
 
-Analysis belongs inside narrativization whenever it changes what can responsibly or usefully be told. This includes constructing an account from fragments, comparing interpretations, examining how viewpoint creates meaning, and retaining a supported range of possible readings. A writer can perform that analysis without running a population study or writing literary history. NSTD.9 supplies the bounded interpretive method; NSTD.10 supplies construction of fictional events and explicitly hypothetical scenarios. Neither promises to recover every possible meaning or produce artistic success on demand.
+Analysis belongs inside narrativization whenever it changes what can responsibly or usefully be told. This includes constructing an account from fragments, comparing interpretations, examining how viewpoint creates meaning, and retaining a supported range of possible readings. A writer can perform that analysis without running a population study or writing literary history. NSTD.9 supplies the bounded interpretive method; NSTD.10 supplies construction of fictional events and explicitly hypothetical scenarios.
 
 Research asks additional questions about narrative objects, people or practices. A claim that one framing is common in a population needs a defensible corpus and sampling basis. A claim about reader learning or persuasion needs a study that can distinguish the proposed effect from alternatives. Interview research needs an appropriate research relationship, collection and analysis method; a participant's story is not an unmediated recording of experience. NSTD can help examine and present the resulting interpretations and design a local reader question, but it does not supply those complete research designs. Use the relevant research method and return its qualified result. NSTD.6 preserves this separation for evaluations of a particular narrative.
 
@@ -22962,7 +22851,7 @@ Construction route:
 
 Intentionally lost or deferred: full monolith detail, all neighboring patterns, all source-pack rows, and advanced formal variants. These return through source links.
 
-Related work: use `E.17` and `E.17.AUD` for teaching-publication and audience-unit questions, `NSTD.6` for narrative quality, the subject sources for the taught claims, and `A.10` for evidence claims. `G.2`/`G.11` apply when synthesizing or refreshing a SoTA basis.
+Related work: use `E.17` and `E.17.AUD` for teaching-publication and audience-unit questions, `NSTD.6` for narrative quality, the subject sources for the taught claims, and `A.10` when the source-to-use account is implicit or must remain replayable. `G.2`/`G.11` apply when synthesizing or refreshing a SoTA basis.
 
 Low `NSTD.6` repair: if learners enjoy sessions but cannot reconstruct pattern use, repair `NSTD.2`, `NSTD.3`, and `NSTD.8` before changing only style.
 
@@ -23021,7 +22910,7 @@ Construction route:
 
 Intentionally lost or deferred: full proof detail, every lemma, historical order, and advanced generalizations not needed for declared learner use.
 
-Related work: `C.29` supports a mathematical lens when one is being constructed; the mathematical source supplies the definition or proof. `A.10` applies to an evidence claim and `E.17` to the explanation's publication form.
+Related work: `C.29` supports a mathematical lens when one is being constructed; the mathematical source supplies the definition or proof. `A.10` recovers an implicit or needed replayable source-to-use account; `E.17` governs the explanation's publication form.
 
 Low `NSTD.6` repair: if learners can retell an analogy but cannot state definitions, dependency order, example boundaries, or proof status, repair `NSTD.1`, `NSTD.2`, and `NSTD.3`; do not raise engagement alone.
 
@@ -23104,7 +22993,7 @@ These terms help distinguish questions that occur in narrative work. A local fie
 
 | Term | Meaning in this DPF | When a related method is needed |
 | --- | --- | --- |
-| source basis; admitted source basis | Material used for the account: a formal text, event record, story premise, canon, architecture description or another relevant source. “Admitted” adds a receiving-use condition only when one is specified. | Compare ordinary sources directly. Use `G.2` for SoTA synthesis, `A.10` for an evidence claim or `E.17.EFP` for a source-based explanation. |
+| source basis; admitted source basis | Material used for the account: a formal text, event record, story premise, canon, architecture description or another relevant source. “Admitted” adds a receiving-use condition only when one is specified. | Compare ordinary sources directly and retain an adequate existing basis for the claim. Use `G.2` for SoTA synthesis, `A.10` when the source-to-use account is implicit or must remain replayable, or `E.17.EFP` for a source-based explanation. |
 | selected source structure | The relations or distinctions selected for the narrative. | `NSTD.9` constructs a missing working interpretation; `A.6.3.NAR` relates the available source to the account; `A.22` helps describe structure, `C.2.8` its recovery by a reader, and `C.33` architecture-description adequacy. |
 | source-structure selection rationale | Why those relations matter for the reader's use. | `NSTD.1` revises selection and purpose together. |
 | source temporal posture | Whether the account concerns past events, a live situation, a plan, prospective fiction or a combination. | `NSTD.1` keeps observation, inference and invention distinguishable when their difference matters. |
@@ -23175,8 +23064,8 @@ Use this route when the package is already being applied and one of its source, 
 1. Revisit a source when a missing, stale or contradicted claim could change the narrative's use. Use `G.2` for a renewed SoTA synthesis; compare an ordinary event record or fictional canon directly.
 2. Return to `NSTD.6` when the evaluated object kind, declared use, value meaning, quality characteristic, evidence basis, or low-value repair route changes.
 3. Use `E.22` when the improvement question is underframed: purpose, floor, protected trade-offs, expected evidence, result form, or cost and risk are not explicit.
-4. Use `E.23` only for an exact changed narrative rendering version or declared changed slice with `NSTD.6` re-evaluation planned.
-5. Use `G.11` refresh when FPF Core edition, generated-narrative practice, reader telemetry, teaching-test evidence, source pack, or the `NSTD.6` evaluation characteristic space changes.
+4. Use `E.23` for repeated improvement of a narrative version or selected part under `NSTD.6` evaluation, with the improvement aim, protected qualities and re-evaluation basis established before changing it.
+5. Use `G.11` when a change in FPF Core edition, generated-narrative practice, reader telemetry, teaching-test evidence, source pack or the `NSTD.6` evaluation characteristic space could alter whether the available basis supports the narrative's receiving use. Retain sufficient unaffected results.
 6. Distinguish the teaching or narrative product from observations about its use. Reuse an observation only for the claim and conditions it actually supports; a worked example may remain in the pattern that explains the method.
 
 For source qualifications, citation and edition information, see the [Sources and Edition Notes](#narrativization-and-narrative-studies-principles-framework-sources-and-edition-notes).
@@ -23391,7 +23280,7 @@ NarrativePurposeIntake@FPFSeminarOrientation:
     - Solution as admissible move under conditions
     - neighboring-pattern exits
     - quality and improvement loop entry
-  sourceStructureSelectionRationale: new practitioners fail when they treat patterns as recipes rather than condition-bound moves
+  sourceStructureSelectionRationale: the learner needs to recognize the method's applicable conditions, first operation, result and next useful move
   sourceTemporalPosture: prospective planned learning route over current FPF source corpus
   renderingMediationMode: direct-source-structure
   renderingContribution: seminar author
@@ -23416,7 +23305,7 @@ narrativeVoiceOrViewpoint: teacher-facing explanatory voice under NSTD.4
 generatedDraftInspectionRef: the NSTD.7 case that identifies the generated draft, source comparison and acceptance for its intended use; C.35 applies only when the result informs architecture work
 ```
 
-One person may operate the tool, choose the voice and decide how to use the result. The output still needs comparison with the selected material; authorship alone does not establish its fidelity.
+One person may operate the tool, choose the voice and decide how to use the result. The output still needs comparison with the selected material.
 
 
 
@@ -23500,7 +23389,7 @@ A writer can select only the material that supports a desired conclusion. Compar
 | --- | --- | --- |
 | Desired conclusion selects its own evidence | The account suppresses a relevant conflicting relation. | Compare the draft with the needed source relations and alternatives; change its selection or qualify the conclusion. |
 | Unexplained selection | Neither the writer nor reader can say why a relation was included or omitted. | Recover that choice from the intended use and source; revise the selection where it fails. |
-| Motivation as truth support | A moving narrative is treated as stronger evidence. | Route evidence to `A.10` and keep motivation as reader-use support. |
+| Motivation as truth support | A moving narrative is treated as stronger evidence. | Use the claim's subject grounds and keep motivation as reader-use support. Use `A.10` when the source-to-use account is implicit or must remain replayable. |
 | Unstated limit that changes reliance | A reader uses an incident chronology as its causal explanation. | State which causal claim is unresolved and where to obtain the needed account. |
 
 ### NSTD.1:9 - Consequences
@@ -23685,7 +23574,7 @@ What changed: the observed sequence remains distinct from the provisional explan
 | The reader recovers the relations needed for this use. | Keep the sequence unless a worthwhile improvement is available. |
 | The route will be reused with different material or readers. | Compare relevant changed cases; retain the conditions under which the order works. |
 
-Use `NSTD.6` when a qualified quality result is needed. The number of worked examples alone does not determine an ordering-quality value.
+Use `NSTD.6` when a qualified quality result is needed.
 
 
 
@@ -24231,9 +24120,9 @@ Before:
 
 After:
 
-> In this configuration the database waits for replica acknowledgement before confirming a commit. That choice protects the required consistency but increases the service's response time. To change the trade-off, consult the configuration decision and measured latency; the personification only helped introduce it.
+> In this configuration the database waits for replica acknowledgement before confirming a commit. That choice protects the required consistency but increases the service's response time. To change the trade-off, consult the configuration decision and measured latency.
 
-This repair keeps the narrative value while protecting ontology. The viewpoint is a lens over selected source structures, not a new actor.
+
 
 
 
@@ -24260,7 +24149,7 @@ NarrativeViewpointRecord@FutureUserScenario:
 
 Keep wording that already makes the relevant action clear. If a viewpoint hides a needed relation, add that relation, change perspective or name the responsible participant. Mark a scenario or metaphor when the reader could otherwise rely on it as an observation. Replace the device if its effect depends on concealing a fact needed for the intended use.
 
-To compare alternatives, try a short literal account or another viewpoint and ask what the reader can now recover. For the database case, the comparison is whether the reader can explain the wait and locate the configurable choice. For the future-user case, it is whether the reader distinguishes a proposed experience from observed user evidence. Use `NSTD.6` when a declared quality result is needed; these diagnostic questions are not a second ordinal scale.
+To compare alternatives, try a short literal account or another viewpoint and ask what the reader can now recover. For the database case, the comparison is whether the reader can explain the wait and locate the configurable choice. For the future-user case, it is whether the reader distinguishes a proposed experience from observed user evidence. Use `NSTD.6` when a declared quality result is needed.
 
 
 
@@ -24352,7 +24241,7 @@ An initial treatment tries to make the voice warmer:
 
 The editor rejects two specific choices. The opening invents experience absent from the material. The closing asks the reader to share a judgement before seeing the decisive conditions. Adding Mira's short sentences or “I” would leave both problems. The next treatment instead uses her example's movement from detail to bounded judgement:
 
-> The report gives a small, tidy success: in three tests at 20 °C, the sensor's absolute error stayed within 1 °C. The proposed cold store operates below 5 °C. There are no test results for that range. A colder room is doing rather a lot of work in this purchase decision. Before selecting the sensor, we need results from its intended operating range against the same error limit.
+> The report gives a small, tidy success: in three tests at 20 °C, the sensor's absolute error stayed within 1 °C. The proposed cold store operates below 5 °C. There are no test results for that range. A colder room is doing rather a lot of work in this purchase decision. Before selecting the sensor, we need adequate evidence that it meets the same error limit in its intended operating range.
 
 Read between the purchase proposal and the next paragraph, the passage supplies a reason to seek the additional evidence. The lightly ironic fourth sentence belongs to the selected essay treatment. The final “we” includes the writer and reader in the decision being examined; another relationship could state “the purchaser needs” instead. Neither choice is a general recipe for voice.
 
@@ -24360,7 +24249,7 @@ The comparisons yield different conclusions. The passage realizes the selected p
 
 Now Mira needs a formal recommendation to a purchasing committee. The intended voice still treats the reader as capable and makes the decisive limitation inspectable, but the committee needs the recommendation immediately. The editor retains that relationship, moves the decision first and drops the reflective joke:
 
-> Defer selection until the sensor has been tested in the cold store's operating range against the 1 °C error limit. The three reported tests met that limit at 20 °C; no results below 5 °C are supplied. They therefore do not establish that the sensor meets the requirement in the proposed cold store.
+> Defer selection until adequate evidence establishes that the sensor meets the 1 °C error limit in the cold store's operating range. The three reported tests met that limit at 20 °C; no results below 5 °C are supplied.
 
 This changed occasion alters order, rhythm and address while retaining the evidence-to-judgement relation. Blindly retaining the joke or first-person recollection would have mistaken a local realization for the whole voice. If Mira instead required a deliberately personal public statement, that different choice would reopen the treatment, not the supplied temperature facts.
 
@@ -24418,7 +24307,7 @@ The benefit is a usable way to obtain and continue the requested voice, includin
 
 Voice and focalization change how a reader encounters events, knowledge and consequences. Relating expressive choices to a speaking relationship explains why some can carry into a new passage while others must change. Comparing connected expression makes that choice inspectable without reducing a voice to a fixed list of words or sentence lengths.
 
-Meaning and attribution constrain this construction because the chosen expression invites inferences about who knows, experiences or does what. A single viewpoint is often sufficient for a scene; an explanation or decision may need another perspective when the first conceals a relevant participant or relation. Separate comparisons keep a successful manner from standing in for those different grounds. The method is a reasoned authoring synthesis; its general usefulness does not establish an empirical success rate across authors, languages or readers.
+Meaning and attribution constrain this construction because the chosen expression invites inferences about who knows, experiences or does what. A single viewpoint is often sufficient for a scene; an explanation or decision may need another perspective when the first conceals a relevant participant or relation. Separate comparisons keep a successful manner from standing in for those different grounds. The method is a reasoned authoring synthesis.
 
 ### NSTD.4:11 - SoTA-Echoing
 
@@ -24432,7 +24321,7 @@ For constructing a continuing voice, Kumar et al.'s [Whose story is it?](https:/
 
 Two 2026 preprints qualify the choice. Zhang, Bu and Dhillon's [Who Owns the Text?](https://arxiv.org/html/2601.10236v1) distinguishes an assistant's coaching persona from personalization to the writer's style; its short writing tasks and combined design do not establish each design element's isolated effect. Van Nuenen's [Voice Under Revision](https://arxiv.org/html/2604.22142v1) finds aggregate stylistic shifts in English personal narratives even under preservation instructions. Its measured features are proxies, not a determination of any particular reader's recognition. These results support inspecting the actual rewrite, not a universal profile, approval sequence or diagnostic score.
 
-Direct use of an apt example is a serious alternative to an explicit profile: it retains expression that a summary can miss and can be sufficient for a short continuation. Working observations help when several contributors, a changed genre or a recurrent loss make the relevant choices hard to carry. A broader maintained profile costs more to construct and can overgeneralize the samples; use it when repeated work benefits from that additional account. In all three arrangements, the decisive comparison concerns the new passage, its required content and its use. The construction across existing voices, stylization and new narrators in NSTD.4:4 is this DPF's synthesis, not a validated universal algorithm reported by the cited studies.
+Direct use of an apt example is a serious alternative to an explicit profile: it retains expression that a summary can miss and can be sufficient for a short continuation. Working observations help when several contributors, a changed genre or a recurrent loss make the relevant choices hard to carry. A broader maintained profile costs more to construct and can overgeneralize the samples; use it when repeated work benefits from that additional account. In all three arrangements, the decisive comparison concerns the new passage, its required content and its use. The construction across existing voices, stylization and new narrators in NSTD.4:4 is this DPF's synthesis.
 
 ### NSTD.4:12 - Relations
 
@@ -24454,7 +24343,7 @@ Uses `A.6.3.NAR`, `A.13`, `A.2`, `A.2.1`, `A.2.2`, `A.19.ECS`, `C.16`, `D.1` thr
 
 Use this pattern when readers lose attention before reaching a needed distinction, remember the wrong feature, or draw unwarranted confidence from an engaging account. It also applies when suspense, identification or another expressive effect is part of the intended experience.
 
-First useful move: name the reader effect that would help, try one device in a short passage and compare it with a sufficient simpler version. Keep the device if its benefit justifies its cost without distorting a relation or choice that matters.
+First useful move: name the reader effect that would help, try one device in a short passage and compare what it adds, changes or removes in the passage. Use an available simpler treatment when it offers a relevant alternative. Keep the device if its benefit justifies its cost without distorting a relation or choice that matters.
 
 What goes wrong if missed: readers may stop before the useful part, or retain a vivid image while overlooking its limiting condition.
 
@@ -24499,7 +24388,7 @@ Use this comparison to design engagement.
 1. Name the intended engagement effect: attention, curiosity, emotional salience, identification, suspense, memorability, motivation, or willingness to continue.
 2. Identify the relations, qualifications or choices the reader still needs to recover.
 3. Try a device suited to the difficulty: for example an analogy for an abstract relation, an unresolved question for curiosity, or repetition for an easily lost distinction.
-4. Compare what the device changes in order, salience, wording or repetition with the simpler passage.
+4. Compare what the device adds, changes or removes in order, salience, wording or repetition. Use an available simpler treatment when it offers a relevant alternative.
 5. Check the consequence for the needed relation: has an uncertainty become certainty, an analogy replaced a definition, or sympathy obscured a relevant alternative?
 6. Keep, revise or remove the device. Use `NSTD.6` for a qualified quality evaluation and `NSTD.8` when learning is the aim. If the simpler passage already works and the added benefit is negligible, keep it.
 
@@ -24512,7 +24401,7 @@ Select any additional question from what readers will use the account to do.
 | Continue reading | Can the reader reach the useful or expressive part? | Revise pacing, the opening or viewpoint. |
 | Remember a relation | What does the reader later reconstruct? | `NSTD.6` for the recovery question; `NSTD.8` for learning design. |
 | Care about a problem | Does the device clarify the stakes and available choices? | Examine a relevant affected-party or manipulation concern through `D.1`–`D.5`. |
-| Believe a claim | Are belief and confidence appropriate to its grounds? | Inspect the source; use `A.10` or `B.3` for an actual evidence or assurance question. |
+| Believe a claim | Are belief and confidence appropriate to its grounds? | Inspect the source; use `A.10` when the source-to-use account is implicit or must remain replayable, and `B.3` for an actual named assurance claim. |
 | Decide or act | Does the account retain the conditions and alternatives needed for that choice? | Use the method for that decision or work; select further checking according to its stakes and value. |
 Two different failures need different repairs. When readers leave before the needed distinction, try a more relevant question, example, rhythm or viewpoint. When they become overconfident, expose the omitted condition or alternative and match the claim to its grounds. Reducing vividness alone need not solve overconfidence.
 
@@ -24679,13 +24568,13 @@ This pattern blocks engagement-authority drift: attention, identification, suspe
 | `CC-NSTD5-3` | Persuasion, policy, work, evidence, ethics, and assurance use boundaries are explicit when live. |
 | `CC-NSTD5-4` | Affected readers, listeners, or groups are named when harm or manipulation risk is live. |
 | `CC-NSTD5-5` | Low engagement does not automatically fail declared-use rendering quality; low source recovery does fail source-recovery quality when source recovery is required. |
-| `CC-NSTD5-6` | Added engagement is compared with a sufficient simpler alternative; further language or precision work addresses an actual ambiguity. |
+| `CC-NSTD5-6` | The device's contribution and burden are compared with the passage without it or an available relevant alternative; a sufficient simpler treatment is retained when the added benefit is negligible. Further language or precision work addresses an actual ambiguity. |
 
 ### NSTD.5:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | What fails | Repair |
 | --- | --- | --- |
-| Fluency as truth | Smooth narrative is treated as supported claim. | Route evidence to `A.10` and evaluate source recovery in `NSTD.6`. |
+| Fluency as truth | Smooth narrative is treated as supported claim. | Establish the claim through its subject grounds and evaluate source recovery in `NSTD.6`. Use `A.10` when the source-to-use account is implicit or must remain replayable. |
 | Identification replacing a condition for action | Sympathy with a protagonist is taken as sufficient grounds for a choice whose relevant condition or alternative is missing. | Restore the needed condition or alternative. Examine a further policy, work or affected-party question only when the actual proposed action raises it. |
 | Artisticness as adequacy | More literary or memorable wording is treated as a better narrative regardless of lost structure. | State the language-state or engagement choice, then evaluate source recovery and source return through `NSTD.6`; use `A.6.3.CSC` if distinctions were deliberately dropped. |
 | Engagement-only success | Readers liked it but cannot reconstruct source structure. | Add reconstruction task and repair via `NSTD.1` through `NSTD.3`. |
@@ -24848,7 +24737,7 @@ NarrativeRenderingQualityEvaluationResult@Context:
   stopOrReopenCondition:
 ```
 
-When repeated improvement is wanted, open `E.22` first if the quality question is not already framed. Then use `E.23` with `NSTD.6` as the object-under-improvement evaluation. This DPF does not mint a local loop kind.
+When repeated improvement is wanted, open `E.22` first if the quality question is not already framed. Then use `E.23` with `NSTD.6` as the object-under-improvement evaluation.
 
 ```text
 NarrativeRenderingImprovementLoopInput@Context:
@@ -24871,7 +24760,7 @@ NarrativeRenderingImprovementLoopInput@Context:
   stopContinueSwitchOrHoldCondition:
 ```
 
-`E.23` may claim improvement only after the changed object version is re-evaluated through `NSTD.6` or through a declared stronger evaluation. If the loop changes the source pack, source-currentness, generated-carrier admission, learning publication carrier, publication face, ethics claim, evidence claim, assurance claim, or evaluation characteristic space, the loop must name the neighboring governing pattern and either keep it as the allowed change slice or open separate work. Style edits, prompt retries, or additional drama are admissible loop operations only when their expected movement under `NSTD.6` is stated and protected trade-offs are checked. `B.4` is relevant only when the narrative episteme or learning route is claimed to evolve across use and renewed operation; `G.11` handles refresh when source currentness, reader telemetry, teaching-test evidence, generated-narrative practice, or FPF edition changes.
+`E.23` may claim improvement only after the changed object version is re-evaluated through `NSTD.6` or through a declared stronger evaluation. If the loop changes the source pack, source-currentness, generated-carrier admission, learning publication carrier, publication face, ethics claim, evidence claim, assurance claim, or evaluation characteristic space, the loop must name the neighboring governing pattern and either keep it as the allowed change slice or open separate work. Style edits, prompt retries, or additional drama are admissible loop operations only when their expected movement under `NSTD.6` is stated and protected trade-offs are checked. `B.4` is relevant only when the narrative episteme or learning route is claimed to evolve across use and renewed operation; `G.11` handles a change in source currentness, reader telemetry, teaching-test evidence, generated-narrative practice or FPF edition when it could alter support for the receiving use; retain sufficient unaffected results.
 
 Before assigning values, recover the source and use basis for the question being answered.
 
@@ -24879,7 +24768,7 @@ For current-product evaluation, name the selected subject structures, intended r
 
 For a promised transformation, compare the named source and result versions against the promised preservation or change. This can establish their present fidelity relation without establishing the actual sequence of manufacturing actions. For a claim about actual construction or repair, obtain records or other admissible evidence of those actions and distinguish them from a plausible reconstruction. Trace the applicable `NSTD.1` selection, `NSTD.2` ordering, `NSTD.3` mechanism, `NSTD.4` viewpoint, `NSTD.5` engagement and `NSTD.8` learning-route decisions. If their history cannot be established, leave that historical or assurance claim unsupported and return it to its owner. A good product does not supply the missing history.
 
-A candidate can be evaluated before acceptance; the result can inform acceptance, repair or rejection. Additional requirements follow from the proposed use and claims. When generated or discovered content is intended to inform architecture work, `C.35` supplies that assessment. Reuse as evidence follows `A.10`; assurance, publication authority and actual human learning-effect claims require their own grounds. None of those conclusions follows merely from a favourable narrative-quality result.
+A candidate can be evaluated before acceptance; the result can inform acceptance, repair or rejection. Additional requirements follow from the proposed use and claims. When generated or discovered content is intended to inform architecture work, `C.35` supplies that assessment. Reuse as evidence requires the relevant subject grounds; `A.10` recovers the source-to-use account when it is implicit or must remain replayable. Assurance, publication authority and actual human learning-effect claims require their own grounds. None of those conclusions follows merely from a favourable narrative-quality result.
 
 Use this evaluation sequence:
 
@@ -24905,7 +24794,7 @@ Missingness and lowering rules:
 | Only an intended effect or seed is available, without an identifiable narrative account | No narrative version is yet available for this evaluation. Develop the cue through `A.16.1`, `NSTD.1` or `NSTD.2`, or evaluate the cue for its own use. |
 | An intended persuasive use conceals a material uncertainty, risk or alternative needed for the reader's choice | `EngagementBoundedness` no higher than `3`; restore that condition or alternative through `NSTD.5`. If a consequential value or harm question remains, identify the affected party and question and use the applicable `D.1`–`D.5` contribution. An ordinary curiosity device alone requires no additional ethics work. |
 | Generated account has not yet been accepted for use | Evaluate the available candidate and retain the grounds and limits of each result. Use `NSTD.7` for generation repair; use `C.35` only when the result is intended to inform architecture work. |
-| Evidence or assurance claim made without owner | Qualify the unsupported claim and route it to `A.10` or `B.3`; lower a relevant quality value only under its own meaning. An unsupported structural amount is unassigned rather than numerically penalized. |
+| Unsupported evidence or assurance claim | Qualify the unsupported claim and recover its defining or testing rule. Use `A.10` for an implicit or needed replayable source-to-use account, and `B.3` for an actual named assurance claim. Lower a relevant quality value only under its own meaning. An unsupported structural amount is unassigned rather than numerically penalized. |
 | Manufacturing or repair history absent while the current-product basis is available | Do not lower a product characteristic for this absence alone. Leave any historical claim unsupported and return the evidence or assurance question to its owner; apply every relevant source, use, admission and missingness rule independently. |
 
 A defined trial that recovers none of the selected relations supports observed recovery `0` on that scale, not impossible extraction. An empty denominator supports no fraction. Wrong-kind handling precedes amount assignment. A qualified design estimate can remain available without an actual trial; obtain a trial when its possible outcomes can change the receiving decision.
@@ -25005,7 +24894,7 @@ The other characteristics use their own ordinal quality meanings:
 #### NSTD.6:5.5 - Evaluation-to-improvement repair input without process theatre
 
 
-`NSTD.6` does not create a big improvement program. It creates result rows. A repeated improvement loop needs only:
+`NSTD.6` returns an evaluation of the narrative. For repeated improvement, the following compact input can make the object, intended change and comparison recoverable:
 
 ```text
 NarrativeRenderingImprovementLoopInput@Context:
@@ -25017,7 +24906,7 @@ NarrativeRenderingImprovementLoopInput@Context:
   expectedReEvaluationForm: rerun the affected `NSTD.6` rows and any neighbor owner checks
 ```
 
-If the change is "regenerate until better", the object version and changed slice are gone. If the change is "add a source-return link and an analogy-stop task", `E.23` can operate and `NSTD.6` can re-evaluate.
+Regeneration can supply a candidate change when the compared versions, relevant changes, protected qualities and re-evaluation remain recoverable. Adding a source-return link and an analogy-stop task is another possible repair. `E.23` compares the changed result under the selected evaluation; a more engaging draft alone does not establish improvement.
 
 
 
@@ -25057,7 +24946,7 @@ This pattern blocks proxy-as-quality drift: readability, fluency, liking, engage
 | Fluency benchmark value as quality | Smoothness replaces structure recovery. | Inspect the selected relations and evidence. Return a missing basis or repair a demonstrated loss through `NSTD.1` through `NSTD.3`; fluency alone establishes neither a high nor a low amount. |
 | Style repair as precision repair | A nicer wording pass is treated as sufficient while relation kind, quality sense, language-state threshold, or coarsening loss remains hidden. | Lower `LanguageStatePrecisionAndCoarseningFit` for the unresolved defect. Clarify it directly when its meaning is determined, or use the relevant precision, coarsening, explanation or language-state pattern for the remaining question. Re-evaluate the repaired rendering before claiming improvement. |
 | Prompt loop as improvement | The worker keeps regenerating more engaging drafts without a named object version, allowed change slice, protected trade-offs, or re-evaluation. | Open `E.22` when needed, route the repair to `E.23`, and re-evaluate the changed version through `NSTD.6`; otherwise retain it as a candidate without claiming improvement. |
-| Evaluation theft | Quality result is used as evidence, assurance, or gate. | Keep `NSTD.6` as evaluation; route wider use to `A.10`, `B.3`, or gate owner. |
+| Overextending a quality result | A narrative-quality result is taken to establish a wider evidence, assurance or gate claim without that claim's grounds. | Keep the narrative-quality result at its supported scope and obtain the grounds required by the wider use. Use `A.10` for an implicit or needed replayable source-to-use account, `B.3` for an actual named assurance claim, and the gate's governing pattern for its decision. |
 | Evaluating a different object | A judgement about one narrative is used to rate its generator, source archive or whole course. | Select the evaluation for that object. A script or generated draft can still be assessed as a narrative when it expresses one. |
 | Reconstructed history as evidence | A plausible route inferred from a good product is reported as the author's actual construction or repair. | Retain the current-product result and mark the historical claim unestablished until its own evidence is obtained. |
 | Characteristics as eval programs | Test scripts or automated checks are treated as characteristics. | Keep characteristics in `A.19.ECS`; automated evals are measurement or eval-program carriers under direct owners. |
@@ -25144,7 +25033,7 @@ Choose additional checks from the claim being made:
 
 | Question | Applicable content |
 | --- | --- |
-| Source selection and any evidence claim | `NSTD.1` for ordinary source selection; `G.2` for SoTA harvesting and synthesis across traditions; `A.10` when evidence is claimed. |
+| Source selection and any evidence claim | `NSTD.1` for ordinary source selection; `G.2` for SoTA harvesting and synthesis across traditions; the claim's subject grounds for evidence, with `A.10` when the source-to-use account is implicit or must remain replayable. |
 | Generated result will inform architecture work | `C.35`; generation alone does not select it. |
 | Source-to-narrative relation | `A.6.3.NAR` and this DPF |
 | Reader recovery of selected structure | `C.2.8` through `NSTD.6`; `C.33` separately when architecture-description adequacy is the question. |
@@ -25152,7 +25041,7 @@ Choose additional checks from the claim being made:
 | Generation procedure | method or method-description owner, with source-pack grounding |
 | Narrative rendering quality evaluation | `NSTD.6`, `A.19.ECS`, `C.16` |
 | Repeated quality improvement | `E.22` when the quality question is not framed, then `E.23` using `NSTD.6` result rows and re-evaluation |
-| Evidence | `A.10` |
+| Evidence | The claim's defining or testing rule and adequate source basis; `A.10` when the source-to-use account is implicit or must remain replayable. |
 | Assurance | `B.3` |
 | Ethics, harm, bias, affected parties | `D.1` through `D.5` |
 | Responsibility for a consequential use | The applicable organizational assignment or decision authority; precise Work claims use their own FPF grounds. |
@@ -25271,7 +25160,7 @@ For a franchise continuation, compare the generated scene with the selected cont
 #### NSTD.7:5.6 - FPF owner teaching
 
 
-`NSTD.7` connects content planning, realization and evaluation. A generated account has claims conveyed by a particular expression; its fluency alone does not establish those claims. Use `C.2.8` for reader recovery, `A.10` for evidence claims and `B.3` for assurance claims when they arise. `C.35` is restricted to generated or discovered results intended to inform architecture work. Source changes and changed generator behavior can reopen an earlier comparison.
+`NSTD.7` connects content planning, realization and evaluation. A generated account has claims conveyed by a particular expression; its fluency alone does not establish those claims. Use `C.2.8` for reader recovery, the relevant subject grounds for evidence claims, and `B.3` for actual named assurance claims. Use `A.10` when a source-to-use account is implicit or must remain replayable. `C.35` is restricted to generated or discovered results intended to inform architecture work. Source changes and changed generator behavior can reopen an earlier comparison.
 
 An LLM drafts an explanation of FPF pattern use from notes. Compare its selected relations, order and returns with those notes and the applicable pattern content. `NSTD.6` can assess the candidate immediately; if the necessary subject basis is missing, it leaves that amount unassigned while retaining independently supported defect findings. An absent generation journal does not erase visible product qualities or defects.
 
@@ -25292,7 +25181,7 @@ Use these examples to distinguish evaluation from acceptance:
 | A homotopy metaphor with an unstated analogy limit. | Diagnose the missing condition and clarify it. | An intuitive explanation can be evaluated before it is fit for proof-related reliance. |
 
 
-When automated repair is used, preserve version identity. "Regenerate until better" destroys improvement evidence. Record the previous carrier, changed prompt or method, selected changed slice, expected value movement, protected trade-offs, and re-evaluation route. A generated variant can be more fluent and still worse on epiplexity, source return, or agency discipline.
+When claiming improvement from automated repair, retain the compared versions or changed spans, the relevant quality results, protected trade-offs, and any costs or risks that affect the claim or continuing use. Keep prompt or method changes when the comparison, continuing workflow or a claim about the repair process needs them. A one-off correction can finish with the changed passage and its source comparison. A variant can be more fluent and still worse on epiplexity, source return or agency discipline.
 
 Pipeline variants by source type:
 
@@ -25499,7 +25388,7 @@ Examples, stories, rhythm, repetition and analogy can all support learning. Keep
 
 For a small route, a short learner attempt or observed confusion may answer the current repair question. A repeated course may need to retain the version, audience, task, assistance and result so later comparisons remain interpretable. Collect more only when the result can change the design or intended use. A local teaching revision is not by itself a claim about evolution under `B.4`.
 
-If the route is improved across runs, first evaluate the concrete route version through `NSTD.6`. Use `E.22` when learner value, floor, protected trade-offs, evidence, or result form are still underframed; use `E.23` to repair a declared changed slice such as source spine, learning-step order, reconstruction tasks, learning publication carrier, engagement boundary, or evaluation characteristic space. Use `G.11` when source currentness, learner telemetry, teaching-test evidence, generated practice, or FPF edition changes; use `B.4` only when making an evolution claim about the learning route as a holon across repeated operation.
+If the route is improved across runs, first evaluate the concrete route version through `NSTD.6`. Use `E.22` when learner value, floor, protected trade-offs, evidence, or result form are still underframed; use `E.23` to select and compare a repair to the version or a selected part such as source spine, learning-step order, reconstruction tasks, learning publication carrier, engagement boundary, or evaluation characteristic space. Use `G.11` when a change in source currentness, learner telemetry, teaching-test evidence, generated practice or FPF edition could alter support for the receiving use; use `B.4` only when making an evolution claim about the learning route as a holon across repeated operation.
 
 ### NSTD.8:5 - Archetypal Grounding
 
@@ -25658,7 +25547,7 @@ A short course on this DPF may use the three probes: FPF seminar, franchise cont
 | 3 | Homotopy explanation | `NSTD.2`, `NSTD.5`, `NSTD.6` | Where does analogy stop and formal source return begin? |
 | 4 | Live commentary | `NSTD.3`, `NSTD.6`, `G.11` | Which claims are provisional until later source return? |
 
-The transfer question is the actual teaching test. Remembering case names is not learning. The learner must choose the live pattern and repair the failure in a new situation.
+The transfer question tests whether the learner can choose the applicable pattern and repair the failure in a new situation.
 
 
 
@@ -25797,7 +25686,7 @@ The practical result is a route whose explanations, attempts and later returns s
 Apply HCD.10:4.5 when the route needs a choice between grouping and mixing cases. It returns the comparison and order for the learner's current difficulty; NSTD.8 uses that choice to determine the material and narrative connections needed at the point of use. HCD.10:4.4 selects spaced returns with retrieval and support conditions kept separate.
 
 
-Uses `A.6.3.NAR`, `E.6`, `E.11`, `E.17`, `E.17.AUD`, `NSTD.1`, `NSTD.2`, `NSTD.5`, `NSTD.6`, `E.21`, `E.22`, `E.23`, `B.4`, and `G.11`. `NSTD.5` bounds motivation and interest; `NSTD.6` evaluates one route version; `E.22` frames under-specified quality questions; `E.23` repairs a declared changed slice; `G.11` refreshes source, telemetry, edition, or practice currentness; `B.4` is only for evolution claims over the learning route. Reopen when learner use, source spine, source architecture, learning-route architecture, interleaving plan, spacing or retrieval schedule, teaching-test evidence, source currentness, edition, or evaluation result changes. Support-map entry: open `Architecture and Narrative Work Bridge` when the learning route narrates architecture, copies source architecture as course architecture, uses views, source spine, or actual-structure feedback; open `Semiotic And Language-Precision Bridge` when didactic coarsening, cue or backoff, explanation, style, or language-state choice matters; open `Source Use And Refresh Map` when teaching, memory, cognition, interleaving, spacing, or learner-test source support changes; use the refresh route when learner telemetry changes.
+Uses `A.6.3.NAR`, `E.6`, `E.11`, `E.17`, `E.17.AUD`, `NSTD.1`, `NSTD.2`, `NSTD.5`, `NSTD.6`, `E.21`, `E.22`, `E.23`, `B.4`, and `G.11`. `NSTD.5` bounds motivation and interest; `NSTD.6` evaluates one route version; `E.22` frames under-specified quality questions; `E.23` selects and compares improvements to a route version or selected part; `G.11` addresses changed currentness when it could alter support for the receiving use; `B.4` is only for evolution claims over the learning route. Reopen the affected choice when a change in learner use, source spine, source architecture, learning-route architecture, interleaving plan, spacing or retrieval schedule, teaching-test evidence, source currentness, edition or evaluation result could change the route's supported use. Support-map entry: open `Architecture and Narrative Work Bridge` when the learning route narrates architecture, copies source architecture as course architecture, uses views, source spine, or actual-structure feedback; open `Semiotic And Language-Precision Bridge` when didactic coarsening, cue or backoff, explanation, style, or language-state choice matters; open `Source Use And Refresh Map` when teaching, memory, cognition, interleaving, spacing, or learner-test source support changes; use the refresh route when changed learner telemetry could change the route's supported use.
 
 ### NSTD.8:End
 
@@ -25912,7 +25801,7 @@ Familiar stories about progress, failure, rescue or betrayal can silently determ
 
 ### NSTD.9:9 - Consequences
 
-The account becomes revisable at the units and relations that carry its meaning. This can reveal a useful possibility, a source gap or a reason to keep several interpretations. The cost is closer reading and sometimes further inquiry; another comparison is worthwhile only when it can change the supported account or its use. The method does not guarantee consensus or a uniquely correct interpretation.
+The account becomes revisable at the units and relations that carry its meaning. This can reveal a useful possibility, a source gap or a reason to keep several interpretations. The cost is closer reading and sometimes further inquiry; another comparison is worthwhile only when it can change the supported account or its use.
 
 ### NSTD.9:10 - Rationale
 
@@ -25922,9 +25811,9 @@ Selection and presentation depend on an account of what the material contains an
 
 When material is available but its meaningful units and connections remain unsettled, the practical choice is between extracting and ordering one event account and constructing an interpretation that can be revised against the material. The first way is sufficient when the events and their relevant meaning are already understood. For the unresolved question, this method selects the second: form a compact account, inspect its consequential assumptions and compare a serious alternative where it changes the use. NSTD.9:4.2–4.4 makes that comparison part of forming the units, rather than a check performed only after the outline has fixed them.
 
-This is an original practical synthesis. It adapts Schmid's *Narratology: An Introduction* (2010), I.1 and V.3, on state change, contextual significance and the distinction between selection and presentation. The distinction between a stated connection and an inferred cause is retained; a universal literary event ontology is not assumed. Meretoja's [Implicit Narratives and Narrative Agency](https://doi.org/10.1075/ni.21076.mer) (2023) supplies the complementary interpretive line: available narrative models can shape which experiences and possibilities become intelligible. This method adapts that examination of framing into the comparison in :4.3; the article does not establish the truth of a particular factual account or provide its investigation.
+This is an original practical synthesis. It adapts Schmid's *Narratology: An Introduction* (2010), I.1 and V.3, on state change, contextual significance and the distinction between selection and presentation. The distinction between a stated connection and an inferred cause is retained. Meretoja's [Implicit Narratives and Narrative Agency](https://doi.org/10.1075/ni.21076.mer) (2023) supplies the complementary interpretive line: available narrative models can shape which experiences and possibilities become intelligible. This method adapts that examination of framing into the comparison in :4.3; the article does not establish the truth of a particular factual account or provide its investigation.
 
-The archive case in :5.1 shows the difference at comparable scope: merely ordering the notice, inventory and letter leaves “the library closed” unexamined. Distinguishing collection, public place and access produces a usable account from the same three items and identifies the one stronger claim needing inquiry. In :5.2, extracting only a journey loses the change in anticipation, while imposing permanent escape adds an unsupported ending. The selected approach retains the useful sequence and explains supported openness. Its additional cost is a consequential comparison, not a demand to generate alternatives for every detail; the direct-use boundary in :1 and stopping rule in :4.5 preserve a sufficient simpler account. This supports the choice for these interpretive difficulties, without establishing faster work or a population effect.
+The archive case in :5.1 shows the difference at comparable scope: merely ordering the notice, inventory and letter leaves “the library closed” unexamined. Distinguishing collection, public place and access produces a usable account from the same three items and identifies the one stronger claim needing inquiry. In :5.2, extracting only a journey loses the change in anticipation, while imposing permanent escape adds an unsupported ending. The selected approach retains the useful sequence and explains supported openness. Its additional cost is a consequential comparison, not a demand to generate alternatives for every detail; the direct-use boundary in :1 and stopping rule in :4.5 preserve a sufficient simpler account. This supports the choice for these interpretive difficulties.
 
 Recompare the choice when a new source settles the consequential units or meaning, when the receiving task requires causal investigation rather than interpretation, or when another interpretive method handles a resistant passage with fewer unsupported assumptions at comparable effort. The first change can make direct extraction sufficient; the second changes the required supplier; the third can change the construction in :4.2–4.4.
 
@@ -26014,7 +25903,7 @@ When a premise changes, follow the events and interpretations that depended on i
 
 In a constructed fictional brief, cartographer A guards the only safe route through a mountain pass. Traveller B needs it to reach a missing brother. A distrusts B because an earlier loan was not returned. The author wants them to travel together; the established world contains no magical persuasion or second map.
 
-"A suddenly trusts B and gives him the map" reaches the desired outcome without developing it. Working backward exposes the missing relation: A needs a reason to risk access, while B needs a reason to accept A's participation. One possibility is a bargain in which A keeps custody and B supplies transport. Another changes their relationship: during a flood B helps A's apprentice to safety despite delaying his own search, and A witnesses the choice. The second possibility adds an event with a cost; it does not prove that any real observer would respond with trust.
+"A suddenly trusts B and gives him the map" reaches the desired outcome without developing it. Working backward exposes the missing relation: A needs a reason to risk access, while B needs a reason to accept A's participation. One possibility is a bargain in which A keeps custody and B supplies transport. Another changes their relationship: during a flood B helps A's apprentice to safety despite delaying his own search, and A witnesses the choice. The second possibility adds an event with a cost.
 
 The author chooses the bargain for a tense alliance. A offers access to the route while retaining the map; B accepts because travel together is better than searching without it. This permits joint travel without claiming reconciliation. The first scene can show the disputed terms; a later scene can alter the relationship through what each does under pressure. The resulting possibility has different meaning from a friendship already secured by rescue.
 
@@ -26061,7 +25950,7 @@ Goal-directed planning favours stories whose important changes can be represente
 
 ### NSTD.10:9 - Consequences
 
-The author can develop events from their premises and desired possibilities, instead of only inspecting a completed outline for continuity. New consequences can revise the premise or question. The work costs attention to dependencies and interpretation; an elaborate model can constrain useful invention when a scene would suffice. The result is an authored possibility, not a guarantee of novelty, audience effect or actual-world feasibility.
+The author can develop events from their premises and desired possibilities, instead of only inspecting a completed outline for continuity. New consequences can revise the premise or question. The work costs attention to dependencies and interpretation; an elaborate model can constrain useful invention when a scene would suffice. The result is an authored possibility.
 
 ### NSTD.10:10 - Rationale
 
@@ -26073,7 +25962,7 @@ For constructing events from premises, outcome-directed planning is a serious ch
 
 The method of [Riedl and Young (2010)](https://doi.org/10.1613/jair.2989) supplies a developed planning comparator. The method adopts its distinction between author outcome and character intention and adapts the prerequisite question in :4.2, while rejecting a fixed outcome and that formal action model as requirements for every narrative. [STORYTELLER (Li et al., 2025)](https://aclanthology.org/2025.findings-acl.1071/) supplies a contemporary computational comparison: proposed plot events interact with evolving narrative information within a larger planning and ending arrangement. The method adapts that interaction in :4.3–4.4. It does not adopt the system's graph or generator as necessary for manual work, or infer that the system has no goal structure. The combination offered here is an authored practical synthesis, not a reproduction of either algorithm.
 
-The alliance in :5.1 needs both backward prerequisites and participant reasons: a bargain permits joint travel without inventing trust. Once care of the apprentice prevents travel, the dependent means or ending must change. The open vignette in :5.2 instead gains a possible shared routine without first inventing a target ending. Compared with committing both cases to a full fixed plan, the selected way retains the useful prerequisite work and avoids an unnecessary completion condition; compared with unchecked improvisation, it costs inspection of the relations that could defeat the chosen continuation. A short scene can carry that work, as :4 specifies. An explicit planning model can be preferable for many interacting branches, and a suitable craft method may be preferable when atmosphere or associative form dominates, as :6 explains. No comparative speed, artistic superiority or audience effect is claimed.
+The alliance in :5.1 needs both backward prerequisites and participant reasons: a bargain permits joint travel without inventing trust. Once care of the apprentice prevents travel, the dependent means or ending must change. The open vignette in :5.2 instead gains a possible shared routine without first inventing a target ending. Compared with committing both cases to a full fixed plan, the selected way retains the useful prerequisite work and avoids an unnecessary completion condition; compared with unchecked improvisation, it costs inspection of the relations that could defeat the chosen continuation. A short scene can carry that work, as :4 specifies. An explicit planning model can be preferable for many interacting branches, and a suitable craft method may be preferable when atmosphere or associative form dominates, as :6 explains.
 
 Reopen this choice when a changed brief requires exhaustive branch control, when the chosen craft form cannot be usefully developed through events and relationships, or when a competing construction resolves an actual continuity or intention failure with less modelling effort. Recompare the affected operations and representation. A new generator score by itself does not establish that those conditions have changed.
 
@@ -26148,7 +26037,7 @@ The [Architectural Reference](#narrativization-and-narrative-studies-principles-
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content; third-party material retains its own terms.
 - **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
 
-Begin with the research difficulty that is blocking useful work: an ambiguous request, a sufficient source answer, an unsettled design, a consequential operational choice, actual material whose use cannot be reconstructed, a claim whose support is unclear, a credibility threat whose useful examination is undecided, a contested corpus, a knowledge account whose revision and return need care, or a research Method whose adequacy or improvement is in question. Use the Table of Contents to find a pattern by question or PatternID, and the Readme for selected practical examples. The Architectural Reference explains how the eleven contributions connect and where direct entry or a return is useful. The connected applications show the resulting choices. For references to this dated version, use the [Citation](#rmpsources3---citation).
+Begin with your current question and available results: an ambiguous request, a sufficient source answer, an unsettled design, a consequential operational choice, actual material whose use cannot be reconstructed, a claim whose support is unclear, a credibility threat whose useful examination is undecided, a contested corpus, a knowledge account whose revision and return need care, or a research Method whose adequacy or improvement is in question. Use the Table of Contents to find a pattern by question or PatternID, and the Readme for selected practical examples. The Architectural Reference explains how the eleven contributions connect and where direct entry or a return is useful. The connected applications show the resulting choices. For references to this dated version, use the [Citation](#rmpsources3---citation).
 
 
 # Table of Contents
@@ -26169,7 +26058,7 @@ Use this Table of Contents to find a pattern from your actual question or a know
 | [RMP.Reference:4](#rmpreference4---question-frame-design-work-result-and-decision-remain-distinct) | Question, frame, design, Work, result, and decision remain distinct |
 | [RMP.Reference:5](#rmpreference5---criticism-comes-before-method-prestige) | Criticism comes before method prestige |
 | [RMP.Reference:6](#rmpreference6---pattern-relations-do-not-prescribe-a-research-lifecycle) | Pattern relations do not prescribe a research lifecycle |
-| [RMP.Reference:7](#rmpreference7---use-the-two-contributions-together) | Use the two contributions together |
+| [RMP.Reference:7](#rmpreference7---use-question-qualification-and-design-selection-together) | Use question qualification and design selection together |
 | [RMP.Reference:8](#rmpreference8---connect-operationalization-and-actual-trace) | Connect operationalization and actual trace |
 | [RMP.Reference:9](#rmpreference9---connect-analysis-and-the-credibility-choice) | Connect analysis and the credibility choice |
 | [RMP.Reference:10](#rmpreference10---connect-corpus-synthesis-and-exact-revision) | Connect corpus synthesis and exact revision |
@@ -26263,7 +26152,7 @@ The examples below are constructed applications with supplied professional premi
 - **Stop or return:** Finish the answer the evidence supports. Return a changed question to RMP.1, a failed design premise to RMP.2, and a maintenance choice to its responsible authority.
 
 1. **Separate routine qualification from a surviving knowledge question.** In the [Pump-P4 application](#rmpapplication1---app-rmp-01--pump-p4-accelerated-seal-evidence), an already qualified acceleration relation, test method and acceptance criteria permit an engineering or assurance return. If current evidence already establishes that the proposed acceleration changes the degradation mechanism, return that answer. If the relation remains unresolved against serious alternatives, RMP.1 specifies what would retain, narrow or defeat it within the named material and operating envelope.
-2. **Construct the comparison and choose its stopping point.** RMP.2 follows a relevant professional operation from its inputs to what its result can distinguish. In the [mechanism construction](#rmp2511---derive-and-repair-the-mechanism-comparison), two supplied references have the same overall wear index and different mechanisms. An equal-score comparison therefore cannot establish mechanism preservation. A qualified signature operation lets the researcher construct a comparison of accelerated and field-representative specimens under the required material and damage conditions. RMP.2 then distinguishes sufficient evidence, a selected design, a selection held for a missing result and a completed no-new-study answer. If the marker’s discrimination remains unknown, selection is held. Check combined demands as well: two necessary tasks, each requiring four to six non-overlapping investigator-days, cannot be treated as fitting ten days while six plus six remains possible.
+2. **Construct the comparison and choose its stopping point.** RMP.2 follows a relevant professional operation from its inputs to what its result can distinguish. In the [mechanism construction](#rmp2511---derive-and-repair-the-mechanism-comparison), two supplied references have the same overall wear index and different mechanisms. An equal-score comparison therefore cannot establish mechanism preservation. A qualified signature operation lets the researcher construct a comparison of accelerated and field-representative specimens under the required material and damage conditions. RMP.2 then distinguishes sufficient evidence, a selected design, a selection held for a missing result and a completed no-new-study answer. If the marker’s discrimination remains unknown and prevents a selection still needed, return a hold. Check combined demands as well: two necessary tasks, each requiring four to six non-overlapping investigator-days, cannot be treated as fitting ten days while six plus six remains possible.
 3. **Preserve the selected comparison in the actual operations.** Once a suitable marker, measurement procedure, material plan, safe conditions and access are supplied, [RMP.3 - Operationalize the Research Design without Replacing the Question](#rmp3---operationalize-the-research-design-without-replacing-the-question) specifies specimen identity and allocation, observation timing and the comparison's use. Three readings of one seal remain three readings, not three independent seals. If the specialist then finds that the marker cannot distinguish the mechanisms, return that failed premise to RMP.2. Substituting a convenient wear score needs its own relation to the question.
 4. **Give analysis the actual material and its limits.** [RMP.4 - Preserve a Criticism-Ready Research Trace](#rmp4---preserve-a-criticism-ready-research-trace) connects specimen P4-07's handling damage, absent observation and exclusion decision to the remaining material. [RMP.5 - Analyze and Criticize the Research Claim under Its Method](#rmp5---analyze-and-criticize-the-research-claim-under-its-method) uses that history to examine the inference; an absent reading alone does not determine the direction of bias. If a proposed field claim instead rests on a simulation, reproducing its reported curve leaves the model-to-field relation open. [RMP.6 - Choose a Credibility Test That Bears on the Research Claim, or Answer without New Testing](#rmp6---choose-a-credibility-test-that-bears-on-the-research-claim-or-answer-without-new-testing) asks whether an obtainable mechanism or field comparison can change that conclusion enough to warrant its burden. Selecting the comparison supplies no result from it.
 5. **Combine contributions only for the question they jointly answer.** In the application's corpus branch, [RMP.7 - Synthesize a Research Evidence Corpus](#rmp7---synthesize-a-research-evidence-corpus) finds that reports A and A2 describe one test, B an independent compatible test, and C service replacement under different conditions. A2 adds information but no independent estimate. For the laboratory mean-lifetime difference, the supplied independent estimates are 14 hours with standard error 4 and 8 hours with standard error 3. Under the case's justified common-effect model and normal approximation, inverse-variance weighting gives 10.16 hours, standard error 2.4 and an approximate 95% interval of 5.46–14.86 hours. C remains useful for its different service question.
@@ -26285,4 +26174,68 @@ A supplied answer can enter at analysis, credibility comparison or synthesis wit
 4. **Return the bounded claim.** RMP.5 may support the downstream pattern while leaving its source unresolved. RMP.6 considers a later matched observation only when it could answer the new question and is obtainable and worthwhile. The current limited answer can finish without commissioning it.
 5. **Let other sources contribute without erasing the local gap.** RMP.7 can compare catchment studies under their actual conditions, but another catchment's similar chart does not recreate the missed local event. RMP.8 corrects a briefing that attributed the local anomaly beyond its evidence, preserving the downstream finding and carrying the causal uncertainty to its actual recipient.
 
-The [historical application](#rmpapplication3---app-rmp-03--factory-closure-historical-transfer-probe) shows the same dependence between synthesis and cor
+The [historical application](#rmpapplication3---app-rmp-03--factory-closure-historical-transfer-probe) shows the same dependence between synthesis and correction with different material. Several histories repeat one memoir; an authenticated record dates the decision to close a factory before the protest said to have caused it. That evidence defeats the proposed cause of the earlier decision. It does not settle the decision's cause or the protest's effect on later implementation. RMP.8 returns the identified correction to the responsible museum editor without changing it into a claim about another event.
+
+### RMP-CORRECTION — Repair an analysis and return its consequence without discarding a suitable method
+
+- **Situation:** A completed analysis contains a calculation defect, and a later change in the observations may also challenge the method's fit.
+- **Question:** Which object needs correction now, and when does a different method comparison become necessary?
+- **First useful result or blocker:** A verified implementation correction with the affected analysis and claim returned to their users; under changed receiving conditions, a supported method decision or the still-unresolved qualification.
+- **Start with:** [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](#rmp9--decide-whether-and-how-to-improve-research-methods-and-practice), using the actual difficulty and receiving conditions.
+- **Stop or return:** Retain a suitable method after a determinate repair. A selected comparison under changed conditions remains a plan until its results exist.
+
+1. **Locate the defect and retain its scope.** In the [calculation application](#rmpapplication4---app-rmp-04--retain-the-method-and-correct-its-research-consequence), the supplied method is suitable for the independent observations 2, 4, 6 and 8 and specifies sample variance with denominator `n−1`. Their mean is 5 and squared-deviation sum is 20. The implementation divides by `n`, reporting 5 instead of `20/3`. RMP.4 identifies that computation and the analyses that used it.
+2. **Correct and verify the affected result.** RMP.9 retains the method and repairs the denominator. RMP.5 recalculates the dependent analysis; RMP.8 returns any changed uncertainty or conclusion to the actual use that relied on it. The known-answer check settles this correction without new participants or an efficacy study. Unaffected analyses retain their existing support.
+3. **Reopen fit when the question changes.** Now suppose the programme needs an equally weighted mean across independent sites, with unequal numbers of dependent observations within each site. The old pooled-observation analysis no longer answers that target under the case premises. RMP.9 compares candidates for the same site-level quantity. In the changed-situation case, a qualified statistician, existing simulation code and a two-day allocation make a useful comparison attainable: a t interval from independent site means versus resampling whole sites. The selected comparison is the result so far; the winning procedure and its qualification remain unresolved until actual results exist. Retain the restriction on the unsupported uncertainty claim and reconsider the acquisition if access, capability or worth changes.
+
+# Research Method Practice Principles Framework Architectural Reference
+
+**Edition:** This Architectural Reference belongs to the framework edition identified at the beginning of this publication. The [source-use and currentness notes](#rmpsources1---source-use-and-currentness) state the qualification dates and limits of the methodological contributions.
+
+Research Method Practice can begin before a study or with supplied material and a claim. A current source answer may already be enough. Otherwise the practitioner may need a research-allocation answer, a question-preserving operational choice, an inspectable trace, an analysis of what the material supports, a useful credibility examination, a corpus answer, a precise knowledge revision or a decision about retaining or improving a research Method.
+
+RMP.1 and RMP.2 form the pre-study contribution: qualify the question or return its source/owner answer, then use sufficient evidence, select a worthwhile design, return a true hold or complete a no-new-study answer. RMP.3 makes a selected design executable without replacing its question. RMP.4 preserves or recovers actual material for a declared examination. RMP.5 analyzes and criticizes the claim under its Method; RMP.6 decides which further credibility contribution, if any, should be obtained. RMP.7 appraises and synthesizes a corpus under its research question; RMP.8 revises the exact claim or model contribution and returns it to its actual use. RMP.9 distinguishes a Method difficulty from a limited correction, selects useful further comparison when warranted and returns its actual consequences. RMP.10 reconstructs a candidate Method account from practice evidence when ordinary recovery is insufficient; RMP.11 explains Method history through diagnostic sources and competing accounts. The eleven Methods keep intention, conduct, claim support, acquisition, Method qualification and receiving authority distinct.
+
+## RMP.Reference:1 - The practical question behind research and engineering
+
+A reliability engineer may need to change a pump's maintenance interval, while a resident group may need to explain a stream anomaly. Both can reach the same difficulty: the answer needed for the next decision is uncertain, and the team does not yet know whether to retrieve an existing answer, apply a qualified Method, or design an inquiry. RMP.1/RMP.2 help the practitioner produce that first discriminating result. A bounded question or an exact return is useful before anyone commits to a study.
+
+The distinction between research and engineering concerns the contribution being made. Engineering work can change a system so that it produces an intended result. Research work can change the account of what obtains, why it happens, or under which conditions a claim is defensible. One practitioner or team can make both contributions, and a research inquiry can require engineering an instrument or experimental arrangement. In the seal case, the engineered test arrangement and the resulting mechanism-to-evidence claim answer different questions. The maintenance decision then uses the claim together with the receiver's other criteria. Calling all three contributions “research” would hide which result is still missing.
+
+Science also names a social institution: organizations, occupations, careers, funding, journals and recognition. Those arrangements can enable inquiry and impose obligations. Their presence does not establish which Method can answer the question or whether the resulting claim survives criticism. A university team can perform routine qualification; a citizen group can develop a criticism-bearing question. RMP.1 therefore asks what knowledge remains unresolved, how the whole inquiry can change its support and what criticism it requires. It does not settle the philosophy of every practice called science or replace the professional Methods and criteria of every research field.
+
+The practical gain is a better next move: use the supplied answer, obtain an ordinary professional result, qualify a question, choose a defensible design, specify its operations, recover actual material, state the bounded claim, select relevant credibility work, synthesize compatible contributions, revise and return a knowledge account, or retain or improve a research Method. Each contribution can instead identify the particular missing result or changed premise. A request to “prove that the change works” may become a question about whether the relevant mechanism transfers—or return to routine engineering if that relation is already qualified. A later operational choice must preserve that question; a retained trace cannot compensate for losing its decisive comparison.
+
+## RMP.Reference:2 - Forces that shape the first result
+
+| Working tension | How it changes use of this repertoire |
+| --- | --- |
+| The receiver needs an answer soon, but a weak source frame can create false closure. | Start with a question-relative source result and an explicit useful stop. Seek a stronger comparison when an omitted rival or limit could change the answer and the attainable contribution warrants its whole burden. |
+| A familiar instrument or Method makes work easier to organize, but it can hide the error that matters. | Establish the criticism demand before selecting a design; compare the different evidence relations of serious alternatives. |
+| A team needs direction before every detail is settled, but a missing value may invalidate the proposed study. | Select a design only when remaining values preserve its family, criticism and feasibility. If a still-needed selection is prevented, name the missing owner result; a current allocation may instead finish with a qualified no-new-study answer. |
+| Combining methods can answer a richer question, but it consumes shared resources and creates an additional integration claim. | Check the complete combination's feasibility and disagreement logic, including demands that no pair of components reveals. |
+| Research should be usable across institutional settings, but access, competence, safety, rights, and responsibility still differ. | Apply the same membership conditions while obtaining the actual permissions, specialist results, and constraints for the setting. |
+| The desired action gives the inquiry a use, but can also capture its conclusion. | Preserve a result that can defeat or narrow the favored claim and a receiver who retains the later decision. |
+| A protocol needs specific choices, but some inquiry develops through engagement with its material. | State justified advance commitments, permit method-appropriate evolution, and preserve the reasons and timing of consequential changes. |
+| Later criticism needs records, but exhaustive capture can hide decisive choices or expose protected information. | Preserve the material needed for the named examination, establish actual permitted access, and state which uses loss or redaction prevents. |
+
+## RMP.Reference:3 - Research membership is not institutional status
+
+Research can be performed in a company, public body, university, archive, community, independent practice or citizen group. Affiliation, grant, venue, publication intent, title or tool use is neither necessary nor sufficient. The boundary depends on a knowledge question unresolved in the qualified frame, a non-routine epistemic task of the whole inquiry under genuine uncertainty, a criticism-ready trace and a bounded communicable contribution. A constituent action or the execution of an already justified protocol may be routine within that inquiry.
+
+The same activity can sit on either side. A seal test can be routine qualification or a challenge to the relation that makes acceleration relevant. A fully specified replication can examine a disputed claim without inventing a new protocol. In [RMP.1’s paired assay case](#rmp157---one-supplied-protocol-two-different-epistemic-tasks), the same procedure instead supports ordinary quality control when the task is to return a lot verdict under an accepted rule. Stream sampling can be monitoring or an inquiry into rival causes; source reading can answer the question or contribute to a source-critical design.
+
+## RMP.Reference:4 - Question, frame, design, Work, result, and decision remain distinct
+
+A receiving question names why knowledge may matter. A ResearchQuestionBrief states the intended episteme change, current frame, bounded question, criticism demand and constraints. It distinguishes what the evidence must establish for an adequate answer from when the present work may finish with uncertainty, refusal or a missing-input return. A research design is a prospective strategy connecting that question to observations or sources and method-appropriate criticism. A protocol or operationalization map elaborates a design. Performed Work, records, analysis output, criticism, a warranted episteme change, publication, recognition, and actual downstream use are further distinct.
+
+RMP.1/RMP.2 supply the brief and current design disposition; RMP.3 supplies operational specification or an exact return; RMP.4 supplies the trace and its receiving limits; RMP.5 supplies the bounded claim and actual criticism; RMP.6 supplies the credibility choice and interprets an actual test return when one exists. RMP.7 supplies EvidenceSynthesis; RMP.8 supplies EpistemeChangeAndEvidenceReturn; RMP.9 supplies ResearchMethodPracticeRevision, including supported retention or a bounded correction. These names require the relevant content, not a new file for each result. A protocol remains an intention, and a trace represents only conduct supported by its records. Later conduct needs actual performance and its evidence. Domain claims need their qualified support, and the receiving practice retains study permission and its engineering, management, policy, regulatory or personal decision.
+
+A Method pattern is a knowledge account of a Method and its use: the recurring problem and its frame, forces, solution, grounds, cases, limits, consequences and relations belong to its content, including FPF's SoTA comparison. The section template, natural language, notation, file organization and publication location concern how that content is presented. A pattern language additionally organizes substantive relations among its contributions; a DPF is not merely a document format. One article can develop several related contributions, and one contribution can be explained in an article and in a pattern account without erasing the distinctions between their uses. [RMP.8:4.4.1](#rmp8441---make-a-research-method-contribution-recoverable-across-publication-forms) explains how to preserve the content and means needed to repeat or adapt it.
+
+## RMP.Reference:5 - Criticism comes before method prestige
+A design must first explain how its material can answer the question. Reuse a justified strategy when available. Otherwise RMP.2 applies C.39: derive the distinction the answer needs, recover an actual methodological operation, follow it on available material and construct the missing connection. A failed comparison can change the observation, arrangement or question, or return a precise missing result. The resulting strategy is then compared with the actual alternatives and no new study.
+
+Experimental, field/observational, qualitative/reflexive, historical/source-critical, computational/model, synthesis, and mixed designs expose unlike errors. No family is a universal successor or top rung. RMP.2 asks which relation can expose the live rival, dependence, invalid source use, bias, context loss, or unsupported transfer and what would defeat or narrow the claim.
+
+Real answer-changing alternatives make method capture visible; a numerical quota can invent false alternatives. A missing input holds a particular selection still needed when plausible values change its family, criticism or feasibility. A completed allocation can instead retain that unknown as a limitation of QualifiedNoNewStudy. Obtaining it is a separate commitment. A genuinely post-selection need preserves the selected relation across its full admitted range and the jointly admissible combinations.

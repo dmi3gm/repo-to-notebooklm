@@ -1,172 +1,4 @@
-le activities, and common source errors do not vanish through averaging.
-
-Account for changes in business mix, contract protection and operating conditions over the valued horizon. A past regression can describe exposure that the proposed operation no longer has. In a cross-border activity, currency matching does not by itself settle the risk of customer demand, enforceability, restrictions or transfer of proceeds. Model the relevant operating and payment consequences and obtain an evidenced risk treatment; place of incorporation alone does not determine a universal surcharge.
-
-Retain the economic reason for the chosen estimate so that a changed project can be reassessed. A rate copied without that reason gives the next analyst no way to tell whether a larger plant, a long-term offtake agreement or a different customer group changes the basis.
-
-
-
-#### FIN.5:4.4 - Recover business risk before transferring a beta
-
-
-For a listed comparable business, obtain aligned stock and market total returns, including distributions, for the same periods. Subtract each period's risk-free return to obtain excess returns. If x is market excess return and y is the claim's excess return, estimate beta as Σ[(x−mean x)×(y−mean y)] / Σ[(x−mean x)²]. This is the regression slope. The same calculation can estimate a traded debt claim's beta when suitable return data exist. Alternatively, obtain an estimate with those definitions. Examine the window, market benchmark, infrequent trading and business changes before using it.
-
-Choose peers for their operating exposure and establish the financing policy underlying each estimate. Use financial statements, repayment terms and supported refinancing assumptions to distinguish a fixed amount from a market-value target and its reset dates. Then select the project's forward policy from FIN.10–FIN.11. A matching current D/E ratio alone does not establish a matching policy.
-
-Let a express the financing model's adjustment in the following relations. Two illustrative choices are:
-
-| Financing and tax-shield model | Factor a |
-| --- | --- |
-| Permanent fixed debt amount; constant usable tax rate t; tax savings have debt risk. | 1−t |
-| Debt reset each year to a constant share of market value; constant usable t and debt return kD; the next year's tax savings have debt risk, while later debt resets follow business value. | 1−t×kD/(1+kD) |
-
-The permanent-debt case values its recurring tax savings at t×D. Annual resetting fixes only the coming year's borrowing; subsequent amounts depend on business value. Both models require usable deductions and treatment of additional financing frictions. The examples below stipulate proportional loss-sharing and tax-exempt debt cancellation, with the deductions priced at the expected debt return. With risky debt, verify those loss and tax conditions; another treatment can change the tax-shield discount rate. [The policy derivation, especially equation 11 and footnote 9][ALS-POLICY], explains those conditions. A finite fixed loan does not satisfy the permanent-debt premise; use its dated financing effects in step 5. If the actual policy or shield risk is unsupported, obtain that basis or keep the valuation conditional.
-
-For each peer, remove its financing effect as βU = [βE + βD×a×D/E] / [1 + a×D/E]. Apply the target's own factor and debt estimate as βE = βU + (βU−βD)×a×D/E. Here βU is unlevered business beta, βE equity beta and βD debt beta. Set βD to zero only when negligible debt market risk is a justified approximation.
-
-Combine relevant business estimates only after removing their financing effects. Material excess cash or a different business mix needs separation; revenue weights need not equal business-value weights. Use a supported debt-beta estimate or a range when debt risk matters. [The fuller bottom-up-beta treatment][DAM-BETA] develops peer selection and combination; the policy choice above qualifies its tax-adjusted transfer. Compare the resulting valuations when more than one financing policy remains plausible. An approximation cannot settle the decision when the supported alternatives change its result.
-
-
-
-#### FIN.5:4.5 - Use discount factors and financing effects on compatible grounds
-
-
-A single annual rate is a useful compression only when the valued cash and financing model support it. For deterministic annual forward discount rates r1 through rt, the discount factor to time t is 1/[(1+r1)×...×(1+rt)]. A time-t spot rate zt instead gives 1/(1+zt)^t. Do not treat a quoted spot rate as a one-year forward rate and compound both adjustments. For risky cash, use the corresponding supported pricing factors or model; the risk-free term structure alone does not supply them.
-
-When risk changes over time, identify which remaining claim is exposed to which conditions before selecting its pricing model. A fixed contractual payment, an uncertain operating receipt and an exercisable option can have different risks even when they occur on the same date. Value materially different components on their matched grounds and combine their present values. FIN.8 supplies the changing contingent payoff of an option.
-
-For a certainty-equivalent approach, obtain the amount certain at each date that has the same value as the risky claim, then discount that amount using the matching risk-free factors. The risk adjustment needs a supported model; a discretionary haircut is not enough. For an expected-cash approach, use the required expected-return model that prices those cash flows. Keep the two representations distinct through the calculation.
-
-Do not apply an increasing “risk rate” indiscriminately to unavoidable future costs. A higher positive discount rate reduces the present magnitude of a negative payment and can make an adverse obligation appear cheaper. Establish the payment's own risk and timing. Similarly, a bond yield computed from promised payments includes a different relationship between price, default losses and receipts from a required return computed on expected payments. When losses matter, obtain the expected payment/recovery account and its matching pricing basis rather than transferring the promised yield unchanged.
-
-APV is especially useful when the financing schedule must remain visible. It separates operating value from the usable deductions, subsidies, issue costs and other financing effects that change value. Value each effect once with its own timing and risk. Adding a distress estimate already included through lost customers or recovery flows would count that consequence twice. Omitting such effects merely because a tax-shield calculation is precise would overstate the benefit of borrowing.
-
-Finally propagate a defensible range into the receiving decision. In the worked case below, a tiny rate difference changes the NPV sign. More displayed decimals cannot settle uncertain debt policy or business comparability. Return the rate's grounds and the condition that would change the choice; FIN.11 decides the financing mix and FIN.12 determines what can actually be obtained.
-
-### FIN.5:5 - Archetypal Grounding
-
-**Combining supplied inputs.** All numbers here are constructed. Suppose the supplying analysis has already qualified equity return 9% (3% + beta 1.2×premium 5%), debt return 6%, market equity 60, debt 40 and a usable 25% debt-tax adjustment for the receiving valuation. Their WACC is 0.6×9% + 0.4×6%×0.75 = 7.2%. Holding the returns and weights fixed, removing only that tax adjustment gives 7.8%. These computations combine supplied inputs; constructing them for another business or financing policy requires the following work.
-
-**Constructing a project rate.** Take a peer with equity beta 1.15, debt beta 0.6 and market D/E of 0.5. Stipulate that it maintains a permanent fixed debt amount and that its constant 25% usable tax savings have debt risk. Its factor is therefore 0.75, giving βU = (1.15 + 0.6×0.75×0.5)/(1 + 0.75×0.5) = 1. Assume comparable operating exposure and no material excess cash.
-
-The project instead resets debt each year to 40% of the remaining project's market value, with final repayment at year 2. Assume no additional financing costs in either project policy. Use the annual model's stated tax and loss-treatment assumptions, a flat 3% risk-free curve, market premium 5%, debt beta 0.6 and matched debt return kD = 3% + 0.6×5% = 6%. The factor becomes 1−0.25×0.06/1.06 = 0.985849. With D/E = 40/60, equity beta is 1 + (1−0.6)×0.985849×40/60 = 1.262893, equity return is 9.314465%, and WACC is 7.388679%.
-
-Apply FIN.6 to an investment of 1,000 and expected after-tax operating cash flows of 556 at each of the next two year-ends, before financing payments. NPV at the constructed annual-policy rate is −1,000 + 556/1.07388679 + 556/1.07388679² = −0.13, rounded. The break-even rate is about 7.379143%. Using the earlier supplied 7.2% would give +2.48, but that earlier input does not establish the annual-policy rate for this business. Using the 6% debt return gives +19.37 and prices the wrong claim. The isolated 7.8% sensitivity gives −5.78.
-
-**Changing the financing policy.** The annual-policy valuation implies initial debt of 0.4×999.868382 = 399.947353. Now hold that same amount until final repayment in year 2, instead of resetting it in year 1. Assume the expected tax savings are 0.25×0.06×399.947353 = 5.999210 each year, priced at the debt return under the stipulated tax/loss treatment. The unlevered required return is 3% + 1×5% = 8%. APV is 556/1.08 + 556/1.08² + 5.999210/1.06 + 5.999210/1.06² = 1,002.49. NPV is +2.49. This is a finite schedule calculation; the permanent-debt factor was used only to recover the stipulated peer's business risk. If the project's debt policy is unresolved, these differing signs require a conditional recommendation or resolution of that policy before choosing on value.
-
-**Changing business risk.** Return to annual debt resetting, but use a supported unlevered beta of 1.4 for a more cyclical business. Hold the illustrative debt risk, financing share and other model assumptions fixed. Equity beta becomes 1.925786, equity return 12.628931%, WACC 9.377358%, and NPV −26.92. This adaptation requires the project's operating-risk estimate. An actual leverage change would also reopen the debt estimate. The valuation does not establish funding access or authorize investment.
-
-### FIN.5:6 - Bias-Annotation
-
-Quoted market data may be stale, incomparable or unavailable for a private corporation. A model can conceal judgment in its beta, premium or target leverage. A narrow peer set can be noisy; a broad set can describe the wrong business. Expose action-changing uncertainty instead of reporting extra decimal places.
-
-### FIN.5:7 - Conformance Checklist
-
-Do the claim, currency, inflation, tax and timing bases match? Can another analyst recover how the risk inputs and financing weights were obtained? Does a peer comparison separate operating from financing risk using its own debt policy? Does the target calculation use the target's policy and tax-shield risk? Is the tax benefit usable under the assumed conditions? Do plausible changes alter the valuation or next action? Can the reader distinguish the estimated investor return, management's chosen acceptance minimum and the terms of a borrowing offer?
-
-### FIN.5:8 - Common Anti-Patterns and How to Avoid Them
-
-Using book weights merely because they are easy to find can misstate the relevant financing mix; recover suitable values or qualify the estimate. Adding a risk premium after already making the same risk adjustment to cash flows double-counts it; identify where each effect enters. Copying a peer's equity beta into a differently financed project transfers the peer's financing risk as well as its business exposure.
-
-### FIN.5:9 - Consequences
-
-The valuation has an interpretable rate and sensitivity range. A rate range can support a robust choice or identify the uncertainty on which the choice turns. The analyst can request the particular missing input instead of substituting an unsupported corporate average; financing access still depends on the actual terms and conditions.
-
-### FIN.5:10 - Architectural Rationale
-
-The required return expresses the opportunity cost of committing capital to the valued risk. Equity holders receive what remains after senior claims, so the same business can have different equity risk under different financing. Separating business exposure from financing explains both the peer adjustment and why a low debt return cannot price the whole operation.
-
-The debt policy also determines future deductions. A fixed borrowing amount and an amount reset with business value expose those tax savings to different risks. That is why policy selection precedes beta transfer. WACC is a convenient operating discount rate when its model fits; APV keeps dated financing effects explicit when the fixed-rate representation does not. The choice depends on the financial arrangement and tax basis, not on which calculation gives the preferred NPV.
-
-### FIN.5:11 - SoTA-Echoing
-
-[OpenStax 2e's WACC treatment][OS-WACC] develops the weighted calculation and estimation uncertainty. CFA Institute's public [2026 cost-of-capital discussion][CFA-COST] emphasizes model, financing and tax choices; its [private-company discussion][CFA-PRIVATE] qualifies transfer to another valuation setting. Those public discussions frame the choice.
-
-Damodaran's historical explanations develop [benchmark matching][DAM-RF], [return inputs][DAM-INPUTS], [business-risk transfer][DAM-BETA] and [separate financing effects][DAM-APV]. Arnold, Lahmann and Schwetzler's [2017/2018 analysis][ALS-POLICY] makes the financing-policy condition operational. FIN.5 uses those model distinctions with current application data and the actual tax basis; historical quotations and numerical proxies do not establish them.
-
-### FIN.5:12 - Relations
-
-FIN.4 supplies cash flows; FIN.6–FIN.8 use matching rates. FIN.10 supplies actual financing terms, FIN.11 compares financing mixes, and FIN.12 tests access constraints. FIN.17 refreshes changed inputs; FIN.18 handles a material change in rate-estimation method.
-
-### FIN.5:End
-
-## FIN.6 - Value Capital Projects
-
-**Type:** Method
-
-**Status:** Stable
-
-### FIN.6:0 - Use this when
-
-The corporation can invest in a project and needs to know what it adds relative to the relevant alternative. Construct incremental project cash and value it on matching grounds. If sufficient cash flows and discount factors are already supplied, start with the NPV calculation. Competition for scarce capital among several projects uses the result in FIN.9.
-
-### FIN.6:1 - Problem frame
-
-The analyst values a specified project alternative against a feasible baseline. Familiarity with financial statements, compounding and present value is assumed; the construction below supplies the project-specific cash-flow choices. FIN.4 provides missing projections and reconciliations.
-
-The result is a financial assessment of incremental consequences. Operating feasibility, available funding and authorization require their own grounds.
-
-### FIN.6:2 - Problem
-
-Accounting return, payback and gross revenue can favor a project whose incremental value is negative. A project account can omit value lost elsewhere in the corporation, treat a past expense as a future payment, or assume that working capital and assets turn back into cash merely because the forecast ends.
-
-### FIN.6:3 - Forces
-
-Capture consequential cash effects without building an unnecessarily detailed model. Compare value over time while exposing uncertainty, strategic dependencies and limited funding.
-
-### FIN.6:4 - Solution
-
-1. **Choose the comparison.** Specify the project and a feasible baseline: continue, replace, defer, stop or another actual alternative. Compare both over dates that include their material consequences. Obtain adequate operating quantities, capacity and service consequences; a technically impossible plan has no actionable investment value.
-2. **Construct the difference in cash.** For each alternative, project the receipts, operating payments, taxes, investment and ending consequences at their expected dates. Use the construction below when an account supplies earnings rather than cash. Subtract baseline cash from project-alternative cash at each date. Include effects elsewhere in the corporation, including displaced business and the best feasible use of a resource committed to this project.
-3. **Match the claim and financing basis.** For an operating valuation, use after-tax cash before financing flows with FIN.5's matched valuation basis. Do not subtract new borrowing's interest and principal from cash discounted at WACC. A finite debt schedule may instead require FIN.5's separately valued financing effects. For an equity valuation, include new borrowing and subtract debt service and other prior-claim payments, with the actual financing-related tax change, then use the corresponding equity return.
-4. **Value the dated difference.** NPV is the sum of incremental cash multiplied by factors bringing it to the valuation date. With a constant annual rate r, a flow CF at year t has present value CF/(1+r)^t; include the initial outlay at t = 0. Use date-specific factors when irregular timing matters. When components need different risk bases, value them on their matched grounds before combining value differences. Separate disposal and runoff from continued operation; obtain a supported continuing value from FIN.7 when activity remains beyond the forecast.
-5. **Find what can change the answer.** Solve for a decision-changing input or examine an adverse case. A sensitivity changes one assumption; a scenario combines mutually consistent changes. Rebuild affected taxes, working capital, ending effects and, when risk or financing changes, the discount basis. Use probabilities only when they support the intended expected-value claim. A supported range that crosses the decision threshold leaves the recommendation conditional.
-6. **Use supplementary measures for their own questions.** IRR solves for a rate that makes NPV zero; payback locates recovery of the initial outlay. IRR can misrank mutually exclusive projects of different scale or timing and can be multiple or absent for unusual cash-flow signs. Ordinary payback omits time value and flows after recovery; discounted payback still omits later value. Accounting measures answer an earnings question.
-7. **Return the value and its conditions.** Include the baseline, cash and return basis, and the threshold or uncertainty that changes the recommendation. Obtain valuable exercisable flexibility through FIN.8 and interactions or capital rationing through FIN.9 when material. FIN.2 separately tests whether the payments can be funded.
-
-
-
-#### FIN.6:4.1 - Construct the project cash account
-
-
-Start with the decision the corporation can still change. A past irrecoverable study cost cancels from the comparison. Its future tax effect also cancels if both alternatives obtain it; retain a refund, deduction or other future consequence that differs. An allocated overhead cancels only when taking the project leaves the actual resource commitment unchanged. For cannibalized business, subtract the contribution lost after avoided costs, not automatically its gross revenue. For a resource with another feasible use, include the cash forgone under that use. A with/without projection already containing that loss needs no second opportunity-cost charge.
-
-A compact bridge is available when the account's only noncash charge is depreciation and the relevant taxable income is taxed at a fully usable rate τ in the same period:
-
-FCF_t = (R_t − C_t − Dep_t) × (1−τ) + Dep_t − Capex_t − (NWC_t − NWC_(t−1)).
-
-Apply it to each alternative and subtract their resulting flows. R and C are period revenue and operating cost before depreciation, Dep is the tax depreciation used in this simplified account, and Capex is the dated capital payment. NWC is the operating receivables and inventory less operating payables used in the projection; cash, debt and tax balances are outside this bridge. Its change is over time within one alternative, distinct from the comparison between alternatives. If other operating balances matter, include their cash effects explicitly.
-
-Depreciation reduces the tax base but is added back because it is not another payment for the asset. If tax depreciation, deductible costs, losses or payment dates differ from the shortcut's assumptions, replace the formula's tax charge with the actual unlevered cash-tax schedule. Obtain the applicable tax treatment and use deductions only when the corporation can realize them. Capital and working-capital payments occur when needed, including before operations begin. A direct receipt/payment forecast that already includes collections and supplier settlements needs no additional working-capital subtraction.
-
-At a finite ending, estimate realizable asset-sale proceeds, their taxes, recoverable working capital, and closure payments. Include only recovery supported by the runoff: an uncollectible receivable is not a terminal receipt. If the activity continues, its continuing value needs the investment and working capital that sustain it. Do not also liquidate those same continuing assets in a separate terminal inflow.
-
-
-
-#### FIN.6:4.2 - Make the baseline and project boundary economic
-
-
-The relevant comparison is what would happen with the action versus the attainable continuation without it. “Without” need not mean unchanged sales forever. Competitor entry, asset wear, contractual commitments and maintenance can change the baseline even if the corporation takes no new initiative. A product launch should bear the loss of existing contribution it actually causes, rather than every decline that would have occurred anyway.
-
-Use operating evidence to establish those effects. A new machine may reduce scrap, require retraining and cause a shutdown before it produces savings. Include each consequence at the time it changes money. A proposed productivity improvement is not a realized saving until the forecast explains which resource commitment, purchasing or opportunity changes. If staff time is freed but payroll and other feasible uses do not change, an allocated labor saving is not yet an incremental receipt. The operating account can still show a useful capacity gain; FIN.9 considers the value of its attainable uses.
-
-For a scarce resource, compare its feasible alternative use. Cash obtainable from selling an asset, rent from an available tenant and contribution from another use are different alternatives, not charges to stack together. Choose the relevant forgone continuation and include it once. If a with/without account already includes the alternative's lost cash, do not subtract another imputed rental or sale amount. A resource with no attainable alternative can have a low immediate opportunity cost even when its historical purchase price was high.
-
-Specify the smallest project boundary that captures consequential dependencies. Infrastructure needed by several products may require a combined investment comparison; charging its whole cost to the first proposal and ignoring the later uses can misstate the choice. Conversely, calling all hoped-for later projects part of the first one can credit benefits without their investment or feasible access. FIN.9 compares the whole combination, and FIN.8 tests the contingent later opportunity and its acquisition route.
-
-Keep the timing of the decision visible. A study already paid for can be irrelevant to the next commitment while remaining relevant to whether the corporation's whole development program is worthwhile. Ignore the sunk payment in the forward choice, but do not erase it from learning about that earlier policy. A cancellation fee, recoverable deposit or future tax consequence can still differ now even though the associated contract or expenditure began earlier.
-
-
-
-#### FIN.6:4.3 - Treat working capital, replacement and endings as dated consequences
-
-
-Working capital often has to be provided before the sales it supports. Establish the required inventory, credit sales and supplier terms, then forecast balances and their cash movements through FIN.4. For each alternative, calculate the change over time; only afterward take the difference between alternatives. A continuing increase in sales can require continuing investment in receivables and inventory, so a cash margin alone does not represent all money distributable.
-
-At startup, distinguish amounts already tied up under the baseline from extra amounts caused by the project. At shutdown, model the actual collection and settlement process. Recovering inventory, receivables and deposits can take several periods and incur losses or tax. Settling payables and closure obligations can require cash after sales stop. A terminal line equal to the opening working-capital investment is justified only when that amount is actually recoverable under the case conditions.
-
-A replacement decision includes the old asset's attainable continuation and the new asset's installation, service and disposal consequences. The old purchase cost is sunk, but sale proceeds, a changed tax payment, avoided maintenance or remaining service can matter now. An accounting write-off alone is not a cash payment; its actual tax or contractual effects may be. FIN.9 compares unequal service lives and available replacements when those choices are live.
+rvice and disposal consequences. The old purchase cost is sunk, but sale proceeds, a changed tax payment, avoided maintenance or remaining service can matter now. An accounting write-off alone is not a cash payment; its actual tax or contractual effects may be. FIN.9 compares unequal service lives and available replacements when those choices are live.
 
 When operations continue beyond the explicit forecast, value the continuing activity through FIN.7. That activity must retain the capital and working capital needed for its cash production. A liquidation recovery and a going-concern terminal value are alternative treatments of the same resources unless the valued activity explicitly excludes the assets being sold. Make the boundary clear before adding either amount.
 
@@ -313,7 +145,7 @@ Use FIN.4's operating and financial accounts to project revenue, resource costs,
 
 Capacity to distribute cash is different from a dividend already declared. A company can retain available cash, raise financing or face restrictions on transfer. Identify the ownership and access assumptions when valuing the interest, then keep the actual acquisition funding question in FIN.2 and FIN.9. Do not treat an FCFE estimate as a promise that a particular shareholder receives every modeled amount at that date.
 
-Choose the explicit horizon from the transition that must be explained. A temporary peak margin, startup loss, construction period or unusual working-capital release cannot be extended mechanically into perpetuity. Project how utilization, margins, tax use and investment requirements reach the continuing condition. The length of a standard spreadsheet is no reason to declare that transition complete.
+Choose the explicit horizon from the transition that must be explained. A temporary peak margin, startup loss, construction period or unusual working-capital release cannot be extended mechanically into perpetuity. Project how utilization, margins, tax use and investment requirements reach the continuing condition.
 
 At the transition, recover the first continuing year's cash from its operating assumptions. The final forecast year's cash may include one-time disposals, deferred maintenance or a release of working capital. Remove those effects only by supplying the continuing operation and investment that replace them. The new-capital construction below links growth to the resources required to sustain it. A zero-growth activity may still need maintenance and replacement; zero net investment is not a claim that no gross capital spending occurs.
 
@@ -483,7 +315,7 @@ The reason is replication: choose an underlying holding and borrowing or lending
 
 At an allowed early-exercise date, compare immediate exercise with the value of retaining the claim; at a date without that right, do not insert the exercise branch. For multiple periods apply the same local valuation backward under the model's trading assumptions. Intermediate distributions, exercise restrictions, transaction frictions, borrowing limits, counterparty risk or path-dependent settlement can change both the payoff and replication. Obtain a model that treats those features when they matter instead of importing the simple price unchanged.
 
-Match estimated inputs to the modeled quantity and period. Volatility of an underlying value, volatility of accounting profit and beta are different measures. An uncertainty estimate for the whole project including flexibility cannot automatically serve as the uncertainty of a fixed underlying activity to which that flexibility is then added. More finely spaced tree branches do not repair the wrong underlying definition or unavailable replication.
+Match estimated inputs to the modeled quantity and period. Volatility of an underlying value, volatility of accounting profit and beta are different measures. An uncertainty estimate for the whole project including flexibility cannot automatically serve as the uncertainty of a fixed underlying activity to which that flexibility is then added.
 
 
 
@@ -656,7 +488,7 @@ Compare value, limited capital, operating dependencies and risk concentration on
 
 Start with the corporation's choice and the work or service it must accomplish. Include continuation without new investment, and retention or return of capital through FIN.21 where relevant. A mandatory service need can make “spend nothing” infeasible while still leaving several ways to meet it. A financially attractive project can be excluded by a real capacity or permission limit. Preserve the distinction between a required constraint and a sponsor's preference.
 
-Describe each available whole alternative before ranking it. Projects may be independent, mutually exclusive, complementary or prerequisites for later work. Two projects using the same site can exclude each other; a shared facility can make the combined cost lower than the sum; a first stage can create a later choice whose value FIN.8 must establish. Names such as “strategic” or “synergistic” do not specify those relations.
+Describe each available whole alternative before ranking it. Projects may be independent, mutually exclusive, complementary or prerequisites for later work. Two projects using the same site can exclude each other; a shared facility can make the combined cost lower than the sum; a first stage can create a later choice whose value FIN.8 must establish.
 
 Recover the baseline used by each valuation. If two projects each count the full benefit of replacing the same old process, adding their NPVs double counts that improvement. If one project presumes that another has already paid for a facility, its apparent standalone value belongs to a different alternative. Rebuild the whole cash account or adjust the contributions explicitly before comparison. FIN.6 owns that cash construction; this Method owns which whole alternatives and combinations are compared.
 
@@ -893,7 +725,7 @@ Work back from the date and state in which the current proposal fails. Change th
 
 Combine terms where one instrument cannot supply the whole service. An owner contribution can absorb initial loss while a lender funds a bounded amount; a customer advance can reduce the draw needed; a lease can give access to an asset while leaving a different ownership and ending arrangement. Specify both initial money and later flows. A discount, guarantee fee or conversion right is consideration for something: account for its cost and the actual benefit it buys. Compare an adequate standard instrument before inventing a more complex combination.
 
-Find terms satisfying the connected comparisons. For example, derive the maximum service the corporation can meet under the selected protection, the amount and terms a provider will consider, and any minimum participation benefit for another party. Vary repayment dates, amount, price or rights within those bounds. If the bounds do not intersect, a more attractive presentation of the same numbers will not repair the arrangement. Change the activity or the allocation of risk, obtain a different provider, retain a conditional result, or stop. An expected-value gain can coexist with an unacceptable shortfall; retain the relevant states as well as the average.
+Find terms satisfying the connected comparisons. For example, derive the maximum service the corporation can meet under the selected protection, the amount and terms a provider will consider, and any minimum participation benefit for another party. Vary repayment dates, amount, price or rights within those bounds. If the bounds do not intersect, change the activity or the allocation of risk, obtain a different provider, retain a conditional result, or stop. An expected-value gain can coexist with an unacceptable shortfall; retain the relevant states as well as the average.
 
 Information and subsequent action can change those bounds. A lender may need evidence of a customer commitment; an investor may require an interpretable milestone before another contribution; an advance payer may need protection against diversion of its money. Specify what is observed, who can change it and what financial consequence follows. Use ECO.5 when participation, private information or incentives require construction. A covenant should address the action or exposure that makes financing difficult, with its actual information, response and cost. A metric that can be improved while destroying repayment capacity fails that purpose. An unobservable or unenforceable trigger cannot carry the claimed protection.
 
@@ -1016,7 +848,7 @@ Now suppose the customer can pay only 80 on day 90, leaving the rest late. The m
 
 A development venture needs 20 for an independent technical trial and, if the result warrants continuation, 80 for deployment. It has no dependable cash from which to promise near-term debt service. A prospective investor can accept first-stage loss for an agreed equity interest, but requires an interpretable trial result before considering the larger exposure. The useful design question is which stage and claim can attract capital now, together with what remains possible later.
 
-Construct the first 20 equity contribution, the interest it buys, the permitted use, the trial result and the consequences of stopping. Then compare two later-capital terms. In one, the investor may consider a further investment after the trial but makes no later funding commitment. In the other, an enforceable commitment supplies 80 when the stated, observable conditions are met, with the later price or share-allocation rule already specified. The second transfers more future funding exposure to the investor and may require different ownership or control terms. The venture must compare that cost with the useful continuation it obtains. Neither party can assume that the other will accept the more protective version at the first version's price.
+Construct the terms for the first 20 equity contribution: the interest it buys, the permitted use, the trial result needed for continuation and the consequences of stopping. Then compare two later-capital terms. In one, the investor may consider a further investment after the trial but makes no later funding commitment. In the other, an enforceable commitment supplies 80 when the stated, observable conditions are met, with the later price or share-allocation rule already specified. The second transfers more future funding exposure to the investor and may require different ownership or control terms. The venture must compare that cost with the useful continuation it obtains. Neither party can assume that the other will accept the more protective version at the first version's price.
 
 A successful technical trial does not establish demand or profitable deployment. Keep any remaining commercial conditions and the investor's actual rights. With the first term, FIN.8 can value the venture's opportunity to seek further finance, but FIN.2 cannot count the 80 as committed money. With the second, verify the commitment's availability in the state where the trial passes and bring its resulting ownership and service conditions into FIN.7 and FIN.9. If no later financing is attainable, the first stage may still be worthwhile for its own reusable result or may be rejected. The full development plan remains conditional rather than silently financed by optimistic future receipts.
 
@@ -1062,7 +894,7 @@ The corporation must choose or reconsider its mix of debt, equity and other fina
 
 ### FIN.11:1 - Problem frame
 
-The object is a financing mix for the corporation or a specified financing need. Its usefulness depends on the operating assets, obligations and adverse states it must support. This method does not establish a universal optimal debt ratio.
+The object is a financing mix for the corporation or a specified financing need. Its usefulness depends on the operating assets, obligations and adverse states it must support.
 
 ### FIN.11:2 - Problem
 
@@ -1136,7 +968,7 @@ Compare immediate and staged transitions when both are possible. Immediate chang
 
 A debt-to-value target creates a consistency question when value itself changes with the financing choice. Solve or iteratively reconcile the proposed debt amount, resulting claims, qualified valuation and target weights. Do not combine an old equity market value with new debt and declare the target attained if the transaction changes equity value. Actual execution amounts and institutional ratio tests still use their own definitions.
 
-Return a preferred policy or set of acceptable policies with a funded transition and the trade-offs that justify it. A range can be appropriate when several policies have similar supported value and different resilience. Explain why a proposed increase or reduction is worthwhile and what new evidence would change that answer. The output supports a financing decision; it does not require perpetual adherence to a single numerical ratio regardless of conditions.
+Return a preferred policy or set of acceptable policies with its planned transition, funding conditions and the trade-offs that justify it. A range can be appropriate when several policies have similar supported value and different resilience. Explain why a proposed increase or reduction is worthwhile and what new evidence would change that answer. The output supports a financing decision; it does not require perpetual adherence to a single numerical ratio regardless of conditions.
 
 ### FIN.11:5 - Archetypal Grounding
 
@@ -1157,7 +989,7 @@ The 40 loan pays interest 2.4 each year and saves tax 0.6 each year, so the savi
 | Debt 40 | 200 | 1.12 | 0.20 | 0.20 | 200.72 |
 | Debt 80 | 200 | 3.72 | 5.00 | 0.50 | 198.22 |
 
-The smaller debt has the highest value among these alternatives on the supplied grounds. If it fails the separate dated service or consent conditions, that does not make it available merely because its value is highest. If the larger policy's additional loss falls below about 2.50, with all other grounds retained, its value exceeds the smaller policy's value. That threshold identifies the consequential disputed estimate; extra decimal precision in the debt ratio would not settle it.
+The smaller debt has the highest value among these alternatives on the supplied grounds. If it fails the separate dated service or consent conditions, that does not make it available merely because its value is highest. If the larger policy's additional loss falls below about 2.50, with all other grounds retained, its value exceeds the smaller policy's value. That threshold identifies the consequential disputed estimate.
 
 This comparison is of total value before allocation to claims. Deriving old owners' wealth after an issue, repayment or payout requires the actual proceeds and ownership treatment. Subtracting all new principal as an additional resource loss here would misrepresent the borrowing; ignoring its claim when subsequently deriving equity value would be the opposite error.
 
@@ -1420,7 +1252,7 @@ Determine whether the apparent surplus is temporary, recurring or a liquidation 
 
 Give retained money a proposed use and timing. Compare worthwhile investment, repair of an exposed financing position, protection against a relevant cash shock and return to owners. FIN.9 compares capital uses; FIN.11 evaluates financing changes; FIN.8 can value a specific contingent opportunity or access when its grounds are established. An unspecified possibility of future growth is not itself a measured gain from holding every available unit of cash.
 
-Retention has value when it enables an otherwise unavailable worthwhile action or avoids a supported financing or distress cost. It also has cost if money earns less than its opportunity cost, permits poor investments or is held where the intended owners cannot use it. These reasons call for an explanation of the amount retained. Neither “cash is safe” nor “shareholders want cash” determines the choice.
+Retention has value when it enables an otherwise unavailable worthwhile action or avoids a supported financing or distress cost. It also has cost if money earns less than its opportunity cost, permits poor investments or is held where the intended owners cannot use it. These reasons call for an explanation of the amount retained.
 
 Assess the prospective opportunities rather than mechanically extrapolate a historical accounting return. A company that invested well in the past can now face weak opportunities, while a new project can differ from the existing business. Use qualified prospective comparisons on consistent grounds. If the amount worth retaining is uncertain, state a conditional range and the evidence or action that would release the remainder.
 
@@ -1573,7 +1405,7 @@ Diagnose the financial mechanism of distress. A viable operation with a concentr
 #### FIN.22:4.2 - Build whole routes with attainable operating changes
 
 
-Construct the alternatives appropriate to the debtor and its creditors: an agreed extension, reduced or converted claims, new money, operating restructuring, asset or business sale, and an available formal or exit route. The alternatives may combine these moves. Their labels are insufficient; state the payments, asset use, financing and claim treatment that make each route different.
+Construct the alternatives appropriate to the debtor and its creditors: an agreed extension, reduced or converted claims, new money, operating restructuring, asset or business sale, and an available formal or exit route. The alternatives may combine these moves. State the payments, asset use, financing and claim treatment that make each route different.
 
 For continuation, obtain a credible operating plan with the changes needed to restore supportable cash. Include transition spending, customer and supplier response, maintenance and later investment. Forecast what happens if the changes arrive late or achieve less than intended. The financial Method tests those consequences; it does not invent a turnaround capability merely because the spreadsheet needs higher margins.
 
@@ -1791,7 +1623,7 @@ Stress causes shared by several members as well as a local failure: the same cus
 
 Sequence the actual changes: commitments and consents, any entity or account establishment, security releases, new funding, internal transfers and repayment of old claims. Include fees, temporary double funding, trapped balances and the service needed during transition. Use FIN.10:4.1.3 when conditions must close together. A sound final structure can remain unreachable if the old lender must be paid before new money can become available.
 
-Return the proposed arrangement, its reason, participant consequences, funded transition and outstanding conditions. Name the first authorized useful action and what remains conditional. FIN.15 executes the selected transactions; FIN.19 obtains any changed allocation or execution arrangement. A new loan does not automatically require a new department, and centralized payment work does not automatically require centralized borrowing.
+Return the proposed arrangement, its reason, participant consequences, a transition plan and any outstanding funding or other conditions. Name the first authorized useful action and what remains conditional. FIN.15 executes the selected transactions; FIN.19 obtains any changed allocation or execution arrangement. A new loan does not automatically require a new department, and centralized payment work does not automatically require centralized borrowing.
 
 Reopen the affected relation when activity, ownership, a member's cash horizon, restrictions or provider access changes. FIN.17 updates the accounts and FIN.11 reconsiders a materially changed financing policy. Retain unaffected contracts and valid forecasts. Stop design when an adequate existing arrangement or one supported proposal answers the receiving decision; additional structural complexity requires a financial gain that justifies its cost.
 
@@ -1811,7 +1643,7 @@ Change one premise: A must be able to make an additional payment of 25 on day 30
 
 In a separate simplified recovery case, parent P owns all of subsidiary S. S has assets realizing 80 and existing external claims of 60; P has no other asset and owes 30 externally. The stipulated ranking pays S's creditors before distributing the residual to P, with no taxes or process costs. S's creditors receive 60, P receives 20, and P's creditor recovers only 20 of its 30. Group assets of 80 and debt of 90 do not tell that creditor's answer.
 
-For comparison, suppose the new 30 had instead been borrowed directly by S and ranked equally with the existing 60 against that same 80. The stipulated pro-rata recovery would be 30/90 × 80 = 26.67 for the new lender and 53.33 for the existing creditors. Location and rank have changed the distribution. The existing creditors' worse recovery is a reason to inspect their restrictions and required consent, not an available free benefit to P. A guarantee or security package would require its own claim and recovery construction; adding a label cannot select the result.
+For comparison, suppose the new 30 had instead been borrowed directly by S and ranked equally with the existing 60 against that same 80. The stipulated pro-rata recovery would be 30/90 × 80 = 26.67 for the new lender and 53.33 for the existing creditors. Location and rank have changed the distribution. The existing creditors' worse recovery is a reason to inspect their restrictions and required consent, not an available free benefit to P. A guarantee or security package would require its own claim and recovery construction.
 
 #### FIN.23:5.2 - Distinguish seasonal pooling from permanent capital
 
@@ -2055,7 +1887,7 @@ The corporation can decide which exposure needs protection, funding or acceptanc
 
 ### FIN.13:10 - Architectural Rationale
 
-Exposure begins with what changes for the corporation. Separating sensitivity, collection and settlement makes measures useful for action without demanding a universal risk model.
+Exposure begins with what changes for the corporation. Separating sensitivity, collection and settlement makes measures useful for action.
 
 ### FIN.13:11 - SoTA-Echoing
 
@@ -2213,7 +2045,7 @@ Four available alternatives are left unhedged, a physical forward sale of 100 at
 
 Each forward result follows Q × S + h × (0.90 − S). For example, with collection 60 and spot 1.00, the forward for 100 requires buying 40 for 40, then delivering 100 for 90, leaving net current home cash 50. The smaller forward uses the 60 received and pays 54. The put expires without payoff, so selling the 60 at spot and subtracting its earlier premium gives total cash contribution 58.
 
-Suppose the stated objective is a net cash contribution of at least 55 across these four cases, after the protection premium. Only the put meets that objective among the four alternatives. That is a conditional selection, not universal superiority: its premium of 2 must be payable now, and the forward purchase may require interim funding. If only 1 is available for the premium and no further money is obtainable, the put is not feasible. The comparison then returns the need to change the objective, obtain a different attainable arrangement or change the underlying exposure.
+Suppose the stated objective is a net cash contribution of at least 55 across these four cases, after the protection premium. Only the put meets that objective among the four alternatives. Its premium of 2 must be payable now, and the forward purchase may require interim funding. If only 1 is available for the premium and no further money is obtainable, the put is not feasible. The comparison then returns the need to change the objective, obtain a different attainable arrangement or change the underlying exposure.
 
 With zero collection and spot 1.00, the put pays nothing and the total contribution is −2. The four-case selection therefore does not protect against complete nonpayment. A guarantee or collection response has a different covered event and must be assessed on its actual terms. A cash-settled option also does not automatically reduce its notional when collection falls: the proposed 100 remains a separate position. If it is no longer appropriate, reconsider it with the outstanding claim and available modification terms.
 
@@ -2696,11 +2528,11 @@ The receiver may prefer a simple affirmative answer, and the adviser may suppres
 
 ### FIN.16:7 - Conformance Checklist
 
-Can the receiver identify the recommended action, reason, relevant alternative and condition that changes it? Do the financial results share compatible grounds? Is any new evidence request tied to a possible changed action? Are advice, decision and execution kept distinct?
+Can the receiver identify the recommended action, reason, relevant alternative and condition that changes it? Do the financial results share compatible grounds? Is any new evidence request tied to a possible improvement in the receiving action or warranted reliance? Are advice, decision and execution kept distinct?
 
 ### FIN.16:8 - Common Anti-Patterns and How to Avoid Them
 
-Ending with “more analysis is needed” without a choice-changing question leaves no next useful move; name the required answer. Reporting only NPV hides funding conditions; state the material ones. Treating a recommendation as authorized action claims an effect it does not supply.
+Ending with “more analysis is needed” without a question that could improve the action or warranted reliance leaves no next useful move; name the required answer. Reporting only NPV hides funding conditions; state the material ones. Treating a recommendation as authorized action claims an effect it does not supply.
 
 ### FIN.16:9 - Consequences
 
@@ -2708,7 +2540,7 @@ The receiver can act on a supported result or pursue a bounded missing fact. The
 
 ### FIN.16:10 - Architectural Rationale
 
-Advice becomes useful through its relation to a receiving choice. Its form and length follow that use, rather than a universal reporting package.
+Advice becomes useful through its relation to a receiving choice. Its form and length follow that use.
 
 ### FIN.16:11 - SoTA-Echoing
 
@@ -2946,7 +2778,7 @@ The six steps below provide a short route when the necessary financial grounds a
 2. Compare genuinely different variants, including continued use or a smaller repair. Recover the relevant current professional or research contribution and its conditions; a task syllabus establishes repertoire, not method effectiveness.
 3. Choose a comparison appropriate to the claim. For forecasting, use information available at the forecast date and periods withheld from method selection when estimating predictive performance. Include the errors that change cash or action, not only an aggregate fit measure. For valuation or exposure, compare assumptions, limiting cases and decision reversals on the relevant objects.
 4. Include implementation, data, explanation, review, runtime and participant burdens. If a further trial could change the choice, compare its attainable value with its whole cost and delay using [FPF C.11.DUA][DUA] as needed.
-5. Select the method, qualify its narrower use, propose a bounded trial or continue the supported method. Preserve unresolved claims instead of calling the new method universally superior.
+5. Select the method, qualify its narrower use, propose a bounded trial or continue the supported method. Preserve unresolved claims.
 6. Make the selected change usable in the actual finance procedure and explain when to reopen it. FIN.17 updates the affected models; FIN.20 addresses transmission and continued use when those become the problem.
 
 
@@ -3046,7 +2878,7 @@ Reopen on a supported new failure, a changed business or provider condition, or 
 
 ### FIN.18:5 - Archetypal Grounding
 
-In a constructed comparison, a cash forecast triggers action when predicted closing cash is below a reserve of 5. Four withheld periods have actual closing cash 20, 2, −8 and 15. Method A predicts 18, 12, 4 and 16; method B predicts 16, 3, −3 and 13 using only information available at each forecast date. A flags the third shortage but misses the second; B flags both. The comparison identifies a useful difference for liquidity action. Four illustrative cases do not establish general superiority. If B requires a costly new daily data collection, a bounded trial must compare avoided funding failures and unnecessary actions with that burden; the action-changing question is specific enough to decide whether the trial is worth doing.
+In a constructed comparison, a cash forecast triggers action when predicted closing cash is below a reserve of 5. Four withheld periods have actual closing cash 20, 2, −8 and 15. Method A predicts 18, 12, 4 and 16; method B predicts 16, 3, −3 and 13 using only information available at each forecast date. A flags the third shortage but misses the second; B flags both. The comparison identifies a useful difference for liquidity action. Four illustrative cases do not establish general superiority. If B requires a costly new daily data collection, compare avoided funding failures and unnecessary actions with that burden using adequate available grounds. Use a bounded trial when its attainable answer justifies its cost and delay.
 
 
 
@@ -3085,7 +2917,7 @@ Make that selection obtainable before the first payment day. The existing author
 
 Now exercise the unknown-outcome branch. The imported instructions receive no usable response at 09:40. The operator preserves their identities, continues to reserve cash for their possible execution and inquires; the silence does not establish failure. Suppose that by 10:00 the provider confirms all twenty unexecuted instructions cancelled and unable to execute later. The unchanged payment source can then be entered manually, separately approved and submitted by 11:40, leaving cash 28 after settlement and charges. In this case a cancelled import incurs no fee. This is a feasible fallback because both the original instructions' status and the remaining time are known. For a partial result, retain settled amounts and establish the status of each remaining instruction. Replace only a supported unpaid amount whose original instruction can no longer execute. If status is still unknown at 10:20, the full 100-minute manual route can no longer be promised before cutoff. Return the threatened receipt deadline and obtainable recovery to the decision owner; do not send the original total again.
 
-The example's times, charges and provider responses are stipulated comparison premises. They do not demonstrate live reliability or how often exceptions consume the apparent saving. If that uncertainty can change adoption, an authorized bounded trial must observe ordinary and recovery work as well as payment results. If only one use remains, import instead requires 160 person-minutes against 100; a fee saving of 1 does not meet the stated capacity-release aim, so retain the incumbent. Reopen the selected procedure when the repeated-use horizon, mandate, provider support or usable fallback changes.
+The example's times, charges and provider responses are stipulated comparison premises. They do not demonstrate live reliability or how often exceptions consume the apparent saving. If a trial is warranted to resolve that adoption uncertainty, observe ordinary and recovery work as well as payment results under the actual authorization. If only one use remains, import instead requires 160 person-minutes against 100; a fee saving of 1 does not meet the stated capacity-release aim, so retain the incumbent. Reopen the selected procedure when the repeated-use horizon, mandate, provider support or usable fallback changes.
 
 ### FIN.18:6 - Bias-Annotation
 
@@ -3208,7 +3040,7 @@ If no participant can settle the cross-unit choice in time, identify the missing
 
 Compare arrangements that change those relations in different ways. One may centralize the exceptional allocation while retaining local forecasts and routine payments. Another may grant bounded envelopes whose combined limits fit the common constraint. A third may centralize execution to obtain service efficiency while leaving the underlying commercial decision local. Additional committed finance can change the constraint without changing decision rights, but it also creates cost, service and permission requirements. These alternatives are meaningful only with actual obtainable conditions.
 
-For each arrangement, explain who obtains the necessary information, who can commit which funds, when another participant must be involved and what happens when the condition fails. Include the result expected from an external provider. A title such as “cash owner” or “business partner” does not answer all those questions. Use OCE for a needed change to positions, assignments or enabling authority; FIN.19 supplies the financial problem and the arrangement comparison that the organizational work must address.
+For each arrangement, explain who obtains the necessary information, who can commit which funds, when another participant must be involved and what happens when the condition fails. Include the result expected from an external provider. Use OCE for a needed change to positions, assignments or enabling authority; FIN.19 supplies the financial problem and the arrangement comparison that the organizational work must address.
 
 A common system can support an arrangement without determining it. Installing a treasury platform does not decide which subsidiary must release a balance or who may change an investment commitment. Conversely, a supported arrangement can sometimes work with the existing tools. Compare the information and action the system would make possible, the necessary operating work and the fallback if the provider or connection fails.
 
@@ -3221,7 +3053,7 @@ Distinguish this work arrangement from the financial relations it administers. I
 #### FIN.19:4.6 - Compare the burden that each remedy moves
 
 
-Trace a local gain to its other consequences. Centralization may reduce duplicated bank negotiations while increasing waiting time for local exceptions. Decentralization may preserve customer knowledge while requiring a dependable way to enforce a group funding limit. Faster execution can increase the burden on reconciliation or create concentrated dependence on one provider. The relevant comparison follows those effects rather than the visual simplicity of an organization chart.
+Trace a local gain to its other consequences. Centralization may reduce duplicated bank negotiations while increasing waiting time for local exceptions. Decentralization may preserve customer knowledge while requiring a dependable way to enforce a group funding limit. Faster execution can increase the burden on reconciliation or create concentrated dependence on one provider.
 
 Count recurring work as well as initial transition. Who prepares the additional forecast, resolves discrepancies and responds when a report is late? Which operating decisions wait while that happens? Is local detail lost, or can the central receiver request it when it changes the choice? A proposal that saves central effort by requiring every small unit to submit an elaborate daily model may be disproportionate to the financial use.
 
@@ -4400,7 +4232,7 @@ State the matter or recurring class of matters, the expected oversight result an
 
 Where alternatives are permitted, compare the existing board arrangement, a repaired committee, focused specialist support and a new standing or temporary committee. For a single acquisition, a temporary arrangement may be sufficient. A recurring audit responsibility may require a standing body under the applicable rules.
 
-Return early if the current arrangement can supply the result under adequate conditions. A committee's fashionable name is not a reason to create one.
+Return early if the current arrangement can supply the result under adequate conditions.
 
 #### CGOV.5:4.2 - Define remit and relation to the responsible organ
 
@@ -4903,7 +4735,7 @@ In a constructed payment operation, a clerk can change a supplier's bank details
 
 Adding a third amount approval leaves that exposure. The selected control instead confirms a bank-detail change through a previously established supplier contact and separates that confirmation from release of the payment. The confirmer needs the established contact information and authority to hold the change; the releaser needs the confirmed result.
 
-A walkthrough reveals that confirmation uses the new contact number entered from the same change request. The confirmer could therefore reach a destination supplied by the unverified instruction. The team restores use of the previously established supplier contact and protects its update route before relying on the control. After implementation, observed operation can support the bounded claim that this route is used; it does not prove immunity to every fraud or collusion.
+A walkthrough reveals that confirmation uses the new contact number entered from the same change request. The confirmer could therefore reach a destination supplied by the unverified instruction. The team restores use of the previously established supplier contact and protects its update route before relying on the control. After implementation, observed operation can support the bounded claim that this route is used.
 
 #### CGOV.9:5.2 - Detection after the useful response window
 
@@ -6320,8 +6152,6 @@ Three relations help the reader use this arrangement accurately.
 
 **A repertoire** makes methods available for different situations. It does not require all of them on every occasion. CUST.7 can justify continued bespoke work with no common development. CUST.8 can manage retirement without a new field probe. A supported configuration can finish the customer case without a new family.
 
-The large Method remains useful even when its operations are familiar. It provides the joins, simultaneous conditions, branch choices and returns that would otherwise have to be invented for each case. A list of supplying patterns does not supply those joins.
-
 ## CUST.Reference:4 - Make the Whole Arrangement Work
 
 Customer usefulness, common reuse, current service, resources and permission constrain one arrangement. Individually plausible contributions can be impossible together. A customer may accept an outcome target, engineering may produce a working component and accounting may show an attractive unit cost, while the only qualified specialist is already committed elsewhere. The joined promise remains unavailable until that conflict is resolved.
@@ -6413,8 +6243,6 @@ The additional work should be proportional to the live decision. A sufficient ex
 One framework serves the connected field because the local/shared decisions repeatedly constrain one another. Splitting customization from productization would put their joins back into each practitioner's private work. Placing all of the account inside Marketing, Systems Engineering or Operations would obscure the other receiving decisions; those frameworks supply Methods at their own scopes.
 
 CUST.1 constructs a compatible continuation through decisions, intermediate results, joint conditions and returns. CUST.2 through CUST.8 retain independent working problems and reusable results. This allows convenient large use and flexible smaller use at the same time.
-
-Known operations can form a useful new composite Method when their connection changes the first useful action or removes substantial private reconstruction. The supplying frameworks contribute results to this field; their disciplines are not all constituents of CUST.
 
 A direct supplier is the better entry when its complete result answers the current question. Use SYSE.8 for an integrated offering/provider concept, IS.3 for constructing implementation support, or MA.8 for customer and product economics when no additional CUST join is missing. CUST explains when those results must be connected to local variation, a common family and continuing obligations.
 
@@ -6650,7 +6478,7 @@ A fixed sequence would reopen settled questions and delay urgent responses. Pure
 
 ### CUST.1:11 - SoTA-Echoing
 
-The useful source line combines service productization, bounded solution spaces and continuing field/product learning. Compared with “standardize everything” or “let field teams solve each case,” it preserves explicit variation, assistance and a path back to common development.
+The useful source line combines service productization, bounded solution spaces and continuing field/product learning.
 
 Wirtz and colleagues' conceptual account of service productization supports defining and systematizing an offering; Salvador, de Holan and Piller's mass-customization account adds solution-space development, robust processes and choice navigation. CUST adapts those contributions and combines them with the full Management, Engineering and Implementation Facilitation methods named above.
 
@@ -6741,7 +6569,7 @@ Then distinguish three choices:
 
 These choices can coexist. A common adapter does not remove a local operating change; a repeatable service can include specialist help; a partner can deliver either a common or bespoke contribution. They are not rungs of a maturity ladder.
 
-For a candidate common change, identify the property or operation expected to transfer and the difference that could defeat it. Send that question to CUST.3 with the recovered cases and their limits. For a known permitted variation, send the actual fit question to CUST.4. For an unresolved causal or transfer question, ask CUST.5 for a discriminating answer. Do not use a route label as that answer.
+For a candidate common change, identify the property or operation expected to transfer and the difference that could defeat it. Send that question to CUST.3 with the recovered cases and their limits. For a known permitted variation, send the actual fit question to CUST.4. For an unresolved causal or transfer question, ask CUST.5 for a discriminating answer.
 
 #### CUST.2:4.5 - Recombine the decisions around the customer result
 
@@ -6829,7 +6657,7 @@ CUST.2 can be used independently or as the difference-recovery constituent of CU
 
 Use this method when several local solutions suggest a common contribution, when a current family has accumulated exceptions, or when a new offering needs a deliberate range of variation. The input may be completed cases, qualified component results or explicit prospective cases; their evidence status must remain distinguishable.
 
-The first move is to compare the result and the conditions that make it obtainable, then propose what must remain invariant and what may vary. A list of similar requests, a shared codebase or a productization gate does not construct that family.
+The first move is to compare the result and the conditions that make it obtainable, then propose what must remain invariant and what may vary. A list of similar requests or a shared codebase does not construct that family.
 
 Keep a one-off solution local when there is no useful, supported common contribution. A known adequate family can be used directly through CUST.4.
 
@@ -6908,7 +6736,7 @@ For a changed delivery or outcome model, receive the integrated concept from [SY
 
 #### CUST.3:4.7 - Decide what becomes supported and keep the reason revisable
 
-Admit the common contribution only when its result, applicable members, variations, provision, permissions and ongoing responsibilities fit together. The decision can instead require a narrower family, a separately funded investigation, a local service or no change. A gate is the point at which these constructed grounds are judged; it is not a substitute for them.
+Admit the common contribution only when its result, applicable members, variations, provision, permissions and ongoing responsibilities fit together. The decision can instead require a narrower family, a separately funded investigation, a local service or no change.
 
 Identify the common owner and any local owner by their actual responsibility, not merely repository access. Give future users enough explanation to recognize membership and return an exception. CUST.4 provides the choice method and CUST.8 the change method.
 
@@ -6931,8 +6759,6 @@ For a physical test-bench family, a common base and interchangeable measurement 
 ### CUST.3:6 - Bias-Annotation
 
 Family construction can favor the provider's convenience over meaningful customer differences. Test invariants against the intended result, not only common implementation. Conversely, customer-specific wording can conceal a useful common method.
-
-The constructed cases illustrate how to distinguish supported members from excluded cases.
 
 ### CUST.3:7 - Conformance Checklist
 
@@ -7958,8 +7784,6 @@ The sixteen contributions are related by the results they supply. Four publicati
 The asset's functional dependencies, the portfolio allocation, the team calendar, configuration evidence and actual authority are different structures related through identifiable assets, services and decisions. A single decomposition loses some of those relations. [FPF A.22](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a22---structure-and-structural-views-struct-cal) gives guidance for selecting the constituents, actual relations and constraints needed for a particular structural question. [FPF C.32.MWA](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwa---synthesize-an-architecture-account-of-methods-and-their-use) helps combine contributions from the different structures needed for the practice.
 
 Maintenance can fully answer a maintained-functioning question for one asset or a fleet. EAM adds the question of value among asset options, including for one asset. Operations Management supplies a qualified account of service, demand, operating capability or coordination where needed. Systems Engineering supplies an applicable functional alternative or configuration account. EAM uses those results for the asset choice.
-
-This division avoids three losses. A portfolio-only language would exclude the D comparison. A maintenance-only language would leave its common-horizon value question unanswered. A universal financial score would conceal ineligible service, engineering or authority conditions.
 
 **Constituent actions in ongoing work.** While assessing an asset's service capability, interpreting a condition reading can constitute part of that assessment, and the assessment can constitute part of an ongoing renewal comparison. A changed service requirement can make a formerly acceptable reading inadequate for the comparison. The team needs the measurement interpretation and service reasoning that connect the reading to the decision. [EAM.6](#eam6---assess-asset-capacity-resilience-and-interdependence) develops the capability question, and [EAM.10](#eam10---compare-engineered-asset-portfolio-combinations) retains the shared operating, financial and specialist constraints on the combination. If these connections are unclear, use [FPF B.1.5.EW](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b15ew---recover-how-constituent-actions-enact-encompassing-work) to recover how the reading interpretation participates in the ongoing assessment and renewal comparison, and which constituent operations the team must perform or obtain. Carry the conditions of the larger work through those connections: merely supplying a result for later use does not make an action part of that ongoing work. A good local condition result leaves the whole renewal choice open.
 
@@ -9050,7 +8874,7 @@ NIST HB135e2025, chapters 4, 7 and 8, supplies common-period costing, comparison
 
 Enumeration fits a small indivisible shortlist because every permissible combination and exclusion can be inspected. Independent ranking is defensible only when the relevant choices and consequences are independent and the allocation rule fits the constraints. The value-per-capital ranking in [FIN.9](CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin9---compare-capital-investments-and-allocations) requires divisible, linearly scalable investments and one initial capital limit; indivisibility, minimum scale, interactions or later funding needs can defeat it. These conditions do not hold merely because each asset has a score.
 
-An optimizer can help when enumerating a larger set becomes burdensome, provided the actual selection rules, interactions, dates and criteria can be represented. If a consequential relation remains unqualified, retain that uncertainty or obtain the missing result. Solver precision supplies no missing alternative or engineering support.
+An optimizer can help when enumerating a larger set becomes burdensome, provided the actual selection rules, interactions, dates and criteria can be represented. If a consequential relation remains unqualified, retain that uncertainty or obtain the missing result.
 
 ### EAM.10:12 - Relations
 
@@ -9314,7 +9138,7 @@ Recover the actual arrangement needed for that result: participating people and 
 
 Compare plausible alternatives for the arrangement. These might include retaining the current arrangement, repairing one information correspondence, changing a responsibility, providing a capability, altering a decision interface or replacing a tool. Explain what each alternative would mean for the needed result and what it moves elsewhere.
 
-Include the whole burden: design, access, migration, training, disruption, operation and maintenance of the changed arrangement. Preserve applicable authority and obligations. Obtain the arrangement or trial decision from the person authorized to make it.
+Include the whole burden: design, access, migration, training, disruption, operation and maintenance of the changed arrangement. Preserve applicable authority and obligations. Obtain any decision needed to implement the proposed change or trial from the person authorized to make it.
 
 Recommend retention or a change whose expected result meets the stated need and whose supported gain warrants its whole burden. Compare adequate alternatives under the relevant priorities, retaining unresolved trade-offs for the person who can decide them. If the cause is uncertain and can alter the choice, obtain the worthwhile discriminating evidence. A conditional recommendation or authorized bounded attempt can be the useful result. If an obvious correctable mismatch already explains the difficulty, give the bounded repair decision without demanding a whole-system study.
 
@@ -9413,7 +9237,7 @@ Keep the applicable repertoire and its reconsideration conditions discoverable t
 
 For CityWater, consider the candidate rule “fund the highest-condition-priority asset first, using its individually preferred option.” A priority order D, C, A, B would allocate 3 to D replacement, 3 to C modification and 2 to A refurbishment, exhausting the capital before B's required option. The rule fails to supply the needed four-station programme under the declared conditions.
 
-Combination comparison instead finds FFMK within capital and service constraints. This desk case establishes the limitation of the priority rule for this problem and supplies a supported present answer. It does not establish that a new tool improves every real investment decision.
+Combination comparison instead finds FFMK within capital and service constraints. This desk case establishes the limitation of the priority rule for this problem and supplies a supported present answer.
 
 For repeated use, practitioners can compare the techniques on representative cases with the same available inputs, recording unmet constraints, decision differences and total analysis effort. A bounded trial is useful when those real-use consequences can change adoption. Adding a more complex optimizer to a sixteen-combination problem needs a gain beyond producing the same answer.
 
@@ -9794,7 +9618,7 @@ Second, construct evidence of achievement in GOALS.2. Asking how a result would 
 
 Third, determine reliance and make the demands fit together. An ambition invites a worthwhile search beyond the current expectation; a forecast describes what is expected under stated conditions; a commitment establishes what another participant may rely on under its actual agreement. GOALS.3 combines these meanings with current service, material dependencies and shared capacity. A goal that needs unavailable complements returns for construction, changed scope or an explicit unresolved condition. Lowering a forecast does not perform any of those changes.
 
-Fourth, people and agents carry out subject work. GOALS.6 helps a person connect an adopted aim to suitable action, competing aims and assistance. GOALS.7 does the corresponding assignment and continuation work for an AI system under its actual capabilities and authority. The subject methods produce the result: a good goal does not manufacture a repair technique, a research answer or a learning opportunity. [C.39 in FPF](../../FPF-Spec.md) develops a missing way of working. [HCD](<../Human Capability Engineering DPF Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md>) supplies development of a human contribution when that is needed.
+Fourth, people and agents carry out subject work. GOALS.6 helps a person connect an adopted aim to suitable action, competing aims and assistance. GOALS.7 does the corresponding assignment and continuation work for an AI system under its actual capabilities and authority. The subject methods produce the result. [C.39 in FPF](../../FPF-Spec.md) develops a missing way of working. [HCD](<../Human Capability Engineering DPF Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md>) supplies development of a human contribution when that is needed.
 
 Fifth, GOALS.4 connects observation to diagnosis and a warranted continuation. It uses [C.43](../../FPF-Spec.md), which already supplies the full connection of observation, choice and action. The domain addition here concerns which goal-related meaning changes: a forecast, a means hypothesis, an achievement test, a resource allocation, an aspiration or a commitment. An adverse observation can leave the goal sound; a goal can become obsolete while every indicator is green.
 
@@ -9931,7 +9755,7 @@ The expected practical gain is a better-founded next action: a useful target, an
 
 Correct use leaves material criteria, reliance, dependencies and returns intelligible to those who need them. The arrangement should expose what a consequential change would reopen and who can act. It should preserve actual unfinished work, permitted exceptions, protected conditions and the evidence limits of any stronger claim. These questions can be answered in existing work products and conversations. A separate comprehensive goal register is useful when continuity or coordination needs it, rather than an automatic requirement for every task.
 
-The recurrent failures addressed here have concrete consequences: activity KRs conceal a missing result; unqualified stretch defeats reliance; a hidden shared-resource conflict makes a promise infeasible; a score average hides a mandatory failure; opaque personnel use makes a developmental conversation misleading. Their repairs occur at the affected relation. Suitable uncomplicated work remains uncomplicated.
+The recurrent failures addressed here have concrete consequences: activity KRs conceal a missing result; unqualified stretch defeats reliance; a hidden shared-resource conflict makes a promise infeasible; a score average hides a mandatory failure; opaque personnel use makes a developmental conversation misleading. Their repairs occur at the affected relation.
 
 Evidence of successful local use supports that use. Measured improvement in organizational performance, human capability, well-being or AI reliability requires evidence for that claim and setting. Existing sufficient evidence can be used directly; a new experiment is selected only when a consequential unresolved question warrants it. Material changes in tools, terms, data or source findings reopen the corresponding applications, not every unaffected method.
 
@@ -10026,7 +9850,7 @@ The next actor receives a meaningful task or an exact construction question. Unc
 
 ### GOALS.1:10 - Architectural Rationale
 
-The method starts with result and reliance because a polished target cannot settle either. It draws on general control and existing operating goal construction, then supplies the cross-domain distinction needed when delivery, inquiry and development coexist. A numerical target with a relevant deadline can be sufficient once those meanings are settled; it is a poor substitute for settling them.
+The method starts with result and reliance. It draws on general control and existing operating goal construction, then supplies the cross-domain distinction needed when delivery, inquiry and development coexist. A numerical target with a relevant deadline can be sufficient once those meanings are settled; it is a poor substitute for settling them.
 
 ### GOALS.1:11 - SoTA-Echoing
 
@@ -10079,7 +9903,7 @@ For an OKR, test two questions separately: is the objective worth pursuing, and 
 
 Explain how the KRs combine. Some are jointly necessary conditions; some express independent contributions; others are alternatives or diagnostic signals. A mandatory privacy, safety or contractual condition retains its force even when other scores are high. Average scores can summarize a defined compensable set, but an average must not decide a claim whose logic is conjunctive. Keep this decision visible when a tool offers averaging by default.
 
-Then test an unfavorable case. Could the objective be achieved by another sound means while a proposed KR fails? If so, decide whether that KR expresses a necessary outcome, an independently wanted result or a chosen means that should remain revisable. The result is a defensible construction under its conditions, not a universal causal guarantee that meeting any selected numbers produces the benefit.
+Then test an unfavorable case. Could the objective be achieved by another sound means while a proposed KR fails? If so, decide whether that KR expresses a necessary outcome, an independently wanted result or a chosen means that should remain revisable.
 
 #### GOALS.2:4.4 - Preserve exceptions, learning and uncertainty
 
@@ -10976,7 +10800,7 @@ These practical examples illustrate ways to enter the framework. If your questio
 
 **Stop or return.** If the existing rule and entitlement are clear, use Organization Administration to correct provision. A contested rule or valuation can need HRM.4.
 
-### Voice — A person needs influence or a decision they can challenge
+### Voice — A person needs to influence or challenge a personnel decision
 
 **Situation.** A change affects employees, a concern is being dismissed as resistance, or a personnel decision needs correction, determination or appeal.
 
@@ -11016,7 +10840,7 @@ The practical result is a warranted, obtainable arrangement and usable personnel
 
 ### HRM.Reference:2.1 - The common relationship and its different grounds
 
-An organization needs work under actual conditions. People participate under terms, obligations, expectations and alternatives of their own. The work changes those terms, while the terms influence who can and will perform the work. A technically possible service may remain unobtainable because its recruitment offer is implausible, its hours are harmful, its required helping work is unpaid, or no participant has accepted its contribution. A satisfactory service result can conceal these failures for a time.
+An organization needs work under actual conditions. People participate under terms, obligations, expectations and alternatives of their own. The work changes those terms, while the terms influence who can and will perform the work. A technically possible service may remain unobtainable because its recruitment offer is implausible, its hours are harmful, its required helping work is unpaid, or no one has agreed to perform the required work under the proposed terms. A satisfactory service result can conceal these failures for a time.
 
 HR practice acts on this continuing relationship through different professional operations. Assessment supports an inference about a person's contribution under stated conditions. Reward establishes the terms and grounds of exchange. Voice allows affected people to influence decisions and contest their application. A participation arrangement joins a person's circumstances and qualified constraints to available work and provision. The whole-configuration Method explains how these operations fit together and what a change requires one to reconsider.
 
@@ -11074,7 +10898,7 @@ Rest, leave, altered hours, workload limits or other adjustments can be part of 
 
 Culture can mean the ways of working that participants perform, explain, criticize, transmit and revise. Changing that culture requires changes in practice and its reproduction. Belonging and experienced support concern another aspect of participation. Voice, representation and remedy concern institutional influence. These can affect one another without becoming one measure. An enjoyable community event may leave work unchanged; a new reward rule may change willingness to help without changing anyone's capability.
 
-An organization can give HR broad responsibility for obtaining cultural contributions. This neither makes HR the exclusive performer nor supplies unlimited powers. Line managers must provide suitable work and time; specialists supply subject Methods; communities provide access to practitioners and criticism; participants retain their purposes and responses. A shared practice need not be one organized agent. A company, professional network and customer community can share some practices while retaining different commitments and powers.
+An organization can give HR broad responsibility for obtaining cultural contributions. This neither makes HR the exclusive performer nor supplies unlimited powers. Line managers must provide suitable work and time; specialists supply subject Methods; communities provide access to practitioners and criticism; participants retain their purposes and responses. A company, professional network and customer community can share some practices while retaining different commitments and powers.
 
 Development also begins after success. A mastered operation can make a new product, harder problem or better way of developing attainable. Core's development Methods, Strategy and the relevant domain practice supply that continuation. HRM examines the resulting work opportunities, terms, access and personnel uses. A deficit-only training intake would miss it. A person's independent trajectory may lead away from the employer; that difference calls for an actual participation decision, not a diagnosis of disloyalty.
 
@@ -11092,7 +10916,7 @@ Compare these with distributed provision, a competent colleague, an external pro
 
 ### HRM.Reference:4.3 - Allocate performance, authority and responsibility separately
 
-An agent may research a career, construct an assessment, propose a work arrangement, perform a permitted administrative act or check another result when it is capable and authorized. A personal agent can serve a person's outside opportunity or challenge; a corporate agent can serve the employer's commitments. Sharing technology does not merge their mandates. Set the permitted data and act, the recipient, the relevant quality conditions and the route for correction or revoked authority.
+An agent may research a career, construct an assessment, propose a work arrangement, perform a permitted administrative act or check another result when it is capable and authorized. A personal agent can serve a person's outside opportunity or challenge; a corporate agent can serve the employer's commitments. Sharing technology does not merge their mandates. Set the permitted data and act, the recipient and the relevant quality conditions. State how errors are corrected and what the agent must stop or change if its authority is withdrawn.
 
 AI can change the required capability and the work itself. Evaluate the actual human–AI or provider configuration. Retain an unaided human operation when the required result, credible operating conditions or an applicable rule require it; otherwise consider a changed operation or competent supply. A learning goal independently chosen by the person remains possible. Likewise, human review is selected for a needed capability, independence or institutional requirement, rather than appended to every agent act. Formal responsibility and powers still follow their actual rules; a high-quality generated recommendation does not grant them.
 
@@ -11120,7 +10944,7 @@ For a subsequent return, suppose the qualified advice permits a limited schedule
 
 ### HRM.Reference:5.3 - Ordinary payment and a voluntary community
 
-An employee shows that payroll used the wrong rate under an unambiguous current appointment. ADM can correct the obligation and provision directly. If the dispute is instead about the job evaluation, HRM.3 obtains the valuation grounds and HRM.4 supplies the competent challenge process. Making the records agree cannot decide the valuation.
+An employee shows that payroll used the wrong rate under an unambiguous current appointment. Use ADM to correct the payroll instruction and payment to match the existing obligation. If the dispute is instead about the job evaluation, HRM.3 obtains the valuation grounds and HRM.4 supplies the competent challenge process. Making the records agree cannot decide the valuation.
 
 A voluntary practice group wants to generalize a successful Method. Core development, the practice's research, Community Management and selected learning may be sufficient. HRM becomes relevant if an employer promises paid time or uses participation as promotion evidence. The changed relation selects an additional operation without turning the whole community into an HR department.
 
@@ -11138,7 +10962,7 @@ A competent external HR service remains a serious alternative to using this fram
 
 Use the smallest sufficient Method. For unfamiliar or coupled work, understand the Reference and the selected Methods' complete Solutions and cases; the entry table and conformance questions do not replace them. Adapt the procedure to the actual work relationship, population, jurisdiction and consequences. Obtain local professional results where the act depends on them. The framework teaches the receiving operation and its connection to work; it does not supply occupational medicine, every psychometric technique or worldwide employment law.
 
-The cases are constructed demonstrations. They establish neither a measured time saving nor a causal effect on culture, wellbeing or retention. The source-use account distinguishes professional prescriptions, historical theories, empirical observations and new construction. Check actual work and participant outcomes separately. A changed rule, work arrangement, agent capability, source conclusion or recurring failure reopens the affected premise and its consumers; preserve the results that remain adequate.
+The cases are constructed demonstrations. They establish neither a measured time saving nor a causal effect on culture, wellbeing or retention. The source-use account distinguishes professional prescriptions, historical theories, empirical observations and new construction. Check actual work and participant outcomes separately. A changed rule, work arrangement, agent capability, source conclusion or recurring failure requires reconsidering the affected premise and the decisions and activities that rely on it; preserve the results that remain adequate.
 
 ## HRM.Reference:End
 
@@ -11203,7 +11027,7 @@ When an option depends on a changed workforce, project the contributions it coul
 
 **Retain uncertainty that can change the choice.** Keep dated commitments distinguishable from estimates. Use conditional scenarios or ranges when the evidence does not support probabilities; use a qualified forecasting model when its extra precision can change the decision. Vary consequential entry, exit or readiness assumptions together where they share a cause. For example, the departure of the only mentor can remove present delivery and delay a learner's future contribution. A population estimate of half a specialist cannot establish coverage of a particular shift. State the observation that would require revising the projection and obtain further evidence only where it can change the next move.
 
-**Resolve the gaps throughout the change.** Give OPS.10 the demand and usable provision for each period to test capacity, timing and coverage under the relevant work conditions. Match time to the work and period in which it can be used. Credit earlier production toward later demand only where the work permits it. An adequate end state can coexist with an earlier shortfall. Return each consequential gap to the obtaining choice: change the start or scope of work, obtain temporary coverage, revise the learning arrangement, or choose another complete option. Work back from the needed contribution through its acquisition and readiness time to the latest useful start, allowing for the uncertainty on which the decision relies. Recalculate the affected periods after changing an option. Return a feasible arrangement, a bounded conditional proposal or the unresolved gap to the responsible decision. Use :4.5 for the actual commitment; the projection itself supplies neither a participant's agreement nor actual performance.
+**Resolve the gaps throughout the change.** Give OPS.10 the demand and usable provision for each period to test capacity, timing and coverage under the relevant work conditions. Match time to the work and period in which it can be used. Credit earlier production toward later demand only where the work permits it. An adequate end state can coexist with an earlier shortfall. Return each consequential gap to the obtaining choice: change the start or scope of work, obtain temporary coverage, revise the learning arrangement, or choose another complete option. Work back from the needed contribution through its acquisition and readiness time to the latest useful start, allowing for the uncertainty on which the decision relies. Recalculate the affected periods after changing an option. Give the person responsible for choosing an option the feasible arrangement, bounded conditional proposal or unresolved gap. Use :4.5 for the actual commitment; the projection itself supplies neither a participant's agreement nor actual performance.
 
 #### HRM.1:4.4 - Examine the dependencies that can defeat an option
 
@@ -11233,7 +11057,7 @@ Examine actual provision, contribution and participant outcomes separately. Chec
 
 Compare actual entry, departure, readiness and usable time with the assumptions behind future provision. Revise the affected periods and commitments when those grounds change. A readiness delay may extend mentoring and temporary cover together; a changed assignment can remove available time while leaving capability intact.
 
-A consequential observation can reveal a mechanism without establishing a causal effect. Return a changed condition to the smallest adequate owner and follow its consumers. Preserve unrelated valid results. A changed pay date can leave capability evidence intact; changed task content can require new assessment while an existing appointment remains effective. Recurring contradictions may justify redesigning the configuration rather than correcting another isolated case.
+A consequential observation can reveal a mechanism without establishing a causal effect. Return the changed condition to the practitioner responsible for the affected assessment or arrangement, and trace which decisions and activities depend on that condition. Preserve unrelated valid results. A changed pay date can leave capability evidence intact; changed task content can require new assessment while an existing appointment remains effective. Recurring contradictions may justify redesigning the configuration rather than correcting another isolated case.
 
 ### HRM.1:5 - Archetypal Grounding
 
@@ -11243,7 +11067,7 @@ A six-person service proposes advisory work after successful report automation. 
 
 The owner considers reducing delivery, obtaining six hours of adequate external help, or changing the mentoring promise. Suppose the service can obtain that external help with the required subject access and permitted information. OCE qualifies the provision; OPS revises allocation; HRM confirms the terms and obtains participants' responses. The complete arrangement now has a plausible obtaining way. Its success still needs actual provision and use.
 
-Change the condition: a qualified assessment shows that the service's repeated late coverage violates a required working condition. Paying more for the same hours does not solve it. Reconsider the coverage, service window or obtaining arrangement. Conversely, if the only change is a mistaken payroll date, use ADM to repair that obligation; retain the work and assessment results.
+Change the condition: a qualified assessment shows that the service's repeated late coverage violates a required working condition. Paying more for the same hours does not solve it. Reconsider the coverage, service window or obtaining arrangement. Conversely, if the only change is a mistaken payroll date, use ADM to correct the recorded payroll date or payment timing under the existing terms; retain the work and assessment results.
 
 #### HRM.1:5.2 - Development restores later capacity but creates an earlier gap
 
@@ -11455,7 +11279,7 @@ Different questions hide under “fair pay.” Job value concerns the demands of
 
 Identify the affected jobs, people and time periods; the current terms; applicable agreements, minimums, equality and consultation requirements; the authority to alter them; and the available budget and payment capacity. Obtain qualified interpretation where an act depends on uncertain institutional grounds. Separate an owed amount from a prospective design choice.
 
-Explain the contribution the arrangement is intended to support and the people for whom it must be obtainable. An employer may seek scarce capability, predictable service, progression, shared learning or some combination. Employees can value money, time, security, flexibility and opportunities differently. Obtain their relevant responses instead of assuming a universal preference ranking. Non-financial conditions can matter to an offer, but do not erase an existing monetary or protective obligation.
+State what work or participation the arrangement should support and who is expected to provide it. Identify who can receive or use the proposed rewards. An employer may seek scarce capability, predictable service, progression, shared learning or some combination. Employees can value money, time, security, flexibility and opportunities differently. Obtain their relevant responses instead of assuming a universal preference ranking. Non-financial conditions can matter to an offer, but do not erase an existing monetary or protective obligation.
 
 #### HRM.3:4.2 - Establish the different bases of comparison
 
@@ -11495,7 +11319,7 @@ Use the comparison alongside market grounds, progression rules, applicable oblig
 
 #### HRM.3:4.3 - Construct a coherent reward arrangement
 
-Combine the bases into terms people can understand: base pay or bands, justified supplements, progression, variable components, benefits and relevant non-financial conditions. Explain which component answers which question. A grade can organize job values while a separately justified premium responds to a market condition. A progression rule can use demonstrated capability while an allowance pays for a specified condition. One label need not pretend to explain every amount.
+Combine the bases into terms people can understand: base pay or bands, justified supplements, progression, variable components, benefits and relevant non-financial conditions. Explain which component answers which question. A grade can organize job values while a separately justified premium responds to a market condition. A progression rule can use demonstrated capability while an allowance pays for a specified condition.
 
 Compare the complete costs and cash demands with MA and, where applicable, FIN. Include transition obligations, administration and effects on other groups. A budget limit can require changed work, a smaller undertaking, phased discretionary changes or a different obtaining choice. It does not make an amount already owed disappear. Take an infeasible arrangement back to HRM.1 rather than presenting an unfunded promise as motivation.
 
@@ -11525,7 +11349,7 @@ Suppose the complete local scheme has a total range of 0–1,000 points. Its dec
 
 For the evaluated advisory job, the employer constructs an illustrative annual band of 60–72 units and a progression rule based on specified advisory capability. A market comparison supports considering a separate 4-unit supplement for a scarce specialty. The employer must still establish that the resulting terms and differences meet its applicable obligations and budget; the job points do not calculate these monetary amounts.
 
-An experienced adviser receives 68 base units and mentors new colleagues. A proposed bonus based solely on billable hours would penalize those agreed mentoring hours. The owner changes the target to the attainable delivery contribution after the allocated mentoring time and specifies how both contributions are evidenced. Paying a larger bonus on an impossible target would not solve the incompatibility.
+An experienced adviser receives 68 base units and mentors new colleagues. A proposed bonus based solely on billable hours would penalize those agreed mentoring hours. The owner reduces the billable-hours target to what the adviser can deliver in the time remaining after the allocated mentoring hours, and specifies how billable work and mentoring are evidenced. Paying a larger bonus on an impossible target would not solve the incompatibility.
 
 One employee challenges the omission of substantial coordination demands from another job's description. HRM.4 obtains a competent examination; the valuation is reconsidered from the corrected work information. If, instead, the description and rule are sound but payroll omitted an effective supplement, ADM corrects the payment. Those are different repairs.
 
@@ -11579,7 +11403,7 @@ HRM.1 supplies the proposed work arrangement and receives corrected job demands 
 
 ### HRM.4:1 - Problem frame
 
-**Use this when** affected people need to influence a work or personnel decision, raise a concern, negotiate terms, or challenge an application that requires a competent response. Begin by recovering the issue in their terms and identifying the result and process it needs. The first useful result is an obtainable route to influence, determination or remedy, followed through to its actual use.
+**Use this when** affected people need to influence a work or personnel decision, raise a concern, negotiate terms, or challenge how a personnel rule or decision has been applied. Begin by recovering the issue in their terms and identifying the result and process it needs. The first useful result is an obtainable route to influence, determination or remedy, followed through to its actual use.
 
 The object is the participation or contested-decision process. Use a sufficient routine correction directly. Do not make a formal grievance the price of obtaining a clear payment correction or preventive protection.
 
@@ -11638,9 +11462,9 @@ Check whether the participation opportunity, determination and remedy actually o
 
 A company proposes using community contributions in promotion. Employees say that evening participation favors people with free time and that private learning discussions were never intended as selection evidence. Consultation occurs while the promotion design is still open. The owner distinguishes the proposed contribution from the proposed evidence and terms. HRM.2 develops a work-relevant demonstration during obtainable paid time; private developmental material remains outside the selection use unless separately justified and permitted. The response changes the design rather than merely explaining it more enthusiastically.
 
-Later, an employee challenges a promotion application because their work evidence was omitted. The competent process examines the omission and its effect under the existing criteria. If the omission could change the comparison, a qualified reassessment supplies the corrected recommendation; the authorized decision and its remedy follow. This does not require reopening the entire culture programme.
+Later, an employee challenges the promotion assessment because evidence of their work was omitted. The competent process examines the omission and its effect under the existing criteria. If the omission could change the comparison, a qualified reassessment supplies the corrected recommendation; the authorized decision and its remedy follow. This does not require reopening the entire culture programme.
 
-A different concern reports threatening conduct by the usual manager. That route cannot rely solely on asking the same manager to resolve it informally. Obtain the applicable alternative and protective response, then the competent inquiry. The example selects a process; it does not supply one universal legal procedure.
+A different concern reports threatening conduct by the usual manager. Do not rely solely on that manager to resolve the concern informally. Obtain the applicable alternative and protective response, then the competent inquiry. The example selects a process; it does not supply one universal legal procedure.
 
 ### HRM.4:6 - Bias-Annotation
 
@@ -11703,7 +11527,7 @@ A career conversation can promise work that does not exist. Retention can be pur
 | Protection and discretionary offers | A binding adjustment or restriction is not a retention bargaining chip. |
 | Privacy and usable work information | Receive the functional conditions needed by the work owner without unnecessary clinical disclosure. |
 | A nominal transition and actual provision | Verify the work, access, time and support, not only the personnel record. |
-| Continuity and changed conditions | Preserve current obligations while establishing the next arrangement and its return conditions. |
+| Continuity and changed conditions | Preserve current obligations while establishing the next arrangement and the conditions for reviewing it. |
 
 ### HRM.5:4 - Solution
 
@@ -11772,8 +11596,8 @@ The employer's preference for continuity can dominate the person's aims, and app
 ### HRM.5:7 - Conformance Checklist
 
 - Is the proposed transition grounded in the actual relation, circumstances, aims and obligations?
-- Are clinical or safety questions obtained from qualified suppliers, with serious functional difficulty taken seriously before output failure?
-- Are required constraints distinguished from discretionary preferences and supplied through actual work and terms?
+- Are clinical or safety assessments obtained from qualified suppliers, with serious functional difficulty taken seriously before output failure?
+- Are required constraints distinguished from discretionary preferences and respected in actual work and terms?
 - Does the arrangement have obtainable tasks, support, coverage, access and effective provision?
 - Are private information and personal/corporate agent mandates bounded by the actual purpose and permissions?
 - Can change reopen the affected conditions, and can a supported exit remain a legitimate result?
@@ -11782,7 +11606,7 @@ A plausible agreement or return plan is recognition evidence. Assurance concerns
 
 ### HRM.5:8 - Common Anti-Patterns and How to Avoid Them
 
-**Exhaustion becomes a motivation problem.** Obtain the medical receiving contribution and appropriate work response. **Return equals attendance.** Check attainable tasks and conditions. **Retention equals success.** Preserve independent aims and a warranted exit. **Development equals an enrollment.** Obtain practice and receiving work. **A restriction is written but not implemented.** Change assignments, provision and effective terms. **Consent grants unlimited medical access.** Establish the actual permitted purpose and minimum needed information.
+**Exhaustion becomes a motivation problem.** Help the person obtain appropriate medical assessment and arrange the permitted or required work changes. **Return equals attendance.** Check attainable tasks and conditions. **Retention equals success.** Preserve independent aims and a warranted exit. **Development equals an enrollment.** Obtain practice and receiving work. **A restriction is written but not implemented.** Change assignments, provision and effective terms. **Consent grants unlimited medical access.** Establish the actual permitted purpose and minimum needed information.
 
 ### HRM.5:9 - Consequences
 
@@ -11794,7 +11618,7 @@ Career movement, supported continuation, absence, return and exit share the cons
 
 ### HRM.5:11 - SoTA-Echoing
 
-WHO's account distinguishes prevention through work conditions, individual support, accommodation and return to work. This Method develops the HR receiving and implementation operations; it does not claim coverage of the full WHO guideline or every occupational hazard. The 2025 integrated-talent proposal supplies a serious alternative that can support personal trajectories outside the employer, while its proposed benefits remain unvalidated. A sufficient existing absence, accommodation or career service can provide the necessary contribution directly. The framework adds the connection to actual work, terms and selective return; it supplies no clinical treatment protocol or universal employment procedure.
+WHO's account distinguishes prevention through work conditions, individual support, accommodation and return to work. This Method develops the HR receiving and implementation operations; it does not claim coverage of the full WHO guideline or every occupational hazard. The 2025 integrated-talent proposal supplies a serious alternative that can support personal trajectories outside the employer, while its proposed benefits remain unvalidated. A sufficient existing absence, accommodation or career service can provide the necessary contribution directly. The framework connects these contributions to actual work and terms and shows how to revisit only the affected parts when conditions change; it supplies no clinical treatment protocol or universal employment procedure.
 
 ### HRM.5:12 - Relations
 
@@ -11884,7 +11708,7 @@ Framework text adapted from Anatoly Levenchuk's Organization Change Engineering 
 | --- | --- | --- | --- | --- |
 | 1 | [LDR.1 - Obtain and Continue the Leadership Contribution Needed for Joint Work](#ldr1---obtain-and-continue-the-leadership-contribution-needed-for-joint-work) | Stable | Missing help; role conversation; brief; debrief; distributed leadership; continuation without initiator | HCD.1, HCD.3, HCD.4 and HCD.7 for the applicable human-development contribution; C.11.DUA; LDR.2, B.5.SD or LDR.4 when the corresponding difficulty arises |
 | 2 | [LDR.2 - Agree Feasible Joint Contributions](#ldr2---agree-feasible-joint-contributions) | Stable | Negotiation; conflicting commitments; representation; joint feasibility; withdrawn support | Relevant domain methods; C.11; D.4; CB.13 when shared-decision mandate is needed |
-| 4 | [LDR.4 - Prepare a Proposal for Decision and First Use](#ldr4---prepare-a-proposal-for-decision-and-first-use) | Stable | Trusted adviser; proposal preparation; propitka; consequences; objections; actual commitment; shared start; first useful handover | LDR.1, LDR.2, B.5.SD when needed; authority and domain methods; C.41.OF for an execution aid |
+| 4 | [LDR.4 - Prepare a Proposal for Decision and First Use](#ldr4---prepare-a-proposal-for-decision-and-first-use) | Stable | Trusted adviser; unknown adviser; shareable explanation; proposal preparation; propitka; consequences; objections; actual commitment; shared start; first useful handover | LDR.1, LDR.2, B.5.SD when needed; authority and domain methods; C.41.OF for an execution aid |
 | 5 | [LDR.5 - Develop Joint Direction and Participation](#ldr5---develop-joint-direction-and-participation) | Stable | Shared purpose; unsettled concern; initiative; leading and following; motivation; personal aims; voluntary participation | STR.5/.6/.18 for strategic construction; CB.1 and CB.13 for community contribution and mandate; LDR.1/.2/.4; B.5.SD; professional participation when needed |
 
 **Use and source returns**
@@ -12076,7 +11900,7 @@ The examples are constructed situations. Their stipulated capacities, rules, acc
 
 The main costs are competent preparation, participants' time and the work needed to make a proposal or agreement executable. The main risk is making a polished social process stand in for an unsupported subject claim or commitment. Retain useful working products and reasons in the ordinary place the next participant uses; create no leadership reporting system merely to prove the framework was followed.
 
-Reconsider the smallest affected part when the task, provider, support, authority, evidence or continuation demand changes. If the methods repeatedly fail to supply the promised contribution, examine whether the missing result belongs here, needs a better domain supplier, or requires a different arrangement. Neither a broad title nor an earlier successful case closes that question.
+Reconsider the smallest affected part when the task, provider, support, authority, evidence or continuation demand changes. If the methods repeatedly fail to supply the promised contribution, examine whether the missing result belongs here, needs a better domain supplier, or requires a different arrangement.
 
 ## LDR.Reference:End
 
@@ -12528,19 +12352,19 @@ Use this pattern when a promising proposal must become understandable, examinabl
 
 Begin with the receiving work and the result the proposal is meant to improve. If that direction or the basis for participation is unsettled, use LDR.5 and the necessary subject method rather than assume that preparation will justify the initiator's preferred proposal. Obtain the judgement people actually need, examine consequences and objections, revise the proposal, secure the required decisions and contributions, make the accepted start mutually visible, and follow the first handover into use.
 
-This connected preparation is sometimes called “propitka” in Russian practitioner discussions: the proposal becomes sufficiently understood through repeated explanation, advice and revision. Here it is not a campaign to suppress objections. A real disadvantage, inadequate basis or unavailable resource can warrant a changed proposal, refusal or deferral.
+R10 calls this preparation “propitka” (soaking), comparing it to a sponge taking up water: knowledge about the proposed change spreads through people’s conversations. The practical work is to make the proposal understandable through explanation, advice and revision. Here it is not a campaign to suppress objections. A real disadvantage, inadequate basis or unavailable resource can warrant a changed proposal, refusal or deferral.
 
 A familiar, adequately prepared and authorized action can proceed directly. No compulsory campaign, launch ceremony or fixed waiting period is added.
 
 ### LDR.4:2 - Problem
 
-A proposal's formal presentation may miss the advice through which participants actually judge it. A trusted colleague outside the project can expose a real burden or repeat a mistaken assumption. Ignoring that judgement can leave the decision unsupported; trying to bypass it through pressure can leave the proposal worse.
+A proposal's formal presentation may miss the advice through which participants actually judge it. They may consult a trusted person whom the organizer has not identified, including someone outside the enterprise. An explanation limited to the formal approvers can therefore be absent where the proposal is actually discussed. A trusted colleague can expose a real burden or repeat a mistaken assumption; the preparation needs a way for that person to examine the proposal and return a consequential question.
 
 Even a well-understood proposal can stop before performance. Support may remain a promise to seek funding, the resource decision may never take effect, participants may rely on different versions, or the first receiver may still lack a usable product. An announcement does not join those missing contributions.
 
 ### LDR.4:3 - Forces
 
-Thorough preparation can prevent a costly false start, but endless consultation can consume the opportunity. The method needs relevant judgement and attainable answers, not exhaustive discovery of every informal relationship.
+Thorough preparation can prevent a costly false start, but endless consultation can consume the opportunity. A usable explanation may need to travel beyond the people already known to the organizer. Its reach and the effort of answering questions should fit the change and its consequences; preparation need not identify every informal adviser.
 
 The technical result, distribution of benefits and burdens, and effective authority interact. Discussing titles too early can distract from the work; postponing capability and authority too long can make an attractive proposal impossible.
 
@@ -12560,15 +12384,26 @@ Locate the first useful result and the authority needed to attempt it. A permitt
 
 Keep preparation's own resources visible: explanation, consultation, inquiry, demonstrations, revision and the decisions required before use. A future benefit does not supply those resources now. C.11.DUA helps compare further preparation with direct use, a smaller proposal, deferral or stopping.
 
-#### LDR.4:4.2 - Obtain relevant trusted judgement
+When people understand the proposed first action but keep putting it off because it takes too much work, compare making that action easier with extending the preliminary explanation. Use IS.3 to prepare a small complete contribution for an actual receiver: supply available inputs, remove avoidable search or copying, and arrange capable help at the difficult operation. Include that preparation and continuing assistance in the comparison. Invite the participant when these means are available, naming the action and the result the receiver can use.
 
-Ask the decision makers and affected participants whose advice they need, about which question and under what information conditions. A trusted former colleague, peer or specialist may sit outside the formal project. Their relevance comes from the judgement the participant relies on, not from an invented position in a stakeholder chart.
+A permitted first use can precede the decision to adopt the larger arrangement. Return what the attempt reveals about benefit, burden and feared consequences to the participants and advisers in :4.2–:4.4. That result can change which further explanation or preparation is worth doing. Keep a concern about the larger commitment or another participant's loss attached to that decision; success of the small contribution answers only its own question. If the first action itself is not understood, construct it with qualified help or obtain the missing explanation before attempting it.
 
-Arrange a permitted conversation, example or private consultation. Ask what consequence concerns the adviser, what experience or grounds support that concern and what could answer it. Give enough substance for a useful judgement. A slogan about the proposal's benefits cannot answer a question about duplicate work or a new failure mode.
+#### LDR.4:4.2 - Make the explanation available and obtain trusted judgement
 
-Do not confuse the adviser with an authorized representative. Advice can change the proposal while the decision maker retains the decision and the contributor retains control of their own commitment. If the adviser is speaking on behalf of someone, establish that mandate separately.
+Participants often seek advice from people they trust before deciding about an unfamiliar change. Ask whose judgement they need, about which question and under what information conditions. This can reveal a former colleague, peer or specialist outside the formal project. Other advisers may become involved later. Prepare for that wider discussion as well as for the consultations already identified.
 
-Pursue advice that can change the present decision or an affected contribution. There is no requirement to map everyone's entire informal network, contact people covertly or circulate confidential information. If relevant consultation cannot be supported, retain the limitation and decide whether a narrower use, another source or delay is warranted. Cheap AI analysis can help formulate the question; it cannot manufacture the person's actual advice or consent.
+Make an explanation that another person can examine and pass on without depending on the organizer's presence. Use the receiving work from :4.1: what would change, how the proposed arrangement would produce the result, why that is expected to work, and what it changes for the people doing or receiving the work. Include a representative before-and-after task, the grounds for the claimed benefit, significant burdens and uncertainties, and the decision still to be made. Use :4.3 to work out consequences that are not yet understood. A short account can point to the fuller reasoning and example where these are needed. Prepare a shareable example when the real task contains information that the intended audience cannot receive.
+
+Put the explanation where participants can obtain it and give it to their advisers. Identify the current proposal and provide a practical way to return a question to someone able to examine it. This might be a shared note with a contact, an annotated demonstration with a discussion channel, or a briefing whose supporting material remains available afterwards. Choose the means by how the relevant people exchange information. A confidential consultation may need a permitted private route; a generally shareable account can travel beyond the original recipients.
+
+Scale this preparation to the change. For a small team, a short account circulated with the proposal and an available conversation may suffice. A change across sites, shifts or partner organizations may need explanations in their ordinary channels and people able to answer questions there. Where the change has wider public consequences or participants rely on advice outside the enterprise, communication or public-relations specialists may help make an appropriate explanation available beyond its boundaries. Decide what understanding this extra work can supply, for whom and at what cost.
+
+For an identified adviser, arrange the useful conversation, example or private consultation. Ask what consequence concerns them, what experience or grounds support it and what could answer it.
+
+Bring consequential questions from either route into :4.3–:4.4. A question may expose a missing explanation, a new operational dependency or a reason to change the proposal. Obtain the needed answer, revise the proposal when warranted, and update the explanation where people obtain it. If a changed term affects a contribution or decision already being prepared, return it to those relying on the earlier version. Give them the changed reason and consequence so they can reconsider their judgement and pass on the correction.
+
+Advice can improve a proposal while the decision maker retains the decision and the contributor retains control of their commitment. Establish a separate mandate if someone speaks on another's behalf. Use the questions and grounds actually obtained to decide what preparation remains necessary. Keep the route for new questions available as the proposal develops; the possibility of an unknown future adviser does not require discovering the whole informal network before proceeding. If a particular judgement needed for the decision cannot be obtained, preserve that limitation and compare narrower use, another adequate source or delay.
+
 
 #### LDR.4:4.3 - Trace consequences in representative work
 
@@ -12692,6 +12527,28 @@ Suppose a volunteer reading group already agrees on the next session's subject, 
 
 The group can hold the session. It need not discover informal advisers, create a checklist or convene a launch event. If a later objection reveals that the selected material excludes an intended participant, examine that actual consequence and revise the affected arrangement. The method's longer branches become useful only then.
 
+#### LDR.4:5.5 - Make a first contribution easier, then return to the larger decision
+
+Suppose a support receiver needs the issues belonging to one customer case to choose the next response. A practitioner understands which issues belong together, but repeatedly postpones assembling the view because it requires searching several project lists and copying their contents. The organizer has been explaining the benefits of a common support view.
+
+They instead use IS.3 to prepare a saved query over the existing issue tracker and arrange help for the first use. The practitioner checks its results for irrelevant or missing issues; the support receiver uses the corrected view to choose the next response. The invitation arrives when the prepared query, source access and helper are available. This permitted attempt requires no decision to replace every team's existing arrangement. Its cost includes preparing and maintaining the query, the practitioner's checking and the receiver's interpretation.
+
+Participants can now discuss the contribution they actually tried. If collecting the case is cheaper and the receiver can act on it, that supplies a concrete answer to part of the earlier concern. A recurring maintenance burden or another team's loss can still change the larger proposal. They take these findings to the people whose advice or commitment is needed and decide which further preparation matters.
+
+Change the task: the receiver needs to know what an R&D unit produces for use or sale, but participants list installed software systems without identifying what the unit delivers or who uses it. Faster entry leaves the receiving question unanswered. A qualified contributor works through one actual product and its use with them. Likewise, when a planning view depends on a hierarchy they cannot construct, jointly build the needed part of the model or obtain that contribution from a capable provider. Select learning practice separately when their independent capability is wanted. These different repairs follow the missing operation in the first use, rather than treating every delay as a need for more persuasion.
+
+#### LDR.4:5.6 - An explanation reaches an adviser the organizer did not know
+
+Suppose two plants propose replacing a maintenance handover spreadsheet with a common service record. The formal decision makers and shift leads have been consulted. The organizer also places a permitted before-and-after example and the proposal's grounds in the shift communication channels and partner portal. The account explains which record the next shift would use, what copying would disappear, what access it assumes and where to return questions. Participants can pass on this explanation rather than reconstruct it from the announcement.
+
+A shift lead forwards it to a trusted former maintenance colleague whom the organizer has never met. That colleague asks how a technician borrowed from a partner for a night shift would open the service record. They have seen an introduction fail because temporary staff retained partner accounts. The explanation has reached an unanticipated adviser, and the question returns through the contact supplied with it.
+
+The organizer checks a representative night-shift handover with the actual receiver and access provider. In this case the temporary account cannot open the necessary record. The earlier claim that the new arrangement covers both shifts is therefore unsupported. The provider can supply appropriately limited access before the proposed trial; the shift lead obtains the required allocation and the receiver checks that the record can actually be used. If access could not be supplied, this part of the proposal would need a different arrangement or a deferred start.
+
+The organizer revises the proposed access arrangement and the example, updates the places where the explanation is obtained, and tells the affected leads and partners what changed and why. The shift lead can return the answer to the former colleague. The authorized participants then commit to one supported night-shift handover. Its receiving technician uses the applicable record; subsequent adoption depends on the further work it requires.
+
+The useful contribution was an examinable explanation that could travel, a return path for the question and an actual repair of the exposed dependency. The organizer did not need the adviser's identity in advance. The known-adviser conversation in :5.1 remains sufficient when that is the relevant preparation; the routine reading group in :5.4 can still proceed directly.
+
 ### LDR.4:6 - Bias-Annotation
 
 **Lenses:** Governance, Architecture, Ontology/Epistemology, Pragmatics and Didactics. **Scope:** Preparation of a proposal through its first useful performance under real participation and authority conditions.
@@ -12703,14 +12560,14 @@ An initiator can assume that understanding inevitably produces acceptance, or th
 A conforming use makes the following recoverable where they affect the proposal:
 
 - the receiving work, first useful result and adequate existing alternative;
-- the relevant trusted judgement and permission for its information use;
+- how participants can obtain and share an examinable explanation as permitted, how consequential questions return for examination, and any trusted judgement the decision requires;
 - representative consequences, real burdens and the response to substantive objections;
 - the revised whole proposal, actual decisions, accepted contributions and outstanding conditions;
 - the mutually visible start on the same effective terms;
 - the performed first contribution and the receiver's use, including retained assistance;
 - the next warranted continuation and the question reopened by a changed condition.
 
-A routine prepared action does not acquire these as seven additional reports or meetings.
+A routine prepared action does not acquire these as additional reports or meetings.
 
 ### LDR.4:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -12739,11 +12596,13 @@ The sequence is conditional rather than a universal meeting order. New evidence 
 
 The practice question is how a proposal becomes a supported first contribution. The selected line combines developed proposal preparation with direct substantive, agreement and authority methods, then follows actual use. A serious alternative is competent ordinary coordination already containing these contributions. Use it directly; the pattern adds value only where the connection is missing.
 
-**Adapt** R10 *Systems Management*, the sections «Рабочие продукты и корпоративные ритуалы как видимая форма оргизменений» (work products and corporate rituals as visible forms of organizational change) and «Шаг развития: постановка оргвозможности» (a development step: establishing an organizational capability), using the latter's preparation and decision passages: trusted advice outside the formal project, examinable consequences, a mutually understood start and visible work products in first use. These are practitioner source contributions, developed here in LDR.4:4.1–LDR.4:4.8 and the calculation case. **Reject** universal minimum durations, blanket assurances of safety, exhaustive influence-network discovery, automatic attribution of non-use to sabotage, and suppression of newly surfaced concerns at launch. The source provides conceptual and methodological material, not empirical validation of this pattern.
+**Adapt** R10 *Systems Management*, the sections «Рабочие продукты и корпоративные ритуалы как видимая форма оргизменений» (work products and corporate rituals as visible forms of organizational change) and «Шаг развития: постановка оргвозможности» (a development step: establishing an organizational capability), using the latter's preparation and decision passages: trusted advice outside the formal project, including from people not identified in advance; an explanation available beyond formal approvers; examinable consequences; a mutually understood start; and visible work products in first use. LDR.4:4.2 develops the means of making that explanation available, receiving questions and revising its grounds. These are practitioner source contributions, developed here in LDR.4:4.1–LDR.4:4.8 and the constructed cases. **Reject** universal minimum durations, blanket assurances of safety, exhaustive influence-network discovery, automatic attribution of non-use to sabotage, and suppression of newly surfaced concerns at launch. The source provides conceptual and methodological material, not empirical validation of this pattern.
 
 **Adapt** the current CFIR [Opinion Leaders](https://cfirguide.org/constructs/opinion-leaders) account as a cue for relevant informal judgement. It reports heterogeneous influence and mixed effects, so it supplies no guarantee that involving an influential person creates acceptance. LDR.4:4.2 asks whose judgement changes this decision and preserves the separate authority and consent relations.
 
 AHRQ's [brief](https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/briefs.html) and [huddle](https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/huddle.html) distinguish preparing shared work from adjusting it after change. **Adapt** that distinction in LDR.4:4.6. It supports retaining an adequate ordinary exchange instead of imposing a ceremonial launch; healthcare-specific evidence and permissions remain outside the transfer.
+
+**Adapt** the [Fogg Behavior Model](https://behaviordesign.stanford.edu/resources/fogg-behavior-model) distinction between motivation, the ease of the action and a timely prompt. It directs attention to the action's burden and occasion when another explanation has not led to use. Here the supported action must still produce a contribution for its receiver; the first attempt then informs preparation of a larger decision. The model supplies this design comparison, not a probability estimate or evidence that easier first use resolves concerns about the larger commitment.
 
 The added preparation is justified when it can change feasibility, acceptance, authority or first use. Its accepted cost includes advice, inquiry, revision and delay. Reopen the comparison when a simpler arrangement supplies the same result, a concern remains unresolved, a relied-on contribution changes, or stronger evidence alters which preparation is useful. Conditional examples support the construction, not a causal claim of reduced resistance.
 
@@ -12936,7 +12795,7 @@ Suppose three independent engineering communities want a monthly service in whic
 
 A competent domain team has already designed the proposed diagnostic method and its acceptance conditions. Each case needs two hours of substantive integration and half an hour of a separate qualified acceptance decision. The case owner also needs to supply permitted material, attend the receiving conversation and perform any corrective engineering work. Those activities are part of the service arrangement; the two-and-a-half-hour figure does not include them.
 
-Four cases are proposed for the first month. The available joint specialist capacity is eight hours, of which two must remain for previously accepted work. Six hours remain for the new service. In this case, the pool's members are qualified for both integration and acceptance, and compatible windows permit a different specialist to accept each case from the one who integrated it. The available hours can therefore be allocated between those activities without losing the required independence. Four cases would require ten hours of the constrained specialist work, so the proposal is infeasible before considering the clients' correction work. Enthusiasm does not change that result.
+Four cases are proposed for the first month. The available joint specialist capacity is eight hours, of which two must remain for previously accepted work. Six hours remain for the new service. In this case, the pool's members are qualified for both integration and acceptance, and compatible windows permit a different specialist to accept each case from the one who integrated it. The available hours can therefore be allocated between those activities without losing the required independence. Four cases would require ten hours of the constrained specialist work, so the proposal is infeasible before considering the clients' correction work.
 
 The organizer uses LDR.1 to identify the missing contributions: a domain integration provider, qualified acceptance, client preparation, participant communication and a decision about scarce time. These are functions in the work, not five new jobs. Existing community coordinators can communicate the agreed terms; no common office is needed for that contribution.
 
@@ -13021,7 +12880,7 @@ The references below return to published methods. They provide descriptions from
 | [FPF C.41.OF — Fit a Checklist to Its Occasion of Use](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41of---fit-a-checklist-to-its-occasion-of-use) | A checklist fitted to its actual occasion and continuation. | Use when an execution aid helps; the aid does not perform the subject reasoning or repair a missing result. |
 | FPF C.36, C.36.RP and C.28 | C.36 qualifies claims about cultural relations and their continuation; C.36.RP supplies ways to keep shared methods obtainable and support their renewal; C.28 qualifies causal claims. | Use C.36.RP when later participants need a way to obtain the method. Use C.36 or C.28 when making the corresponding cultural or causal claim; a first contribution establishes neither automatically. |
 
-These are one-way content dependencies of this framework. Their availability as descriptions is distinct from the local availability of capable providers, rights, evidence or resources. If the method needed for a current result is unavailable or incompatible with the local conditions, state that missing contribution and revise the proposed use. A title-level dependency is not closure of the practical question.
+These are one-way content dependencies of this framework. Their availability as descriptions is distinct from the local availability of capable providers, rights, evidence or resources. If the method needed for a current result is unavailable or incompatible with the local conditions, state that missing contribution and revise the proposed use.
 
 ## LDR.Source:2 - Source contributions and evidence limits
 
@@ -13209,7 +13068,7 @@ The calculations below are constructed cases under supplied operating, contractu
 
    Obtain only the aggregate information that can resolve those thresholds, or a feasible revised operating arrangement. Precise measurement of every customer's effort is unnecessary if a supported aggregate bound settles the question. For a feasible month-2 branch, the future difference remains **60** when month 3 fits the basic supply, or becomes **−120** when month 3 also needs its 180 block. The month-2 receipts remain conditional while service feasibility is unresolved. Do not invent a second block or promise unchanged receipts for work that cannot be performed.
 
-Constructing the cohort hours performs part of constructing this joint account. The combined capacity, dates and remaining uncertainty determine whether the whole account can be used, even when every local multiplication is correct.
+The combined capacity, dates and remaining uncertainty determine whether the whole account can be used, even when every local multiplication is correct.
 
 ### MA-E5 — The required economics has no supported design
 
@@ -13275,7 +13134,7 @@ This framework covers economic explanation and construction for managing organiz
 
 Investment valuation, financing and financial-risk treatment have their own financial methods. Tax, external reporting and legal duties require their applicable rules and competent practice. Engineering establishes technical and service realizations; marketing investigates the offer and its use; operating management establishes executable work and makes operating choices. Management Accounting participates in these constructions by developing the economic relationships and consequences they need. Referring to a collaborator does not discharge that contribution: obtain a usable result, connect its conditions, and return a changed premise to its owner.
 
-This boundary permits both a small warranted calculation and a substantial joint redesign. It supplies no universal profit objective, optimal costing system or compulsory sequence through all the patterns. The receiving work determines which construction must be made and when it is sufficient.
+This boundary permits both a small warranted calculation and a substantial joint redesign. The receiving work determines which construction must be made and when it is sufficient.
 
 ## MA.Reference:2 - How the methods connect
 
@@ -13309,7 +13168,7 @@ In MA.1's constructed test-order case, 100 accepted units require 26–29 rig-ho
 
 OPS.14 uses those quantities and the stated absence of displacement to compare the 1,200 receipt with 540, giving 660. Its funding question uses the whole timed cash position. Under the example's explicit baseline-cash premise, 440 is paid now, 100 is due on day 7 and the receipt arrives on day 28; a 40 day-7 funding gap remains. The favorable comparison and the unresolved funding are both useful results.
 
-Other entries change different actions. MA.4 explains how inventory and receivables connect profit to cash. MA.6 preserves an expectation of 100, ambition of 120, request for provision covering 130 and authorization covering 110. MA.8 distinguishes the recovery of past acquisition or development payments from a new continuation choice. MA-E4 joins two cohorts before testing the common capacity and payment dates. A reader does not have to reconstruct the order model to use these methods.
+Other entries change different actions. MA.4 explains how inventory and receivables connect profit to cash. MA.6 preserves an expectation of 100, ambition of 120, request for provision covering 130 and authorization covering 110. MA.8 distinguishes the recovery of past acquisition or development payments from a new continuation choice. MA-E4 joins two cohorts before testing the common capacity and payment dates.
 
 ## MA.Reference:4 - Correct use, evidence and effort
 
@@ -13361,7 +13220,7 @@ Use this pattern when a cost report cannot explain what a proposed order, change
 
 The pattern governs a model relating work outputs to resource consumption and monetary amounts for a stated use. Its useful result is enough of that model to explain the relevant quantities, capacity conditions and money. The operating decision can then use [OPS.14][OPS] to compare options.
 
-If an existing model already supplies adequate quantities and conditions, use it. Rebuilding the whole cost system adds no value to a question that an adequate account can already answer.
+If an existing model already supplies adequate quantities and conditions, use it.
 
 ### MA.1:1 - Problem frame
 
@@ -13487,7 +13346,7 @@ Return to the test order with a nine-hour setup. Suppose obtaining 100 accepted 
 
 While doing that multiplication, the accountant is deriving rig demand and constructing the order's resource account. The accepted-output requirement governs which attempts must enter the calculation. A colleague may supply the process relationship when the accountant cannot establish it; the accountant still needs to understand how that contribution affects the model. Repeating multiplication exercises would not supply the missing relationship.
 
-The observed production attempts belong to the work being modeled. They are not constituent acts of the accountant's model construction. Likewise, using one calculation to construct an account does not create additional rig occupation or additional hours of accounting work for each description of it.
+The observed production attempts belong to the work being modeled. They are not constituent acts of the accountant's model construction.
 
 Return the changed demand to the operating comparison. [OPS.11.1][OPS] can recover the routing, shared-resource and completion conditions when a different operating arrangement is needed. Recalculating existing assignments or changing an authorized allocation is an operating question. [OCE][OCE] becomes relevant if the proposed repair changes who may commit resources or other organizational arrangements.
 
@@ -13542,7 +13401,7 @@ At the effort of recovering a few consequential relationships, this line can dis
 
 Bragg's *Throughput Accounting* (2007), printed pp.44–47 and 84–86, supplies historical examples and assumptions behind short-run comparisons. The pattern retains their attention to changed payments and capacity, while including supplier charges, setup supply and other changed flows when actual terms require them. Caspari and Caspari's *Management Dynamics* (2004), printed pp.1–11, supplies the counterexample in which local time reduction need not improve the constrained system or reduce wages. These sources inform the returned quantities and the faster-method case.
 
-Reconsider the model when observed work, relevant terms or the receiving use defeats its dependency, capacity or detail assumptions. A newer cost-model label alone is not evidence that a more elaborate account would answer the question better.
+Reconsider the model when observed work, relevant terms or the receiving use defeats its dependency, capacity or detail assumptions.
 
 ### MA.1:12 - Relations
 
@@ -13744,7 +13603,7 @@ If an actual permitted supply change instead avoids 300 of the shared payment in
 
 A recipient can prefer a driver that lowers its charge. An analyst can prefer measurable activity even when it poorly explains the resource pool. Make the source purpose and evidence inspectable.
 
-The example uses an agreed internal convention. Its validity for that charge does not establish a universally fair or causal allocation rule.
+The example uses an agreed internal convention.
 
 ### MA.3:7 - Conformance Checklist
 
@@ -14182,7 +14041,7 @@ Do not close the gap by editing the expectation to equal the authorized number. 
 
 Show the expectation, ambition, request and authorization at enough detail to locate the next decision. Preserve the forecast's original assumptions when a later choice changes them.
 
-Observe whether people can now report an unwelcome expectation and whether decisions about resources take that expectation into account. MA.9 constructs a missing information-use arrangement and examines persistent behavioral effects; the responsible organizational practice supplies a wider change in management arrangements.
+When the use of these accounts remains in question, observe whether people can report an unwelcome expectation and whether decisions about resources take that expectation into account. MA.9 constructs a missing information-use arrangement and examines persistent behavioral effects; the responsible organizational practice supplies a wider change in management arrangements.
 
 ### MA.6:5 - Archetypal Grounding
 
@@ -14632,7 +14491,7 @@ Examine responsibility and joint consequences. Participants should be able to di
 
 Before making a new arrangement routine, work through materially different plausible actions with its participants. Does the information distinguish those actions? Can a locally attractive action impair the intended joint result? Can an unfavorable expectation be reported and used? Revise the account, its timing or interpretation where this comparison reveals a failure. A contemplated change to rights, rewards or authority remains a proposal for the responsible organizational decision.
 
-Use the arrangement and examine what actually happens. Whether information arrived, was understood, changed the choice and improved the intended result are different questions. Observations can justify retaining a simple arrangement, revising its model or timing, or investigating a behavioral explanation through the operations below. The constructed comparison provides an initial basis; it does not establish a later causal effect.
+When the arrangement is put into use, examine what actually happens. Whether information arrived, was understood, changed the choice and improved the intended result are different questions. Observations can justify retaining a simple arrangement, revising its model or timing, or investigating a behavioral explanation through the operations below. The constructed comparison provides an initial basis; it does not establish a later causal effect.
 
 #### MA.9:4.1 - Recover the account and how people use it
 
@@ -14870,7 +14729,7 @@ A forward account answers what follows from an arrangement. The inverse question
 
 ### MA.10:11 - SoTA-Echoing
 
-[ACCA's target and life-cycle costing explanation][TARGET] connects an economic allowance with design and later costs. Its teaching examples are useful grounds for the inverse question; general claims about fixed percentages of committed cost or the superiority of one costing method are not premises here. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices. [The 2023 Global Management Accounting Principles][GMAP] provides a broader professional context. These sources support distinct contributions; the method requires evidence for the actual arrangement and does not infer feasibility from professional endorsement.
+[ACCA's target and life-cycle costing explanation][TARGET] connects an economic allowance with design and later costs. Its teaching examples are useful grounds for the inverse question; general claims about fixed percentages of committed cost or the superiority of one costing method are not premises here. [IMA's 2014 conceptual framework][CFMC] contributes resource relationships and their application to managerial choices. [The 2023 Global Management Accounting Principles][GMAP] provides a broader professional context.
 
 ### MA.10:12 - Relations
 
@@ -15279,6 +15138,8 @@ An accepted strategy does not supply all the contributions needed to enact it. T
 
 [LDR.1](LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr1---obtain-and-continue-the-leadership-contribution-needed-for-joint-work) obtains and continues a missing leadership contribution. [LDR.2](LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr2---agree-feasible-joint-contributions) negotiates complete feasible contributions. [LDR.4](LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr4---prepare-a-proposal-for-decision-and-first-use) prepares a proposal through decision, commitments, a mutually understood start and first useful work. This last contribution includes what is sometimes called *propitka*: relevant trusted judgement and examination of consequences can change the proposal before commitment, and first use tests what the agreement actually provided. An adviser may help a participant judge the proposal without having authority to decide or commit on that participant's behalf.
 
+Participants may seek advice from people whom the organizer has not identified, including outside the enterprise. LDR.4:4.2 therefore makes the proposal's explanation obtainable beyond the formal approvers: another person can examine the grounds and consequences, and return a question through a usable contact or discussion route. The means and reach fit the change, from a shareable account for a small team to communication across shifts, sites and partners. A consequential question returns to the subject work; its answer can change the proposal and the explanation on which other participants rely. Known-adviser consultations remain useful within this wider preparation.
+
 When a subject question still needs a useful answer, [FPF B.5.SD](../../FPF-Spec.md#b5sd---construct-a-useful-answer-through-substantive-discussion) supplies its construction through substantive discussion. An unsupported inference needs subject reasoning; a real disadvantage can require another proposal; incompatible contributions need an agreement that can be performed. These returns do not make agreement a test of technical truth or make a technically sound proposal acceptable to every participant. Informed refusal and a decision under a valid non-consensual rule remain different results.
 
 LDR.4 supplies the whole passage when that is missing. One of the other Methods can be used directly when only its contribution is needed. A voluntary community need not share an employer: [CB.13](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb13---establish-a-workable-mandate-for-shared-decisions) can establish the shared mandate, while participants retain powers they have not delegated. In a corporation, the applicable governance acts retain their own conditions. A person or AI may perform an authorized contribution; fluent analysis or a simulated preference does not supply another party's consent. Ordinary sufficient coordination needs no special preparation campaign.
@@ -15307,10 +15168,10 @@ Four results can arise in the same undertaking. Select those actually wanted; th
 
 | Result | What becomes possible | Grounds for relying on it |
 | --- | --- | --- |
-| A useful work result | A customer or another recipient can use the product, decision or service | The relevant domain criteria and evidence of use |
+| A useful work result | A customer or another recipient can use the product, decision or service | The relevant domain criteria and evidence of fitness for the stated use |
 | A person's capability | The person can perform a specified action with the permitted means | Observed action under the stated conditions; a transfer claim additionally concerns a meaningful change of task or conditions |
 | A team or company's capability | The collective undertaking can repeatedly obtain a result through coordinated human, AI and external contributions | Available performers, effective access, authority, means and coordination, together with relevant performance evidence |
-| Reproduction and development of a culture | Participants sustain, transmit, criticize and improve ways of working and developing work | Further episodes in which continuing or other participants reconstruct and adapt those ways with obtainable support |
+| Cultural reproduction or development | Participants keep shared ways of working in use, pass them on or improve them | Further episodes in which continuing or other participants use those ways with obtainable support, adapting or developing them where needed |
 
 The recipient's experience is another relevant result. A helper can make a task pleasant and deliver a correct answer by performing its difficult operation. That may satisfy a service request while leaving the person unable to perform the promised action. Conversely, learning that is technically possible can become practically unavailable through excessive burden or adverse participation conditions. Ask whose result is being obtained and which observation supports it.
 
@@ -15338,7 +15199,7 @@ Compare actual contributions: a person using existing tools, a different human�
 
 The proposed learning requires corresponding management commitments. Managers arrange suitable work, time, means and use of the resulting capability within their mandate; subject specialists supply the professional criteria. Changing a person's week can require revising an existing delivery promise. A shared helper's preparation and feedback compete with other work. Carry those demands through the feasible contribution and shared-support Methods in sections 4.1–4.2. HR conditions concerning development access, recognition, role movement or employee information must be obtained where the proposal depends on them.
 
-Cultural reproduction needs further occasions and support for people to reconstruct, criticize and adapt the practice. [CB.7](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb7---prepare-and-sustain-distributed-organising) obtains capable and willing organizers; [CB.9](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb9---provide-for-community-work-and-agree-its-terms) provides their work and terms of participation. [CB.14](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb14---develop-and-maintain-a-shared-repertoire-of-practice) develops the usable shared repertoire, while C.36.RP connects its use and renewal more broadly. A document can preserve an explanation; practitioners still need access, preparation and opportunities to use it. Difficult cases can expose a defective explanation, a missing capability or missing provision, each with its own return.
+Cultural reproduction needs further occasions and support for people to use the practice, with reconstruction, criticism or adaptation where the receiving work requires them. [CB.7](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb7---prepare-and-sustain-distributed-organising) obtains capable and willing organizers; [CB.9](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb9---provide-for-community-work-and-agree-its-terms) provides their work and terms of participation. [CB.14](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb14---develop-and-maintain-a-shared-repertoire-of-practice) develops the usable shared repertoire, while C.36.RP connects its use and renewal more broadly. A document can preserve an explanation; practitioners still need access, preparation and opportunities to use it. Difficult cases can expose a defective explanation, a missing capability or missing provision, each with its own return.
 
 After sufficient success, [C.40.NP](../../FPF-Spec.md#c40np---continue-from-a-result-to-new-attainable-problems) helps the recipient examine the new starting position, select another worthwhile attainable problem and obtain a first action. Success can make a different direction possible. Continuing development can therefore include reducing or ending the present undertaking. When initiative is part of the intended acquisition, a helper who always chooses the next problem has left that contribution to be developed.
 
@@ -15381,7 +15242,7 @@ Existing HR arrangements are substantive alternatives. [CIPD's business-partneri
 
 A common development group is justified when a recurring missing contribution and the whole comparison warrant it. Its remit can concern the methodology of development while domain experts supply particular professional knowledge. The group can sit within HR or elsewhere under an adequate mandate. Its capability, support and receiving relationships must be constructed; establishing its title is not the development result.
 
-HR's wider field remains relevant. Specific workforce planning, selection, remuneration, employee relations and voice, wellbeing, mobility, exit and employee-data decisions can need professional knowledge and Methods beyond this account. The breadth of specialisms in [CIPD's Profession Map](https://www.cipd.org/uk/the-people-profession/the-profession-map/explore-the-profession-map/specialist-knowledge/) supports that wider boundary. Obtain the particular contribution required by the corporate act. General agreement does not supply a valid selection criterion or an employment rule, and the absence of a constituent named HR does not establish the absence of every relevant contribution. Section 7 retains the Suite's coverage limit.
+HR's wider field remains relevant. Specific workforce planning, selection, remuneration, employee relations and voice, wellbeing, mobility, exit and employee-data decisions can need professional knowledge and Methods beyond this account. The breadth of specialisms in [CIPD's Profession Map](https://www.cipd.org/uk/the-people-profession/the-profession-map/explore-the-profession-map/specialist-knowledge/) supports that wider boundary. Obtain the particular contribution required by the corporate act. General agreement does not supply a valid selection criterion or an employment rule. Section 7 retains the Suite's coverage limit.
 
 ### Management.Reference:4.7 - Conflicts and changed dependencies
 
@@ -15465,21 +15326,21 @@ Subject specialists supply the diagnostic Method and acceptance criteria. HCD.2 
 
 Through LDR.2, participants consider the complete contribution, its burden and their own trajectories. HR obtains the necessary decisions about development access, recognition and possible role movement. The parties also establish how practice observations may be used. Feedback for learning does not silently become a sufficient basis for another employment decision. A missing professional or institutional premise narrows the dependent commitment until it is obtained.
 
-Assume that the existing helper's Method, the participants' preparation and access are adequate for this bounded work. Each team needs two qualified helper-hours per week, including preparation and feedback. The helper has four such hours. With the agreed work and HR conditions, the existing organization can provide the arrangement without a new office. The calculation establishes this capacity condition; it supplies no learning-effect or company-culture estimate.
+Assume that the existing helper's Method, the participants' preparation and access are adequate for this bounded work. Each team needs two qualified helper-hours per week, including preparation and feedback. The helper has four such hours. With the agreed work and HR conditions, the existing organization can provide the arrangement without a new office.
 
 Suppose an employee's first answer meets the customer criterion because the helper supplies the decisive diagnosis. HCD.9 preserves both the acceptable answer and the help that made it possible. Independent recognition remains unestablished. After feedback and practice, the employee recognizes and resolves the issue without a diagnostic cue from the helper or AI in another case from the familiar task family. The relevant observation supplies the earlier-performance basis needed for a transfer question.
 
 A later customer's configuration is unfamiliar to that employee and makes the previously used source inadequate. The task retains the diagnostic contribution and permits ordinary source access. Suppose the employee notices the mismatch before a diagnostic cue, finds the relevant configuration evidence and justifies a bounded answer using the learned Method. The new source supplies facts about the configuration; the assessor has not supplied the diagnosis or a new Method. HCD.12 supports the contribution demonstrated under this particular change. It does not establish adaptability to every customer problem. If the employee instead required instruction in another Method, the appropriate conclusion would concern learning with that instruction.
 
-After this success, the employee identifies a repeated source-access difficulty and proposes a small supported experiment to improve how the team obtains the material. C.40.NP connects the result to that attainable next problem. A colleague uses the shared account to reconstruct the reasoning and adapt it to another situation. CB.14 and C.36.RP connect those further uses to the shared repertoire and its improvement. These observations concern local continuation and cultural reproduction. The accepted answers, the employees' acquired contributions, the team's obtainable performance and the continuing practice still need their own evidence; two teams do not establish a company-wide effect. Whether answers arrive sooner at acceptable whole cost requires comparison with the earlier arrangement; the observations above do not settle that claim.
+After this success, the employee identifies a repeated source-access difficulty and proposes a small supported experiment to improve how the team obtains the material. C.40.NP connects the result to that attainable next problem. A colleague uses the shared account to reconstruct the reasoning and adapt it to another situation. CB.14 and C.36.RP connect those further uses to the shared repertoire and its improvement. These observations concern local continuation and cultural reproduction. Whether answers arrive sooner at acceptable whole cost requires comparison with the earlier arrangement; the observations above do not settle that claim.
 
 Now the helper's available time falls from four to two hours per week. The two unchanged promises still require four. C.40.JD, STR.16 and LDR.2 return the shortage to provision and dependent commitments. Compare qualified external help, changed timing, preparing a local helper and reducing scope. Suppose an external helper can supply two hours under the same subject criteria and access conditions within the agreed budget, while a new local helper cannot be prepared for this week's need. Choose the external contribution for one team and retain the existing helper for the other. Revise the agreement and access arrangements while retaining both teams' promised results. If the external contribution is unavailable, timing or scope must change. The existing diagnostic Method and the earlier human performance remain supported.
 
-A recurring wider shortage could warrant a common development group if its construction and continuing cost improve the obtainable arrangement. It would need capable helpers, preparation, subject access and the means to serve the teams. Creating an office title alone would leave the two missing hours missing. HR's responsibility to obtain suitable conditions also remains meaningful when the selected performance is external.
+A recurring wider shortage could warrant a common development group if its construction and continuing cost improve the obtainable arrangement. It would need capable helpers, preparation, subject access and the means to serve the teams. HR's responsibility to obtain suitable conditions also remains meaningful when the selected performance is external.
 
 Consider a different change. A new AI arrangement can now adequately perform the operation selected for human acquisition. Reopen the choice of later work and personal purpose rather than automatically removing practice or retaining the old programme. The human capability may remain valuable in other conditions, or another action may become a better acquisition. In this variation, suppose the company no longer needs the selected human operation, the employee still values it for an independent professional trajectory, and no mutually acceptable work or support for it is available inside the company. They end that acquisition commitment as a joint undertaking. The company retains the adequately supplied service; the employee's separate development purpose and earlier mastery remain. Any resulting role change or exit needs the corresponding HR and institutional contribution before that act can be supported.
 
-The original conflict therefore produces changed work and provision, and the later changes produce a different supplier or a different commitment. A course, an office and an AI tool are possible means within those decisions. None by itself establishes the promised human contribution, a supported collective capability or continued cultural reproduction.
+The original conflict therefore produces changed work and provision, and the later changes produce a different supplier or a different commitment.
 
 ## Management.Reference:6 - Boundaries and external contributions
 
@@ -15597,7 +15458,7 @@ Search by the working question or required result. MKT identifiers are stable pa
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [MKT.1 - Qualify a Market Problem and Differences between Customers](#mkt1---qualify-a-market-problem-and-differences-between-customers) | Stable | customer problem, roles, circumstances, segmentation; Which differences change the offer? | MKT.12; C.40.PC; ECO.3 where relevant |
 | 2 | [MKT.2 - Construct and Test an Offer and Its Positioning](#mkt2---construct-and-test-an-offer-and-its-positioning) | Stable | offer, positioning, alternatives, useful contribution; What can we promise and how is it different? | MKT.1/6/9/11/12; engineering when needed |
-| 3 | [MKT.3 - Reach a Suitable Audience and Obtain a Meaningful Response](#mkt3---reach-a-suitable-audience-and-obtain-a-meaningful-response) | Stable | audience, communication, invitation, response; Who can use this and what response matters? | MKT.1/2/4/12; HCD.6.1 when explanation is needed |
+| 3 | [MKT.3 - Reach a Suitable Audience and Obtain a Meaningful Response](#mkt3---reach-a-suitable-audience-and-obtain-a-meaningful-response) | Stable | audience, communication, invitation, response; Who can use this and what response matters? | MKT.1/2/4/12; HCD.6.1 when a learner cannot yet discern a needed distinction |
 | 4 | [MKT.4 - Make Choice and Acquisition Meaningful and Feasible](#mkt4---make-choice-and-acquisition-meaningful-and-feasible) | Stable | choice, purchase, refusal, terms, transition; Can the customer understand and carry out the next action? | MKT.2/6/9/11 |
 | 5 | [MKT.5 - Develop and Align a Customer Experience Concept](#mkt5---develop-and-align-a-customer-experience-concept) | Stable | experience concept, actual experience, design; How should the experience connect to real work? | MKT.2/6/8/11/12 |
 | 6 | [MKT.6 - Jointly Shape a Useful Result and Help Achieve It](#mkt6---jointly-shape-a-useful-result-and-help-achieve-it) | Stable | customer success, useful result, goal formation, help; What result matters and what helps obtain it? | C.40.PC, C.40.DC, SYSE, OPS where needed; MKT.1/2/4/12 |
@@ -15619,8 +15480,8 @@ Bring the question you are actually trying to answer. These entries are selected
 ### MKT-ENTRY-QUESTION - Find out enough to make the next decision
 
 - **Situation:** A team disagrees about why customers decline an offer, and another round of interviews has been proposed.
-- **Question:** What answer could change our next action, and how can we obtain it?
-- **First useful result or blocker:** A bounded inquiry tied to that action, or an existing qualified answer sufficient to stop investigating.
+- **Question:** What do actual customer attempts reveal, which alternatives does that make worth comparing, and what further answer would change the choice?
+- **First useful result or blocker:** A grounded difficulty and candidate alternatives, a bounded inquiry for an established choice, or an existing qualified answer sufficient to stop investigating.
 - **Start with:** [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision); use MKT.1 when relevant customer differences remain unclear.
 - **Stop or return:** Stop when the decision has a sufficient answer. Return a missing permission, unavailable service or disputed objective to its owner.
 
@@ -15636,7 +15497,7 @@ Bring the question you are actually trying to answer. These entries are selected
 
 - **Situation:** A placement combines or generates material, offers incomplete reporting, or cannot be stopped at the level the offer needs.
 - **Question:** Can the permitted expressions and actual controls preserve this offer and its receiving work?
-- **First useful result or blocker:** A supported placement and response arrangement, or the control, information or provision that requires another route.
+- **First useful result or blocker:** A supported placement and response arrangement, or the missing control, information or provision that prevents reliance on the proposed arrangement.
 - **Start with:** [The intermediary application](#mktapplication2---app-mkt-media---keep-a-supportable-offer-through-a-changing-intermediary), using MKT.3 and MKT.11.
 - **Stop or return:** Revise the affected family, route or promise when its conditions fail; preserve existing customer obligations.
 
@@ -15644,7 +15505,7 @@ Bring the question you are actually trying to answer. These entries are selected
 
 - **Situation:** People can discover a suitable offering but cannot obtain it where, when or on the conditions they need; an intermediary is proposed or its contribution has changed.
 - **Question:** Which arrangement connects the final customer's use to actual availability, selling, transfer or access, support and recovery?
-- **First useful result or blocker:** A supported route with distinct exchanges and effective contributions, or the missing provision or terms that require another offer.
+- **First useful result or blocker:** A supported route with distinct exchanges and effective contributions, or a supply or exchange condition that prevents reliance on the proposed route.
 - **Start with:** [MKT.11:4.2.1](#mkt11421---construct-a-distribution-arrangement-when-the-route-is-unsettled), using SYSE.8 and ECO.3/5; return its conditions to MKT.2/3/4 and use MKT.13 for ordinary repetition.
 - **Stop or return:** A settled sufficient route can be reused. A changed intermediary, availability or support condition returns to the affected promise and existing obligations.
 
@@ -15756,7 +15617,7 @@ When a contribution is absent, ask for its actual result. “Can an appropriatel
 
 Some connections use an earlier result: qualification informs an offer, and evidence from a performed trial informs a later choice. Others are simultaneous. During a customer meeting, a facilitator may be eliciting a useful result, helping the person understand an offer and performing part of a larger programme. The same worker may also be responsible for an existing service. Those descriptions identify different contributions and constraints of the work occurring then. Account for the shared worker’s time against the whole programme.
 
-For a proposed combination, name one intended result, the included opportunities, the period and the permitted conditions. Obtain preparation, capability, assignment, access, performance, support, coordination, updating and exception handling that the result requires. Count a shared contribution once where it is actually shared; count local work for each case that needs it. Preserve different resource kinds and time windows. Compare complete ways of producing a comparable result, including a smaller or later programme where the original promise cannot be supported.
+For a proposed combination, name one intended result, the included opportunities, the period and the permitted conditions. Identify the preparation, capability, assignments, access, performance, support, coordination, updating and exception handling that the result would require, retaining any unresolved supply conditions. Count a shared contribution once where it is actually shared; count local work for each case that needs it. Preserve different resource kinds and time windows. Compare complete ways of producing a comparable result, including a smaller or later programme where the original promise cannot be supported. If implementation is selected, obtain the effective arrangements needed before dependent work begins.
 
 Apply this whole-combination condition to the applications below. An apparently cheaper message can increase the number of unsupported responses. A common demonstration can save preparation while increasing coordination. An AI-generated explanation can reduce drafting time while leaving a subject judgement, an individual learning action or a timely human check unsupplied. Inspect those differences before replacing one constituent in a larger arrangement. [FPF C.32.MWA.PP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) develops the method and performance comparisons; engineering, organisation and operations supply the actual arrangements.
 
@@ -15943,9 +15804,9 @@ Keep the observed cases, the hypothesis about a wider group and the estimate of 
 
 Compare plausible groups under the same intended investment and horizon. Ask how important and poorly served the result appears, how the relevant people can be reached, which alternative must be improved upon, whether the contribution can be supplied, and what learning or preparation it needs. Include the cost of discovering and serving the group as well as attracting it.
 
-A material unknown is a reason for a bounded inquiry when its answer could change the choice. It is not automatically a zero value, a high score or grounds for rejecting a genuine customer problem. Where criteria conflict, state the trade-off: a small reachable group may be preferable for a trial, while a larger group with unresolved delivery conditions remains a later hypothesis. Do not hide a necessary condition inside an average score.
+A material unknown is a reason for a bounded inquiry when its answer could change the choice. Where criteria conflict, state the trade-off: a small reachable group may be preferable for a trial, while a larger group with unresolved delivery conditions remains a later hypothesis. Do not hide a necessary condition inside an average score.
 
-Select one of the live results:
+Choose the next move supported by the comparison:
 
 - construct or test an offer for a supported group and stated use;
 - obtain a specified missing answer before selecting the group;
@@ -16054,7 +15915,7 @@ Construct the contribution, its context of comparison and its supply conditions 
 | Tension | Required response |
 | --- | --- |
 | A simple explanation helps recognition; qualifications can change the promise. | Make consequential limits visible with the claim they limit. |
-| Different roles value different results. | Preserve their separate contributions within one compatible proposal. |
+| Different roles value different results. | Keep the results sought by the different roles distinct while constructing a compatible proposal. |
 | Differentiation attracts attention; the alternative may already be adequate. | Compare actual options and identify a worthwhile difference, including convenience or access when those matter. |
 | A customer can want a result outside the supplier's control. | Promise the supported contribution and identify the other work and conditions it needs. |
 | Testing costs attention and preparation. | Test the uncertainty that changes the proposal, and reuse an already sufficient answer. |
@@ -16105,7 +15966,7 @@ Where an intermediary participates, identify whose offer this is. A provider's o
 
 #### MKT.2:4.4 - Obtain a supply answer before relying on the promise
 
-Ask the responsible supplier for the result that can actually be provided under the named conditions: configuration, available capability, people, time, access, dependencies, support and unresolved constraints. Separate a planned improvement from an available contribution. Include preparation and continuing support when comparing feasible versions.
+Ask the responsible supplier to identify the result it can provide and the conditions for doing so: configuration, available capability, people, time, access, dependencies, support and unresolved constraints. Separate a planned improvement from an available contribution. Include preparation and continuing support when comparing feasible versions.
 
 For each important promise, follow the required contribution to a responsible provider or to an explicit gap. Resolve incompatible timings, shared scarce resources and conflicting claims made to different roles. A technically possible service can still be unavailable in the proposed window. Return an unsupported part for engineering, operational or organisational work, or reduce the proposal to a supported part.
 
@@ -16143,7 +16004,7 @@ Positioning it as a file-mapping trial makes the relevant comparison intelligibl
 
 Now the available operator cannot inspect outputs during the trial window. The same technical mapping no longer supports the proposed arrangement. Possible responses include another qualified operator, another window, an actually supported additional service or no trial now. Removing inspection from the description would conceal the missing contribution. MKT.4 must receive the revised feasible choice.
 
-For a learning product, the analogous distinction is between supplying worked material and helping someone acquire a contribution to later work. A generated explanation can serve the former. An offer of the latter must include the needed practice, feedback and capability observation from HCD, with the learner's required work visible.
+For a learning product, the analogous distinction is between supplying worked material and helping someone develop a capability needed for later work. A generated explanation can serve the former. An offer of the latter must include the needed practice, feedback and capability observation from HCD, with the learner's required work visible.
 
 ### MKT.2:6 - Bias-Annotation
 
@@ -16287,7 +16148,7 @@ Continue, revise or stop at the scale the evidence supports. Retain working part
 
 A provider can help an operations team map one approved file into a periodic report. A staff member at Sever has asked about reducing repeated entry. The provider wants to establish whether an approved sample and an operator's time can be available before offering a trial date. Its first draft says, “Automate your reporting; book a demo.” A purchaser reads that as a promise of unattended recurring reports.
 
-The team changes the invitation to an assisted file-mapping trial for a periodic report. It states that the trial uses one approved sample, needs an operator for one agreed session and does not establish continuous integration. The requested reply is whether those conditions can be met or which one needs discussion. A named person can receive the answer and offer one of the sessions actually available. A public upload is unnecessary; sample transfer will use the agreed means if the trial proceeds.
+The team changes the invitation to an assisted file-mapping trial for a periodic report. It states that the trial uses one approved sample, needs an operator for one agreed session and does not include continuous integration. The requested reply is whether those conditions can be met or which one needs discussion. A named person can receive the answer and offer one of the sessions actually available. A public upload is unnecessary; sample transfer will use the agreed means if the trial proceeds.
 
 In a constructed probe, the provider uses requested email so contacts can clarify the conditions with colleagues before scheduling a session. It sends individually relevant invitations to eight contacts who have agreed to receive this information. Delivery is confirmed for six addresses. Four people send substantive replies: two can provide the required contributions, one needs access approval, and one declines because continuous integration is essential. Two intended recipients who discuss the message can explain the assisted scope. The remaining contacts' understanding and reasons for silence are unknown. Four substantive replies out of eight invitations describe this attempt; they do not establish market demand or a superior channel.
 
@@ -16384,7 +16245,7 @@ Recover the live choices and what each requires. Help the relevant people unders
 
 Ask what is being decided now: whether to investigate, compare alternatives, obtain permission, try, contract, pay, start use or continue an existing arrangement. Recover the relevant participants, what each can decide and what information or contribution they need. A sequence recorded in a CRM is a proposed or reported account; check the actual case before acting on it.
 
-Use a concrete recent event to establish where the decision stands. “We are ready” can mean that a user likes the demonstration while purchasing has not seen the terms. Preserve the first fact and obtain the second. Do not invent a stage for an unknown condition.
+Use a concrete recent event to establish where the decision stands. “We are ready” can mean that a user likes the demonstration while purchasing has not seen the terms. Preserve the user's interest and find out what purchasing still needs to review and decide. Do not invent a stage for an unknown condition.
 
 Define the attainable alternatives, including continuing the current way, another supplier, a narrower contribution and no action now. Investigate the reason for uncertainty when it can change the next move. [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision) supplies a choice-history inquiry when the reported obstacle is not yet understood.
 
@@ -16564,7 +16425,7 @@ For making a choice attainable, **adopt** ECO.3/5's developed comparisons of sep
 
 The criterion repertoire in §4.3.1 adapts Rackham's historical *Major Account Sales Strategy*, Chapters 4–5. It preserves the outer choice of criterion work and the four ways to address a crucial unmet criterion; it changes the author's commercial selection pressure by requiring the customer's relevant grounds and attainable provision. Compared with an unstructured list of product strengths, it explains which work a comparison needs. That preparation is unnecessary when the criteria and available choice are already sufficient.
 
-Chapter 7's range preparation and differently valued concessions inform §4.3.2. [Harvard's Program on Negotiation](https://www.pon.harvard.edu/daily/batna/manage-the-tension-between-claiming-and-creating-value-nb/) distinguishes the attainable alternative, reservation boundary and aspiration. The receiving method also separates authority and joint provision. This adds preparation and supplier coordination; use ordinary fixed terms when they suffice. A sequence of decreasing concessions may signal a boundary, but is not evidence of that boundary or a universally effective tactic. Reopen a package when a relevant alternative, discretion, cost or supply condition changes.
+Chapter 7's range preparation and differently valued concessions inform §4.3.2. [Harvard's Program on Negotiation](https://www.pon.harvard.edu/daily/batna/manage-the-tension-between-claiming-and-creating-value-nb/) distinguishes the attainable alternative, reservation boundary and aspiration. The receiving method also separates authority and joint provision. This adds preparation and supplier coordination; use ordinary fixed terms when they suffice. A sequence of decreasing concessions may signal a boundary, but is not proof of that boundary or a universally effective tactic. Reopen a package when a relevant alternative, discretion, cost or supply condition changes.
 
 ### MKT.4:12 - Relations
 
@@ -16624,7 +16485,7 @@ Compare the alternatives against the customer's relevant expectations, useful re
 
 #### MKT.5:4.3 - Connect the concept to conditions throughout the encounter
 
-Translate the selected concept into the conditions needed to make the proposed encounter possible. Work from the customer's account in §4.2 and examine the connected contributions:
+Translate the selected concept into the conditions needed to make the proposed encounter possible. Work from the account of the proposed encounter in §4.2 and examine the connected contributions:
 
 | Contribution | Construction question |
 | --- | --- |
@@ -16635,7 +16496,7 @@ Translate the selected concept into the conditions needed to make the proposed e
 | People's actions and support | Who helps, decides, responds or resolves an exception, under which conditions? |
 | Organisation and partners | What assignment, capacity, incentives and partner contributions make those actions sustainable? |
 
-For each consequential condition, distinguish an existing capability from a proposed change. Name who can supply or decide it and what result is needed. [SYSE.2](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse2---develop-linked-use-and-system-concepts) develops compatible use and system concepts; [SYSE.8](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) joins an offering with its actual or intended providers. They can return a feasible arrangement or a missing contribution, not merely a more attractive description.
+For each consequential condition, distinguish an existing capability from a proposed change. Name who can supply or decide it and what result is needed. [SYSE.2](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse2---develop-linked-use-and-system-concepts) develops compatible use and system concepts; [SYSE.8](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) joins an offering with its actual or intended providers. Use these concepts to identify a candidate arrangement and the conditions or contributions still needed to make it feasible.
 
 Give the responsible practice a concrete request. “Enable the customer to save an incomplete application and resume it with its previous answers” is a design request with a recognizable use. “Be more empathetic” does not establish the interface, staff ability or available time. Operations must arrange performance; HCD can develop a needed capability; organisation change must obtain the relevant assignment and enabling conditions. Marketing coordinates the experience question and consumes those results.
 
@@ -16659,7 +16520,7 @@ Keep usefulness, effort, experience and later evaluation distinct where they mat
 
 Compare the intended encounter with the observed arrangement and response. If the conditions were not supplied, obtain or revise them before blaming the concept. If the arrangement worked but the intended response did not occur, investigate the context or assumption linking the conditions to that response. If the desired response occurred while the useful result failed, revise the contribution rather than treating the experience measure as success.
 
-Return the selected concept, the connected feasible conditions, material limits, the observations and the next change. Reopen the construction when a new audience, channel, provider, access condition or operating constraint alters the encounter. Retain sufficient existing work when the change is local. A journey map through MKT.8 can help locate the relevant connection, but the repair remains a change in actual conditions or in the warranted promise.
+Return the selected concept, the connected feasible conditions, material limits, the observations and whether to retain or change the arrangement. Reopen the construction when a new audience, channel, provider, access condition or operating constraint alters the encounter. Retain sufficient existing work when the change is local. A journey map through MKT.8 can help locate the relevant connection, but the repair remains a change in actual conditions or in the warranted promise.
 
 ### MKT.5:5 - Archetypal Grounding
 
@@ -16774,7 +16635,7 @@ Use the recovered situation to describe a worthwhile problem and candidate contr
 
 Build materially different directions when the choice requires them. For each, explain what would change from the present situation, how that change contributes to the receiving result, who must do what, which supports it needs and what remains outside. [FPF C.40.DC](../../FPF-Spec.md#c40dc---construct-directions-with-support-configurations) develops a direction together with those supports and permits comparison on a common basis. Merely listing a basic, premium and enterprise price does not supply different ways of achieving the result.
 
-Compare the directions against the important goals and constraints. Include leaving an adequate current arrangement in place. Identify the reason to prefer a direction, the conditions that could defeat it and any conflict it leaves unresolved. A feasible limited result can be valuable without reconciling every participant's ambition. A proposal that depends on an unavailable contribution must become conditional, be narrowed, or return to its responsible practice for construction.
+Compare the directions against the important goals and constraints. Include leaving an adequate current arrangement in place. Identify the reason to prefer a direction, the conditions that could defeat it and any conflict it leaves unresolved. A feasible limited result can be valuable without reconciling every participant's ambition. A proposal that depends on an unavailable contribution must remain conditional, be narrowed, be returned to the responsible practice for construction, or be withdrawn.
 
 #### MKT.6:4.3 - Agree what will count as useful and what is actually promised
 
@@ -16796,7 +16657,7 @@ Construct the route from the acquired contribution to the receiving result. Work
 | A required enabling condition is unavailable: materials, system access, working time or a decision from an authorized person. | The responsible authority or organisation obtains the specific enabling condition. |
 | A person cannot yet perform the required activity. | HCD develops the needed capability with suitable practice and evidence of performance. |
 | A known action or service is not being carried out. | Operations arranges the actual work, performer and continuation. |
-| Several people's work conflicts or is unassigned. | Organisation change and the responsible managers establish compatible roles and conditions. |
+| Several people's work conflicts or is unassigned. | Organisation change and the responsible managers establish compatible work assignments and enabling conditions. |
 | The useful result or its grounds remain unknown. | The relevant participants resolve the choice, or MKT.12 qualifies the needed inquiry. |
 
 Specify help around the actual point of difficulty. Identify how the customer can recognize the need, reach competent assistance and continue or stop while waiting. A help article can explain an action; it does not establish that the user can perform it, has permission or has time. Escalating every problem to training can hide missing design, access or capacity.
@@ -17021,7 +16882,7 @@ Past effort can make a team overvalue continuation; a visible complaint can make
 
 ### MKT.7:9 - Consequences
 
-Continuation can follow actual usefulness, and recovery can address the failed contribution rather than merely its appearance. An ending can protect a useful completed result and clarify remaining work. The method may reduce immediate renewals and still improve the appropriateness of the relationship. It cannot guarantee restored trust, future purchase or the profitability of a general retention programme.
+Continuation can follow actual usefulness, and recovery can address the failed contribution rather than merely its appearance. An ending can protect a useful completed result and clarify remaining work. The method may reduce immediate renewals and still improve the appropriateness of the relationship.
 
 ### MKT.7:10 - Architectural Rationale
 
@@ -17105,7 +16966,7 @@ At each relevant connection, retain the following content in whatever form serve
 
 - the activity or encounter and the participant concerned;
 - the useful result or condition sought there;
-- what is known about what occurred, with its relevant source and limits;
+- what is observed, reported, inferred or proposed there, with the relevant sources and limits;
 - the prerequisite, response or contribution needed for a continuation; and
 - the party able to change that condition, or the fact that it lies outside the provider's control.
 
@@ -17303,7 +17164,7 @@ In a constructed event-service case, a customer requests ordinary room preparati
 
 The receiving team checks the actual conditions. Only one available worker can perform the required equipment check, and that check cannot be interrupted safely under the supplied operating rule. The same worker cannot simultaneously prepare the replacement room. A customer profile or more persuasive confirmation would not remove the conflict.
 
-The team compares three attainable directions: retain the original room and complete the check; move later after the current work is finished; or obtain another appropriately prepared worker and the required access. The third remains conditional until that contribution is confirmed. The customer prefers a later move if it preserves a ready room; MKT.4 establishes the changed agreement and Operations schedules the supported work.
+The team compares three candidate directions: retain the original room and complete the check; move later after the current work is finished; or obtain another appropriately prepared worker and the required access. The third remains conditional until that contribution is confirmed. The customer prefers a later move if it preserves a ready room; MKT.4 establishes the changed agreement and Operations schedules the supported work.
 
 If repeated requests justify a reusable combined service, SYSE.8 and C.32.MWA.PP develop it with the customer-facing result, permitted combinations, relevant worker capabilities, timing and interruption conditions. HCD and the responsible managers obtain any new capability and assignment. The recommendation system then receives the available variants and their actual constraints. A test with the sole competent worker already occupied should exclude the impossible immediate combination or return a request for another provider.
 
@@ -17397,7 +17258,7 @@ Begin from the decision and its contrast. Define observations that retain their 
 
 #### MKT.10:4.1 - State the decision and the result that would change it
 
-Name the actual alternatives: retain the existing invitation, add guided help, use another channel, reduce volume, or stop the intervention. Keep the useful customer result and the provider's decision visible. An increase in replies can answer a reach question while remaining insufficient for an expansion justified by better customer performance.
+Name the actual alternatives: retain the existing invitation, add guided help, use another channel, reduce volume, or stop the intervention. Keep the useful customer result and the provider's decision visible. An increase in replies can answer a question about response volume while remaining insufficient for an expansion justified by better customer performance.
 
 Specify whose result matters, what would count, when it must occur and what downside can defeat the action. Include different participants when their outcomes differ: the purchaser can save effort while the user acquires extra work. [MKT.6](#mkt6---jointly-shape-a-useful-result-and-help-achieve-it) supplies the agreed result; [MKT.5](#mkt5---develop-and-align-a-customer-experience-concept) supplies the intended experience conditions. Neither supplies an observed effect by itself.
 
@@ -17409,7 +17270,7 @@ Choose a practically consequential difference before interpreting a favourable f
 
 Define the observation unit, eligible population, period, source and counting rule. For a response rate, say who had an opportunity to respond and what response counts. Distinguish unique people, organisations, opportunities and events. Several purchases by one organisation need not be several independent observations; a missing report is not necessarily a failed result.
 
-Match the measure to the claimed outcome. A completed form can establish a submitted request. It cannot by itself establish informed choice, successful work or a favourable experience. Ask for the additional observation only when the decision depends on it. Where a customer reports an experience, preserve the question, timing, scale and respondent; an ordinal rating does not automatically support arithmetic differences, monetary conversion or comparison with another questionnaire.
+Match the measure to the claimed outcome. A recorded form submission can establish that a request was submitted. It cannot by itself establish informed choice, successful work or a favourable experience. Ask for the additional observation only when the decision depends on it. Where a customer reports an experience, preserve the question, timing, scale and respondent; an ordinal rating does not automatically support arithmetic differences, monetary conversion or comparison with another questionnaire.
 
 Check how the data are produced. A new reminder may change who answers a survey, a new interface may change what gets logged, and better records may increase the apparent number of problems. Account for these changes before interpreting a trend. Retain consequential uncertainty about missing observations and selective follow-up.
 
@@ -17473,7 +17334,7 @@ The next proposed group includes organisations with restrictive data access and 
 
 #### MKT.10:5.2 - More support accompanies more failures
 
-An observational report shows that customers receiving many support calls fail more often. Staff explain that they contact customers after detecting serious difficulties. The report may identify a high-burden group, but it does not establish that calls cause failure. The causal model retains initial difficulty and the timing of support; the analyst considers whether available observations permit an adequate contrast. If they do not, the provider can improve the handover and record the needed conditions while withholding a causal effect claim.
+An observational report shows that customers receiving many support calls fail more often. Staff explain that they contact customers after detecting serious difficulties. The report may identify a high-burden group, but it does not establish that calls cause failure. The causal model retains initial difficulty and the timing of support; the analyst considers whether available observations permit an adequate contrast. If they do not, retain the supported description and state what prevents a causal conclusion.
 
 ### MKT.10:6 - Bias-Annotation
 
@@ -17530,7 +17391,7 @@ C.28.CM supplies the causal model, MMP.15 the identification answer and appropri
 
 Use this pattern when a customer promise depends on several people, teams or organisations, or when customer evidence reveals a mismatch between a promise and actual delivery. Examples include a consultation advertised without available specialists, a trial that needs another organisation's access decision, a service improvement that staff understand but lack the time or authority to perform, or an offering whose intermediary cannot support the promised acquisition, availability or help.
 
-The result is a supported promise joined to effective contributor arrangements and an executable continuation, or a precise limit requiring the promise to change. It includes what happens when a contribution fails and who receives the customer evidence that can change the arrangement.
+The result is a supported promise joined to effective contributor arrangements and an executable continuation, or a precise limit on what can yet be promised. It includes what happens when a contribution fails and who receives the customer evidence that can change the arrangement.
 
 The intended reader can recover the offer and engage the people responsible for its contributions. A settled ordinary offer with sufficient current supply can use that arrangement directly. This method does not replace specialist engineering, operations, organisational design or the authority to commit another party.
 
@@ -17566,7 +17427,7 @@ Ask the responsible contributor what result can be supplied, under which inputs,
 
 For a small known service, this can be a short confirmation of the changed condition. For a new or disputed arrangement, recover the needed relations explicitly. [OCE.6](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce6---establish-holder-assignments-and-enabling-relations-for-organization-change) establishes actual assignments and their enabling conditions: a named person still needs suitable capability, available time, permission, access and the authority relevant to the work. Obtain missing conditions from their responsible sources rather than assigning them by implication.
 
-Use a competent operating answer for the supported service volume and response conditions. An apparently free calendar is not evidence that a team can handle variable arrivals, exceptions or a required service level. If the provider cannot yet answer, keep the dependent promise conditional or choose a smaller contribution whose supply is known.
+Use a competent operating answer for the supported service volume and response conditions. An apparently free calendar does not establish that a team can handle variable arrivals, exceptions or a required service level. If the provider cannot yet answer, keep the dependent promise conditional or choose a smaller contribution whose supply is known.
 
 Do not assume the customer's work merely because it appears in the offer. Obtain the needed participation, preparation and decisions in a form appropriate to the relationship. A payer's approval may not provide a user's time or an access authority's permission.
 
@@ -17612,7 +17473,7 @@ Before a dependent customer action begins, confirm the necessary contributions f
 
 Make failure handling intelligible to the people who encounter it. Identify what the customer can do, who receives an unresolved case, what temporary alternative is available and what cannot honestly be promised. A customer should not have to discover which of two providers owns an internal disagreement before obtaining the agreed response.
 
-Observe performance where a difference changes action. A provider's delayed input, a lost permission or an exhausted support interval can invalidate a dependent continuation. Pause or revise that branch and obtain the changed input; preserve independent useful work where its conditions remain valid. MKT.7 handles restoration or ending when the relationship decision is affected.
+Observe performance where a difference changes action. A provider's delayed input, a lost permission or an exhausted support interval can invalidate a dependent continuation. Pause or revise that branch; restore its required conditions or return the supply limit to the people maintaining the promise. Preserve independent useful work where its conditions remain valid. MKT.7 handles restoration or ending when the relationship decision is affected.
 
 #### MKT.11:4.6 - Return the supported promise and maintain its dependencies
 
@@ -17665,10 +17526,10 @@ People can interpret willingness as capacity and the presence of an owner as evi
 ### MKT.11:7 - Conformance Checklist
 
 - The promise and its material implications are recoverable from an actual customer use.
-- Each consequential contribution has a supported result, provider and effective conditions.
+- Each consequential contribution is either supported by a provider and effective conditions or retained as an explicit limit on the promise.
 - Capability, assignment, access, authority, timing and actual performance are distinguished where they affect the work.
 - Handover and simultaneous-demand conflicts are resolved or returned as explicit limits.
-- Customer insight reaches a responsible decision, enabled change and observation of its result.
+- Customer insight reaches a responsible decision; any selected change is enabled and its result observed.
 - Where intermediaries participate, their exchanges and contributions support the final acquisition and use; observations retain the events and parties they actually concern.
 - Failure handling and remaining obligations are usable by the customer and contributors.
 - Dependent expressions and future starts change when the supported promise changes.
@@ -17723,7 +17584,7 @@ SYSE constructs the offering and provider arrangement; C.32.MWA.PP compares how 
 
 ### MKT.12:1 - Problem frame
 
-Use this pattern when a product, offer or customer decision depends on something you do not yet understand about people's work, choice, use or experience. Perhaps customers praise a service but stop using it, apparently similar buyers choose differently, or a team cannot decide which difficulty to address. Start by stating the decision and the answer that could change it.
+Use this pattern when a product, offer or customer decision depends on something you do not yet understand about people's work, choice, use or experience. Perhaps customers praise a service but stop using it, apparently similar buyers choose differently, or a team cannot decide which difficulty to address. Start with the receiving decision as far as it is understood. If its relevant alternatives or distinctions are not yet known, develop them from an actual customer episode through §4.2–§4.3 before asking which answer would change the choice.
 
 The useful result is an answer with a stated reach, or a precisely bounded unanswered question, delivered to someone who can use it. That can come from existing information, ordinary information gathering, or a deliberately designed inquiry. A new survey is not the default result.
 
@@ -17735,7 +17596,7 @@ Use an existing sufficient answer directly. Repair an already established servic
 
 An organisation can collect abundant feedback without learning what its next decision requires. A buyer's stated preference may concern acquisition rather than use. A score after delivery may omit a difficulty that appears later. A striking interview may reveal a possible explanation while leaving its prevalence unknown. Combining these observations into one customer metric loses the question each can answer.
 
-The remedy is to construct the inquiry backward from a receiving decision, then forward from obtainable observations to a warranted answer. Keep the work being studied, the person reporting it, the observation and the inference distinct.
+Construct the inquiry from the receiving decision and the available customer material. When the decision is still poorly understood, examining an actual attempt can first reveal the relevant difficulty and alternatives. When those are established, work backward to the answer needed, then forward from obtainable observations to a warranted answer. Keep the work being studied, the person reporting it, the observation and the inference distinct.
 
 ### MKT.12:3 - Forces
 
@@ -17751,7 +17612,9 @@ The remedy is to construct the inquiry backward from a receiving decision, then 
 
 #### MKT.12:4.1 - Define the receiving question and try the existing answer
 
-Name who must decide, what alternatives remain live, when the decision matters and what answer would change it. Replace “understand our customers” with, for example, “decide whether the next offer needs an easier acquisition route or a different way of performing the work”. Ask what observation would distinguish those alternatives. If no plausible answer changes the move, revise the question or stop collecting.
+Name who must decide and when. If the relevant difficulty or alternatives cannot yet be stated, select an accessible episode through §4.2 and examine the actual attempt through §4.3, or the matching observation route. Recover what the person tried to achieve, the operations and conditions involved, and a relevant contrast. That work can produce the previously unknown distinction and candidate alternatives. Bound it by the material, attainable contribution and participant burden; it need not promise a particular discovery. Return what it establishes to this comparison.
+
+When alternatives can be stated, name which remain live and what answer would change the choice. Replace “understand our customers” with, for example, “decide whether the next offer needs an easier acquisition route or a different way of performing the work”. Ask what observation would distinguish those alternatives. If the obtained grounds leave no plausible answer that could change the bounded move, revise the question or stop collecting. Not yet having grounds to formulate alternatives is the earlier construction question, not evidence for this stop.
 
 Inspect available service records, previous inquiries, current customer accounts and relevant external sources. Check their subject, period and conditions before reuse. An old answer about individual buyers may not answer a current question about organisations with a separate access authority. Conversely, age alone does not defeat an answer whose conditions still hold.
 
@@ -17777,7 +17640,7 @@ These routes can inform each other. A choice history can expose the wrong activi
 
 Start with an executor and an activity described independently of a preferred product. Ask the person to walk through a concrete attempt: what started it, what they did, what they tried to achieve, what made success difficult and what happened afterward. Observe the relevant work or inspect its permitted traces where that can challenge the account. Separate a requested feature from the result it is expected to improve.
 
-Use the attempt to sketch what must be accomplished for the activity to succeed. Start with its central work, then recover the preparation and completion it depends on. Ask what each part achieves and whether it is merely a feature of the present solution. "Open spreadsheet A" may serve "establish which source values are valid"; another solution can perform that purpose differently. A small map or list helps retain these relations. Keep the boundary tied to the decision instead of expanding into everything the person does.
+Use the attempt to sketch what must be accomplished for the activity to succeed. Start with its central work, then recover the preparation and completion it depends on. Ask what each part achieves and whether it is merely a feature of the present solution. "Open spreadsheet A" may serve "establish which source values are valid"; another way of performing the activity can obtain that result. A small map or list helps retain these relations. Keep the boundary tied to the decision instead of expanding into everything the person does.
 
 Challenge the sketch with a materially different attempt, including an interrupted or unsuccessful one when it could expose a missing part. Examine handovers and combinations of tools that the initial account treated as incidental. Ask what was omitted, repeated or repaired and what outcome mattered there. Test a proposed addition against an actual attempt or relevant participant; a suggested possibility alone does not establish an unmet need. If the addition describes another activity, either revise the inquiry's boundary explicitly or leave it outside this answer.
 
@@ -17838,6 +17701,12 @@ The returned answer is bounded: retain reduced entry and valid source selection 
 Now management asks whether the trial reduced total reporting time. The earlier accounts do not identify that causal effect: workload or another process change may have altered the result. Define the comparison and competing explanations before choosing an evaluation design. Existing observations remain useful for constructing that question; they are not upgraded into its answer.
 
 In a learning-service case, the paying employer's reason for enrolling staff can be studied through the same question discipline. Whether each learner can subsequently perform the work needs an HCD task and observation under stated assistance conditions. A favourable buying story cannot supply that capability judgement.
+
+#### MKT.12:5.3 - Find the missing question before comparing offers
+
+Suppose the same service team has only praise after onboarding and little subsequent use; it cannot yet formulate useful alternatives. With permission, it follows an operator's reporting attempt. Entry itself is quick, but the operator spends most of the attempt checking which source values have been superseded. A contrasting attempt uses already confirmed values and finishes without that repeated checking. These episodes reveal a candidate difficulty: obtaining valid inputs, rather than entering them faster.
+
+The team can now compare supplying source validation with retaining the existing validation arrangement, and ask which version information each requires. The observations justify that local question; they do not establish its market prevalence or the causal effect of a new service. If the relevant source history cannot be obtained, retain the discovered difficulty and leave the affected offer comparison unresolved. The specification or a demonstrated use of an existing validation service may already show which version information it requires; use that answer without another interview.
 
 ### MKT.12:6 - Bias-Annotation
 
@@ -17955,9 +17824,9 @@ Name the receiving work before the trial finishes. The operating team needs more
 
 Follow a real attempt far enough to answer the selected question. For an ordinary provision claim, follow suitable customer selection, contact, choice, agreed terms, inputs, performance, use and support. Preserve where the work stops and why. An inquiry about purchase alone need not wait for years of later use, but its conclusion must remain about purchase.
 
-Record material assistance and deviations. Identify whether the founder supplied a personal introduction, unusual discount, manual repair, omitted invoice or unplanned night work. These can be legitimate ways to learn; their cost and availability must enter the proposed repeatable arrangement if it still depends on them. Remove or supply the dependency before claiming ordinary provision without it.
+Record material assistance and deviations. Identify whether the founder supplied a personal introduction, unusual discount, manual repair, omitted invoice or unplanned night work. These can be legitimate ways to learn; their cost and availability must enter the proposed repeatable arrangement if it still depends on them. Remove the dependency before claiming ordinary provision without it.
 
-Compare attempts across the differences relevant to deployment. Repetition by the same expert for similar friendly customers may leave another team or channel untested. Select cases that can expose a consequential variation rather than merely accumulating successes. Preserve refusals and ineligible cases so that the number of suitable opportunities is not inflated.
+Compare attempts across the differences relevant to deployment. Repetition by the same expert for similar friendly customers may leave another team or channel untested. Select cases that can expose a consequential variation rather than merely accumulating successes. Preserve refusals and ineligible cases; distinguish whether an opportunity was eligible from whether an attempt succeeded.
 
 Return the observed result and its limit. Distinguish “this attempt succeeded”, “the ordinary team repeated this bounded service under these conditions”, and “the proposed larger deployment is supported”. A few successful attempts can justify a limited next commitment under uncertainty; they need not establish a stable population rate or unlimited scale.
 
@@ -18235,7 +18104,7 @@ The programme has a distinct whole: selected organisations, related opportunitie
 
 ### MKT.14:11 - SoTA-Echoing
 
-For a bounded result within one organisation, **adapt** [Burgess's Scenario ABM](https://inflexiongroup.com/resources/what-is-scenario-abm/): relate the chosen outcome, preparation and available team effort. For shared work, **adapt** [Segment ABM](https://inflexiongroup.com/resources/how-is-segment-abm-used-today/): justify the group's common basis while retaining separate continuations. For broader repeated work, **adapt** [Programmatic ABM](https://inflexiongroup.com/resources/how-is-programmatic-abm-used-today/): prepare relevant organisation information, differentiated actions and their receiving work. These distinctions help choose a way of working; reported engagement is not evidence of causal benefit.
+For a bounded result within one organisation, **adapt** [Burgess's Scenario ABM](https://inflexiongroup.com/resources/what-is-scenario-abm/): relate the chosen outcome, preparation and available team effort. For shared work, **adapt** [Segment ABM](https://inflexiongroup.com/resources/how-is-segment-abm-used-today/): justify the group's common basis while retaining separate continuations. For broader repeated work, **adapt** [Programmatic ABM](https://inflexiongroup.com/resources/how-is-programmatic-abm-used-today/): prepare relevant organisation information, differentiated actions and their receiving work. These distinctions help choose a way of working; the reported engagement results alone do not establish causal benefit.
 
 STR.8, MA.8 and OCE.11 strengthen the comparison by supplying sustaining dependencies, temporal economics and change alongside continuing service. Their use prevents a choice based only on message volume or reuse of a document.
 
@@ -18267,7 +18136,7 @@ MKT.9 compares available variants against that result. The only worker prepared 
 
 ### MKT.Application:1.2 - Obtain a construction and compare whole alternatives
 
-The provider asks SYSE.8 for a service arrangement that preserves the needed learning activity and equipment conditions. Its request names the required room conditions, equipment readiness, timing, access and ongoing obligation. C.32.MWA.PP compares the methods and actual overlapping performances. The returned alternatives must identify the contributions that make each combination workable.
+The provider asks SYSE.8 for a service arrangement that preserves the needed learning activity and equipment conditions. Its request names the required room conditions, equipment readiness, timing, access and ongoing obligation. C.32.MWA.PP compares the proposed arrangements, including their demands alongside the ongoing equipment check and other commitments. The returned alternatives must identify the contributions that make each combination workable.
 
 | Alternative | What must be supplied | Consequence for the offer |
 | --- | --- | --- |
@@ -18363,7 +18232,7 @@ Use D.1–D.3 to recover the purchaser's need, the protection sought by the reci
 
 Assume an existing authenticated portal can deliver the requested quotation without exposing unrelated messages, and both parties can use it within the needed period. Under the stipulated concerns for obtaining this requested answer and protecting other attention, that route preserves both purposes better than broad disabling or losing the answer. The recipient supplies the permission and the operator the access; the sender's commercial benefit supplies neither. Keep any added effort visible.
 
-Now suppose the purchaser cannot access the portal and the authorised operator is unavailable before the deadline. The preferred route is no longer supplied. Compare another actually agreed means, a changed deadline or the unresolved decision; do not keep crediting the unavailable portal with its former result. If the value conflict or authority remains unresolved, return that question through D.4. D.5 is relevant to a separately claimed filtering or bias assurance. One blocked requested message neither establishes an overall filter error rate nor justifies abandoning protection.
+Now suppose the purchaser cannot access the portal and the authorised operator is unavailable before the deadline. The preferred route is no longer supplied. Compare another actually agreed means or a changed deadline; if neither is supported, return the unresolved choice. Do not keep crediting the unavailable portal with its former result. If the value conflict or authority remains unresolved, return that question through D.4. D.5 is relevant to a separately claimed filtering or bias assurance. One blocked requested message neither establishes an overall filter error rate nor justifies abandoning protection.
 
 
 
@@ -18405,7 +18274,7 @@ MKT.3 can now invite an appropriate response. For a qualified batch trial, that 
 
 MKT.4 makes each trial choice understandable and executable. It retains local consent, price, preparation, access and the receiving performer. MKT.9 selects the applicable variant. During delivery, MKT.6 checks the useful result and required help, while MKT.7 handles continued work or ending. The shared demonstration is prepared once; confidential samples and individual commitments remain separate.
 
-Suppose Vector still wants the limited trial but requires different customer-local preparation. The team obtains feasible preparation conditions and rebuilds the complete programme comparison. If Vector instead refuses the service method or its required data use, reopen the opportunity and offer before deciding whether a trial remains possible. In a separate variation of the original 40-hour programme, a compulsory exception adds eight hours, so the programme needs 48. The owner must obtain support, reduce the result or change its timing before making the additional promise. If automation reduces preparation, recalculate the whole programme, including its setup, checking and coordination costs. If continuous integration becomes available for Luch, qualify and compare the revised programme before adding a third trial.
+Suppose Vector still wants the limited trial but requires different customer-local preparation. The team obtains feasible preparation conditions and rebuilds the complete programme comparison. If Vector instead refuses the service method or its required data use, reopen the opportunity and offer before deciding whether a trial remains possible. In a separate variation of the original 40-hour programme, a compulsory exception adds eight hours, so the programme needs 48. The owner must obtain support, agree a reduced result or agree a change in timing before making the additional promise. If automation reduces preparation, recalculate the whole programme, including its setup, checking and coordination costs. If continuous integration becomes available for Luch, qualify and compare the revised programme before adding a third trial.
 
 MKT.13 asks whether the ordinary team can repeat this work at the proposed later scale. It uses observed preparation, exceptions and support, not merely the founder's successful intervention. STR.8 and MA.8 retain the actual business contribution and dated financial alternatives. A planned positive contribution does not pay an earlier supplier bill.
 
@@ -18493,7 +18362,7 @@ In the warehouse, the trial must show that approved identifiers pass through the
 
 Use the actual shared allocation before making the promise. If an expert is needed for both the trial and an existing obligation at the same time, two separate statements of feasibility do not establish the joint arrangement. Change timing, scope or provision, or defer. The Reference's purchase case develops this conflict and the selective return when support is lost.
 
-Early difficulty needs a discriminating response. A wrong identifier can arise from source data, an unavailable correction rule, access, a defective configuration or a person's performance. Obtain the responsible contribution. When the limitation is a person's way of performing the operation, HCD.3 locates it and HCD.9 supplies a focused attempt, feedback, correction and retry. Useful help early in implementation can prevent a small difficulty from defeating use; it does not prove a universal motivation curve or durable independent capability.
+Early difficulty needs a discriminating response. A wrong identifier can arise from source data, an unavailable correction rule, access, a defective configuration or a person's performance. Identify the missing or defective contribution and obtain the needed correction or support from its provider. When the limitation is a person's way of performing the operation, HCD.3 locates it and HCD.9 supplies a focused attempt, feedback, correction and retry. Useful help early in implementation can prevent a small difficulty from defeating use; it does not prove a universal motivation curve or durable independent capability.
 
 Observe what the receiving dispatch work actually obtains. A valid scan, an installed device, a confident operator and an on-time useful dispatch answer different questions. MKT.6 returns an inadequate contribution to its owner and preserves sufficient results. Early enthusiasm may justify keeping a conversation open; it does not establish a reliable reference case. Ask permission before using another customer's account or contact, and keep any reported benefit within its observed conditions.
 
@@ -18531,7 +18400,7 @@ The provider gives HCD.28 the later-work family, intended human contribution, ca
 
 Choose the next contribution from what is missing. Use [FPF A.3.1.DR:4](../../FPF-Spec.md#a31dr4---solution) when a proposed way in documentary guidance needs its source meaning or status recovered. When observations or evidence about performances leave a reusable operation or criterion unclear, [FPF A.3.1.MR:4](../../FPF-Spec.md#a31mr4---solution) recovers provisional source-traceable candidate accounts or returns the limits of what the material supports. Apply [FPF A.3.1:4](../../FPF-Spec.md#a314---solution) directly when a candidate way is ready for the Method identity test. If no available way supplies the required contribution, obtain the missing construction from the relevant subject practice or Method Engineering.
 
-Use [RMP.10:4](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp104---solution) only when decision-changing uncertainty still needs a larger reconstruction programme; retain the returned accounts, variants, evidence limits and provisional status. If the required subject contribution is unavailable, narrow or defer that part of the learning promise while it is obtained.
+Use [RMP.10:4](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp104---solution) only when decision-changing uncertainty still needs a larger reconstruction programme; retain the returned accounts, variants, evidence limits and provisional status. If the required subject contribution is unavailable, narrow or defer that part of the learning promise while the gap remains.
 
 Assume the subject basis is available. The product offers a supported individual route and a route containing selected shared episodes. HCD.2 compares those variants for this analyst using her actual preparation, later work, available time and protected contributions. A population description does not determine that personal choice. HCD.20 compares individual and group arrangements; HCD.21 establishes compatible participants only if interaction is useful. HCD.22 supplies a shared task whose individual contributions matter.
 
@@ -18559,7 +18428,7 @@ MKT.11 returns this conflict to the responsible owners before promising the meet
 
 Suppose the employer agrees to a later meeting and its preparation and follow-up, and the responsible owner supplies the required two hours from the facilitator's following week. The current week's ten hours remain allocated to the accepted learning and community work. The later meeting remains conditional on its own access and support being available.
 
-The conflict can also be temporal. Two available hours after learners' revision deadline cannot supply feedback needed before it. During a shared explanation, withholding the answer long enough for the analyst to make a model choice may be part of learning, while offering the answer immediately may be good customer support in another situation. Recover the intended contribution before substituting the action. An AI answer can help with work; when the human must acquire the judgement, the arrangement must still obtain that person's choice, explanation, correction and later performance under the declared help conditions.
+The conflict can also be temporal. Two available hours after learners' revision deadline cannot supply feedback needed before it. During a shared explanation, withholding the answer long enough for the analyst to make a model choice may be part of learning, while offering the answer immediately may be good customer support in another situation. Recover the intended contribution before substituting the action. An AI answer can help with work; when the human must acquire the judgement, the arrangement must still obtain that person's choice, explanation, any needed correction and later performance under the declared help conditions.
 
 
 
@@ -18907,7 +18776,7 @@ The recurring difficulty is that a locally reasonable move can lose its purpose 
 
 The starting object is a result somebody can use or a condition that must continue. A recipient may need a repaired device, a warranted answer to an investigated question, an available incident service or a specified amount of material. These results require different completion and observation rules. A physical item can continue through several transformations; a service can change the recipient's system; an investigation can change what is known while leaving the eventual product undecided. An operation's output is therefore identified through its receiving use before a convenient count is chosen.
 
-Work becomes necessary through a difference between that required result and the current situation. Recover the actions that could close the difference from the relevant professional methods and from what competent performers actually do. Work backward to the inputs, intermediate results and conditions each action needs, then forward to check that their combination obtains the receiving result. This is how preparation, production, inspection, correction, transport and support enter the operating account when the result needs them. Examine repeated steps for a contribution that can be omitted without losing the receiving result or a required condition. An unexplained label such as “resolve the problem” leaves a method question open; assigning a duration to it supplies no way to resolve the problem.
+Work becomes necessary through a difference between that required result and the current situation. Recover the actions that could close the difference from the relevant professional methods and from what competent performers actually do. Work backward to the inputs, intermediate results and conditions each action needs, then forward to check that their combination obtains the receiving result. This is how preparation, production, inspection, correction, transport and support enter the operating account when the result needs them. Examine repeated steps for a contribution that can be omitted without losing the receiving result or a required condition. An unexplained label such as “resolve the problem” leaves a method question open.
 
 Choose working units at the boundaries where a meaningful contribution can become ready, be assigned, be interrupted or completed, and be used by another action. Those boundaries need not coincide. A customer's order can require several components; a machine batch can contain components for several orders; a diagnostic attempt can produce useful evidence without completing the case. The case remains the continuing matter, the attempt is one performance, and the evidence is its result. Combining them under one count loses the relation needed to decide what to do next. OPS.1 and OPS.3 establish the identities; OPS.11.1 constructs the corresponding work and completion relations.
 
@@ -18947,15 +18816,15 @@ Variability makes the choice consequential even when average demand appears to f
 
 The technical way to obtain the result can be the missing contribution. If no qualified operation can produce the required material property or answer the research question, obtain that engineering or research work before relying on a production rate. A method can also be constructed or adapted from usable contributions. FPF C.39 supplies that construction; C.32.MWA.PP connects available methods to possible performance and provision. OPS.11.1 develops the operating choices of work boundaries, preparation, resource occupancy and timing, and OPS.16–OPS.17 qualify a proposed reusable change and its use. Developing a way, making it available and performing it remain distinct accomplishments.
 
-A new arrangement can reveal a need to change the product, the service offer, an organizational relationship or financing. Return the concrete missing contribution to its provider: for example, a product design that permits delayed customization, authority for another participant to accept the result, or funds available before materials must be purchased. Recalculate the operating alternative with the obtained answer. This is a two-way relation with the other disciplines: their constraints shape operation, while an operating impossibility can motivate their redesign. A cross-domain reference is useful only when its supplied result closes that particular dependence.
+A new arrangement can reveal a need to change the product, the service offer, an organizational relationship or financing. Return the concrete missing contribution to its provider: for example, a product design that permits delayed customization, authority for another participant to accept the result, or funds available before materials must be purchased. Recalculate the operating alternative with the obtained answer. This is a two-way relation with the other disciplines: their constraints shape operation, while an operating impossibility can motivate their redesign.
 
 ### OPS.Reference:1.5 - Relate management practice to its control arrangements
 
-Operations Management is the field that studies, arranges and manages the work described here. Control identifies a relation within that account: information and an embodied rule or participant's choice determine an influence on a subject in relation to an outcome. A temperature regulator, an admission rule using queue state and a manager revising a service offer can each participate in control. Their concrete observations, interventions, delays, commitments and decision rights determine what those relations can achieve. The discipline also develops knowledge and designs operating arrangements; its name alone does not specify any one control mechanism.
+Operations Management is the field that studies, arranges and manages the work described here. Control identifies a relation within that account: information and an embodied rule or participant's choice determine an influence on a subject in relation to an outcome. A temperature regulator, an admission rule using queue state and a manager revising a service offer can each participate in control. Their concrete observations, interventions, delays, commitments and decision rights determine what those relations can achieve. The discipline also develops knowledge and designs operating arrangements.
 
-Recover the particular claim rather than opposing the two words. A regulator can maintain a chosen condition while the operating offer remains unviable; management can revise that offer or arrange another supplier. Both can be understood through the relevant influence and its consequences, without making organizational commitments identical to a machine's feedback signal. A fixed target and continuous feedback are possible arrangements, not universal conditions of control. A forecast or inspection contributes when its result actually informs the continuing action. FPF C.43:4.1.4 develops this recovery of field wording; its complete Method connects observation, choice, realization and revision. Use OPS.21 for the operating aim, OPS.13 for the promise, and OPS.Reference:7 when the structure of control is the unresolved question. FPF C.32.LCA constructs that arrangement when its observation, influence or timing must change.
+Recover the particular claim. A regulator can maintain a chosen condition while the operating offer remains unviable; management can revise that offer or arrange another supplier. Both can be understood through the relevant influence and its consequences, without making organizational commitments identical to a machine's feedback signal. A fixed target and continuous feedback are possible arrangements, not universal conditions of control. A forecast or inspection contributes when its result actually informs the continuing action. FPF C.43:4.1.4 develops this recovery of field wording; its complete Method connects observation, choice, realization and revision. Use OPS.21 for the operating aim, OPS.13 for the promise, and OPS.Reference:7 when the structure of control is the unresolved question. FPF C.32.LCA constructs that arrangement when its observation, influence or timing must change.
 
-Functional separation can make that influence possible. Estimating current state, planning resource use, selecting an immediate response and revising a commitment can need different information and time. Allocate those contributions to capable participants and connect their results; do not infer an organization hierarchy from their different functions or rates. A single participant can perform several of them. The operating decision must still account for the work, resources and authority needed for their combined performance.
+Functional separation can make that influence possible. Estimating current state, planning resource use, selecting an immediate response and revising a commitment can need different information and time. Allocate those contributions to capable participants and connect their results. A single participant can perform several of them. The operating decision must still account for the work, resources and authority needed for their combined performance.
 
 ### OPS.Reference:1.6 - Use changed conditions to choose and revise the parts
 
@@ -18965,7 +18834,7 @@ A live incident service has a different receiving condition: qualified response 
 
 An investigation instead needs a warranted answer to a question whose solution path is partly unknown. Counting completed experiments as delivered answers would change the result being promised. A failed hypothesis may be valuable if it changes which continuation is justified. Use the research or engineering method to identify that information gain and the next useful inquiry; use OPS to obtain the qualified people, equipment, sequence and support it needs. A new discovery can invalidate the planned work, while the completed experiments remain evidence. Reopen the method or question that changed rather than forcing the investigation to complete an obsolete task list.
 
-These situations share a connection between receiving result, possible action, dependencies, provision and learning from consequences. They require different units, protection and grounds of inference. The common account therefore selects and changes the operating methods; it does not prescribe one production line, one maximized throughput measure or one universal sequence. OPS.23 helps assemble the resulting operating judgement. A direct method remains sufficient when its inputs and receiving connection are already settled.
+These situations share a connection between receiving result, possible action, dependencies, provision and learning from consequences. They require different units, protection and grounds of inference. The common account therefore selects and changes the operating methods. OPS.23 helps assemble the resulting operating judgement. A direct method remains sufficient when its inputs and receiving connection are already settled.
 
 ## OPS.Reference:2 - Competing demands on one operation
 
@@ -18973,14 +18842,14 @@ These situations share a connection between receiving result, possible action, d
 
 Operations practitioners choose among consequences that are useful on different subjects and horizons. Earlier service may cost more. A larger ready buffer can protect a scarce resource while increasing waiting and holding burden. A small batch can expose defects sooner while consuming more setup. A Method trial can improve later practice while using the same expertise that current incident recovery needs. OPS keeps those differences visible long enough for the responsible participants to make the choice.
 
-Three conditions shape that choice throughout the repertoire. First, only usable capacity at the required time can support a promise; nominal hours, equipment counts and available money answer different questions. Second, existing commitments and protected human, service and specialist conditions limit which alternatives are feasible. Third, the evidence must fit the claim: a load bound, observed event, forecast and causal explanation support different decisions. Within the feasible alternatives, the responsible decision maker can state a preference for earlier service, lower payment, greater resilience or another relevant gain. The framework supplies no common score that converts every consequence into the same value.
+Three conditions shape that choice throughout the repertoire. First, only usable capacity at the required time can support a promise; nominal hours, equipment counts and available money answer different questions. Second, existing commitments and protected human, service and specialist conditions limit which alternatives are feasible. Third, the evidence must fit the claim: a load bound, observed event, forecast and causal explanation support different decisions. Within the feasible alternatives, the responsible decision maker can state a preference for earlier service, lower payment, greater resilience or another relevant gain.
 
 ## OPS.Reference:3 - Work, descriptions, structures, and records remain distinct
 
 
 Work is admitted under its own conditions. Project, programme, process, case, queueing, and control views describe or coordinate Work for different questions; they do not create rival Work kinds. A selected actual structure consists of its actual constituents and obtaining relations. A board, diagram, mathematical graph, event log, case file, model, or dashboard is a representation or record with a bounded use.
 
-Name the actual structure that changes the decision: transformation-flow, queue/resource-dependency, commitment, event, case-state, control, or another exact structure. Do not call every connected arrangement a graph. A graph is one mathematical lens after its nodes, edges, semantics, and receiving use are selected.
+Name the actual structure that changes the decision: transformation-flow, queue/resource-dependency, commitment, event, case-state, control, or another exact structure. A graph is one mathematical lens after its nodes, edges, semantics, and receiving use are selected.
 
 ## OPS.Reference:4 - Demand, commitments, subjects, and units remain distinct
 
@@ -18994,16 +18863,16 @@ Every counted unit needs an identity rule and receiving use. Every measure and q
 
 A project view can expose time-bounded commitments, WorkPlan content, decisions, dates, allocations, and closure. A process view can expose recurring Method, inputs, results, order, and controls. A case view can expose changing subject state, new facts, exceptions, permissible next Work, and closure. A queueing view can expose membership, waiting, order or service relation, and resource demand. A control-structure view can expose observation, actuation, reference, supervision, feedback, and unlike rates.
 
-These views need not be isomorphic. Co-use requires subject and grain correspondence, governing commitments, state correspondence, handoff or coexistence conditions, update and decision rules, conflicts, and stops. The Table of Contents order is a reader route, not a claim that actual Work must follow these views or patterns in order.
+These views need not be isomorphic. Co-use requires subject and grain correspondence, governing commitments, state correspondence, handoff or coexistence conditions, update and decision rules, conflicts, and stops.
 
-**Constituent actions in ongoing work.** For example, inspecting a returned item can constitute part of resolving its service case, while resolving that case constitutes part of operating a repair service. All three can be under way during the inspection. A change from cosmetic acceptance to a requirement about intermittent failure changes the inspection needed in that case; faster visual checks alone cannot establish the new result. The operative must have the diagnostic capability and access the case requires, and shared test equipment must fit the combined operating demand. OPS.19 examines simultaneous work and conflicts, using FPF B.1.5.EW to recover these constituent connections when needed. The service commitment is not met merely because one inspection ends.
+**Constituent actions in ongoing work.** For example, inspecting a returned item can constitute part of resolving its service case, while resolving that case constitutes part of operating a repair service. All three can be under way during the inspection. A change from cosmetic acceptance to a requirement about intermittent failure changes the inspection needed in that case; faster visual checks alone cannot establish the new result. The operative must have the diagnostic capability and access the case requires, and shared test equipment must fit the combined operating demand. OPS.19 examines simultaneous work and conflicts, using FPF B.1.5.EW to recover these constituent connections when needed.
 
 ## OPS.Reference:6 - Shared attention is stronger than visibility and weaker than consensus
 
 
 A current operating account carries qualified claims about exact subjects and commitments for named decisions. It includes evidence and provenance, uncertainty and disagreement, permissions and authority, next decisions or permissible Work, and refresh or expiry conditions. Different participants may use different views while preserving subject and claim correspondence.
 
-One source of truth is not required. A visible dashboard is not sufficient. The useful result is that participants can recover what is claimed, by whom or from which source, for which horizon and decision, with which uncertainty and authority, and what must happen next.
+The useful result is that participants can recover what is claimed, by whom or from which source, for which horizon and decision, with which uncertainty and authority, and what must happen next.
 
 ## OPS.Reference:7 - The control branch is conditional
 
@@ -19017,22 +18886,22 @@ A controller product, loop diagram, feedback label, or control room does not mak
 
 `OPS.1 → OPS.2`, `OPS.1 → OPS.3`, `OPS.2 + OPS.3 → OPS.4`, `OPS.2 + OPS.3 + OPS.4 → OPS.5`, `OPS.5 → OPS.6`, and `OPS.6 → OPS.7` are useful result dependencies only where a matching current input changes the receiving decision. They are not a mandatory calendar sequence. A subject account can be repaired while a view is selected; a stale claim can be refreshed without reopening the operating System; admission can start from current OPS.1–OPS.4 inputs; an already admitted case can enter OPS.6 directly; and a temporal or consequence question can enter OPS.7 when its evidence and authority exist.
 
-`OPS.5` permission applies only to the same admitted matter and effective conditions and does not establish performed Work. `OPS.6` progression or unmet condition is evidence input to `OPS.7`, not authority to revise priority or a commitment. The bodies may repeat, reopen, branch, stop, or return without forming a lifecycle or universal case-state machine.
+`OPS.5` permission applies only to the same admitted matter and effective conditions and does not establish performed Work. `OPS.6` progression or unmet condition is evidence input to `OPS.7`, not authority to revise priority or a commitment. Practitioners may repeat or revisit these methods, select a different branch or stop as their conditions require.
 
-OPS.8–OPS.11 likewise have conditional result relations: queue policy can require a constraint or capacity result; diagnosis can require a capacity bound or a coupled-structure explanation; a capacity change can require another owner's decision. Their useful results can return to OPS.5–OPS.7 without making the available patterns a sequence.
+OPS.8–OPS.11 likewise have conditional result relations: queue policy can require a constraint or capacity result; diagnosis can require a capacity bound or a coupled-structure explanation; a capacity change can require another owner's decision. Their useful results can return to OPS.5–OPS.7.
 
 The service and Method decisions also have conditional relations. OPS.12 helps preserve the required human conditions when choosing a feasible operating arrangement; OPS.13 can expose the resource decision that a promise needs; OPS.14 compares the consequential payments and receipts; OPS.15 makes the receiving claim inspectable. OPS.16 improves one exact admitted Method or status-preserved candidate way from bounded evidence, OPS.17 selects or refreshes a Method repertoire, and OPS.18 governs the response to quality and reliability evidence. Each can be entered directly when its question is live and the needed inputs exist.
 
 Use OPS.18:4.4 to reconstruct an incident, develop explanations of its contributing conditions and choose supported prevention. Keep containment, restart, completion of a correction and later recurrence evidence distinct. OPS.16 receives a resulting operating Method-change question; OPS.17 receives a repertoire comparison. B.5.2 and C.28 help with explanation and causal support, while C.11/C.11.CRC govern the preventive choice and its whole burden. Use C.11.DUA if the value or feasibility of further inquiry remains in question.
 
-OPS.19 opens only when several otherwise valid operating results conflict across subjects, scopes, or horizons; its result can constrain an OPS.16 trial without deciding the later Method change. OPS.16, OPS.17 and OPS.19 may supply a practice variation or operating consequence to OPS.20. That pattern independently supports its population, predicate and continuation decision; sufficient current grounds can finish it, while a selected intervention or claimed later result has its own authority and evidence. These dependencies do not form an improvement lifecycle.
+OPS.19 opens only when several otherwise valid operating results conflict across subjects, scopes, or horizons; its result can constrain an OPS.16 trial without deciding the later Method change. OPS.16, OPS.17 and OPS.19 may supply a practice variation or operating consequence to OPS.20. That pattern independently supports its population, predicate and continuation decision; sufficient current grounds can finish it, while a selected intervention or claimed later result has its own authority and evidence.
 
 Use the smallest pattern whose result can change the current decision. Stop when the result is sufficient or when the next needed result belongs to another specialist practice or remains unsupported by the current evidence and authority.
 
 ## OPS.Reference:9 - Use the Methods together where their results meet
 
 
-OPS is a repertoire of related Methods. The Parts group their descriptions for reading; they do not declare one composite Method that every operation must perform. The useful connection is a result needed by another decision. Keep that result's subject, conditions, horizon and evidence when reusing it, and obtain only the missing contribution. The following combinations illustrate where more than one result matters.
+OPS is a repertoire of related Methods that can be used independently when their inputs are available. The Parts group their descriptions for reading. The useful connection is a result needed by another decision. Keep that result's subject, conditions, horizon and evidence when reusing it, and obtain only the missing contribution. The following combinations illustrate where more than one result matters.
 
 | Current difficulty | Contributions that can cooperate | Decision-changing branch |
 | --- | --- | --- |
@@ -19042,7 +18911,7 @@ OPS is a repertoire of related Methods. The Parts group their descriptions for r
 | Quality or service evidence requires action now. | OPS.18 selects monitoring, service control, acceptance or recovery and develops incident explanations when prevention needs them. OPS.15 repairs an unclear observation; OPS.12 and OPS.13 address affected duties or continuing service. | Apply a qualified response already settled by the evidence and authority. Further discrimination is unnecessary for prevention when the remaining explanations support the same available correction; keep any limit on the causal claim. |
 | Locally supported decisions interfere, or the way of working needs change. | OPS.19 reconciles simultaneous operating results; OPS.17 compares reusable moves; OPS.16 evaluates one bounded Method trial; OPS.20 tests one population relation about continued practice. | Open only the relevant question. A cross-scale decision can keep a trial closed; a trial decision can support one local use while wider receiving enactment or retention remains unknown. |
 
-OPS.11 connects any of these uses to an actual coupling that can defeat it: for example, resource access granted for another interval or test evidence for another configuration. OPS.4 keeps the necessary claims recoverable for the participating decision makers. Neither requires building a complete enterprise model. The detailed input and return conditions remain in the cited bodies' Solutions and Relations.
+OPS.11 connects any of these uses to an actual coupling that can defeat it: for example, resource access granted for another interval or test evidence for another configuration. OPS.4 keeps the necessary claims recoverable for the participating decision makers. The detailed input and return conditions remain in the cited bodies' Solutions and Relations.
 
 ## OPS.Reference:10 - Conditions on a whole combination
 
@@ -19061,9 +18930,9 @@ If a shared condition changes, reopen each combination that relied on it and the
 
 ### OPS.Reference:10.1 - Operational mantra: connect local work to accepted results
 
-The operational mantra is the reasoning Method in [OPS.23](#ops23---connect-operational-reasoning--the-operational-mantra). It assembles and revises the answers needed to connect local work with an accepted result, feasible provision and continuing service. Its full explanation, cases and limits are in that ordinary pattern; the reminder is not a required order of Work.
+The operational mantra is the reasoning Method in [OPS.23](#ops23---connect-operational-reasoning--the-operational-mantra). It assembles and revises the answers needed to connect local work with an accepted result, feasible provision and continuing service. Its full explanation, cases and limits are in that ordinary pattern.
 
-Within this language, OPS.23 relates the independently usable operating Methods. OPS.19 retains the narrower task of resolving an actual conflict among simultaneous work. The surrounding Reference explains the field and the conditions on their combined use; it does not require every operating decision to traverse the repertoire.
+Within this language, OPS.23 relates the independently usable operating Methods. OPS.19 retains the narrower task of resolving an actual conflict among simultaneous work. The surrounding Reference explains the field and the conditions on their combined use.
 
 ## OPS.Reference:11 - Check the combined decision and its result
 
@@ -19076,7 +18945,7 @@ Recognizing that one local gain can damage another result is enough to find a us
 - **What may the participants decide and perform now?** Distinguish a proposal, admission, authorized intervention, performed Work and accepted result. OPS.5, OPS.6, OPS.13 and OPS.18 supply their different decision and evidence boundaries; the service or specialist authority remains explicit.
 - **Which observation would reverse this decision?** Keep the relevant refresh or stop from the used body. For Method improvement, distinguish the local trial decision in OPS.16 from the population predicate and later interval in OPS.20.
 
-The cases document three consequential misreadings of combined use. Moving incomplete matters out of the ready queue improves that queue's appearance while leaving the recipient's waiting unresolved; OPS.8 retains the earlier waiting origin. Reporting only completed requests can hide due but still-open commitments; OPS.15 reconstructs the receiving population. Extending the rig operator's duty can improve utilization while consuming protected recovery and incident coverage; OPS.12 and OPS.19 change the operating arrangement. These are reasons to inspect the receiving result and affected people in an actual case, not reasons to add every possible measure to every decision.
+The cases document three consequential misreadings of combined use. Moving incomplete matters out of the ready queue improves that queue's appearance while leaving the recipient's waiting unresolved; OPS.8 retains the earlier waiting origin. Reporting only completed requests can hide due but still-open commitments; OPS.15 reconstructs the receiving population. Extending the rig operator's duty can improve utilization while consuming protected recovery and incident coverage; OPS.12 and OPS.19 change the operating arrangement. These are reasons to inspect the receiving result and affected people in an actual case.
 
 ## OPS.Reference:12 - Architectural Rationale
 
@@ -19094,7 +18963,7 @@ Other arrangements are serious alternatives at a suitable scope.
 | Manage from one common dashboard. | Its observations, access and refresh are adequate for the participants' decisions. | Displaying one account is a representation choice. OPS.3–OPS.4 preserve subject and claim meaning; OPS.15 can construct another decision-specific account, and OPS.18 separately decides the response. |
 | Use one continuous-improvement cycle for all change. | It provides a useful local learning rhythm without merging the claims it handles. | Operating reconfiguration, a Method trial, repertoire maintenance and population continuation have different subjects and evidence. OPS.19, OPS.16, OPS.17 and OPS.20 retain those differences while sharing results conditionally. |
 
-The control branch follows the same choice. FPF supplies control relations, views and temporal-claim discipline; OPS supplies the operating reason to use them and the resulting intervention question. A production controller, a service supervisor and a human decision maker can participate in different relations. Their presence does not require one feedback model for the whole operation. Prefer the simpler coordination account when no control relation changes the decision.
+The control branch follows the same choice. FPF supplies control relations, views and temporal-claim discipline; OPS supplies the operating reason to use them and the resulting intervention question. A production controller, a service supervisor and a human decision maker can participate in different relations. Prefer the simpler coordination account when no control relation changes the decision.
 
 OPS.11.1 and OPS.15.1 develop two constructions used by these decisions: an operating model connecting resource use, activities and order completion, and quantities calculated from the corresponding events. They retain shared resource use, branch joins, repeated work and unfinished cases where those change the answer. The model can then be compared with observations without mistaking a changed boundary or denominator for better service. Use the construction that supplies the missing model or quantity; reuse one that is already adequate.
 
@@ -19133,7 +19002,7 @@ A plan or calculation does not establish performed Work, accepted service, a hea
 
 Use this framework when a decision about continuing Work needs a better operating basis: the operation or subjects are unclear, current evidence cannot support admission or continuation, queues and resources conflict, human conditions, service, financial consequences, Method choice or quality require a decision, several operating results must be reconciled, a bounded population relation about continued practice must be tested, or the operation needs a meaningful aim or a reasoned performance assessment. Use the one pattern or small cooperating set whose result answers that question.
 
-Do not use it merely because a project exists, a process is documented, a board has cards, a dashboard is visible, a controller exists, or a management school is familiar. Return product or asset engineering, organization change, one human's capability, strategy, finance, governance, administration, safety, legal, medical, ecological, security, and other specialist results to their owners.
+Return product or asset engineering, organization change, one human's capability, strategy, finance, governance, administration, safety, legal, medical, ecological, security, and other specialist results to their owners.
 
 ## OPS.Reference:17 - PatternID and reader order
 
@@ -19147,7 +19016,7 @@ Readme practical entries develop connected use through selected operating situat
 
 The framework connects Methods and Work with resources, transformation flows, queues, constraints and descriptions. Project, process, case, queueing, issue-tracking and operations-management viewpoints can concern the same Work. Changing conditions, improvement cycles and the scale at which a change is made affect which diagnostic and coordination results are useful. Each pattern develops the contribution needed for its operating question.
 
-The Kanban Guide 2025.5, TameFlow sources, Reinertsen, Throughput Accounting and TOC, DEMO, integrated relation-specific structures, CMMN, DCR, OCEL, object-centric process management, layered control and LCA, statistical process control and SRE, DORA, harness engineering, and loop engineering each contribute bounded questions or Methods. No source school organizes the framework. Each body names the contribution it uses, its current limit, and the observation that reopens that use.
+The Kanban Guide 2025.5, TameFlow sources, Reinertsen, Throughput Accounting and TOC, DEMO, integrated relation-specific structures, CMMN, DCR, OCEL, object-centric process management, layered control and LCA, statistical process control and SRE, DORA, harness engineering, and loop engineering each contribute bounded questions or Methods. Each body names the contribution it uses, its current limit, and the observation that reopens that use.
 
 The comparisons in `OPS.1:11` through `OPS.7:11` start with capable incumbent arrangements: an explicit workflow, governed case/process integration, subject-correct histories, maintained incident coordination, policy-governed pull, outcome-aware case execution and consequence-aware service policies. OPS.3 retains its separate event/object question. The other bodies identify the decision their added receiving-result, permission, evidence or agreement distinction can change, its full maintenance cost and the sufficient-incumbent boundary. OPS.2 connects actual rule selection and composition to OPS.17; the constructed OPS.5–OPS.7 matter connects a permitted start, limited diagnostic result, changed access and effective promise agreement without imposing a lifecycle. Each comparison names its governed loci and smallest reopen condition. The further comparisons in OPS.8:11–OPS.11:11 concern receiver-ready supply and purpose-specific protection, rival-based constraint diagnosis, variability-appropriate capacity/service analysis, and actual cross-structure coordination. Primary queueing and coupled-scheduling sources qualify those uses; the published Whitt–You 2022 model supplies the same bounded network-analysis line as its 2020 preprint. These comparisons do not rank one source family across all eleven questions.
 
@@ -19195,7 +19064,7 @@ Chapter 21 presents its starter patterns as prototypes and an illustrative route
 
 Tendon's *The Book of TameFlow* (2022), pp. 194-203 and 241-247, contributes the connection between a useful outcome, its work package and preparation involving the people who will perform it. OPS-PREPARE-AND-RESPOND combines that contribution with the current service, resource and financial methods. The package boundary follows the recipient's needed result; a financial throughput measure is useful only where its assumptions fit that decision. Pages 249-269 connect execution changes to future admissions and focused management attention. OPS.13 supplies response timing, and OPS.8.2 checks whether a proposed assisting resource can actually be released and restored. Source-specific prescriptions about immutable queue positions, a compulsory common deadline or a universal ban on concurrent work are replaced by comparison of the affected commitments and feasible arrangements.
 
-These correspondences are source-supported reasons for the Methods' organization, not evidence that the complete OPS repertoire outperforms every other arrangement. A stronger professional result can replace one analysis or coordination contribution while preserving the other Methods. Reopen the architecture itself when repeated use shows that the question boundaries systematically hide a needed operating result, or when an integrated alternative preserves the relevant subjects, commitments, protections and evidence at lower total burden. A changed source title or publication date alone does not establish that gain.
+These correspondences support the Methods' organization. A stronger professional result can replace one analysis or coordination contribution while preserving the other Methods. Reopen the architecture itself when repeated use shows that the question boundaries systematically hide a needed operating result, or when an integrated alternative preserves the relevant subjects, commitments, protections and evidence at lower total burden.
 
 Competent improvement and adoption practices are also reusable sources. [IHI's PDSA testing guidance](https://www.ihi.org/library/model-for-improvement/testing-changes) and [implementation guidance](https://www.ihi.org/library/model-for-improvement/implementing-changes) supply the improvement comparison in OPS.16. [Google SRE's incident management](https://sre.google/sre-book/managing-incidents/) and [organizational-change account](https://sre.google/workbook/organizational-change/) supply maintained coordination and adaptive receiving support for OPS.4 and OPS.20. These contributions may already suffice. OPS adds no separate account unless a missing distinction can change the receiving decision.
 
@@ -19317,7 +19186,7 @@ These are connected questions to keep in attention. Their answers constrain one 
 
 **Return observations to the answers they change.** OPS.15 keeps the observed result and its population clear; OPS.18 distinguishes containment, correction and evidence about recurrence. If a constraint moves, a return consumes a reserve or an input becomes unavailable, reconsider the starts, commitments and resource choices that relied on the earlier condition. Keep unrelated valid results. A change to the way of working uses OPS.16 with its own trial conditions, including coexistence with continuing service. This can improve an operation; continued development toward further problems requires its own purpose and means, described in FPF C.40.OD. The operational mantra supplies the operating conditions for that undertaking without making every operating correction a development project.
 
-The connection works at a workplace as well as across an organization. A worker can revise a permissible local choice from the shared operating facts; a change to another person's commitment, resource allocation or protected condition must reach whoever can decide it. The mantra helps keep that shared reasoning recoverable. It neither gives one participant authority over the whole operation nor requires everyone to maintain a complete enterprise model.
+The connection works at a workplace as well as across an organization. A worker can revise a permissible local choice from the shared operating facts; a change to another person's commitment, resource allocation or protected condition must reach whoever can decide it. The mantra helps keep that shared reasoning recoverable.
 
 #### OPS.23:4.1 - Assemble the decision and select its next useful question
 
@@ -19327,7 +19196,7 @@ Follow a suspected mismatch in both directions. If a test cannot finish on time,
 
 A current sufficient answer closes the question. Otherwise choose the next inquiry, coordination or permitted operating action by the consequence its result can change. State the first missing fact or decision when action remains unavailable. Do not treat every unknown as an obstacle to independent work, or issue a commitment merely to make the account look complete.
 
-Recognition and assurance are different. A plausible mismatch is enough to select this Method. Reliance on a schedule, service promise, causal diagnosis or protected human condition needs the corresponding qualified result. The connected account retains those limits rather than producing one new blanket assurance verdict.
+Recognition and assurance are different. A plausible mismatch is enough to select this Method. Reliance on a schedule, service promise, causal diagnosis or protected human condition needs the corresponding qualified result.
 
 ### OPS.23:5 - Archetypal Grounding
 
@@ -19341,7 +19210,7 @@ Suppose additional rig hours are offered while specialist relief is still unavai
 
 #### OPS.23:5.2 - One workplace can need the same connection
 
-A technician has a finished repair and wants to begin the next. Under the stated working conditions, the recipient can use the repair only after an acceptance test, and the test fixture will be free in the afternoon. Preparing the required test input now can advance the accepted result more than beginning another repair. If that preparation is already complete, a permissible independent task can proceed instead. The Method does not impose idleness or a universal WIP number; it relates the local choice to the actual missing contribution and current permissions.
+A technician has a finished repair and wants to begin the next. Under the stated working conditions, the recipient can use the repair only after an acceptance test, and the test fixture will be free in the afternoon. Preparing the required test input now can advance the accepted result more than beginning another repair. If that preparation is already complete, a permissible independent task can proceed instead. Relate the local choice to the missing contribution and current permissions.
 
 If the recipient cancels the afternoon acceptance window, the technically finished repair remains finished. The service promise and useful next action change. Seek the revised receiving decision instead of reporting the local completion as delivered service or silently making a new promise.
 
@@ -19374,13 +19243,13 @@ Participants can explain why a local action helps, why an apparently feasible st
 
 ### OPS.23:10 - Architectural Rationale
 
-The reusable move is assembling and revising a coherent operating judgement. It is distinct from producing each contributing answer and from resolving one already identified conflict. A person, team or organization can need it; scale does not change readiness into permission or local completion into receiving use. The compact mantra aids attention to the connected explanation. The mnemonic alone does not establish a learning advantage.
+The reusable move is assembling and revising a coherent operating judgement. It is distinct from producing each contributing answer and from resolving one already identified conflict. A person, team or organization can need it; scale does not change readiness into permission or local completion into receiving use. The compact mantra aids attention to the connected explanation.
 
 ### OPS.23:11 - SoTA-Echoing
 
 The serious smaller alternative is direct use of a competent current workflow and its operating rules. The [Kanban Guide, May 2025](https://kanbanguides.org/the-kanban-guide/2025.5/), sections “Why Use Kanban?”, “Defining and Visualizing the Workflow” and “Improving the Workflow”, connects value, workflow definition, active management and improvement. Its treatment permits multiple workflow definitions and contextual additions; it is not merely a board or an activity count. Reuse such an account when it already makes the relevant promise, provision and response clear.
 
-This Method adds a needed construction only when those answers remain disconnected for the receiving decision. In the PumpWorks case, a correct resource schedule alone leaves the specialist, incident-response, recovery and later-disposition questions unanswered. The remedy is to obtain those answers and reconcile their consequences, not to reject Kanban or impose another enterprise model. OPS.8–OPS.14 and OPS.19 retain the specific flow, scheduling, service and financial source qualifications. Their results are used under those conditions; neither this synthesis nor the worked cases establish superiority across operations.
+This Method adds a needed construction only when those answers remain disconnected for the receiving decision. In the PumpWorks case, a correct resource schedule alone leaves the specialist, incident-response, recovery and later-disposition questions unanswered. The remedy is to obtain those answers and reconcile their consequences, not to reject Kanban or impose another enterprise model. OPS.8–OPS.14 and OPS.19 retain the specific flow, scheduling, service and financial source qualifications. Use their results under those conditions.
 
 Keep the simpler arrangement if it supplies the same judgement with less reconstruction. Reopen this choice when an operating method supplies the missing connection directly, a changed receiving condition invalidates a join, or use shows that maintaining the account costs more than the decisions it improves.
 
@@ -19399,7 +19268,7 @@ OPS.1–OPS.15 and their nested Methods supply the relevant operating answers. O
 
 Use this pattern when people want to improve a process, clear a backlog, raise utilization, accelerate flow, or redesign a board but cannot yet name the operation whose result must continue. Typical warning signs are an organization name used as the operating boundary, one ticket called the customer need, a queue column treated as the Work, or a service promise discussed without its parties, conditions, or horizon.
 
-The first useful move is to write one bounded operating-focus statement:
+The first useful result is one bounded operating focus. An existing account or a short statement can carry it:
 
 > For this decision and horizon, `OperatingSystem-X` must continue supplying `Result-or-Service-Y`; current demand and commitments are `...`; the decision-bearing subjects and counted units are `...` under these identity rules; the unresolved boundary, authority, evidence, or control question is `...`.
 
@@ -19420,8 +19289,8 @@ Do not use OPS.1 merely to rename an already bounded operation, classify every o
 | operating subject | The exact System, item, case subject, material, service relation, account, or other entity whose state or relation can change the operating decision. |
 | flow or case unit | A decision-specific counted or tracked unit with an identity rule and receiving use. Treat Work items, cases, physical items, batches, transactions, commitments, and results as different units unless their identity rules and evidence establish that the labels denote the same counted or tracked unit for this use. |
 | operating boundary | The included subjects, Work, resources, relations, environments, and time horizon needed for this decision, plus explicit exclusions and specialist returns. |
-| control-relevant operating concern | A question in which observation, decision, actuation, supervision, feedback, or unlike rates can change current coordination. It is an entry cue for an FPF control view, not a kind of operation. |
-| operating-focus result | The bounded result returned by OPS.1: operating System, continuing result, demand, commitments, subjects and units, boundary, evidence or authority gaps, next pattern, and reopen condition. |
+| control-relevant operating concern | A question in which observation, decision, actuation, supervision, feedback or unlike rates can change coordination. It calls for the relevant control account, with a formal structure or view only when that claim is needed. |
+| operating-focus result | The bounded operating System, continuing result, demand, commitments, subjects and units, with the boundary and grounds needed for the current decision. Include a missing condition or further use when one remains. |
 
 ### OPS.1:1 - Problem Frame
 
@@ -19453,7 +19322,7 @@ Limit the operating focus to what the current decision needs; identify the actua
 #### OPS.1:4.1 - Pattern-Use Unfolding
 
 1. **Name the first user and decision.** State who needs the focus, what decision it enables, the relevant horizon, and the first useful result or honest blocker.
-2. **List materially different operating-System candidates.** Consider the whole organization, a service operation, production cell, development operation, hospital function, supply relation, personal operation, product or asset, and coordination software when each is plausible. Use `A.1.SCR` only when System identity changes the decision; otherwise name the actual subject and leave through its pattern.
+2. **Resolve the operating-System boundary.** Use the already supported referent when it fits the decision. Where the boundary is unsettled, compare materially different plausible candidates: for example, the whole organization, a service operation, production cell, development operation, hospital function, supply relation, personal operation, product or asset, or coordination software. Use `A.1.SCR` only when System identity changes the decision; otherwise name the actual subject and leave through its pattern.
 3. **State the continuing result or service.** Name its receiver, conditions, horizon, and the observation that would show interruption or degradation. Keep value, quality, acceptance, fulfilment, safety, and causal effect as separate claims.
 4. **Recover demand and commitments.** Distinguish requests and candidate Work from admitted Work. For each decision-bearing commitment, name parties, promised result or service, conditions, horizon, authority, current status, and evidence gap.
 5. **Name operating subjects.** Identify the customers, cases, physical items, release candidates, incidents, transactions, materials, services, accounts, or other subjects whose state or relation changes action.
@@ -19461,23 +19330,25 @@ Limit the operating focus to what the current decision needs; identify the actua
 7. **Draw the operating boundary.** Include only the Work, resources, relations, environments, and time horizon needed by the decision. Name excluded product, organization, asset, finance, legal, safety, capability, and other specialist questions with their return conditions.
 8. **Check the control branch.** If observation, decision, actuation, supervision, feedback, or rate separation can change coordination, record the control-relevant operating concern for `OPS.2`. Do not construct a control view or infer a feedback relation here.
 9. **Recover authority and evidence limits.** Name who may use the focus for which decision, what evidence supports it, what remains uncertain, and which missing fact blocks reliance.
-10. **Return, dispose, and reopen.** State the selected operating focus, rejected candidates, next pattern, truthful stop, and one observable change that reopens the boundary, commitment, subject, or unit. When a change reopens any focus field, list the known downstream views, accounts, policies, and later decisions that consumed that field; mark each `recheck`, `still usable`, or `return`, and give the decision-local reason. Leave an unrelated consumer intact.
+10. **Return the focus and any needed continuation.** State the supported operating focus or exact unresolved condition. Explain rejected candidates when a boundary comparison was needed. A sufficient answer can finish here; name a next contribution only when the receiving decision still needs it. For a focus maintained across uses, identify changes that would require revision. When a field changes, check the known views, accounts, policies and decisions that relied on it; explain which need rechecking or a return and which remain usable. Communicate that disposition in the account used by the affected participants.
 
 Use an existing workflow or service account when it already identifies the needed result, receiver, promise and return. Add only a missing distinction that can alter the current decision; selecting an operating focus need not create a new document.
 
-#### OPS.1:4.2 - Record the Result
+#### OPS.1:4.2 - Carry the Result
 
-| Result position | Required content |
+Use the current account when it preserves the needed content below. Maintain a record when later reliance, coordination or a governing requirement needs it; a one-time answer can be stated directly.
+
+| Result position | Content for the receiving use |
 | --- | --- |
 | use boundary | First user, decision, horizon, first useful result, and truthful stop. |
-| operating-System candidates | Candidate referents, decisive identity and boundary facts, selected System or subject-pattern return, and rejected alternatives. |
+| operating-System boundary | Supported System or subject-pattern return; decisive identity and boundary facts, with alternatives and their disposition when comparison was needed. |
 | continuing result or service | Receiver, result or preserved condition, operating conditions, interruption observation, and unresolved value, quality, safety, or acceptance claims. |
 | demand and commitments | Demand classes; commitment parties, contents, conditions, horizons, authority, status, and evidence gaps. |
 | subjects and units | Exact subjects, unit identity rules, Work-item start/finish where relevant, subject/result relations, and receiving uses. |
 | boundary and returns | Included Work, resources, relations, environments, horizon, exclusions, and specialist results needed. |
 | control concern | The relevant observation, actuation, supervision, feedback, or rate question, when it changes coordination. |
-| continuation | Next useful pattern and an observable reopen condition. |
-| downstream disposition | Every known view, account, policy, or later decision that consumed a changed focus field, marked `recheck`, `still usable`, or `return` with its reason; unrelated consumers remain intact. |
+| continuation | Missing contribution and next useful method, if any; revision conditions for a focus that will be maintained or reused. |
+| downstream effect | When a focus field changes, which known consumers need rechecking or a return and which remain usable, with the reason needed by their users. |
 
 #### OPS.1:4.3 - What Changes in Practice
 
@@ -19521,15 +19392,15 @@ Suppose `ProviderChange-P8` becomes a separately authorized provider-transition 
 ### OPS.1:7 - Conformance Checklist
 
 - [ ] The opening names a first user, operating decision, horizon, and useful stop.
-- [ ] The operating System is selected from materially different candidates or the result truthfully returns to another subject pattern.
+- [ ] The operating System has a supported boundary; materially different plausible candidates are resolved when they affect the choice, or the result returns to the appropriate subject pattern.
 - [ ] The continuing result or service names its receiver and conditions without declaring value, quality, safety, acceptance, or fulfilment by wording.
 - [ ] Demand, commitments, admitted Work, subjects, records, and units remain distinct.
 - [ ] Every decision-bearing commitment names parties, content, conditions, horizon, authority, status, and evidence limits.
 - [ ] Every counted or tracked unit has an identity rule and receiving use.
 - [ ] The boundary names included Work and relations, exclusions, specialist returns, and evidence or authority gaps.
 - [ ] A control concern is recorded only when it can change the decision; no diagram or controller label establishes it.
-- [ ] The next pattern and one observable reopen condition are explicit.
-- [ ] A reopened focus gives every known consumer of the changed field a `recheck`, `still usable`, or `return` disposition and leaves unrelated consumers intact.
+- [ ] Any still-needed contribution is explicit; a maintained or reused focus states the changes that would require revision.
+- [ ] A changed focus is checked against known uses of the changed field, and affected participants can recover the needed revision or continued use.
 
 ### OPS.1:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -19562,7 +19433,7 @@ For another use, consider a competent travel-office workflow whose finished item
 
 The additional burden is interviewing or consulting the affected receiver, establishing one missing subject/commitment correspondence, and maintaining it when conditions change. It is justified only if that distinction can change admission, continuation, a promise or an intervention. Duplicating the workflow's complete item history, drawing the whole enterprise or maintaining a second status account adds no such gain. This is why section 4.1 starts with a decision and section 4.2 permits a bounded return.
 
-FPF's `A.1.SCR`, `A.6.REL`, `C.2.1` and `A.10` govern System recognition, relations, accounts and evidence. The historical DEMO production/coordination distinction helps inspect commitments and participants; neither source selects the operating boundary or assigns local authority. The selected OPS synthesis is conditional, not evidence of comparative effectiveness. Reopen it when an omitted receiving relation changes a decision, or when the incumbent already preserves the same result and return at lower total maintenance cost.
+FPF's `A.1.SCR`, `A.6.REL`, `C.2.1` and `A.10` govern System recognition, relations, accounts and evidence. The historical DEMO production/coordination distinction helps inspect commitments and participants; neither source selects the operating boundary or assigns local authority. Reopen it when an omitted receiving relation changes a decision, or when the incumbent already preserves the same result and return at lower total maintenance cost.
 
 ### OPS.1:12 - Relations
 
@@ -19597,7 +19468,7 @@ Do not use OPS.2 to classify Work into a universal natural kind, infer performed
 
 | Name used here | Meaning |
 | --- | --- |
-| Work | Intended or performed activity under its governing FPF pattern. A management view describes or coordinates Work; it does not create another Work occurrence. |
+| Work | Actual dated activity under its governing FPF pattern, including the enacted Method. Intended activity belongs to a plan or proposal. A management view describes or coordinates Work; it does not create another Work occurrence. |
 | viewpoint question | The exact question a view must answer for a named user and decision, such as dates and allocation, repeatability, changing subject state, aggregate waiting, or feedback and rate separation. |
 | Work-management mode | The selected use of one or more descriptions and coordination Methods for the current Work and questions. It is a decision result, not a Work kind or maturity stage. |
 | project view | A description emphasizing a time-bounded undertaking, commitments, intended results, decisions, dates, WorkPlan content, allocation, dependencies, and closure conditions. |
@@ -19641,17 +19512,19 @@ Select views and coordination Methods from the operating questions they must ans
 1. **Recover the operating input.** Start from the OPS.1 operating System, continuing result, commitments, subjects, units, horizon, and decision. Stop if the mode question is only a label preference.
 2. **List the viewpoint questions.** Name each user, decision, subject, grain, horizon, and missing information. Separate planning, recurring execution, case continuation, aggregate waiting/capacity, and control questions.
 3. **Generate serious view candidates.** Include project or programme, process, case, queueing, and control-structure views only where their questions are current. Include the incumbent as the no-change option, and a simpler view when it is a plausible alternative.
-4. **Compare fit to the current Work.** Examine predictability, recurrence, subject identity, decision latency, runtime discretion, plannability, shared-resource coupling, exception frequency, evidence refresh, and authority. These are comparison prompts, not a universal scoring formula.
+4. **Compare fit to the current Work.** Examine the conditions that distinguish the serious candidates: for example, predictability, recurrence, subject identity, decision latency, runtime discretion, plannability, shared-resource coupling, exception frequency, evidence refresh or authority. Reuse an adequate existing selection when its grounds still hold.
 5. **Select the coordination Method separately.** Recover the actual rule or reusable way currently used: what fact permits a start or continuation, who applies it, what it orders, what evidence it needs and when it stops. Use `OPS.17:4.1`–`OPS.17:4.4` when a real alternative or combination must be chosen. Compare the incumbent with that alternative at the same operating decision and include application and maintenance effort. Retain the incumbent when adequate. A notation, board, model or view alone is not this rule.
-6. **Select actual structures independently.** Use `A.22` when a transformation-flow, queue/resource-dependency, commitment, event, case-state, control, or other actual structure changes the decision. A mathematical graph or diagram remains a representation.
-7. **Use the control branch conditionally.** When observation, decision, actuation, supervision, feedback, or rate separation changes coordination, use `A.22` and `C.30.LCA` to identify one selected control structure and recover the needed view. Use `B.2.5` only for an obtaining two-sided supervisor relation and `C.27.TA`, `C.27`, or `A.3.3` for the exact rate, temporal, or dynamics claim. Stop without a control view when no control relation changes the decision.
+6. **Qualify a selected structure when needed.** Use `A.22` when the decision needs a claim about a selected transformation-flow, queue/resource-dependency, commitment, event, case-state, control or other structure. Preserve its actual constituents and relations. A mathematical graph or diagram represents that subject under its own correspondence conditions.
+7. **Use the control branch conditionally.** When observation, decision, influence or their timing changes coordination, use `C.43` to recover the actual participants, information, choice, realization and return. That ordinary account can suffice. Use `A.22` and `C.30.LCA` when a selected control structure and view are needed; use `B.2.5` only for an obtaining two-sided supervisor relation and `C.27.TA`, `C.27` or `A.3.3` for the exact rate, temporal or dynamics claim. Stop without a control account when no such relation changes the decision.
 8. **Compose views explicitly.** State the shared subjects, relevant grain and horizon, state and evidence correspondence, governing commitments, receiving decisions, handoff and update rules. If Methods coexist, settle which rule governs a disputed permission, ordering, resource or stop decision; retain the other rule where its conditions still hold. Use the existing `OPS.17:4.4` composition result where current. An unresolved conflict returns to its authority; a “hybrid” label does not settle it.
-9. **Work one consequential change.** In a bounded replay, change an input that the selected rule actually uses, apply the resulting permitted action or stop, and identify the unaffected subwork. A new fact may retire one exception without changing the recurring procedure, the case identity or every view. Record what the next participant can still rely on.
-10. **Return and reopen.** Record selected and rejected views, coordination Methods, unresolved correspondences, next subject-account need, and one observation that reopens the decision.
+9. **Examine a consequential change when its handling is unresolved.** For a new or changed rule or an uncertain correspondence, change an input the rule uses and apply the resulting permitted action or stop. Identify unaffected subwork: a new fact may retire one exception without changing the recurring procedure, case identity or every view. Reuse a current qualifying replay or operating observation when it already answers this question; communicate what the next participant can still rely on.
+10. **Return the selection.** State the views and coordination Methods to use, the grounds for a material rejection, and any unresolved correspondence or needed input. A sufficient existing selection can finish the decision. Identify revision conditions when the selection will be maintained or reused.
 
-#### OPS.2:4.2 - Record the Result
+#### OPS.2:4.2 - Carry the Result
 
-| Result position | Required content |
+Use the current coordination account when adequate. The following content is needed only for the questions and combinations selected above; retain it in a record when the receiving use or governing requirement needs one.
+
+| Result position | Content for the receiving use |
 | --- | --- |
 | use boundary | Users, decisions, subjects, grains, horizons, and useful stop. |
 | viewpoint questions | The planning, recurrence, case-state, aggregate waiting/capacity, control, or other exact questions that remain current. |
@@ -19659,8 +19532,8 @@ Select views and coordination Methods from the operating questions they must ans
 | coordination Methods | Named Methods, applicability, burden, evidence, authority, and stops; no identity with the view or tool. |
 | selected structures | Exact actual structures and direct relations relied on, plus representation and mathematical-lens boundaries. |
 | mixed-mode correspondences | Subjects, grains, commitments, state correspondence, handoffs/coexistence, update and decision rules, conflicts, and stops. |
-| control branch | When a control question can change coordination, the selected FPF control view and relied-on relation or rate claims, or the missing result to obtain. |
-| continuation | Inputs supplied to OPS.3/OPS.4 and an observable reopen condition. |
+| control branch | Actual information, choice, influence and return needed by the operating question; a selected control view and qualified relation, rate or dynamics claims when that stronger use is needed, or the precise missing result. |
+| continuation | Any still-needed subject or state-account input; revision conditions for a maintained or reused selection. |
 
 #### OPS.2:4.3 - What Changes in Practice
 
@@ -19715,11 +19588,11 @@ Reopen the mode decision when a new subject cannot be related across views, a pl
 - [ ] Work identity is preserved across every selected view.
 - [ ] Project, programme, process, case, queueing, and control are selected for questions rather than declared natural Work kinds.
 - [ ] Coordination Methods, views, actual structures, diagrams, and tools remain distinct.
-- [ ] Selection considers predictability, recurrence, subject identity, decision latency, runtime discretion, plannability, and relevant coupling without pretending to use a universal score.
+- [ ] Selection uses the conditions that distinguish the serious candidates and reuses an adequate current answer.
 - [ ] Every mixed-mode use states subject and grain correspondence, commitments, coexistence or handoff, update and decision rules, conflicts, and stops.
 - [ ] The control branch names actual participants and direct relations only where they obtain and returns rate/dynamics claims to their FPF owners.
 - [ ] A changed case or cross-view probe can expose a failed selection or correspondence.
-- [ ] Rejected views, unresolved gaps, next inputs, and a reopen condition are explicit.
+- [ ] Material rejection grounds, unresolved gaps and any required continuation are explicit; maintained or reused selections retain their revision conditions.
 
 ### OPS.2:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -19750,12 +19623,12 @@ At PumpWorks, such an arrangement can retain T8's procedure while a case manager
 
 This synthesis costs rule recovery, agreement on the one disputed decision, mapping of the shared subject and evidence, and maintenance of that correspondence. It can be more expensive than using a capable integrated case model, especially when one owner already maintains all relevant policies. Its conditional gain is avoiding an unsupported cross-view action when those policies were separately governed. Stop adding views when their answers cannot change a decision; retire a duplicate view rather than paying its synchronization cost.
 
-OPS adopts CMMN's coexistence of planned and discretionary work, and the DCR tradition's explicit conditions and responses, without claiming that either source automatically gives domain evidence or external authority. The [Kanban Guide](https://kanbanguides.org/the-kanban-guide/2025.5/) supplies the bounded flow-policy contribution. FPF `A.22`, `C.29`, `C.30.LCA` and the applicable temporal patterns govern selected structures, representations and control claims; a control view is still conditional. Reopen when the integrated incumbent already settles the same conflicts more simply, or a new case defeats a relied-on composition rule.
+OPS adopts CMMN's coexistence of planned and discretionary work, and the DCR tradition's explicit conditions and responses, without claiming that either source automatically gives domain evidence or external authority. The [Kanban Guide](https://kanbanguides.org/the-kanban-guide/2025.5/) supplies the bounded flow-policy contribution. FPF `C.43` supplies the ordinary control account; `A.22`, `C.29`, `C.30.LCA` and the applicable temporal patterns govern selected structures, mathematical representations and stronger control claims. Reopen when the integrated incumbent already settles the same conflicts more simply, or a new case defeats a relied-on composition rule.
 
 ### OPS.2:12 - Relations
 
 - `OPS.1` supplies the operating System, continuing result, commitments, subjects, units, horizon, and control concern.
-- `A.22` governs selected structures; `C.29` governs mathematical-lens use; `C.30.LCA`, `B.2.5`, `C.27.TA`, `C.27`, and `A.3.3` govern the conditional control branch.
+- `C.43` supplies the ordinary control account. `A.22` governs selected structures; `C.29` governs mathematical-lens use; `C.30.LCA`, `B.2.5`, `C.27.TA`, `C.27` and `A.3.3` govern the corresponding view, supervisor, rate, temporal and dynamics claims when needed.
 - `OPS.3` receives selected subjects, grains, view correspondences, direct-relation questions, and representation gaps. `OPS.4` receives the selected participant views and their state-correspondence obligations.
 - `OPS.5` later consumes the selected coordination form for admission. `OPS.6` later consumes case-state and continuation needs. `OPS.8`–`OPS.11` later consume queue, constraint, capacity, and interacting-structure questions without making those structures values of one mode taxonomy.
 - Project Management, case management, BPM, Kanban, SRE, and other practices offer candidate coordination Methods. Select a particular Method using its applicability conditions and evidence.
@@ -19773,9 +19646,9 @@ OPS adopts CMMN's coexistence of planned and discretionary work, and the DCR tra
 
 Use this pattern when one card, ticket, order, object identifier, case file, event row, or status label is being asked to stand for several different things. Enter when a measure cannot say what it measures, a queue cannot say what waits, an incident record is treated as the incident, a resource is treated as its availability, or two views cannot agree because they identify their subjects differently.
 
-The first useful move is to choose one decision-bearing subject and write:
+The first useful move is to resolve one decision-bearing subject and the claim needed about it. An existing account or a short explanation can carry this result:
 
-> Subject `S` is of `kind K`, with identity condition `I`. The decision-bearing claim `Q` about `S` and its relations `R` to Work and commitments is qualified for time or horizon `T`, supported by evidence `E`, and represented in record or view `V`. Missing identity or relation governor: `G`.
+> Subject `S` has identity condition `I`. The decision-bearing claim `Q` about `S` and its relations `R` is qualified for time or horizon `T` and supported by `E`. State a formal kind, represented view, governing rule or missing condition when the receiving use depends on it.
 
 Repeat only for items whose distinction changes the decision. The result is a small operating-subject account, not a universal data model.
 
@@ -19796,8 +19669,8 @@ Do not use OPS.3 to model every object in the operation, redesign a database, de
 | resource relation | The exact availability, access, consumption, support, allocation, or other relation through which a System, capability, material, information, time, or condition is used by Work. The resource and relation remain distinct. |
 | event | An occurrence or change under its subject rule and time boundary. An event record or timestamp is evidence about it, not the event by identity. |
 | record or trace | A claim-bearing episteme about subjects, Work, events, relations, or decisions, recorded on an identified carrier. Its claims have stated sources and scope limits. |
-| state claim | A qualified claim about one subject at a stated time or horizon with provenance, uncertainty, conditions, and authority. A status label is one possible representation. |
-| control participant meaning | Observer, controller, plant, or supervisor as the participant meaning in one actual direct relation and selected control structure. The label is not a universal kind or proof that the relation obtains. |
+| state claim | A qualified claim about one subject at a stated time or horizon with provenance, uncertainty and conditions; include authority where the claimed state or receiving action depends on it. A status label is one possible representation. |
+| control participant meaning | Observer, controller, plant or supervisor as the participant meaning in an actual control relation. Qualify a selected control structure when that claim is needed. The label does not establish that the relation obtains. |
 | operating-subject account | The smallest relation-specific set of identities, direct relations, records, state claims, and explicit gaps needed by the current operating decision. |
 
 ### OPS.3:1 - Problem Frame
@@ -19838,11 +19711,13 @@ Build the smallest operating-subject account that preserves exact identities, ob
 7. **Recover commitments and direct relations.** Use `A.6.REL` or the direct governor for each relied-on relation. Keep promise, obligation, fulfilment, responsibility, authority, assignment, and evidence distinct.
 8. **Apply the control branch only when selected.** Preserve actual Systems or holons and direct observation, actuation, reference, supervision, and feedback relations. Treat observer, controller, plant, and supervisor as relation-specific meanings. Use `B.2.5` only when both observation/report and returned influence/constraint sides obtain.
 9. **Reconcile records by subject and claim, not by row.** When a relation or timestamp is disputed, identify the source that can settle that particular meaning and the person authorized to correct its account. Preserve the original observation and explain the correction. Recompute only the state, elapsed time, queue membership or other decision that used the defective relation. Keep an unresolved association unusable for that inference; do not guess a replacement. Retain independently supported claims and ongoing work. A correction to a record does not itself change permission or undo performed Work.
-10. **Stop at the smallest sufficient account.** Return exact subjects, direct relations, records, state claims, gaps, and reopen conditions to OPS.4. Leave unrelated objects outside.
+10. **Stop at the smallest sufficient account.** Return the subjects, relations, state claims and support needed by the decision, with any unresolved condition. Use OPS.4 when participants need to maintain or share the current account; otherwise the resolved identity or relation can finish this use. Identify revision conditions when the result will be reused. Leave unrelated objects outside.
 
-#### OPS.3:4.2 - Record the Result
+#### OPS.3:4.2 - Carry the Result
 
-| Result position | Required content |
+Preserve the content needed by the selected question. Use the existing record or explain the result directly; create or maintain a record only when coordination, later reliance or another governing requirement needs it.
+
+| Result position | Content when relevant to the receiving use |
 | --- | --- |
 | use boundary | User, decision, horizon, suspected compression, and useful stop. |
 | subjects and identity | Exact primary and related subjects, governing kinds or predicates, identity conditions, and unresolved referents. |
@@ -19851,7 +19726,7 @@ Build the smallest operating-subject account that preserves exact identities, ob
 | events and records | Occurrences, claim-bearing records and carriers, source, scope, time, uncertainty, and non-admissible inferences. |
 | state and commitments | Qualified state claims, commitment relations, provenance, authority, conflicts, and currentness. |
 | control relations, when the control branch is selected | The actual participants and decision-bearing observation, actuation, reference or supervision relations. Omit this row for an account that makes no control claim. |
-| continuation | Account content supplied to OPS.4, explicit gaps, and observable reopen conditions. |
+| continuation | Any unresolved condition or needed account maintenance; revision conditions for a result that will be reused. |
 
 #### OPS.3:4.3 - What Changes in Practice
 
@@ -19900,10 +19775,10 @@ The result supplies OPS.4 with exact subjects, records, current claims, conflict
 - [ ] Case, actual Work, Work item, queue membership, buffer membership, resource, event, record, and state claim remain distinct.
 - [ ] Work items state start, finish, subject/result relation, and receiving use.
 - [ ] Queue, buffer, and resource claims name exact participants, purpose or policy, interval, and obtaining relation.
-- [ ] Records state source, carrier, claim scope, time, uncertainty, and non-admissible inference.
+- [ ] A relied-on record preserves its source, subject, claim scope, time and uncertainty, and any inference limit material to the receiving use.
 - [ ] Direct relations use current governors; a representation or co-occurrence creates none.
 - [ ] Control participants and two-sided feedback are recorded only where actual relations obtain.
-- [ ] The result is the smallest account sufficient for the decision and names gaps and reopen conditions.
+- [ ] The result is the smallest account sufficient for the decision, with any unresolved condition and the revision conditions needed for reuse.
 
 ### OPS.3:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -19928,9 +19803,9 @@ Operations decisions act on subjects and obtaining relations, while coordination
 
 ### OPS.3:11 - SoTA-Echoing
 
-The question is which subjects, relations and times must be recovered before an operating decision can trust its records. A capable object-centric account already relates events to several objects, retains histories and distinguishes relation meanings. OPS adapts that contribution. It does not compare multi-object analysis only with a badly used ticket identifier.
+The question is which subjects, relations and times must be recovered before an operating decision can trust its records. A capable object-centric account already relates events to several objects, retains histories and distinguishes relation meanings. OPS adapts that contribution.
 
-[OCEL](https://www.ocel-standard.org/specification/overview/) supplies an exchange model for that account. The [2026 object-centric process management manifesto](https://publications.rwth-aachen.de/record/1036372/files/1036372.pdf), particularly §2.3 and §3, distinguishes execution data from their representations and identifies changing relations as a limitation of OCEL 2.0. The [2026 object-centric data-quality study](https://link.springer.com/article/10.1007/s44311-026-00043-x), “Relationship-based quality issues” and its practitioner cases, shows why a well-formed multi-object log can still have wrong or insufficiently qualified links and changing timestamp meanings. These are grounds for the correction in steps 6 and 9 of OPS.3:4.1 and in OPS.3:5, not proof of its field effectiveness or a complete data-engineering method.
+[OCEL](https://www.ocel-standard.org/specification/overview/) supplies an exchange model for that account. The [2026 object-centric process management manifesto](https://publications.rwth-aachen.de/record/1036372/files/1036372.pdf), particularly §2.3 and §3, distinguishes execution data from their representations and identifies changing relations as a limitation of OCEL 2.0. The [2026 object-centric data-quality study](https://link.springer.com/article/10.1007/s44311-026-00043-x), “Relationship-based quality issues” and its practitioner cases, shows why a well-formed multi-object log can still have wrong or insufficiently qualified links and changing timestamp meanings. These ground the correction in steps 6 and 9 of OPS.3:4.1 and in OPS.3:5.
 
 In the L17 choice, a competent data-quality procedure that already checks the build, timestamp meaning, correction provenance and affected consumers is sufficient. Use it unchanged. Where it repairs the log but leaves the operating consequence undecided, OPS adds the narrow return: withdraw the unsupported R42 completion, recompute only dependent membership and age, and retain the independently supported work. The extra cost is consulting the responsible source and following the faulty relation into its actual consumers. Recreating every object or copying all histories into a second account is unnecessary. An unresolved relation can block one inference without blocking the rest of the operation.
 
@@ -19957,9 +19832,9 @@ Reopen this choice when the record's meaning, relation history, clock, consumer 
 
 Use this pattern when people must coordinate continuing Work but act from stale, partial, conflicting, differently authorized, or differently grained accounts of the same operating subjects. Typical cues are “we need one source of truth”, a control room with no claim provenance, a board that hides field state, a case handoff that loses the next decision, or a dashboard whose users cannot tell what they may change.
 
-The first useful move is to create or repair one participant-usable account for one decision:
+The first useful move is to use or repair the account needed by one participant decision:
 
-> For subjects `S` and commitments `C`, current claims are `Q` at horizons `T`, supported by `E` with provenance and uncertainty `P`; participants may read or change `...`; disagreements and gaps are `G`; next decisions or permissible Work are `N`; refresh or expiry occurs under `R`.
+> For subjects `S` and commitments `C`, current claims `Q` at horizons `T` have support `E`, with the provenance and uncertainty needed by this decision. Preserve any consequential disagreement, missing condition, access or decision authority, next action and condition for updating the account.
 
 Aligned attention does not require identical screens or consensus. It requires that participants can recover the subjects, qualified claims, evidence, permissions, disagreements, and next decision relevant to their Work.
 
@@ -19972,7 +19847,7 @@ Do not use OPS.4 to build a generic dashboard, mandate transparency, create one 
 | Name used here | Meaning |
 | --- | --- |
 | current operating account | A participant-usable set of qualified claims tied to exact operating subjects, commitments, evidence, permissions, decisions, and refresh conditions. It is neither the operating System nor a universal database. |
-| subject-state claim | A claim about one exact subject or relation at a stated time or horizon, with scheme, conditions, provenance, uncertainty, and authority. |
+| subject-state claim | A claim about one subject or relation at a stated time or horizon, with the scheme, conditions, provenance and uncertainty needed to use it; authority is a separate condition where the claim or action depends on it. |
 | currentness | The condition under which a claim remains usable for a named decision and horizon. Recent timestamps alone do not establish it. |
 | provenance | The source, observation, transformation, record, and responsibility facts needed to judge the claim's receiving use. Provenance does not make the claim true by itself. |
 | uncertainty | Missing, estimated, conflicting, stale, or bounded information whose reach can change action. |
@@ -20015,24 +19890,26 @@ Maintain the smallest decision-specific account that lets named participants rec
 1. **Name participants and decisions.** State who must resume, coordinate, hold, release, escalate, or perform next Work; name the horizon and useful stop for each action.
 2. **Import exact subjects and relations.** Use the OPS.3 operating-subject account. Do not let a dashboard row, case file, queue position, or control diagram replace the subject or obtaining relation.
 3. **Select only decision-changing claims.** For each subject or commitment, state the current claim, effective scheme, conditions, time or horizon, and action it can change.
-4. **Attach evidence and provenance.** Name source, observation or result, carrier, transformation, version, evidence reach, and uncertainty needed for reliance. Keep prediction, plan, observation, and decision claims distinct.
+4. **Attach evidence and provenance.** Preserve the source and support needed for the claim and receiving use, including the observation or result, carrier, transformation, version, reach and uncertainty where they affect reliance. Reuse that basis from the current account. Keep prediction, plan, observation and decision claims distinct.
 5. **Expose conflict and absence.** Preserve incompatible claims, missing observations, stale evidence, unknown authority, and unresolved specialist returns. Do not average them into false agreement.
-6. **Recover permissions and authority.** State who may read, write, annotate, accept, hold, release, or change each relied-on claim or decision. Keep assignment, capability, responsibility, permission, and authority separate.
+6. **Recover applicable permissions and authority.** For a restricted access, account change or operating decision, establish who may act, on what and under which conditions. Preserve the existing basis when current. Keep assignment, capability, responsibility, permission and authority separate. A factual observation can support a state claim without itself granting permission to alter that state or a commitment.
 7. **State next decisions and permissible Work.** Name what is enabled, blocked, awaiting evidence, or returned to a specialist; include the condition and participant that can advance it.
 8. **Construct participant views.** Select the smallest representation for each action. Preserve subject identity and claim correspondence; show what the view omits and where claims conflict, and provide a return to the owning account. Do not require one screen.
 9. **Qualify a selected control view.** Relate its depicted observation and intervention to the actual participants, evidence and authority. Obtain stronger control claims, such as stability or rate adequacy, from their direct analysis; the picture cannot supply them.
 10. **Test interruption and handoff when current.** Use `A.15.8` for the general Work or WorkPlan performance-configuration question. Ask a representative next participant to recover the bounded question, current claims, evidence, disagreements, permissions, next Work, and stop without private memory.
-11. **Refresh, expire, and reopen.** State update sources, expected cadence or event, expiry rule, supersession and conflict handling, and the observation that reopens only the affected claim, view, or decision.
+11. **Keep the account current for its use.** Identify the source or event that changes a relied-on claim and how affected participants will receive the update. Specify cadence, expiry, supersession or conflict handling where the claim or its use requires them. Reopen only the affected claim, view or decision.
 
-#### OPS.4:4.2 - Record the Result
+#### OPS.4:4.2 - Maintain the Usable Account
 
-| Result position | Required content |
+Reuse existing specialist records and participant views. Keep the content below to the extent needed for the selected decisions, access conditions and continuing use.
+
+| Result position | Content for the receiving use |
 | --- | --- |
 | use boundary | Participants, actions or decisions, horizons, first useful result, and truthful stops. |
 | subjects and commitments | Exact OPS.3 subjects and direct relations; commitment parties, content, conditions, status, and authority. |
 | current claims | Claim content, effective scheme, time/horizon, conditions, uncertainty, and receiving action. |
 | evidence and provenance | Sources, observations/results, carriers, transformations, versions, reach, and missing evidence. |
-| permissions and authority | Read, write, annotate, accept, hold, release, and change relations with their scope and basis. |
+| permissions and authority | Applicable access, account-change and operating-decision relations, with their scope and basis. |
 | disagreement and gaps | Conflicting or missing claims, affected decisions, specialist returns, and non-admissible compression. |
 | next decisions and Work | Enabled, blocked, awaiting, or returned actions; required condition and responsible participant. |
 | participant views | Selected claims, subject correspondence, explicit scope of omitted material, conflict cues, return route, and access limits. |
@@ -20089,7 +19966,7 @@ The next coordinator cannot open the raw field source. The handoff therefore inc
 - [ ] Next decisions and permissible Work name their enabling or blocking conditions.
 - [ ] Participant views preserve subject and claim correspondence, make omitted scope and claim conflicts visible, and provide a return to the owning account.
 - [ ] Any selected control view returns to the actual observation/intervention relations and to the direct support for its stronger claims.
-- [ ] Refresh, expiry, supersession, handoff/recovery observation when current, and smallest reopen rules are explicit.
+- [ ] Participants can recover updates that affect their use; applicable expiry, supersession, conflict and recovery conditions are retained.
 
 ### OPS.4:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -20115,7 +19992,7 @@ Shared attention is an operating achievement when participants can coordinate fr
 
 ### OPS.4:11 - SoTA-Echoing
 
-The question is whether the next participant can act from a current, qualified operating account. A competent incumbent is SRE incident practice with separated responsibilities, a maintained live incident document, communications and an acknowledged handoff. [Google SRE, “Managing Incidents”](https://sre.google/sre-book/managing-incidents/) develops those mechanisms, including a usable document when the affected service cannot host it. OPS adopts this arrangement; a neglected dashboard is not the serious comparator.
+The question is whether the next participant can act from a current, qualified operating account. A competent incumbent is SRE incident practice with separated responsibilities, a maintained live incident document, communications and an acknowledged handoff. [Google SRE, “Managing Incidents”](https://sre.google/sre-book/managing-incidents/) develops those mechanisms, including a usable document when the affected service cannot host it. OPS adopts this arrangement.
 
 At PumpWorks, a good incident document can already identify I73, its commander, current actions and next handoff. When that account also distinguishes field-observation time from receipt time, laboratory evidence from current installation state, and release authority from document access, it suffices. Sections 4.1–4.3 ask for those distinctions only where they affect a recipient's action. The residual in section 5.1 is concrete: an expired field claim cannot supply the current evidence required for a live intervention, yet the laboratory results remain usable. A receiver lacking raw-source access needs an effective confirmation or an explicit blocker, not a second copy labelled current.
 
@@ -20211,11 +20088,11 @@ Record the conditions that can change the admission decision. Test exact identit
 
 Judge readiness for the proposed consuming operation, not for every eventual use. `OPS.8:4.2` supplies receiver-ready work; `OPS.13:4.2` connects preparation to a promised result. Recover the applicable prerequisites and the person who can confirm them. Name the start bound's unit, interval and counting rule, including how safe stops and suspended work count. A supplied justified bound can be applied here; deriving its value is a capacity or policy question.
 
-Do not translate these into a universal score. Some conditions are mandatory, some admit qualified comparison, and some require a return to another owner.
+Some conditions are mandatory, some admit qualified comparison, and some require a return to another owner.
 
 #### OPS.5:4.4 - Choose only where a real choice exists
 
-When a direct domain rule, mandatory condition, or recognition branch gives the answer, apply it and record the basis. When several live admissible alternatives genuinely require comparison, form a stable current OptionSet and comparison basis and use `C.11`. If the options or comparison facts are insufficient, choose a bounded probe only when it can change the decision, or return the missing condition. Do not manufacture an OptionSet merely to make admission look analytical.
+When a direct domain rule, mandatory condition, or recognition branch gives the answer, apply it and record the basis. When several live admissible alternatives genuinely require comparison, form a stable current OptionSet and comparison basis and use `C.11`. If the options or comparison facts are insufficient, choose a bounded probe only when it can change the decision, or return the missing condition.
 
 #### OPS.5:4.5 - Give every item a usable disposition
 
@@ -20313,9 +20190,9 @@ The four dispositions prevent the false binary “start or lose”. Direct rules
 
 ### OPS.5:11 - SoTA-Echoing
 
-The question is which prepared work may start now. The serious comparator is competent policy-governed pull, not a ranked list masquerading as permission. The [Kanban Guide 2025.5](https://kanbanguides.org/the-kanban-guide/2025.5/) already provides explicit workflow policies and active-work control; TameFlow's preparation account adds useful-package readiness and distinguishes optional from committed demand. OPS adopts these contributions.
+The question is which prepared work may start now. The serious comparator is competent policy-governed pull. The [Kanban Guide 2025.5](https://kanbanguides.org/the-kanban-guide/2025.5/) already provides explicit workflow policies and active-work control; TameFlow's preparation account adds useful-package readiness and distinguishes optional from committed demand. OPS adopts these contributions.
 
-Apply both approaches to section 5.1. A capable pull policy sees one free slot, keeps the WIP bound, applies the authorized incident exception and starts I73-D. It does not need OPS to discover that starting everything overloads the operation. The possible residual is narrower: the fixture readiness required for R42-T9 differs from the safety decision required for release, and the operating coordinator cannot manufacture the latter. Sections 4.3–4.6 distinguish those consuming uses, apply the existing bound and return S19 to its owner while retaining permissible work. If the incumbent's policies and records already do this, they are the adequate admission arrangement.
+Apply both approaches to section 5.1. A capable pull policy sees one free slot, keeps the WIP bound, applies the authorized incident exception and starts I73-D. The possible residual is narrower: the fixture readiness required for R42-T9 differs from the safety decision required for release, and the operating coordinator cannot manufacture the latter. Sections 4.3–4.6 distinguish those consuming uses, apply the existing bound and return S19 to its owner while retaining permissible work. If the incumbent's policies and records already do this, they are the adequate admission arrangement.
 
 The addition costs a check of current prerequisites and permission, an exact return for a missing condition, and follow-up on deferred demand. Where eligibility rarely changes and one authority already covers the operation, a separate per-item OPS form costs more without altering starts. Reuse the existing policy and item record; do not duplicate its queue history. Where multiple authorities or prerequisites differ by action, that bounded work can prevent a ready-looking item from acquiring a permission it lacks.
 
@@ -20328,7 +20205,7 @@ FPF `C.11` supplies comparison among genuine admissible alternatives; it neither
 - `OPS.6` consumes the applicable admission and independently supported current permission for the same matter and conditions; an admission account may carry both results.
 - `OPS.7` separately governs current priority or bounded commitment revision. `OPS.8`–`OPS.13` retain queue, buffer, constraint, capacity, interacting-structure, and wider commitment questions.
 - Clinical, safety, legal, privacy, security, finance, product release, capability, and other specialist practices retain their subjects, evidence, permission, authority, and conclusions.
-- Pattern order is not Work order. Practitioners may enter OPS.5 directly when matching current inputs already exist, repeat it as demand changes, or stop after its result.
+- Practitioners may enter OPS.5 directly when matching current inputs already exist, repeat it as demand changes, or stop after its result.
 
 ### OPS.5:End
 
@@ -20506,7 +20383,7 @@ The two-result form is deliberate. An exact unmet condition with owner, safe fal
 
 ### OPS.6:11 - SoTA-Echoing
 
-The decision is how to continue a case after new facts while reporting a defensible result. A strong incumbent combines authorized case planning with outcome-aware execution. [CMMN 1.1, §4.1 and §5.4.9](https://www.omg.org/spec/CMMN/1.1/PDF) supplies runtime discretion, procedural subwork and planning authorization. Current [DCR robot documentation](https://documentation.dcr.design/documentation/dcr-robots/) distinguishes effect success, failure and timeout and the associated continuation. OPS adopts these useful mechanisms; competent executable case management is not just a ticket transition.
+The decision is how to continue a case after new facts while reporting a defensible result. A strong incumbent combines authorized case planning with outcome-aware execution. [CMMN 1.1, §4.1 and §5.4.9](https://www.omg.org/spec/CMMN/1.1/PDF) supplies runtime discretion, procedural subwork and planning authorization. Current [DCR robot documentation](https://documentation.dcr.design/documentation/dcr-robots/) distinguishes effect success, failure and timeout and the associated continuation. OPS adopts these mechanisms.
 
 In I73, such an arrangement can authorize log inspection, execute a diagnostic activity and route a failed or unavailable live verification. If its case contract already states the capture identity, evidence interval, external subject claim and receiving authority, it produces the same adequate continuation as OPS.6. A second contract would only add synchronization work. The residual arises when an engine's successful diagnostic activity is used as evidence that the physical installation is now restored. Sections 4.5–4.7 bind the operation's observation to its warranted subject-state claim: the capture shows a discrepancy; present field condition remains unresolved. Loss of contact stops the dependent action without invalidating independent laboratory work.
 
@@ -20522,7 +20399,7 @@ FPF `A.15.7` supplies situation-responsive steering and `C.11` the conditional c
 - `OPS.7` may consume an evidenced progressed state or unmet condition only as evidence where it changes priority or an existing commitment. It does not inherit revision authority.
 - `OPS.8`–`OPS.13` retain wider queue, capacity, interacting-structure, and commitment-account questions.
 - Clinical, medical-safety, consent, privacy, legal, software assurance, security, release, provider, capability, and other specialist practices retain their decisions and evidence.
-- Pattern order is not a case lifecycle. Practitioners may enter OPS.6 directly with matching valid permission for an admitted case, repeat it as facts change, stop at a blocker, or return to another current pattern.
+- Practitioners may enter OPS.6 directly with matching valid permission for an admitted case, repeat it as facts change, stop at a blocker, or return to another current pattern.
 
 ### OPS.6:End
 
@@ -20727,7 +20604,7 @@ FPF `C.27.TA` qualifies event, interval and currentness claims; `C.27` applies o
 - `OPS.5` retains admission and explicit-start conditions. A current priority relation neither admits demand nor establishes start permission or Work.
 - `OPS.8`–`OPS.11` retain queue, buffer, constraint, capacity, variability, and interacting-structure decisions. `OPS.13` retains the credible whole-service commitment account. `OPS.18` retains operating quality and reliability questions.
 - Clinical triage, consent, medical safety, law, privacy, security, finance, product assurance, release, provider authority, and other specialist results remain with their direct owners.
-- Pattern order is not a lifecycle. Practitioners may enter OPS.7 directly when its current evidence and authority exist, repeat it as conditions change, or return without using OPS.5 or OPS.6 in the same episode.
+- Practitioners may enter OPS.7 directly when its current evidence and authority exist, repeat it as conditions change, or return without using OPS.5 or OPS.6 in the same episode.
 
 ### OPS.7:End
 
@@ -20797,7 +20674,7 @@ Select only the protection needed for the operating question.
 
 For the selected arrangement, state the shortage or disturbance, the consequence of failure, who replenishes it, what consumes it, and what signal changes action. A customer's commitment has its own parties and conditions; it does not automatically put the item in a protective buffer.
 
-Do not infer continuing protection from the initial contents alone. Work backward from the next shortage: when must replenishment become eligible, how long do recognition, request, authorization, supply and receiving checks take, and what other work uses the same people or resources? Choose a trigger that leaves that whole response available. Distinguish material ordered, delivered and actually ready. A late-response signal must lead to a permitted alternative, such as a different supplier, protected capacity or an explicit service revision; changing the displayed buffer level supplies none of them.
+Work backward from the next shortage: when must replenishment become eligible, how long do recognition, request, authorization, supply and receiving checks take, and what other work uses the same people or resources? Choose a trigger that leaves that whole response available. For continuing service, also recover the quantity supplied per request, the earliest permitted next request, any overlap limit and the supplier’s capacity. Follow successive consumption and replenishment events: the available eligible load must cover consumption until each next receipt, and replenishment must sustain the required pace. More initial stock can cover a finite gap but cannot correct a continuing supply deficit. Distinguish material ordered, delivered and actually ready. A late-response signal needs a permitted alternative, such as different supply, protected capacity or an explicit service revision.
 
 #### OPS.8:4.4 - Compare policies by their operating mechanism
 
@@ -20815,7 +20692,7 @@ When earlier work can revisit a resource after the release signal, [OPS.8.1 - Ch
 
 #### OPS.8:4.5 - Size protection only to the supported use
 
-Translate plausible replenishment delays into the amount consumed during those delays, using the protected activity's calendar and rate. For example, a rig consuming one rig-hour of eligible load per open hour needs two ready rig-hours to cover a stated two-open-hour replenishment interruption. This protects that scenario under those assumptions; it is not a probability guarantee.
+Translate the supported replenishment delay into the amount consumed during it, using the protected activity’s calendar and rate. For example, a rig consuming one rig-hour of eligible load per open hour needs two ready rig-hours to cover one stated two-open-hour interruption. For a repeating policy, apply the quantity and cadence check in :4.3 as well. These are scenario-qualified conclusions; a probability guarantee needs the corresponding distributional basis.
 
 Compare the carrying, delay and attention costs of more protection with the consequences of shortage. Include unusable or expired stock, changing case mix, correlated demand, failures, recovery and competing service classes where they change the choice. Use OPS.10 for a capacity/service comparison or a model-qualified distributional claim.
 
@@ -20845,13 +20722,15 @@ The return to OPS.9 is precise: distinguish late readiness from insufficient usa
 
 A service has one qualified resource, consuming one unit of ready service load per open hour. Its coordinator has a supported planning scenario in which replenishment can be interrupted for two open hours, and no other resource can serve that class. A two-unit ready buffer covers that interruption if service demand and eligibility remain as stated.
 
-Keeping only one unit leaves one open hour exposed in that scenario. Keeping four units adds no protection needed for the specified two-hour interruption, although another supported disturbance might justify it. If the replenishment gap can instead be four hours, the two-unit conclusion reopens. The result is a scenario-qualified policy choice; a service-probability claim would need a different basis.
+Keeping only one unit leaves one open hour exposed in that scenario. Keeping four units adds no coverage needed for the specified two-hour interruption, although another supported disturbance might justify it. If that interruption can instead last four hours, the two-unit conclusion reopens. Continuing protection also depends on the replenishment policy below.
 
-Make the continuing response concrete. In a two-hour planning scenario, each ready unit is a one-hour job. At hour 0, A and B are eligible; replenishment is authorized and requested before A starts. The rule requests the next two jobs when two unstarted jobs remain immediately before dispatch and no earlier request is outstanding. The supplier must make the next pair eligible by the time the current pair finishes, not merely report that it has been sent. Setup, receiving checks and access are included in that two-hour bound; they use separately available support, not the protected resource.
+Make the continuing response concrete. In a two-hour planning scenario, each ready unit is a one-hour job. At hour 0, A and B are eligible; replenishment is authorized and requested before A starts. The rule requests the next two jobs when two unstarted jobs remain immediately before dispatch and no earlier request is outstanding. For each such request, the supplier can make the next pair eligible within two open hours. Setup, receiving checks and access are included in that bound; they use separately available support, not the protected resource. This repeatable response supplies two jobs for each two-hour consumption cycle.
 
 The supplied trace is: A runs 0–1, B runs 1–2; C and D arrive and pass their receiving checks at 1.5. Although no unstarted job remains from 1 to 1.5, B is still running: there is no service starvation. At 2, C and D are ready, the earlier request is closed, and the next pair is requested before C starts. It becomes ready at 3.5; C and D run 2–3 and 3–4. This return demonstrates two cycles under the supplied trace. The observation burden is one request/acknowledgement and one eligibility confirmation per pair; an existing dispatch record can carry both.
 
-Now, at 1.25 the supplier reports that C and D cannot be ready before 2.5. The coordinator has no approved substitute. A and B still finish by 2; service then waits half an hour, and C cannot finish before 3.5. A promise of three completions by 3 cannot be met under these conditions and needs the OPS.13 service decision. Neither early notification nor four names on a board fills the gap. For subsequent cycles, a supported 2.5-hour gap would require at least three one-hour jobs of initial coverage, earlier supply or another authorized response; their carrying and coordination cost must be compared. The earlier two-unit conclusion remains valid for its two-hour scenario only.
+Now, at 1.25 the supplier reports that C and D cannot be ready before 2.5. The coordinator has no approved substitute. A and B still finish by 2; service then waits half an hour, and C cannot finish before 3.5. A promise of three completions by 3 cannot be met under these conditions and needs the OPS.13 service decision.
+
+For later operation, three initial one-hour jobs would cover one 2.5-hour response, but adding that stock alone does not repair the continuing two-job policy. Even if the first pair is requested at 0, successive 2.5-hour responses can leave five jobs consumed by hour 5 and the next pair unavailable until 5.5. Compare a change to quantity or request cadence with the supplier. One conditional alternative is three eligible jobs per request, requested before dispatch when three unstarted jobs remain and no earlier request is outstanding, with a supported whole-response bound of 2.5 hours for every request. Starting with three jobs, their three-hour coverage then contains each response; the next request is made before the next three-job group begins. The former two-job promise does not establish this larger response. Ask the supplier whether it can provide those three eligible jobs under the same receiving checks and support capacity, or what quantity and cadence it can support. Until that answer is obtained, retain the supported finite coverage and return the unsupported continuing-service promise for revision. Include the added stock and coordination burden in the choice.
 
 #### OPS.8:5.3 - Patient waiting is not one interchangeable queue
 
@@ -20982,7 +20861,7 @@ For work that may return, identify the event that reveals the need, when the res
 
 Separate work already known to remain from allowance for work that is still contingent. If a return becomes known, replace its contingent allowance with the actual remaining work; do not add both for the same visit. When acceptance or another suitable event excludes that return within the selected horizon, release the corresponding allowance. An acceptance event does not remove separately retained warranty or other later service obligations.
 
-When the possible return cannot yet be quantified, keep the supported comparison and identify which promised service remains unsupported. Further observation is useful when it can change the release choice. The responsible person can choose to release despite the unresolved possibility; distinguish that choice from a claim that the earlier service is protected.
+When the possible return cannot yet be quantified, keep the supported comparison and identify which promised service remains unsupported. Further observation is useful when it can change the release choice. Release despite that uncertainty is a separate decision for a participant with the relevant authority, under commitments and protected conditions that permit the choice. It does not establish that the earlier service is protected.
 
 #### OPS.8.1:4.3 - Test what capacity the next start leaves
 
@@ -21190,7 +21069,7 @@ For that unit, establish how progress and resources can be released:
 | Abandon and later restart | Abandonment is permissible, resources can be recovered in time, and lost work and any remaining effects are included in the choice. |
 | Transfer the auxiliary work | A capable recipient is available, the handover fits, and the transfer does not consume another resource needed by the protected service. |
 
-For human work, a short note of the current state, next step and unresolved difficulty can reduce later reconstruction when that information would otherwise be lost. Use the existing work materials when adequate. Include the time to leave that note and the effort of repeated transitions; a mandatory elaborate record can consume the benefit.
+For human work, a short note of the current state, next step and unresolved difficulty can reduce later reconstruction when that information would otherwise be lost. Use the existing work materials when adequate. Include the time to leave that note and the effort of repeated transitions.
 
 For equipment, recover the work needed to leave a usable state: for example completing an indivisible cycle, removing material, cleaning or restoring a fixture. For computing, distinguish pausing execution from releasing the memory, accelerator, license or other allocation the protected job needs. A saved computation can help auxiliary resumption without itself preparing the protected job.
 
@@ -21222,7 +21101,7 @@ An already-paid salary does not make those consequences vanish. Use OPS.14 for a
 
 If development is the intended gain, C.40.OI and C.40.DC construct the opportunity and transition. HCD.2 adds the practice, feedback and support needed for a human capability gain. An interruptible activity can fit the reserve and still teach little. C.39.MF and A.3.1.WT support a method-improvement question and its trial. These contributions establish the value being sought; the return construction establishes compatibility with the operation.
 
-Choose the simplest adequate arrangement. The choice may favor a short useful unit, preparation outside the protected resource, another resource, a later window or continued availability. Extra work is not automatically the best use of every interval.
+Choose the simplest adequate arrangement. The choice may favor a short useful unit, preparation outside the protected resource, another resource, a later window or continued availability.
 
 #### OPS.8.2:4.5 - Operate the start, recall and resumption conditions
 
@@ -21307,7 +21186,7 @@ The numerical cases are constructed timing comparisons that establish conditiona
 
 ### OPS.8.2:9 - Consequences
 
-Useful preparation and development can occupy otherwise idle intervals without spending the selected protection. This requires an arrangement whose return fits, not a universal permission to fill reserve time.
+Useful preparation and development can occupy otherwise idle intervals without spending the selected protection. This requires an arrangement whose return fits.
 
 The construction can also justify leaving an interval empty. It exposes which change would make another use feasible: a smaller auxiliary unit, earlier preparation, a different resource, faster restoration or a revised service commitment.
 
@@ -21354,7 +21233,7 @@ C.11 supports the choice between useful gain, retained protection and unresolved
 
 Use this Method when an operation is not producing its accepted result as required and someone proposes to remove a bottleneck, increase capacity, automate a step or accelerate a team. The question is which relation currently limits completion, and what treatment the evidence supports.
 
-The first useful result is a bounded constraint account: the lost result and observation window, relevant observations, a candidate explanation and a serious rival, discriminating support or an exact probe request, and a treatment or hold decision. It can conclude that the proposed resource addition is unsupported while specifying a useful readiness or measurement action.
+The first useful result is a bounded constraint account: the lost result and observation window, relevant observations, the supported limiting relation or still-live explanations, and a treatment, hold or precise inquiry. Compare a serious rival when it could fit the observations and change treatment. The result can conclude that a proposed resource addition is unsupported while specifying a useful readiness or measurement action.
 
 Use OPS.8 when a queue policy can be repaired without settling a wider constraint claim. Use OPS.10 when the immediate question is a load/capacity/service comparison with an already adequate causal basis. A safety, clinical, engineering or financial diagnosis remains with the qualified practice that supplies it.
 
@@ -21398,13 +21277,13 @@ If the result is delayed by many small waits, inspect cadence, handoff and decis
 
 Choose the time question before choosing the bottleneck measure. Sustained accepted output, the first accepted result by a deadline and the elapsed wait of a particular case can have different useful treatments. For accumulated delay, sum the actual waits along the consequential path and identify which can be removed together without merely moving work into another queue. A nonlimiting resource can still govern a first-result deadline; a faster sustained pace need not produce that first result sooner.
 
-#### OPS.9:4.3 - State a mechanism and a rival
+#### OPS.9:4.3 - State the mechanism and resolve live alternatives
 
 Express the candidate explanation as a relation: “Under this demand and access pattern, the final test cannot process the required eligible load before the horizon,” or “Late prerequisite delivery leaves the booked rig without eligible packages.”
 
-Name an alternative that could produce the same observation and change treatment. Examples are insufficient usable rig time versus incomplete kits; scarce acceptance effort versus evidence repeatedly missing at acceptance; or slow processing versus arrivals concentrated near the deadline.
+Consider alternatives that could fit the available observations and change treatment. Examples are insufficient usable rig time versus incomplete kits; scarce acceptance effort versus evidence repeatedly missing at acceptance; or slow processing versus arrivals concentrated near the deadline. Keep only those still plausible under the current grounds. A supported bound or directly established condition can settle the bounded question without constructing another rival.
 
-Give each explanation an expected observation and a possible defeater. If both predict the same data, the present observation cannot choose between them. Do not rename a queue “the constraint” to close that gap.
+For a live alternative, identify an observation that distinguishes it and a condition that would defeat the explanation. If the alternatives predict the same data, that observation cannot choose between them. Preserve the unresolved cause and use any treatment or hold already justified without deciding it.
 
 #### OPS.9:4.4 - Obtain the least burdensome discriminating basis
 
@@ -21514,7 +21393,7 @@ The analyst needs two hours to qualify and align the existing events, three to i
 
 1. Is the accepted result and shortfall fixed for the relevant population and horizon?
 2. Do observations distinguish the mechanisms that could change treatment?
-3. Is there a serious rival with a discriminatory observation or defeater?
+3. Are action-changing alternatives resolved by the available grounds or carried into a discriminating observation or precise inquiry?
 4. Does the selected bound, replay, probe or specialist analysis support the claim actually made?
 5. Does the treatment act on that mechanism and include consequential interactions and transition costs?
 6. Can participants act on the treatment, hold or exact probe request and recognize when it must reopen?
@@ -21541,13 +21420,13 @@ The cost is some additional measurement and comparison discipline. The appropria
 
 A constraint claim connects an arrangement to an operating result. Its meaning therefore depends on demand, acceptance, time and complementary resources. A resource label cannot retain that meaning when those conditions change.
 
-Diagnosis and treatment belong together, but they are different conclusions. Keeping the rival and evidence limit visible permits action at the smallest justified scope without turning either caution or urgency into a universal rule.
+Diagnosis and treatment belong together, but they are different conclusions. Retaining a live alternative and the evidence limit permits action at the smallest justified scope; a sufficient bound or established condition can finish the current decision.
 
 ### OPS.9:11 - SoTA-Echoing
 
 | Practice question and selected line | Serious alternative, trade-off and pattern change | Source roles, limits and reopen condition |
 | --- | --- | --- |
-| What should be treated when local speed does not improve accepted output? **Adapt** result-relative diagnosis followed by mechanism-specific treatment. | Constraint-focused improvement is useful, but a forced single-resource answer can miss many waits or incomplete inputs. Sections 4.1–4.3 and 5.1/5.3 preserve the accepted result and require a serious rival. The extra event discrimination is worthwhile when it can reverse treatment. | Tendon, *The Book of TameFlow* (2022), constraint and complete-kit reasoning, is a mechanism candidate. Reinertsen, *The Principles of Product Development Flow* (2009), E8's accumulated small waits, is the action-changing rival. Neither proves the current case's cause. Reopen for a different waiting mechanism or demand regime. |
+| What should be treated when local speed does not improve accepted output? **Adapt** result-relative diagnosis followed by mechanism-specific treatment. | Constraint-focused improvement is useful, but a forced single-resource answer can miss many waits or incomplete inputs. Sections 4.1–4.3 and 5.1/5.3 preserve the accepted result and compare a serious rival when the available grounds leave one live. The extra event discrimination is worthwhile when it can reverse treatment. | Tendon, *The Book of TameFlow* (2022), constraint and complete-kit reasoning, is a mechanism candidate. Reinertsen, *The Principles of Product Development Flow* (2009), E8's accumulated small waits, is the action-changing rival. Neither proves the current case's cause. Reopen for a different waiting mechanism or demand regime. |
 | How much evidence is enough before acting? **Adapt** the least burdensome bound, replay or admissible probe that can distinguish the live alternatives. | Pure utilization ranking is cheaper but cannot support the causal move; a complete optimizer or experiment is unnecessarily costly for some bounded decisions. Sections 4.4–4.6 and 5.2 separate infeasibility, feasible scenario and actual effect. | Current FPF C.16 and C.28 supply measurement and causal-use discipline; C.11.CRC supplies finite comparison. The professional operational data, probe and authority remain case inputs. Reopen when confounding, interference or consequence makes the selected basis insufficient. |
 | Should the former constraint keep receiving improvement effort? **Adopt** remeasurement of the accepted result and current arrangement after change. | A fixed improvement programme can keep optimizing a relation that no longer limits completion. Section 4.6 and the changed certification case make migration observable at modest extra comparison effort. | The constraint-refocusing line in Tendon and the changing-information reasoning in Reinertsen are compatible mechanism candidates, not guarantees of improvement. Reopen if the result, acceptance conditions or connected resources change. |
 
@@ -21966,7 +21845,7 @@ The cost grows when dependence, calendars or uncertain service matter. A bounded
 
 ### OPS.10.1:10 - Architectural Rationale
 
-To compare capacity choices, explain how available resources perform activities under a policy and produce the required results. Measurement supplies the quantities, mathematics supplies relations and computing obtains consequences. Their correspondence to the operating work determines what a calculation answers.
+To compare capacity choices, explain how available resources perform activities under a policy and produce the required results. Observations, estimates or stipulated case inputs supply the quantities; mathematics relates them and calculation obtains the consequences. Their correspondence to the operating work determines what a calculation answers.
 
 The construction therefore separates what the resources must do, how their service evolves and which result is requested. The same arrangement can need a finite deadline model today and a continuing mean model for another decision. Cases 5.1–5.3 show changes of variation, dependence and interpretation that a single scalar capacity value cannot retain.
 
@@ -22083,7 +21962,7 @@ Return the actual strength of the result:
 | Necessary condition incompatible with the deadline, or a complete valid search excluding every permitted schedule | The deadline is impossible within that modeled arrangement. |
 | A failed priority rule, restricted sequence or interrupted search | That attempt found no satisfactory plan; other permitted schedules remain unresolved. |
 
-CMP.4 supplies justified search when the operational choices remain numerous. CMP.5 supplies relaxations and bounds. Give the specialist the actual resource and calendar conditions and the conclusion needed; the name of a solver does not determine either.
+CMP.4 supplies justified search when the operational choices remain numerous. CMP.5 supplies relaxations and bounds. Give the specialist the actual resource and calendar conditions and the conclusion needed.
 
 Stop when a suitable plan or sufficient obstruction answers the decision. Further optimization is useful only when its possible improvement matters.
 
@@ -22228,13 +22107,13 @@ Detailed scheduling costs inquiry and maintenance, and optimization may consume 
 
 Precedence, resource competition and calendars enter together because each can exclude a superficially plausible plan. The precedence-only calculation remains a useful reduced case and lower bound when resources are relaxed. It becomes the full answer only when the omitted conditions do not invalidate its assignment.
 
-Feasibility precedes reserve use: a gap in an impossible plan is no protection. Reserve is then interpreted against a specific event and selected choices, allowing early and deferred policies to be compared without claiming that one always improves delivery.
+Feasibility precedes reserve use: a gap in an impossible plan is no protection. Reserve is then interpreted against a specific event and selected choices, allowing early and deferred policies to be compared.
 
-The operating construction supplies phase occupations, appointments, available windows, receiving deadlines and the changed remainder. MMP.10 and CMP provide general formulation and search; repeating their algorithms would not recover these operating facts. Keeping criticality conditional also lets a planner revise a local sequence without mistaking it for the sustained-flow constraint of the whole service.
+The operating construction supplies phase occupations, appointments, available windows, receiving deadlines and the changed remainder. MMP.10 and CMP provide general formulation and search. Keeping criticality conditional also lets a planner revise a local sequence without mistaking it for the sustained-flow constraint of the whole service.
 
 ### OPS.10.2:11 - SoTA-Echoing
 
-For the question "Can this finite work meet its dates with shared resources?", adopt explicit interval feasibility and sequence choices. The [OR-Tools Job Shop account, variables and constraints](https://developers.google.com/optimization/scheduling/job_shop) supplies precedence and exclusive-resource alternatives; its [CP-SAT result definitions](https://developers.google.com/optimization/cp/cp_solver#cp-sat_return_values) distinguish a feasible answer, a proven optimum, proven infeasibility and an unresolved stop. Adapt these constructions in :4.2-4.3 to operating attendance phases and recipient deadlines. A precedence-only forward pass is cheaper and sufficient when resources do not bind. In :5.2 it cannot choose the specialist order, so explicit resource choices earn their added effort. These sources support the formulation and answer distinctions, not a claim that one solver is best for every operation. Reconsider the formulation or search method when problem size or new operating constraints make its cost or representation inadequate.
+For the question "Can this finite work meet its dates with shared resources?", adopt explicit interval feasibility and sequence choices. The [OR-Tools Job Shop account, variables and constraints](https://developers.google.com/optimization/scheduling/job_shop) supplies precedence and exclusive-resource alternatives; its [CP-SAT result definitions](https://developers.google.com/optimization/cp/cp_solver#cp-sat_return_values) distinguish a feasible answer, a proven optimum, proven infeasibility and an unresolved stop. Adapt these constructions in :4.2-4.3 to operating attendance phases and recipient deadlines. A precedence-only forward pass is cheaper and sufficient when resources do not bind. In :5.2 it cannot choose the specialist order, so explicit resource choices earn their added effort. Reconsider the formulation or search method when problem size or new operating constraints make its cost or representation inadequate.
 
 For calendar feasibility, adopt the explicit distinction between elapsed interval and working duration in [IBM's Scheduling Tutorial, chapter 4](https://ibmdecisionoptimization.github.io/tutorials/html/Scheduling_Tutorial.html#Chapter-4.-Adding-calendars-to-the-house-building-problem). Its example permits suspension during days off and explains separate restrictions on starts, ends and occupied extent. Adapt :4.2 and :4.4 to choose the rule from the operation: :5.4 requires a whole uninterrupted occupation. Combining open hours would answer a different permitted-work question. The extra interval check is small and decides the example; the tutorial does not establish whether a real test may pause. Reopen when interruption, attendance or calendar rules change.
 
@@ -22333,13 +22212,13 @@ Name which operating policies can change within existing authority, which decisi
 
 Return the smallest actionable account: the selected change or alternatives, operative couplings, affected decision-makers, conditions and sequence needed for compatibility, protected consequences, unresolved inputs and next review. Use the existing operating account where it can carry that meaning.
 
-A coordination result can be a partial agreement plus an exact missing return. Do not hide a missing clinical, safety, legal, financial, capability or release decision behind a complete-looking network diagram.
+A coordination result can be a partial agreement plus an exact missing return.
 
 #### OPS.11:4.6 - Observe the consequences and reopen the affected part
 
 After authorized implementation, inspect the accepted result and the affected coupling assumptions. Reopen the relevant decision when a provider changes access, evidence applies to another configuration, an acceptance condition changes, a resource becomes unavailable or an affected party's commitment changes.
 
-When observation, actuation, supervision or feedback changes the operating choice, recover those actual relations and their delays through the current FPF control and temporal patterns. A shared dashboard does not establish the two-sided relations or response properties.
+When observation, actuation, supervision or feedback changes the operating choice, recover those actual relations and their delays through the current FPF control and temporal patterns.
 
 An organization-design, capability-realization or product/service-engineering change returns to its owning practice. Keep a bounded operating adjustment local when that larger change is not needed.
 
@@ -22358,7 +22237,7 @@ The question is whether a changed readiness and rig-access plan can support the 
 | release-supervision relations | ReleaseSupervisorTeam-S2 uses the required evidence and safety result to issue its authorized release, hold or other decision | obtain that decision separately from completing the test |
 | existing service commitments | the evidenced-release horizon has parties, conditions and authority for revision | return changed feasibility to OPS.7 and the commitment holder |
 
-Suppose lab-test permission is current and S19 concerns field release. The coordinated result can permit T9 within its actual test conditions, keep the field release held pending S19 and the release decision, and request the needed provider access. If S19 also governs the lab test, that test lacks a sufficient permission basis and remains held too; the diagram cannot decide that scope.
+Suppose lab-test permission is current and S19 concerns field release. The coordinated result can permit T9 within its actual test conditions, keep the field release held pending S19 and the release decision, and request the needed provider access. If S19 also governs the lab test, that test lacks a sufficient permission basis and remains held too.
 
 OPS.8 maintains the ready queue and keeps incomplete matters visible. OPS.9 distinguishes readiness loss from an unsupported rig-bottleneck claim. OPS.10 compares the usable windows with eligible load and recovery scenarios. OPS.11 returns the compatible decisions and the missing safety or provider result to the appropriate owner.
 
@@ -22646,15 +22525,15 @@ The result is a comparison of identified changes and their consequences, with an
 
 #### OPS.11.1:5.5 - Derive preparation and provision from a changed service requirement
 
-Six orders for configured kits arrive together. The service must make all six kits available within two hours. One qualified technician and one workstation are available in that interval. The stipulated method needs 20 minutes of common preparation and 10 minutes of case-specific finishing and acceptance per kit. There is no other work or transfer delay in this constructed comparison. Performing all work after the orders arrive requires 180 technician-minutes, exceeding the available 120.
+Six orders for configured kits arrive together. The service must make all six kits available within two hours. One qualified technician and one workstation are available in that interval. The stipulated method needs, for each kit, 20 minutes of preparation usable for any order in the stated class and 10 minutes of case-specific finishing and acceptance. Both phases occupy the technician and workstation. There is no other work or transfer delay in this constructed comparison. Performing all six kits after arrival requires 180 minutes of each resource, exceeding the available 120.
 
-The current method permits preparation before an order is known: the prepared item remains compatible with any kit in the stated class and remains usable for the whole day. The technician has an otherwise uncommitted two-hour window before order arrival. One candidate therefore prepares six items in that earlier window and performs the six ten-minute finishes after arrival. The last kit is accepted at minute 60. Total labor remains 180 minutes; the arrangement changes when the common work is performed and what is held between performances. If fewer orders arrive, prepared items can remain unused, so inventory and obsolescence belong in the comparison. The two-hour service can be supported for this stipulated six-order case.
+The current method permits preparation before an order is known: each prepared item remains compatible with any kit in the stated class and usable for the whole day. Both the technician and workstation have an otherwise uncommitted two-hour window before order arrival. One candidate therefore prepares six items in that earlier window and performs the six ten-minute finishes after arrival. The last kit is accepted at minute 60. Total labor remains 180 minutes; the arrangement changes when the preparation is performed and what is held between performances. If fewer orders arrive, prepared items can remain unused, so inventory and obsolescence belong in the comparison. The two-hour service can be supported for this stipulated six-order case. If the workstation is unavailable in the earlier window, this candidate has no supported preparation slot; obtain another feasible slot or compare a different arrangement.
 
-Now the product specification changes: preparation must use the actual ordered device's serial-number data, which becomes available only on arrival. The common preparation is no longer usable. Keeping the previous stock or renaming it “ready work” does not remove the 180-minute post-arrival demand. The original service model must be revised because its preparation relation, work boundary and timing premise changed.
+Now the product specification changes: preparation must use the actual ordered device’s serial-number data, which becomes available only on arrival. Preparation before the order is known is no longer usable. Keeping the previous stock does not remove the 180-minute post-arrival demand. Revise the service model because its preparation relation, work boundary and timing premise changed.
 
 A second qualified technician with an independent workstation can provide a different arrangement, if both are actually available under the required authority. Each technician completes three thirty-minute kits; the last kits are accepted at minute 90. Compare the added provision and its displaced work with a later or smaller service offer. If the second provision is unavailable, retain the 180-minute bound for the existing arrangement and return the promise to its owner. Product engineering might supply a genuinely different preparation method, but that result must be obtained before counting its expected saving.
 
-The unit design follows the same change. Initially a prepared common item can exist before any customer case; after the change its preparation belongs to an identified order. OPS.3 preserves that correspondence, OPS.10 supplies the capacity and schedule, OPS.13 forms the possible service agreement and OPS.14 compares consequential payments and unused stock where those matter. Existing acceptance authority and the one-kit result can remain unchanged. The broader account changes only the premise that the new product defeats.
+The unit design follows the same change. Initially an order-independent prepared item can exist before any customer case; after the change its preparation belongs to an identified order. OPS.3 preserves that correspondence, OPS.10 supplies the capacity and schedule, OPS.13 forms the possible service agreement and OPS.14 compares consequential payments and unused stock where those matter. Existing acceptance authority and the one-kit result can remain unchanged. The broader account changes only the premise that the new product defeats.
 
 #### OPS.11.1:5.6 - Model a continuing service when no case is completed
 
@@ -22716,13 +22595,13 @@ To compare a change involving shared resources or several contributors to one re
 
 A serious default is to combine departmental capacity and output totals. In :5.1 those totals conceal competition for one person; in :5.2 total sample throughput does not determine either order's completion. Recovering the shared resource and the sample-to-order join corrects those answers without describing every internal action. It costs an inquiry into the relevant identities and timing, but the first case can already be rejected by an arithmetic bound. Conversely, a detailed schedule of every supplier would add inquiry and maintenance without changing :5.3's comparison: its conditional one-day commitment is sufficient. Sections :4.4–4.5 therefore construct or test a sufficient summary and refine only a consequential omission.
 
-[Hopp and Spearman, Factory Physics, third edition](https://www.waveland.com/browse.php?t=587), supplies production reasoning about batches, capacity and variability for identifying these dependencies. Applying one of its relations to another kind of operation still requires recovering the corresponding subjects and events. [Oliveira, Sagawa and Mušič (2025)](https://apem-journal.org/Archives/2025/APEM20-1_029-042.pdf) offers a continuous, feedback-controlled workload account as another choice. For sustained aggregate regulation, a compact continuous account can avoid event-level detail; use it when its flow relation and capacity-control mechanism fit the operation. For an individual deadline, retain the individual completion relation or obtain a justified bound; continuous draining alone does not determine that event. Neither the production relations nor the control paper establishes adequacy for every service.
+[Hopp and Spearman, Factory Physics, third edition](https://www.waveland.com/browse.php?t=587), supplies production reasoning about batches, capacity and variability for identifying these dependencies. Applying one of its relations to another kind of operation still requires recovering the corresponding subjects and events. [Oliveira, Sagawa and Mušič (2025)](https://apem-journal.org/Archives/2025/APEM20-1_029-042.pdf) offers a continuous, feedback-controlled workload account as another choice. For sustained aggregate regulation, a compact continuous account can avoid event-level detail; use it when its flow relation and capacity-control mechanism fit the operation. For an individual deadline, retain the individual completion relation or obtain a justified bound; continuous draining alone does not determine that event.
 
 Dietz and Mulder's *Enterprise Ontology* (2020), §§4.4.4–4.4.6, distinguishes acts that produce a result from acts that establish and discharge commitments, and distinguishes their coordination structure from one sequential flow. The useful contribution here is to preserve request, promise and acceptance relations while calculating the work and resources that carry them. This method does not adopt a universal tree structure, human-only agency or a claim that the organizational model alone determines every operating consequence. Section :5.4 keeps an unchanged authority arrangement while changing the product route; a different proposal changes the acceptance relation and therefore needs another supplying method.
 
 Anderson's *Kanban* (2010), chapter 1 and chapter 10's capacity-allocation discussion, combines regulation of work in progress with an approach to introducing changed practice. The [Kanban change principles](https://kanban.university/kanbans-change-management-principles/) explicitly distinguish change management from service delivery. Use the relevant operating rule and assess its introduction separately. In particular, allocating WIP slots among work classes does not by itself establish staffing, elapsed service time or the authority to change a commitment. Those remain modeled conditions.
 
-Constructing an alternative requires more than predicting the incumbent. The production mechanisms compared in OPS.Reference:19.3 support :4.2a's arrangement choices. Section :5.5 derives an alternative from the receiving conditions; its authored numerical case provides no empirical warrant for universal advance preparation. C.32.MWA.PP supplies the general comparison of method, performer and provision; this pattern retains the operating dependencies and calculations.
+Constructing an alternative requires more than predicting the incumbent. The production mechanisms compared in OPS.Reference:19.3 support :4.2a's arrangement choices. Section :5.5 derives an alternative from the receiving conditions. C.32.MWA.PP supplies the general comparison of method, performer and provision; this pattern retains the operating dependencies and calculations.
 
 Reconsider this choice when a changed promise, resource or policy makes an omitted relation affect the answer, or when an alternative construction obtains the same required answers with less inquiry and maintenance. A newly observed coupling reopens the affected account, not every part of the operation.
 
@@ -22821,11 +22700,25 @@ For a modest trial, choose the smallest change likely to answer the practical qu
 
 Return the resulting actual work windows, retained recovery opportunities, remaining uncertainty and reconsideration condition to OPS.10 and OPS.10.2 before making a service or development commitment. If a needed conclusion concerns health, obtain it through the appropriate qualified practitioner; persistent difficulties need not be diagnosed from the diary. In particular, a known protection breach requires the response in §4.1 rather than completion of this trial. Reconsider when duty, household demands, access, task difficulty or the person's reported condition changes. Once the arrangement is adequate for the decision, stop unnecessary observation.
 
+##### OPS.12:4.3.2 - Fit a usable work product to the available window
+
+Use this branch when a person has a manageable work window but the intended task is too loosely specified or too large to promise a useful result within it. An already clear task with a credible estimate needs no further decomposition. Use §4.3.1 when the work-and-recovery arrangement itself remains unresolved.
+
+**Choose the result from its next use.** Name who will use the product, for which action or judgement, and what must be complete for that use. Include its location and edition when the recipient needs them. C.39 supplies the receiving-use test. A smaller product is a candidate only when it supports an actual continuation: a complete discrepancy list for one drawing revision can let its author correct the inputs; half of an unreviewed calculation may supply no such result.
+
+**Compare the required work with the real opportunity.** Start from a few comparable performances using the intended Method and support. Include retrieving inputs, preparation, foreseeable interruptions, checking and preserving the product. Compare their relevant range with the available window, retaining a margin where uncertainty can change the promise. With no comparable history, choose a known bounded operation with available inputs and make a provisional estimate; an unfamiliar Method calls for the particular explanation or help needed to perform it. A free calendar interval alone supplies neither an estimate nor that capability.
+
+**Adjust the product or the arrangement.** Reduce scope only while preserving the named use. Alternatively obtain the missing support or a different window, or revise the commitment. If the Method requires a longer uninterrupted operation, preserve that condition; splitting its elapsed time does not create independently usable products. OPS.10.2 supplies scheduling when precedence, resources or deadlines need further comparison. A useful intermediate product leaves the larger commitment open.
+
+**Return the attempt to the next choice.** At the end, check whether the product supports its promised use, preserve the actual result and compare actual work with the estimate. A partly completed product remains unfinished unless an independently useful narrower result is established. Use the mismatch to revise the next scope, estimate, support or window. Repeated overrun calls for changing the arrangement, not automatically extending work into retained recovery time.
+
+For example, in a constructed case, an engineer has a manageable 50-minute window. A complete design calculation needs about two hours under the known Method. The drawing author can first use a checked list of load mismatches for one named drawing revision. Comparable reviews of that scope took 20–25 minutes; retrieving the inputs and preserving the checked list need another 15 minutes. The engineer selects that complete intermediate result, with 10 minutes left for relevant uncertainty. If the inputs are unavailable, the estimate is no longer applicable: the engineer obtains them or revises the promise. Delivering the list enables input correction; it does not finish or validate the design calculation.
+
 #### OPS.12:4.4 - Compare the consequences by affected group
 
 Test protected conditions before weighing optional gains. Reject an alternative that violates an applicable condition. The decision maker can then compare the remaining service, burden, resource and financial consequences with an explicit preference.
 
-For each material affected group, ask what work increases or decreases, when it occurs, what recovery or support remains, and what consequence would change the decision. This need not become a universal personnel score. A short comparison of two rosters can reveal the decisive conflict.
+For each material affected group, ask what work increases or decreases, when it occurs, what recovery or support remains, and what consequence would change the decision. A short comparison of two rosters can reveal the decisive conflict.
 
 Consider adverse conditions that bear on the choice: an incident during the extension, a missing relief worker, additional rework or a failure in automated support. Keep the scenario's assumptions visible. An arrangement that works only if no exception occurs can be selected only for a use whose required protection allows that condition.
 
@@ -23100,7 +22993,7 @@ An accepted report is due at hour fourteen. Once its validated input is availabl
 
 At hour seven, an input failure occurs. A supplied recovery method needs two hours after authorization; its qualified performer and resources are available immediately. Authorization must occur by eight if recovery is to supply the input by ten. The next routine review at nine is too late: even immediate authorization then gives input at eleven, leaving analysis until fourteen and requiring release from fourteen to fifteen, outside its available window.
 
-Instead, suppose detection takes at most fifteen minutes and conveying the result and deciding together take another fifteen. Recovery can start by 7.5, finish by 9.5, and be followed by analysis until 12.5 and release until 13.5. The response preserves half an hour before the deadline under these stated bounds. The signal needs to reach the person who can authorize recovery; an updated chart that nobody uses would not supply this response.
+Instead, suppose detection takes at most fifteen minutes and conveying the result and deciding together take another fifteen. Recovery can start by 7.5, finish by 9.5, and be followed by analysis until 12.5 and release until 13.5. The response preserves half an hour before the deadline under these stated bounds. The signal needs to reach the person who can authorize recovery.
 
 Now change one fact: the recovery resource cannot start before ten. Recovery could supply input at twelve, but the three-hour analysis would already overrun its availability until fourteen; release would require a further hour. Sixteen is only the arithmetic end if those windows were extended, not a supported delivery time. Faster notification alone cannot restore the promise. Obtain a different workable remedy or an agreed service revision. The earlier calculation remains valid only with its earlier availability premise.
 
@@ -23114,7 +23007,7 @@ Each inspection costs three staff-minutes, or thirty over ten days. A capable al
 
 Now the same service undertakes twelve independently checked reports per day with staggered windows. Qualified analysis, recovery and release resources have been supplied for that population; this assumption cannot be inferred from having more alerts. Manual inspection still needs three minutes per report: 36 per day. A qualified shared event arrangement retains the five-minute delivery bound, combined two-minute daily health check and the stated twelve-minute triage burden across that population. Over ten days, 360 observation minutes compare with 260, including the event policy's setup. With only thirty daily minutes available for these observation tasks, the shared event policy is the usable candidate; staffing and protected response work must remain feasible as well. A burn-rate policy is a serious further option only if the promised service and its eligible-event volume support a loss-rate objective. A failed discrete report must not disappear in a favorable aggregate.
 
-Test the changed condition that defeats this choice. Three spurious alerts queued ahead of a true one can consume twelve minutes; five-minute delivery plus twelve-minute triage wait plus fifteen-minute communication/decision gives 32 minutes. A failure at 7.5 would then be authorized after 8, too late for the original remedy. The operating owner needs an effective priority/triage arrangement, additional cover, an earlier direct check or another service decision. Muting notifications or copying a published burn-rate threshold does not restore the missing response. Verify the actual response queue and affected report, retain unrelated reports whose basis still holds, and use the existing promise-revision authority if no workable response remains.
+Test the changed condition that defeats this choice. Three spurious alerts queued ahead of a true one can consume twelve minutes; five-minute delivery plus twelve-minute triage wait plus fifteen-minute communication/decision gives 32 minutes. A failure at 7.5 would then be authorized after 8, too late for the original remedy. The operating owner needs an effective priority/triage arrangement, additional cover, an earlier direct check or another service decision. Verify the actual response queue and affected report, retain unrelated reports whose basis still holds, and use the existing promise-revision authority if no workable response remains.
 
 ### OPS.13:6 - Bias-Annotation
 
@@ -23165,7 +23058,7 @@ The [SRE Workbook's service-objective guidance](https://sre.google/workbook/impl
 
 Steve Tendon, *The Book of TameFlow* (2022), printed pp. 215-220 and 259-269, connects reserve consumption, progress and management attention. Adopt its use of changing conditions to focus intervention, including information that arrives before a formal alarm. Section 4.5 adds the time and resource construction that tests whether a response can preserve the promise and exposes the need for another remedy or a revised agreement. The book's heuristic conversion from a duration fraction to a delivery probability (p. 212), and its use of mean flow time as the 50th-percentile cutoff (p. 220), do not establish those probabilities. A probabilistic promise needs the applicable distribution; an alarm needs a workable response. Retain periodic meetings where they perform another needed function. Reconsider the observation policy when detection, authority, remedy duration or resource availability changes.
 
-The [SRE Workbook's alerting comparison](https://sre.google/workbook/alerting-on-slos/), chapter 5, supplies a capable alternative: choose for detection, precision, recall and reset behavior, using several windows/burn rates when the service signal supports them. It also exposes low-traffic and response-time limits. Sections 4.5 and 5.6 adapt that whole-choice reasoning to a discrete promise and price notifications and response capacity. They retain cheaper periodic inspection when it is adequate; software defaults do not become universal Operations thresholds.
+The [SRE Workbook's alerting comparison](https://sre.google/workbook/alerting-on-slos/), chapter 5, supplies a capable alternative: choose for detection, precision, recall and reset behavior, using several windows/burn rates when the service signal supports them. It also exposes low-traffic and response-time limits. Sections 4.5 and 5.6 adapt that whole-choice reasoning to a discrete promise and price notifications and response capacity. They retain cheaper periodic inspection when it is adequate.
 
 For a small known job set, a feasible sequence and explicit adverse case can answer the commitment question at lower effort than a stochastic model. PumpWorks uses that branch. A changed demand distribution, recurring service-level claim or consequential tail risk can justify the stronger forecasting work. Reopen the basis when work mix, windows, resources, acceptance or the promised result changes.
 
@@ -23388,7 +23281,7 @@ The practice question is how to choose operating work when output, scarce resour
 
 [ACCA's throughput-accounting treatment](https://www.accaglobal.com/gb/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/throughput-constraints2.html) contributes the scarce-resource mix question under short-horizon cost assumptions. Section 4.2 retains the useful contribution comparison while the whole-job case shows a limit of using the ratio as a decision rule. Variable cloud or labor payments require the actual cost model.
 
-The [Beyond Budgeting principles](https://www.afponline.org/docs/librariesprovider7/default-document-library/bb-principles-handout-2020-%281%29.pdf?sfvrsn=157d3a6b_2), in a 2020-named handout citing Hope, Bunce and Röösli's 2011 work, support resource decisions responsive to current need. Section 4.4 adapts that move when a fixed allocation no longer describes the operating situation. It preserves the separate funding decision; a refreshed forecast is not authorization. The source is practitioner guidance, not proof that every operation benefits from the whole management model.
+The [Beyond Budgeting principles](https://www.afponline.org/docs/librariesprovider7/default-document-library/bb-principles-handout-2020-%281%29.pdf?sfvrsn=157d3a6b_2), in a 2020-named handout citing Hope, Bunce and Röösli's 2011 work, support resource decisions responsive to current need. Section 4.4 adapts that move when a fixed allocation no longer describes the operating situation. It preserves the separate funding decision; a refreshed forecast is not authorization. The source supplies practitioner guidance for this resource decision.
 
 For a money-bearing choice with significant long-term or financing effects, a qualified investment or financial model is the stronger alternative to this simple account. Use it when those consequences can change the decision. Reopen the comparison when demand, avoidability, acceptance, displacement, funding or horizon changes.
 
@@ -23441,7 +23334,7 @@ Name who needs to decide, what choice is open and when the answer can still chan
 
 Identify the operating subject and the result of concern. For each needed claim, recover its population: requests, test attempts, accepted packages, shifts, incidents or another explicitly defined set. Preserve the service boundary relevant to the recipient, including work that waits before entering the visible internal workflow.
 
-Inspect existing accounts and observations before adding collection. Reuse one whose subject, conditions, time and definition fit. If a current qualified result already determines the next action, return it with its limit. Building a new dashboard is unnecessary for that choice.
+Inspect existing accounts and observations before adding collection. Reuse one whose subject, conditions, time and definition fit. If a current qualified result already determines the next action, return it with its limit.
 
 #### OPS.15:4.2 - Define the claims and measures
 
@@ -23479,7 +23372,7 @@ Lead with the claim supported for the decision, then show the observations and q
 
 Several views can be useful. A coordinator needs current readiness and service risk; a finance practitioner needs accepted service, payable amounts and receipts; a release practitioner needs evidence applicable to a particular configuration. Keep the correspondence between their subjects explicit where the decision crosses views.
 
-A shared table is appropriate when it preserves these meanings. Separate views are appropriate when they answer different questions. The account's form follows its use; an attractive common display cannot make unlike quantities interchangeable.
+A shared table is appropriate when it preserves these meanings. Separate views are appropriate when they answer different questions. The account's form follows its use.
 
 #### OPS.15:4.5 - Stop collection at the decision-relevant boundary and refresh on change
 
@@ -23489,7 +23382,7 @@ Choose refresh timing from the decision window, rate of relevant change, observa
 
 Remove recurring collection that has no current decision, assurance or recovery use, applying A.11.OP. Before stopping it, identify any real consumer that would lose a necessary result. Reuse a current observation only for the conditions and claims it still supports.
 
-Return the account with the supported claim, remaining action-changing uncertainty and next useful observation. Use the appropriate operating method to decide admission, commitment, financial choice or control action from it.
+Return the account with the supported claim and remaining action-changing uncertainty. Obtain another observation only when a receiving use still needs it. Use the appropriate operating method to decide admission, commitment, financial choice or control action from the account.
 
 ### OPS.15:5 - Archetypal Grounding
 
@@ -23585,7 +23478,7 @@ Separate views preserve the different consequences of one piece of work. Bounds 
 
 ### OPS.15:11 - SoTA-Echoing
 
-The practice question is how to obtain a trustworthy operating account without measuring everything. The selected strongest line starts from the receiving decision, qualifies the observation's population and implementation, and preserves event relationships across views. Compared with one universal dashboard, it explains both the forty-request discrepancy and PumpWorks' different service, resource and cash events.
+The practice question is how to obtain a trustworthy operating account without measuring everything. The selected strongest line starts from the receiving decision, qualifies the observation's population and implementation, and preserves event relationships across views. It explains both the forty-request discrepancy and PumpWorks' different service, resource and cash events.
 
 The [SRE Workbook's guidance on service indicators](https://sre.google/workbook/implementing-slos/) distinguishes what service behavior an indicator should represent from how the measurement is implemented. Sections 4.2–4.3 adopt that distinction: a server log or completed-item table can omit events belonging to the service question. The source is a 2018 software-service treatment; the method here applies its observation-boundary reasoning to the constructed operating cases without deriving clinical or financial conclusions from it.
 
@@ -23798,9 +23691,9 @@ General measurement and inference methods supply the epistemic conditions. The o
 
 When a decision needs comparable quantities from shared events or a cut observation window, derive the interval contributions before averaging. Adopt the sample-path area construction from [Sigman's notes on Little's Law](https://www.columbia.edu/~ks20/stochastic-I/stochastic-I-LL.pdf) and adapt the shared-event representation of [OCEL 2.0, §§2–4](https://www.ocel-standard.org/2.0/ocel20_specification.pdf). This is preferable to a completed-only average when a window cuts through visits: :5.1 obtains 7/8 for mean population where the departure shortcut gives one. Sections :4.3–4.4 retain partial exposure and all relevant exits. Sigman's area argument supports that finite calculation; estimating an unseen tail or a long-run regime requires additional premises.
 
-A second serious default is to copy a shared processing interval into each case's row and sum those durations as machine time. In :5.2 this would turn thirty machine-minutes into ninety. Keeping the common cycle identifiable while following its three parts preserves both the machine occupation and part residence. OCEL supplies qualified event-to-object and object-to-object relations and changing attributes. Its instantaneous records still require the interval interpretation in :4.2–4.3; the standard does not establish how much work occurred or whether a policy improved service.
+Summing a shared processing interval once per part overstates machine time. In :5.2 this would turn thirty machine-minutes into ninety. Keeping the common cycle identifiable while following its three parts preserves both the machine occupation and part residence. OCEL supplies qualified event-to-object and object-to-object relations and changing attributes. Its instantaneous records still require the interval interpretation in :4.2–4.3; the standard does not establish how much work occurred or whether a policy improved service.
 
-The added effort is to recover a shared relationship or an interval boundary when the receiving quantity depends on it. A simple case table remains sufficient when events belong to one case and the table retains the boundaries needed for the calculation. A few shared-event references can handle a small batch; full OCEL serialization is unnecessary. Sections :4.2–4.5 retain only the relationships, window contributions and weighting needed by the question. This avoids both a misleading flattened total and a log-format project that leaves the measurement question unanswered.
+The added effort is to recover a shared relationship or an interval boundary when the receiving quantity depends on it. A simple case table remains sufficient when events belong to one case and the table retains the boundaries needed for the calculation. A few shared-event references can handle a small batch; full OCEL serialization is unnecessary. Sections :4.2–4.5 retain only the relationships, window contributions and weighting needed by the question.
 
 [Hopp and Spearman, Factory Physics](https://www.waveland.com/browse.php?t=587), supplies the operating uses of flow, cycle-time and capacity quantities. This pattern reconstructs their populations and boundaries before applying those relations; a compatible average alone does not establish a cause. Reopen the construction when an event changes meaning, a recording change affects an interval or shared occurrence, the decision needs another population, or a simpler construction preserves the same required distinctions. The affected event relation or aggregate is the place to revise.
 
@@ -23825,11 +23718,11 @@ MMP.7 accounts for the observation and recording law; MMP.13 supplies inference.
 
 Use this Method when repeated delay, rework, blockage, burden, quality failure, or a changed condition makes one operating way current for an evidence-bearing change decision. Enter through one of two branches: an operating Method already admitted as `U.Method`, or a provisionally identified reusable way carried only by a source-traceable `A.3.1.MR` candidate-account episteme.
 
-The first useful result preserves that starting status. For an admitted Method, it names the exact Method and relied-on version or `U.MethodDescription`, the operating use, proposed change, bounded trial question, evidence status and decision that the evidence can change. Before admission, it names the candidate reusable way only through its source-traceable account, real rivals, gaps and explicit absence of `U.Method` and `U.MethodDescription` status. A distinguishing question is included only when it changes the receiving use. The account can support an identity test, revision, comparison, stop or selected further observation without an automatic future-study commitment.
+The first useful result preserves that starting status. For an admitted Method, it names the exact Method and relied-on version or `U.MethodDescription`, operating use, proposed change, available evidence and bounded decision. Before admission, it names the candidate reusable way through its source-traceable account, real rivals, gaps and explicit absence of `U.Method` and `U.MethodDescription` status. Existing sufficient grounds can support revision, comparison, retention or stop. Include another observation or trial only when it can change the receiving decision.
 
 Use `OPS.17` when the current question is which operating Method or candidate from a repertoire deserves comparison. Use `OPS.18` when existing evidence already calls for one quality or reliability control response. Use `OPS.19` when simultaneous Work across cases or scales must first establish a feasible trial and protected conditions. Use current `A.3.1.WT`–`A.3.1.MV`, `C.11.MV` and `A.3.1.MI` when the specialist question is trial design, coherence, fit, worth, lineage, introduction, or revision without the receiving Operations decision.
 
-Recognition concerns a recurring way of working rather than only one case. Assurance establishes the selected status branch and the evidence for its bounded decision. A claimed trial must have a prospective plan, independently supported actual Work and observations qualified for that use.
+Recognition concerns a recurring way of working rather than only one case. Assurance establishes the selected status branch and the evidence for its bounded decision. Existing Work observations can supply that evidence when their subject and conditions fit. A newly performed trial needs a prospective plan; claims about actual Work need independent occurrence support and observations qualified for their use.
 
 ### OPS.16:1 - Problem frame
 
@@ -23837,7 +23730,7 @@ Operating Methods need revision when demand, services, constraints, technologies
 
 Improvement language often collapses those distinctions. A proposed way is named as a new version before its reusable semantics have been admitted. A trial schedule is reported as completed Work. A tool output is treated as the operating result. One successful case becomes proof of effectiveness or transfer. The resulting decision can widen an unsupported practice or discard a useful incumbent for the wrong reason.
 
-The Operations question is narrower and more actionable: given an admitted Method or a status-preserved candidate account, what bounded operating decision is justified by the actual trial Work and qualified consequences now available?
+The Operations question is narrower and more actionable: given an admitted Method or a status-preserved candidate account, what bounded operating decision is justified by the Work observations and other qualified grounds now available?
 
 ### OPS.16:2 - Problem
 
@@ -23853,7 +23746,7 @@ Before Method admission, a candidate account can guide a distinguishing observat
 | --- | --- |
 | learning and continuity | A trial must expose a useful difference while the continuing operation still needs service, recovery, safety, and support. |
 | status and action | Practitioners need to act on a promising way, while a candidate account cannot be treated as an admitted Method. |
-| plan and occurrence | A prospective plan makes observation possible, while only actual Work can supply occurrence evidence. |
+| plan and occurrence | A prospective plan specifies intended trial Work; existing observations and any available prior plan must be recovered without inventing what was intended or performed. |
 | local evidence and wider use | One bounded trial can settle a local choice while leaving transfer, general reliability, practical worth, and causality unresolved. |
 | change and lineage | A reusable semantic change can require a Method variant, while a changed tool, description, support, or departure may leave Method identity unchanged. |
 | speed and assurance | A small trial can reduce delay, but it must stop if the required authority is missing or a protection condition no longer holds. |
@@ -23861,7 +23754,7 @@ Before Method admission, a candidate account can guide a distinguishing observat
 
 ### OPS.16:4 - Solution
 
-Build one status-preserving evidence chain from the operating question to the supported decision. In the pre-admission branch, a current account revision, retention, comparison or stop can finish under `A.3.1.MR` without another question, trial plan or performed trial. If a trial is selected, state the change hypothesis and alternatives, establish its actual conditions, keep planned and actual Work distinct, type observations and qualify their reach through the current owners. Return only the decision supported by the evidence and actual authority.
+Build one status-preserving connection from the operating question through available grounds to the supported decision. Either branch can finish from sufficient current evidence. In the pre-admission branch, a current account revision, retention, comparison or stop can finish under `A.3.1.MR` without another question or trial. If a new trial is needed, state the change hypothesis and alternatives, establish its conditions and plan the required Work. For existing or new observations, keep intended and actual Work distinct, identify the observed subjects and qualify the evidence through its current owners. Return only the decision supported by that basis and actual authority.
 
 #### OPS.16:4.1 - Fix the operating question and status branch
 
@@ -23874,7 +23767,7 @@ Name the operating System, Work family or service, current difficulty, receiving
 
 A candidate label such as “v2”, a checklist, a repeated local habit, or a repository entry does not move the second row into the first. Independently apply `A.3.1` to admit a Method and `A.3.2` to classify a separate description episteme. If those results are unavailable, retain the candidate branch.
 
-Start with the existing improvement account. A competent PDSA record may already distinguish prediction, proposed test, actual observations, adaptation and later implementation. Reuse it. For the branch selected above, reuse any established identity and status; supply the missing Method or candidate-account distinctions needed by the receiving decision. Qualify a stronger evidence claim only when the decision uses it. Include the cost of maintaining these distinctions, obtaining support and displacing service in the comparison.
+Start with the existing improvement account. A competent PDSA record may already distinguish prediction, proposed test, actual observations, adaptation and later implementation. Reuse it. For the branch selected above, reuse any established identity and status; supply the missing Method or candidate-account distinctions needed by the receiving decision. Qualify a stronger evidence claim only when the decision uses it. Include the cost of maintaining these distinctions, obtaining support and displacing service in the comparison. Existing observations may already settle the selected decision. Recover the actual occurrences, their conditions and any available prior plan, then use :4.5–4.9 to judge their reach. Missing prior intention remains unknown; it does not erase independently supported occurrence evidence. Use :4.3–4.4 to arrange new trial Work only for a remaining question whose obtainable answer warrants that work.
 
 #### OPS.16:4.2 - State a bounded change hypothesis and alternatives
 
@@ -23896,13 +23789,13 @@ Use `OPS.17` when serious candidates must be recovered or compared. Consume an `
 
 Recover the service, reliability, human-condition, access, permission, support, recovery, and resource conditions on which the trial relies. State the basis, interval and responsible party for each condition. Use existing resource, schedule and service results from OPS.10–OPS.13 or OPS.19 where they establish the required arrangement. Count existing assignments, trial work, learning and support against the same actual resources.
 
-Obtain ordinary access, support and work allocations from their existing providers under the current arrangements. Use an organization-change result when the proposal needs to change the contribution, responsibility or authority arrangement itself, rather than use it for another case. Granting already-permitted tool access can be an administration service; transferring responsibility for accepting a result needs the corresponding organizational and professional decisions. Use a sufficient authorized result directly; OCE supplies design or coordination where that question remains unresolved, and OCE.11 coordinates the organization change with continuing service when needed. Unchanged job titles do not make a proposed arrangement effective. Obtain any missing capability or practice support from its appropriate development or introduction method.
+Obtain ordinary access, support and work allocations from their existing providers under the current arrangements. Use an organization-change result when the proposal needs to change the contribution, responsibility or authority arrangement itself, rather than use it for another case. Granting already-permitted tool access can be an administration service; transferring responsibility for accepting a result needs the corresponding organizational and professional decisions. Use a sufficient authorized result directly; OCE supplies design or coordination where that question remains unresolved, and OCE.11 coordinates the organization change with continuing service when needed. Obtain any missing capability or practice support from its appropriate development or introduction method.
 
 A conditional WorkPlan can name a missing arrangement and the decision needed to establish it. Before starting the dependent trial Work, confirm that its allocation, permitted overlap, service protection, support, recovery and hand-back conditions hold for the required interval. A prospective plan does not establish their availability. If a condition is missing, keep the affected trial Work closed, as an OPS.19 decision may require, and state what can still proceed.
 
-#### OPS.16:4.4 - Write a prospective trial WorkPlan
+#### OPS.16:4.4 - Plan new trial Work when needed
 
-Plan the smallest trial whose observations can change the receiving decision. Name intended tasks, proposed performers, admitted constituent Methods expected to be enacted, supports, protected conditions, observations, burdens, stop rules, hand-back, and later receiving uses. Keep the plan prospective and identify the interval during which its premises must remain current.
+For a selected new trial, plan the smallest Work whose observations can change the receiving decision. Name intended tasks, proposed performers, admitted constituent Methods expected to be enacted, supports, protected conditions, observations, burdens, stop rules, hand-back and later receiving uses. Keep this WorkPlan prospective and identify the interval during which its premises must remain current. Existing Work is examined from its actual evidence and any plan available for it; do not write a retrospective intention as though it preceded the Work.
 
 A compact plan can use these positions:
 
@@ -23913,13 +23806,13 @@ A compact plan can use these positions:
 | intended Work | Tasks, proposed performers, expected admitted constituent Methods, containing System, and temporal window |
 | conditions and stops | Authority, permission, support, service, recovery, human protection, fallback, and hand-back |
 | observations | Direct subjects, measures or descriptions, collection point, burden, and later receiving use |
-| return | Decision branches, unsupported stronger uses, next observation, and reopen condition |
+| return | Supported decision branches, limits on stronger uses, and any still-needed observation or revision condition |
 
 `A.15.2` governs this prospective `WorkPlan`; section 4.5 establishes what actually occurred.
 
-#### OPS.16:4.5 - Admit actual trial Work and direct results separately
+#### OPS.16:4.5 - Establish actual Work and direct results separately
 
-After the trial interval, identify only Work that actually occurred. For each Work occurrence, recover the actual performer, temporal extent, containing System, enacted admitted Methods, and departures under `A.15.1`. Identify each direct result through its relevant domain owner. Keep later service Work, recovery Work, observation Work, and decision Work as separate wholes where their identities require it.
+For existing observations or after a new trial interval, identify only Work that actually occurred. For each Work occurrence, recover the actual performer, temporal extent, containing System and enacted admitted Methods under `A.15.1`; identify a departure only against an established plan or applicable rule. Identify each direct result through its relevant domain owner. Keep later service Work, recovery Work, observation Work and decision Work as separate wholes where their identities require it.
 
 Never record the candidate reusable way or its candidate account as enacted. In the pre-admission branch, actual Work may enact independently admitted constituent Methods and may supply observations relevant to the candidate account. It does not enact the candidate whole.
 
@@ -23945,9 +23838,9 @@ Use `OPS.15` when the observation population or event correspondence is not yet 
 
 #### OPS.16:4.7 - Qualify the evidence through its current owners
 
-Ask only the specialist questions that the receiving decision needs. Current `A.3.1.WT` supplies representative and discriminating trial evidence; `A.3.1.CC` examines coherence; `A.3.1.FT` examines situational fit or transfer; `C.11.MV` examines practical worth; `A.3.1.MV` maintains Method lineage and variant claims; and `A.3.1.MI` separates target, introduction strategy, actual Work, observations, and bounded revision. Reuse their current results instead of recreating them inside Operations.
+Ask only the specialist questions that the receiving decision needs. Current `A.3.1.WT` supplies the use of matching existing Work observations or the design of representative and discriminating new trial Work; `A.3.1.CC` examines coherence; `A.3.1.FT` examines situational fit or transfer; `C.11.MV` examines practical worth; `A.3.1.MV` maintains Method lineage and variant claims; and `A.3.1.MI` separates target, introduction strategy, actual Work, observations, and bounded revision. Reuse their current results instead of recreating them inside Operations.
 
-Use `A.10` for evidence reliance, `C.16` for measurement validity, and `C.27.TA` for the temporal window. Use `C.27` when the receiving use requires a temporal-claim adequacy check, and the `C.28` causal-use result when the decision relies on a causal claim. Return temporal order, association or direct occurrence evidence at its supported strength, keeping the limits needed by the decision in the existing operating return. A favorable occurrence automatically establishes none of coherence, transfer, practical worth, sustained effectiveness, or causality.
+Use `A.10` when the source-to-use account remains implicit or must remain replayable. Use `C.16` for measurement validity and `C.27.TA` for the temporal window needed by the receiving decision. Use `C.27` when the receiving use requires a temporal-claim adequacy check, and the `C.28` causal-use result when the decision relies on a causal claim. Return temporal order, association or direct occurrence evidence at its supported strength, keeping the limits needed by the decision in the existing operating return. A favorable occurrence automatically establishes none of coherence, transfer, practical worth, sustained effectiveness, or causality.
 
 Increase assurance effort only where it can change the decision. The extra identity and evidence distinctions are worthwhile when they prevent an unsupported start, branch, or stop. If a simpler observation settles the same bounded choice under the same protections, use it and leave stronger claims unresolved.
 
@@ -24001,17 +23894,17 @@ The observations support the readiness and permission branch for these two decis
 
 The selected return is `branch`. Retain admitted `PW-TestAdmission-v2` under `PW-TestAdmission-Description-e2` for the named control-service package family and the supplied support and service conditions. Keep admitted `v1` for an unaffected family whose current facts still fit. Before widening the `v2` branch, require a discriminating observation under provider unavailability. Record the authorized operating decision, Method-lineage update, and repertoire return separately from the trial Work. Reopen when permission, provider support, incident margin, package family, relied-on description, or the next discriminating observation changes.
 
-Compare this same return with competent PDSA. A PDSA team can predict fewer unsupported starts, conduct the two bounded tests, observe A's usable result and B's proper hold, preserve service and adapt before wider implementation. Those are shared contributions. OPS.16 adds a useful result only for the receiving question that PDSA's ordinary local report might leave open: which admitted reusable way and exact description may another package family rely on, and which family stays on v1? If that report already records the same identity, applicability, conditions and evidence limits, it is sufficient. The lineage and repertoire return then reuse it. Their ongoing maintenance and any extra qualifying observation must earn their cost; two observations do not make that cost disappear or prove v2's superiority.
+Compare this same return with competent PDSA. A PDSA team can predict fewer unsupported starts, conduct the two bounded tests, observe A's usable result and B's proper hold, preserve service and adapt before wider implementation. Those are shared contributions. OPS.16 adds a useful result only for the receiving question that PDSA's ordinary local report might leave open: which admitted reusable way and exact description may another package family rely on, and which family stays on v1? If that report already records the same identity, applicability, conditions and evidence limits, it is sufficient. The lineage and repertoire return then reuse it. Their ongoing maintenance and any extra qualifying observation must earn their cost.
 
 #### OPS.16:5.2 - A hospital keeps a proposed readiness way pre-admission
 
-A public-hospital emergency-flow team observes repeated handover clarification and proposes a reusable readiness way for transferring a patient case between clinical areas. The provisionally distinguished way is carried by candidate account `ED-Handover-Readiness-CA1`. The account retains two serious explanations: missing readiness information may cause avoidable repeat work, while changing clinical priority or diagnostic uncertainty may explain the same delay. It names the missing identity evidence and the observation that could distinguish those accounts. No `U.Method` or `U.MethodDescription` has been admitted.
+A public-hospital emergency-flow team observes repeated handover clarification and proposes an information-checking way for transfers between clinical areas. Candidate account `ED-Handover-Readiness-CA1` describes the proposed operations: recover the information required by the applicable qualified handover conditions, compare the available case information with those requirements, and refer a missing item or changed clinical condition to its qualified owner before the corresponding coordination decision. The clinical requirements and decision authority are supplied inputs. Brief delay notes leave unclear whether repeated clarification followed missing information or a new clinical finding despite complete information. The account leaves its applicability to changing clinical conditions unresolved. No `U.Method` or `U.MethodDescription` has been admitted.
 
-A bounded `WorkPlan` proposes observing two handover intervals under current staffing and safety conditions. It names the intended information check, qualified participants, privacy protection, stop, and the later identity decision. When actual clinical and coordination Work occurs, it is admitted separately. Only independently admitted triage, clinical-assessment, and handover Methods may be recorded as enacted. The candidate whole and its account are not enacted.
+To resolve that applicability question, suppose the team selects observation of two handover intervals under current staffing and safety conditions. Its bounded `WorkPlan` names the information to compare, qualified participants, privacy protection, stop and the candidate-account revision the evidence can change. When actual clinical and coordination Work occurs, it is admitted separately. Only independently admitted triage, clinical-assessment and handover Methods may be recorded as enacted; the candidate whole and its account are not enacted.
 
-Suppose one repeated clarification follows missing readiness information while another follows a new clinical finding despite complete information. The first observation supports part of `ED-Handover-Readiness-CA1`; the second preserves the rival and shows that one fixed readiness rule cannot explain every delay. Patient, clinical case, `WorkPlan`, actual Work, information observations, safety conditions, and clinical decisions remain separate.
+Suppose the first record shows a required information item absent before clarification, while the second shows a new clinical finding after the required information was complete. These observations support distinct applicability returns in `ED-Handover-Readiness-CA1`: seek the missing information in the first condition and return the changed clinical condition to its qualified owner for the needed decision in the second. Completing the information check cannot establish readiness that still depends on that decision. Patient, clinical case, `WorkPlan`, actual Work, information observations, safety conditions and clinical decisions remain separate.
 
-The current return is a revised candidate account with the rival and missing identity evidence retained. That revision is complete; it is not `adopt` or `branch`. If the later receiving decision needs Method identification, further discrimination may be needed before the separate `A.3.1` test; select the inquiry only when its obtainable contribution warrants its whole burden. An unavailable observation leaves the identity claim unsupported without erasing the current account. Medical priority, consent, privacy, safety, staffing and worker-health decisions remain with their qualified owners.
+The current result is a revised candidate account with the proposed operations, their qualified clinical inputs and the newly distinguished applicability condition. That revision can finish the receiving question while retaining candidate status. If another use requires Method identification, compare the account with `A.3.1` and name the particular missing identity condition before selecting further inquiry. Clinical priority, consent, privacy, safety, staffing and worker-health decisions remain with their qualified owners.
 
 #### OPS.16:5.3 - An AI-assisted software operation stops at a provider boundary
 
@@ -24040,9 +23933,9 @@ The return preserves the admitted Method and its exact description while narrowi
 - [ ] The operating System, use, difficulty, receiving decision, decision maker, horizon, and protected conditions are explicit.
 - [ ] The starting branch names either an exact admitted `U.Method` and relied-on version or `U.MethodDescription`, or an exact `A.3.1.MR` candidate account with source support, real rivals, gaps and explicit non-admission. A distinguishing question is required only when it changes the receiving use.
 - [ ] For a selected trial, the bounded hypothesis, current alternative, material change or branch, stop and decision-changing observation preserve every Method or candidate status; a supported current candidate account does not create that trial.
-- [ ] The trial uses applicable resource and service results; OCE.11 is selected for coexistence around an organization change. Conditions needed for the trial hold when its dependent Work starts; a conditional plan preserves any remaining gap.
-- [ ] A selected trial's `WorkPlan` names intended tasks, proposed performers, expected admitted constituent Methods, supports, observations, burdens, protections, stops, hand-back and later use without claiming actual Work.
-- [ ] Every actual Work occurrence has actual performers, enacted admitted Methods, extent, containing System, departures, and direct results. No candidate whole or candidate account is enacted.
+- [ ] A selected new trial uses applicable resource and service results; OCE.11 is selected for coexistence around an organization change. Conditions needed for the trial hold when its dependent Work starts; a conditional plan preserves any remaining gap.
+- [ ] New trial Work has a prospective `WorkPlan` naming intended tasks, proposed performers, expected admitted constituent Methods, supports, observations, burdens, protections, stops, hand-back and later use. Existing evidence retains any available prior plan without inventing intention or occurrence.
+- [ ] Every actual Work occurrence has supported actual performers, enacted admitted Methods, extent, containing System and direct results; any claimed departure has an established comparison basis. No candidate whole or candidate account is enacted.
 - [ ] Operating, service or reliability, human-condition, queue or constraint, financial, side-effect, burden, missing-evidence, and Method or description observations retain their direct subjects and uses.
 - [ ] Coherence, fit or transfer, worth, evidence reliance, measurement validity, temporal window, and causal reach are qualified only where the receiving decision needs them and through their current owners.
 - [ ] Alternatives use the same operating basis, preserve protected conditions, carry uncertainty, and remain within named authority.
@@ -24081,11 +23974,11 @@ Local decisions remain valuable even when stronger claims are open. A branch tha
 
 ### OPS.16:11 - SoTA-Echoing
 
-The question is what to change in a reusable way of operating, and what the evidence actually supports. The serious comparator is competent PDSA. The Institute for Healthcare Improvement's [testing guidance](https://www.ihi.org/library/model-for-improvement/testing-changes) includes predictions, small tests, actual observations, unexpected effects, refinement and tests under varied conditions. Its [implementation guidance](https://www.ihi.org/library/model-for-improvement/implementing-changes) distinguishes learning from a change from making it a lasting part of work. OPS adopts these contributions; a generic plan–success–adopt sequence is not an adequate rival.
+The question is what to change in a reusable way of operating, and what the evidence actually supports. The serious comparator is competent PDSA. The Institute for Healthcare Improvement's [testing guidance](https://www.ihi.org/library/model-for-improvement/testing-changes) includes predictions, small tests, actual observations, unexpected effects, refinement and tests under varied conditions. Its [implementation guidance](https://www.ihi.org/library/model-for-improvement/implementing-changes) distinguishes learning from a change from making it a lasting part of work. OPS adopts these contributions.
 
-At the PumpWorks decision in section 5.1, both arrangements can retain A's successful use, value B's refusal to start without current permission, protect service and withhold a broader implementation claim. PDSA need not confuse a plan with an occurrence or infer causality from a dashboard. The residual OPS contribution arises when another service must recover the exact reusable way, distinguish its description from a changed tool or local adjustment, and decide which applicability branch it may use. Sections 4.1 and 4.5–4.9 connect that receiving decision to Method Engineering and FPF's identity, occurrence, measurement and evidence distinctions. A candidate account can also finish with a supported revision or comparison without inventing a trial or asserting Method admission.
+At the PumpWorks decision in section 5.1, both arrangements can retain A's successful use, value B's refusal to start without current permission, protect service and withhold a broader implementation claim. The residual OPS contribution arises when another service must recover the exact reusable way, distinguish its description from a changed tool or local adjustment, and decide which applicability branch it may use. Sections 4.1 and 4.5–4.9 connect that receiving decision to Method Engineering and FPF's identity, occurrence, measurement and evidence distinctions. A candidate account can also finish with a supported revision or comparison without inventing a trial or asserting Method admission.
 
-The whole added burden includes recovering Method identity, relating observations to the claims actually consumed, maintaining description and lineage, informing later users, and any specialist qualification or additional observation required by a stronger claim. Those tasks can exceed the cost of the local improvement test. Use the incumbent PDSA record as the carrier and omit distinctions that cannot change a branch, stop, receiving claim or later use. When it already preserves those distinctions, it is sufficient and OPS should add no parallel bookkeeping. The conditional gain is a recoverable bounded reuse decision, not a claim that OPS improves PDSA's experimental effectiveness.
+The whole added burden includes recovering Method identity, relating observations to the claims actually consumed, maintaining description and lineage, informing later users, and any specialist qualification or additional observation required by a stronger claim. Those tasks can exceed the cost of the local improvement test. Use the incumbent PDSA record as the carrier and omit distinctions that cannot change a branch, stop, receiving claim or later use. When it already preserves those distinctions, it is sufficient and OPS should add no parallel bookkeeping. The conditional gain is a recoverable bounded reuse decision.
 
 Method Engineering's trial, coherence, fit, worth, lineage and introduction contributions remain the direct suppliers. FPF `A.3.1.MR`, `A.3.1`, `A.3.2`, `A.15.1`, `A.15.2`, `A.10`, `C.16`, `C.27.TA`, `C.28` and `C.11` qualify the corresponding identity, Work, evidence and comparison questions; they do not set the operation's service consequence or authority. An operating allocation can supply trial conditions without an organization change; OCE.11 is used when changed organizational relations require coexistence with continuing service.
 
@@ -24100,7 +23993,7 @@ Introduction and later-use support are supplied by [FPF A.3.1.MI](https://github
 
 OPS.10–OPS.13 supply the needed resource, schedule, human-condition and service contributions; OPS.19 supplies a cross-scale decision when it changes feasible trial Work or protected conditions. OCE.11 supplies coexistence around an organization change. Use each result within its supported scope and confirm the conditions needed for execution; a prospective arrangement remains conditional.
 
-Current `A.3.1.WT`–`A.3.1.MV`, `C.11.MV` and `A.3.1.MI` govern representative trial evidence, coherence, fit or transfer, worth, lineage, introduction, observation, and bounded revision. `A.3.1.MR`, `A.3.1`, `A.3.2`, `A.3.4`, `A.15.2`, `A.15.1`, `A.6.1`, `C.2.1`, `A.10`, `C.16`, `C.27.TA`, `C.27`, `C.28`, `C.11`, and `E.23` retain their direct identity, Work, result, evidence, choice, and improvement questions. This pattern composes their results for one Operations decision; it creates no second generic trial object or replacement specialist test.
+Current `A.3.1.WT`–`A.3.1.MV`, `C.11.MV` and `A.3.1.MI` govern representative trial evidence, coherence, fit or transfer, worth, lineage, introduction, observation, and bounded revision. `A.3.1.MR`, `A.3.1`, `A.3.2`, `A.3.4`, `A.15.2`, `A.15.1`, `A.6.1`, `C.2.1`, `A.10`, `C.16`, `C.27.TA`, `C.27`, `C.28`, `C.11`, and `E.23` retain their direct identity, Work, result, evidence, choice, and improvement questions. This pattern composes their results for one Operations decision.
 
 `OPS.20` may receive an admitted local Method variant with its exact relied-on description and bounded evidence, or a status-preserved candidate-account or observed-practice variation. It independently supports the practitioner population, cultural predicate and bounded continuation decision. A new intervention or later observation is required only for the claim or selected work that needs it, with its own authority and evidence. One local decision supplies no cultural continuation claim.
 
@@ -24352,3 +24245,70 @@ A.3.1.MV guides maintenance of Method variants and the evidence they can reuse. 
 FPF A.3.1/A.3.2 distinguish performed Work, a Method and its description when the comparison relies on those claims. C.16 and G.5 support meaningful comparison characteristics and selection among alternatives. A.11.OP limits additional collection or apparatus to what contributes to the decision, needed assurance or recovery.
 
 ### OPS.17:End
+
+## OPS.18 - Control Operating Quality and Reliability
+
+> **Status:** Stable
+
+
+### OPS.18:1 - Problem frame
+
+**Use this when** an operating result may no longer meet its requirement, observed service failures exceed the agreed allowance, a recurring process changes, a lot needs acceptance or an incident raises a containment, recovery or recurrence-prevention question.
+
+Begin with the result at risk, the affected population or configuration, and the action someone is authorized to take. Select the evidence method for that question. The first useful result is a decision about the affected work, service or output, together with the next action and the evidence and conditions needed to support it.
+
+This pattern governs operating decisions about quality and reliability. A monitoring account is one input. A qualified product requirement, clinical decision, statistical method or engineering acceptance result may be another. If the question is only how to define and reconcile observations, use OPS.15. If a current response policy and adequate evidence already settle the action, apply them directly.
+
+For example, twelve nonconforming items in a sample can trigger investigation under a process-monitoring rule. A lot-disposition decision still needs its own acceptance basis. Likewise, exhausting a software service's error budget can pause discretionary changes while urgent restoration continues under the responsible authority.
+
+### OPS.18:2 - Problem
+
+Different quality questions are often compressed into one status: the process looks stable, the customer objective was met, the lot passed or the service is restored. Each statement needs different evidence and supports a different action.
+
+A dashboard can therefore look satisfactory while the actual service remains impaired. The opposite failure reacts to every fluctuation as a process change, consuming effort and destabilizing work without a suitable monitoring basis.
+
+### OPS.18:3 - Forces
+
+| Force | Practical tension |
+| --- | --- |
+| prompt response and false signals | Earlier detection can help containment while unsuitable thresholds create unnecessary interventions. |
+| stability and acceptability | A stable process can repeatedly produce results that fail the requirement. |
+| aggregate service and local consequence | A good average can hide an affected customer group or a short severe incident. |
+| restoration and causal understanding | Service may be recoverable before the cause is fully established, while recurrence prevention still needs investigation. |
+| continuity and protected conditions | Urgent recovery work requires the capability, authority and protections of its actual operation. |
+
+### OPS.18:4 - Solution
+
+#### OPS.18:4.1 - Recover the result, requirement and available action
+
+State the operating result at risk: conforming output, correct responses, timely service, availability or restored operation. Recover the relevant population, configuration, period, requirement and consequence of failure. Name the authority for continuation, containment, acceptance and restart where those decisions differ.
+
+Use the actual requirement. A product specification, an agreed service objective and a statistical control limit answer different questions. A control limit describes variation under its model. A requirement states what the result must satisfy. Recover each from its appropriate basis.
+
+If a known violation already calls for a protective action, take that action under the current authority while obtaining the missing diagnosis or recovery result. A broad data analysis is unnecessary before a response already required by the observed condition.
+
+#### OPS.18:4.2 - Select the evidence branch
+
+| Current question | Evidence method | First operating use |
+| --- | --- | --- |
+| Has a recurring process changed from its established behavior? | A suitable statistical monitor with a qualified baseline, sampling rule and response policy. | Continue observation or investigate and contain the affected process/result. |
+| Is event-based service meeting its objective? | Good/eligible event definitions, observation coverage, window, permitted loss and a response policy. | Adjust continuation or change activity under the service decision. |
+| Should a particular lot or result be accepted? | Its qualified acceptance plan, defect definitions, sampling basis and relevant risks. | Accept, reject, segregate, rework or obtain the missing acceptance result. |
+| Can an impaired service be restored or restarted? | Evidence of the failure, containment or repair, and the required restart conditions. | Restore service under the appropriate authority and continue any unresolved investigation. |
+| What prevention does an incident or near miss need? | Reconstructed events, material explanations and sufficient support for feasible protective measures. | Select and verify prevention under :4.4, retaining the limits on the causal conclusion. |
+
+Branches can be complementary. Select each because its answer changes the current action. A favorable result from one branch cannot supply the evidence required by another.
+
+For recurring variation, recover whether observations are comparable, whether the baseline is appropriate and whether the selected model fits the data. Independence, changing sample size, seasonality, clustering or rare events can change the required monitor. A simple chart should yield to a qualified statistical method when its assumptions or detection performance are inadequate. Make that request usable: supply the defect/result definition, sampling and grouping, time order, baseline provenance, plausible dependence or drift, losses from false and missed signals, and the latest useful response. Ask for the population and model to which the return applies, detection and false-signal performance at specified changes, observation burden, and a rule the operator can execute. “Use EWMA” or a new control limit without those conditions is not the needed return.
+
+For an event-based service, define the good and eligible events from the recipient's experience. Check omitted events, important subgroups and observation delay. A fast failure can require a timely alert before an end-of-window aggregate is available.
+
+For acceptance, recover the lot or item, what counts as a defect, the sampling/inspection method, and the consequences of accepting unacceptable output or rejecting acceptable output. Obtain the qualified plan where it is missing. An operating practitioner can use a supplied plan without deriving its statistical design anew.
+
+#### OPS.18:4.3 - Interpret the observation within its evidence limits
+
+Calculate the selected quantity from its declared population. Use OPS.15 when event identity, coverage, time or missing observations need repair. Preserve any consequential uncertainty in the control decision.
+
+A process-monitoring signal supports the action specified by its policy; it does not identify the cause by itself. An observation within the limits can still violate a product requirement. A capability claim needs the relevant stable-process and specification basis.
+
+An error budget expresses pe
