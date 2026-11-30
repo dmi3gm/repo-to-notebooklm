@@ -1,6 +1,467 @@
-lly needed
+## Practical entries
 
-At the start, restate the purpose, result and limits. Let the recipient establish the question before contributors begin solving a different one. Make the relevant material available to everyone whose contribution needs it.
+Use this framework when people need useful participation, relationships or joint contributions: help one another, take part in a valued activity, keep shared work feasible, or make their experience useful elsewhere. A community organiser, participant, practitioner, sponsor or assisting agent can enter at the difficulty already present. When the proposed community is meant to support a wider cultural purpose, CB.1 also helps decide whether that purpose needs a community contribution at all.
+
+Choose an entry or a method in the [Table of Contents](#table-of-contents) by the result you need. Read the Problem frame to check when the method fits and the Solution to work out how to apply it. Establish who must receive, perform or help develop the practice in question. A worked case can show how participants reached their result. Return to the roles, contributions and conditions that matter for yours. If you need assistance, commission the work it can supply. A membership service might recover the terms the chapters adopted or arrange a handover under those terms. To establish whether a volunteer wants another season, use that volunteer’s own decision.
+
+### OFFER — Choose what would help
+
+- **Situation:** You have been asked to start or grow a community, but people may need an existing resource, independent practice, expert help or company with one another.
+- **Question:** Which contribution is worth making for these people under the available conditions?
+- **First useful result or blocker:** A credible offer and a bounded action to obtain a response, or the particular missing contribution that prevents an honest offer.
+- **Start with:** [CB.1](#cb1---choose-a-useful-cultural-or-community-contribution). Its comparison includes ways to develop carriers of a practice without requiring mutual communication.
+- **Stop or return:** Keep an adequate existing arrangement. When the offer is sound and the remaining task is a first exchange, move to CB.2; when a professional method or permission is missing, obtain it from a source that can provide the method or grant the permission.
+
+### EXCHANGE — Make one request lead to useful help
+
+- **Situation:** People have joined a group, but a shareable question still has no relevant, willing contributor or useful answer.
+- **Question:** How can this particular exchange be completed?
+- **First useful result or blocker:** The recipient gets the agreed introduction, answer or next step, or the organiser identifies the missing contribution. When the order includes a report of use, agree who will return it and when.
+- **Start with:** [CB.2](#cb2---arrange-the-first-useful-exchanges). Use CB.5 when the difficulty is choosing and carrying out a richer contribution such as a case clinic or project review.
+- **Stop or return:** An urgent accountable answer may require a service. Reconsider the offer through CB.1 when the central contribution repeatedly cannot be obtained.
+
+### CONTINUE — Carry a voluntary activity through a change of organiser
+
+- **Situation:** An organiser is leaving. People want some activity to continue, while access, funding or the right to decide remains unsettled.
+- **Question:** What can continue, on whose terms, and who can perform the work?
+- **First useful result or blocker:** Identify the activity that can continue, the willing organiser, their mandate and the means available. Establish when responsibility passes under the terms of the transfer and who retains each outstanding obligation. To report that the activity has continued, trace a performance under the new arrangement.
+- **Start with:** [CB.11](#cb11---continue-change-transfer-or-end-a-community-arrangement); use [CB.13](#cb13---establish-a-workable-mandate-for-shared-decisions) for missing mandate, [CB.7](#cb7---prepare-and-sustain-distributed-organising) for organising capability and [CB.9](#cb9---provide-for-community-work-and-agree-its-terms) for provision and terms.
+- **Stop or return:** When support ends, tell participants what can continue and settle commitments already taken on under their terms. Keep an adequate existing arrangement. An unresolved incident still needs its responsible receiver under CB.8.
+
+## How to use the language
+
+Use the method that answers your present difficulty. Choose a contribution that can answer the situation with the available skills, time and means, and whose total burden is acceptable to those undertaking it. Obtain the inputs it needs, perform the relevant work, and inspect what reached the intended recipient or activity. The [Architectural Reference](#community-management-principles-framework-architectural-reference) explains how to connect methods and why the alternatives matter. The [Applications](#applications) show complete constructed uses across unlike settings.
+
+The four Parts group related questions so you can start where you need help. You can begin with a resource dispute, an incident, a missing contribution or a useful existing practice. Follow another pattern when you need its result. Permission refused, unavailable expertise or a burden that nobody accepts can stop the proposed action.
+
+# Community Management Principles Framework Architectural Reference
+
+## CB.Reference:1 - Useful participation and its wider contributions
+
+Community Management concerns building, sustaining, changing and ending arrangements for useful participation, relationships and joint contributions. Its Methods serve organisers and participants, including people who do this work without a community-manager position. The word management grants no authority over participants: the permissions in force, accepted commitments and common mandate determine who can decide what.
+
+A community can support a wider cultural purpose. That purpose can also be served by people or agents who obtain and use a practice independently. A population carrying a practice need not communicate, identify with a community or act as one decision-making body. C.36 and C.36.RP address that wider cultural question directly; this framework supplies the community contribution and the qualified alternatives described in its patterns.
+
+Use these methods to construct or change such contributions in professional networks, employee and customer communities, voluntary groups, communities of practice and other shared activities. The immediate difficulty may be an unclear offer, an unanswered request, inaccessible participation, exhausted organisers, a disputed rule, a missing shared resource, a practice that nobody can reuse, or a collective view that cannot reach a decision. People may also want more of an already useful activity. The framework helps turn that intent into a contribution people can obtain and sustain.
+
+Begin by distinguishing the intended change. A repairer may want a justified diagnostic continuation; a neighbour may want enjoyable company; a volunteer may need a manageable contribution; a sponsor may want more capable use of a product. Learning, relationships, cultural continuation and commercial outcomes can coexist, but one does not stand for the others. Their differences can change the offer, the appropriate method and who should bear its cost.
+
+An employee community and the organization employing its participants are different ways of considering their relations. Assignment authority over a job does not automatically settle a community's participation terms; a community mandate does not authorize changes to the employer's production commitments. A provider can contribute to several communities without controlling them. Distinguish these relations when a proposed contribution relies on them.
+
+Use an existing satisfactory arrangement without re-engineering it. When one person needs a dependable professional answer, obtain the service. When an adequate explanation or learning provision lets people perform independently, that can be the whole cultural contribution. When there is no usable professional method, develop or obtain that method before promising its benefits. Community activity can help that work, but does not supply the missing domain knowledge by itself.
+
+## CB.Reference:2 - What makes the choice difficult
+
+People need a useful result without having unlimited time to help obtain it. Organising requires preparation, matching, access, follow-up and judgement, much of which remains invisible in an attendance count. A lively event can depend on unrepeatable founder work; a quiet resource can support valuable independent use. Count and visibility therefore answer only some of the practical questions.
+
+Participation must fit different circumstances. Newcomers may need a small explained first action, while experienced members may need freedom to contribute occasionally. Recognition can acknowledge useful work, yet an unwanted public award can make participation harder. A sponsor may supply space or money while seeking control that defeats the participant's purpose. Volunteers can accept a bounded contribution without accepting a continuing production obligation.
+
+Common work creates decisions about access, upkeep, rules and representation. Ownership of the room, the ability to teach a practice and authority to speak for participants can belong to different parties. Obtain permission from its holder, qualified help from a capable practitioner, and a mandate from those entitled to grant it. Keep an existing decision arrangement when it meets the shared need and provides appropriate consultation.
+
+Evidence also has a cost. A returned account of one application may reveal a repair worth making. It does not estimate the prevalence of the problem or establish a general causal effect. Wider causal, learning or professional claims need the evidence appropriate to those claims. Choose that additional work when the decision depends on it.
+
+## CB.Reference:3 - Connect the methods through the contribution needed next
+
+Start from the working question and use any relevant results already obtained elsewhere. The following connections explain common choices.
+
+Work back from the receiver’s decision to who must contribute what. A person can adopt a ready answer, several participants can establish a distinction together, or an association can commission a method for use across its practices. The same words in a meeting summary fit all three. Establish who supplied the relevant observations, rule or choices and how they form the result claimed. Contributions can depend on one another in performance or combine under a common rule, as happens with independent votes. If the question concerns recurring or joint work, retain the connections on which that larger result depends. An account that merges cases is adequate while the decision and its grounds carry across them.
+
+[CB.1](#cb1---choose-a-useful-cultural-or-community-contribution) compares possible contributions and makes a credible offer. When the participants choose mutual help or a joint activity, [CB.2](#cb2---arrange-the-first-useful-exchanges) arranges a finishable exchange and obtains the agreed return, which can include the recipient’s account of use. If the central contribution repeatedly cannot be obtained, reconsider the offer before recruiting more people. If the selected route is independent learning or a qualified service, obtain those contributions directly.
+
+[CB.3](#cb3---make-entry-and-changes-of-participation-workable) makes a next participation action understandable and feasible, including a reduction, return or departure. [CB.4](#cb4---design-a-space-and-shared-activity-for-its-purpose) connects a space and shared activity to its intended result. [CB.5](#cb5---obtain-and-return-useful-contributions-from-participants) helps practitioners develop a contribution such as a case clinic, a demonstration, a project review, joint work or another fitting form. A discussion setting supplies opportunities for interaction; prepared material, capable participants and the recipient's next use make that interaction useful.
+
+[CB.6](#cb6---recognise-a-contribution-and-choose-a-meaningful-response) connects recognition to the contribution and the person's circumstances. [CB.7](#cb7---prepare-and-sustain-distributed-organising) obtains capable, supported organising work, including temporary participant groups where shared attention is needed, and an absence arrangement where continuity matters. [CB.8](#cb8---make-participation-rules-usable-and-resolve-incidents) makes expectations usable and carries incidents through judgement, response and correction. These methods address different problems: praise does not pay a promised fee, a role title does not prepare an organiser, and a welcoming tone does not settle a contested incident.
+
+[CB.9](#cb9---provide-for-community-work-and-agree-its-terms) connects a promise to qualified time, access, funds and agreed terms. [CB.10](#cb10---understand-the-value-of-participation-and-cultural-work) examines particular uses and outcomes, including burdens, failures and unrealised potential, and returns a useful change. [CB.11](#cb11---continue-change-transfer-or-end-a-community-arrangement) uses those results to compare continuation, reduction, transfer, separation, pause and ending. Establish which rights, work and outstanding obligations pass under the agreed terms, when each passes and what remains with the former organiser. The work performed after the transfer has its own evidence.
+
+[CB.12](#cb12---support-a-useful-repeated-action-of-participation) supports a wanted repeated action through a fitting occasion, feasible action and useful return. [CB.13](#cb13---establish-a-workable-mandate-for-shared-decisions) establishes a mandate where common decisions need one. A one-time exchange can be sufficient. Independent users can carry a practice without making a shared decision.
+
+[CB.14](#cb14---develop-and-maintain-a-shared-repertoire-of-practice) develops a repertoire that practitioners can use, question and maintain. It can select simple documentation, reciprocal comparison or a properly provisioned development project. [CB.15](#cb15---connect-practices-through-a-useful-joint-contribution) connects practices through a useful joint contribution, keeping differences in meaning and working conditions visible. A visitor may identify a missing permission and advise the team to seek help from the hosts. To recommend repeating the host’s method at home, establish whether the receiving practice can supply the conditions it needs. [CB.16](#cb16---form-and-carry-a-collective-voice-into-a-decision) carries a collective contribution into another party's decision with a position, mandate and returned answer. A useful idea can move between people without a joint method-development programme; an individual expert can speak without claiming to represent everyone.
+
+When combining these contributions, establish their joint feasibility. An expert may be unable to advise on a case and welcome newcomers during the same hour. One room may not support two activities at the required time. Consider extra provision, a different time or a smaller offer. For a proposed change that needs a decision, identify who has authority to make it. When a decision requires independent review, another qualified reviewer must be available. A later appointment with the same expert cannot supply that independence. Each local method may be sensible while the combination is impossible.
+
+## CB.Reference:4 - Two ways to carry a practice, and why the distinction matters
+
+An **arrangement based on mutual participation** makes contributions available through interaction among the participants, for example by working together or spending time in one another’s company. It may be a case exchange, music group, shared workshop or professional network. The arrangement must obtain suitable participants, material, interaction, support and a return to use. Its benefit can include valued relationships or an enjoyable experience; it need not be justified as a course or commercial acquisition mechanism.
+
+An **arrangement for independent use** enables practitioners to obtain and use a practice in their own settings. It may rely on a description, demonstration, exercise, tool and correction route. Cultural continuation then depends on actual acquisition, performance, selection and retention of the practice. A forum is optional. The [independent-use application](#cbapplication3---application-3---extend-a-practice-without-a-discussion-group) shows how a missing resource changes this route even when the learner understands the method.
+
+These alternatives can be combined within one person's changing participation. Someone can learn independently, ask one question, contribute an example and then return to private work. CB.3 supports that change when participation itself needs help. [FPF C.36](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36---cultural-evolution-and-cultural-evolution-engineering) supplies the wider distinctions among cultural transmission, performance, retention and renewal. [FPF C.36.RP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36rp---sustain-and-renew-shared-ways-of-working) develops how to make a way of working obtainable, usable and renewable across carriers. CB.1 compares the proposed community contribution with serious alternatives. Its independent-learning branch assumes a sufficiently known professional practice and obtainable learning provision; it does not supply every kind of cultural construction.
+
+For example, a capable AI may already perform a selected contribution, while a person needs an explanation, a permitted tool or a professional service rather than learning that performance themselves. Obtain the missing contribution through a Method and provider that can supply it. Use HCD when a human capability is the intended result. Use CB when participation or a joint contribution still needs arranging. C.36.RP keeps the wider acquisition, provision and renewal question available when no such participation is needed.
+
+The language therefore starts from the receiving situation rather than a platform, a membership target or one inherited community model. It retains the useful organising repertoire found in practitioner sources while asking what each move contributes. Communities of practice supply forms for joint learning and stewardship, yet learning together does not define every community or every cultural intervention. Business community methods supply purpose, provision and early organising constructions, while participants' own purposes and voluntary terms remain explicit.
+
+Comparing these alternatives takes some inquiry before choosing a format. It avoids committing people to recurring interaction when an adequate reference or individual service would suffice, and avoids publishing a resource as if it could replace the interpretation or relationship people actually need. When a new case defeats those alternatives, return to the particular contribution and its conditions.
+
+## CB.Reference:5 - The work being performed, and the support it needs
+
+An action guided by a method in this book can be a constituent of larger work. In the repairer application, asking for a discriminating observation is part of a peer exchange; that exchange is part of an attempt to obtain a diagnostic continuation; and the repairer's diagnostic work serves a customer's maintenance need. The customer commitment changes the peer exchange while it is happening. If the answer must be accountable and available within an hour, an optional evening group cannot carry that demand.
+
+Another condition can change the constituent action without changing its conversational form. When the needed equipment record is confidential, the case owner first obtains permission or prepares a sufficient shareable case. A facilitator can support clarification but cannot replace the practitioner competent to interpret the observation. If that intermediate competence is absent, an orderly conversation still cannot produce the promised technical result.
+
+The same relation applies to voluntary activity. Welcoming a newcomer may be part of running a garden session. Safe access to the shared tools, suitable supervision and the session host's available attention constrain the welcome. If the host must simultaneously resolve an urgent access incident, a prepared small task with another capable, willing helper may keep entry feasible; otherwise the session's promise must shrink.
+
+Community Management provides only part of this work. The relevant practice supplies its professional method and correctness criteria. Human Capability Development (HCD) supplies development of a needed human capability and the conditions for practice and feedback. Organization Change Engineering (OCE) and Operations Management (OPS) help establish work arrangements and capacity when those contributions are missing; Management Accounting (MA) helps compare costs created by the chosen promise. Core's Method-development family and Research Method Practice (RMP) supply method development or research when those questions are open. The [table of contributions](#cbreference8---actual-supplier-returns) identifies where those contributions become useful.
+
+A community can support a culture of continuing development. Participation, learning a Method and creating a useful repertoire are possible contributions to that purpose; none by itself establishes development of the person, organization or other intended subject. [FPF C.40.OD](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40od---construct-and-continue-open-ended-development) with [FPF C.40.NP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40np---continue-from-a-result-to-new-attainable-problems) supplies the connected development construction, including formation of a worthwhile question, an attainable changed possibility for that subject and continuation after success. Use CB for the participation and joint contributions that construction needs. The community may remain useful for ordinary work when no development undertaking is needed.
+
+Replacing a contribution requires examining what it did in the whole. A written answer may replace an explanation of a known procedure while leaving a new case's diagnosis unresolved. Paying a coordinator may supply booking and material preparation while leaving expert capacity unchanged. Keep these differences visible when comparing alternatives and receiving the changed work.
+
+## CB.Reference:6 - Recognise the problem, then establish the result
+
+Recognition guides entry. An unanswered case suggests CB.2 or CB.5; recurring organiser overload suggests CB.7 or CB.9; a contested right to decide suggests CB.13. These observations do not establish that the selected arrangement works. Establish the result at the scope on which someone will rely.
+
+For one combined use, ask:
+
+- Who should obtain what, and do those people recognise the proposed benefit and participation terms?
+- Which contributions, permissions and resources are available to make that result possible, including preparation and follow-up?
+- Can those contributions coexist at the required occasion, and who can change the promise when they cannot?
+- What reached the intended recipient or activity? What remains an offer, a possible later benefit, a failed use or an unresolved question?
+- Where do people obtain correction, change their involvement or decline an additional obligation?
+- Which observed condition should reopen the offer, method, provision or continuation decision?
+
+These questions inherit the detailed checks of the selected patterns. A new confidential case needs its own permission judgement; it does not require redesigning an otherwise adequate recognition practice. A changed room cost may reopen provision while leaving the diagnostic method intact.
+
+The [worked applications](#applications) show the language's gain and cost. Organisers obtain more specific promises and can correct a failed condition; participants obtain clearer choices and usable contributions. Preparation and follow-up take time, and the organiser may need to make a smaller offer. The constructed cases explain decisions and operations. Evidence about the effects of using this pattern language would require field inquiry.
+
+Whose account is easiest to hear can bias the result. Include a consequential missing perspective when a claim depends on it: a person who declined, a quiet user, a newcomer, an unpaid organiser or someone affected by a collective statement. Ask for proportionate, permitted information and preserve useful disagreement.
+
+## CB.Reference:7 - What this publication preserves and where to return
+
+This framework develops methods for sixteen recurring problems of community work and its cultural contributions. Use a method’s body to recover its recognition conditions, construction, alternatives, worked cases, costs and return conditions. The ToC compresses each to a search row; the Readme compresses selected uses to entry guidance; the Architectural Reference explains connections.
+
+The source basis combines practitioner community-building accounts, the communities-of-practice repertoire, conceptual distinctions about culture and communities, bounded research contributions, and current FPF and domain-method suppliers. The [source-use account](#cbsources1---source-use-and-limits) states what was adopted, adapted or bounded and which changes would reopen it. Each body's SoTA-Echoing section gives the closer comparison and source return.
+
+The framework leaves the full history and vocabulary of each source, platform-specific implementation, the complete professional methods used by a community, and the full learning, research or commercial product outside this edition. It also coarsens variation across local cultures and institutions. Return to the original source for a claim about its evidence or broader theory; to the domain supplier for work requiring its full method; and to the people and conditions of use before applying a general example as a local arrangement.
+
+Unresolved use, repeated misunderstanding, changed provision or new source evidence should reopen the affected methods and relations, including connected conditions that must change together. Inspect a proposed repair through the actual work and recipient result, including a contrasting condition that could defeat it. Wider causal or general effectiveness claims require further inquiry. The [renewal route](#cbreference9---renew-the-affected-contribution) keeps that work distinct from changing a link, publishing an edition or continuing the activity itself.
+
+## CB.Reference:8 - Actual supplier returns
+
+Start with what the participants need to do. The table points to methods for obtaining a missing result. Use an applicable agreement, calculation or resource already in hand. If more work is needed, establish who can do it and who can give effect to any decision on which it depends.
+
+| Receiving difficulty | Where to find a method and how to use it |
+| --- | --- |
+| The community is intended to support continuing development rather than only repeated participation | [FPF C.40.OCN](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40ocn---construct-a-bounded-opportunity), [FPF C.40.OD](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40od---construct-and-continue-open-ended-development) and [STR.16](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/STRATEGY-PRINCIPLES-FRAMEWORK.md#str16---construct-a-feasible-portfolio-with-shared-or-branch-specific-support) supply the development opportunity, connected undertaking and joint-portfolio Methods. Use CB to arrange participation, identify what people can provide and sustain the shared repertoire. When choosing what to develop, development of the community, its provider and a participant remain different questions. |
+| A proposed cultural intervention confuses transmission, performance, retention or renewal | [FPF C.36](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36---cultural-evolution-and-cultural-evolution-engineering) supplies the cultural distinctions. [FPF C.36.RP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36rp---sustain-and-renew-shared-ways-of-working) develops availability, acquisition, use and renewal of a shared way, including across independent carriers. CB.1 compares a community contribution with alternatives; CB.11 and CB.14 apply their own continuation and repertoire constructions. |
+| The proposed community benefit lacks a serious alternative or supporting conditions | [STR.5](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/STRATEGY-PRINCIPLES-FRAMEWORK.md#str5---generate-strategic-directions) develops comparison of useful contributions and provision. CB.1 applies that construction to the cultural or community offer. |
+| Work, help, access or authority is inferred from a role name | [OCE.2](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce2---recover-current-organization-work-and-arrangement) recovers the actual work and relations. [OCE.11 (OCE.11:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce114---solution) arranges coexistence with continuing service; [LDR.1:4.4](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr144---perform-the-smallest-sufficient-working-conversation) guides a conversation when one is needed. [OCE.14 (OCE.14:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce144---solution) revises an established organizational arrangement from qualified results. Use CB.13 to obtain the participants’ mandate when the proposed work still needs one. |
+| A person needs to acquire a practice or receive useful learning support | [HCD.5](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd5---select-human-capability-development-methods) and [HCD.6](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd6---design-representative-practice-tasks) guide selection of a learning method and design of practice with feedback. [HCD.7](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd7---arrange-providers-access-tools-and-ai-support-for-human-capability-development) and [HCD.8](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd8---obtain-or-build-missing-human-capability-development-support-with-bounded-recursion) help obtain providers, access and missing learning support. [HCD.2](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd2---compose-and-compare-human-capability-development-programmes-for-later-work) compares programmes for a particular person. Use SYSE when the service itself still needs to be designed or provided. |
+| A guide or slidement is required | If obtaining a suitable publication is the order, an existing edition may fulfil it. For a commission to produce one under Learning Product LPF, its authors need access to that separate Russian-language local framework and to the production practice the order requires. If the means of production are entrusted to the authors, they can choose another adequate method. Establish delivery to the commissioning editor, distribution to readers or use by them when the order calls for that result. |
+| A practice is known but poorly expressed, or a new method claim must be developed | [Core Method-development patterns (FPF.Reference:16.7)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#fpfreference167---develop-and-use-methods-with-distinct-claims-and-results) supply recovery, description, development, trial, adaptation and maintenance. [RMP.1 (RMP.1:4)](https://github.com/ailev/FPF/blob/main/DPFs/RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp14---solution) distinguishes sufficient existing knowledge from a research need. CB.14 organises the practitioners' contribution and its use. |
+| A community promise exceeds capable time, access or funding | [OPS.5 (OPS.5:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops54---solution) supplies capacity reasoning; OPS.14 handles timing of an actual payment commitment; [MA.1](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma1---build-the-resource-consumption-and-cost-model) and [MA.2](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma2---explain-the-cost-and-use-of-capacity) guide the choice of cost object and construction of its cost account from the relevant records. Use CB.9 to establish which contributions are available and on what terms. If support falls short, establish what can still be provided and which changes the terms allow. Use CB.9:4.6 to settle an outstanding obligation. |
+| A scarce shared resource requires use and upkeep rules, or a rule must change | [ECO.7](https://github.com/ailev/FPF/blob/main/DPFs/ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco7---coordinate-use-and-renewal-of-a-shared-resource) and [ECO.9](https://github.com/ailev/FPF/blob/main/DPFs/ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco9---decide-whether-and-how-to-change-economic-rules-through-their-working-practices) provide methods for arranging shared use and changing resource rules. CB.8 and CB.13 connect them to participation, mandate and correction where those are needed. |
+| A result is used as a causal explanation | [FPF C.28](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---causaluse-cal-causal-use-questions-identification-and-realizability) distinguishes the causal-use question and necessary support; RMP supplies a fitting inquiry when required. CB.10's account of particular value does not replace that work. |
+| A complete service, tool or provider arrangement is missing | [Systems Engineering (SYSE)](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) provides methods for defining the whole system and choosing how to obtain it. CB.1 and CB.9 can identify and arrange the community contribution within that larger provision. |
+
+For a reproducible use or comparison, identify the supplying edition or revision actually read. The links locate the published methods. Where a current decision depends on completed work, establish what was performed or received under the terms of this undertaking.
+
+A later edition of a supplier reopens only the CB claims and uses that rely on its changed contribution. For example, a change to the qualification of a method trial affects the CB.14 trial claim; it does not by itself reopen the garden's session-time decision. Removing the adequate professional method from the independent-use application would invalidate its chosen learning route: obtain or develop that method before continuing the same promise.
+
+A new or unknown professional method, a complete service and a commercial strategy retain their own development questions. Use the available contributions identified above, and obtain any further result needed by the particular community's promise before relying on it.
+
+## CB.Reference:9 - Renew the affected contribution
+
+Begin with the changed fact and the use it can defeat. A failed invitation may concern access or wording; repeated inability to obtain qualified help may defeat the offer itself. A disputed incident may require correction of one response, a changed rule or a renewed mandate. New evidence about a professional method can invalidate a repertoire entry while leaving the social connection useful.
+
+Return to the affected sources, methods or arrangements and reconsider any connections the change puts in question. Check the proposed change through the receiving work and a consequential contrasting condition. Reuse unchanged contributions whose conditions still hold. Obtain the additional evidence required for any stronger causal, professional or population claim. Changes to representation, common commitments or the right to use resources need the relevant people's decisions as well as a revised description.
+
+For a reader relying on this pattern language, repeated failure to obtain its promised contribution puts the affected explanation, example or practical entry in question. A change in the promised field or useful pattern division changes the framework's organization. A changed source or external method first affects its particular adopted contribution and dependent CB uses. A broken link prevents the source return; a repaired link establishes access to text, not the text's adequacy.
+
+Continuity of the language includes a usable return when a published pattern's title, order or interpretation changes. CB.1–CB.16 retain their local addresses within this framework; Part and section positions are publication navigation. A preserved old address keeps the continuing practical answer reachable. A different answer requires an explicit replacement or migration explanation, so that a previous citation does not silently acquire a new meaning.
+
+For source qualifications, citation and edition information, see the [Sources and Edition Notes](#community-management-principles-framework-sources-and-edition-notes).
+
+## CB.Reference:End
+
+# Part A - Choose the contribution and make entry possible
+
+## CB.1 - Choose a Useful Cultural or Community Contribution
+
+> **Type:** Community-building method pattern
+> **Status:** Stable
+
+### CB.1:1 - Problem frame
+
+Use this pattern when you want to help a practice spread, enable people to help one another, or create a place where a particular group can participate meaningfully, and the useful contribution is unclear. A professional association proposes a forum; a neighbourhood organiser proposes a shared activity; a sponsor offers a platform. Before building the arrangement, determine whose situation it should improve and why this arrangement could do so.
+
+Community Management concerns useful participation, relationships and joint contributions. This pattern begins early enough to discover that a proposed community is unnecessary. Its immediate subject is a proposed change in practice, participation or relationships and the contribution that could support that change. Cultural continuation is the wider question supplied by C.36 and C.36.RP. Practitioners can adopt a practice without communicating with one another; where mutual participation matters, its contribution needs an explanation of its own.
+
+The first useful result is a bounded, understandable proposal: who could benefit, what would become possible, what participants and organisers would contribute, what conditions must hold, and which first action could test the proposal. A justified choice to use an existing service, improve access to a useful resource, or leave an adequate arrangement alone is also a result.
+
+You need to know the activity or have access to a qualified account of it. When the contribution needs a professional judgement, use one grounded in the practice. Any required permission comes from its holder. This method helps organise the contribution.
+
+**Ordinary non-use.** If an existing proposal already fits the people, purpose and conditions and the remaining difficulty is obtaining a first exchange, use CB.2. If one person needs help choosing a learning programme, use HCD.2. Return here when the proposed community activity may be the wrong response.
+
+### CB.1:2 - Problem
+
+An attractive community idea can hide several different problems. People may lack access to a reliable answer, opportunities to practise, trusted relationships, permission to use data, or a way to improve the practice itself. A discussion space addresses some of these conditions and leaves others intact. Its sponsor, active contributors and quiet participants may also want different results.
+
+How can an organiser construct and compare useful contributions without treating a platform, shared label or sponsor objective as the answer?
+
+### CB.1:3 - Forces
+
+| Force | Decision it changes |
+| --- | --- |
+| A recognisable common concern | A sufficiently specific concern helps people decide whether to participate; a narrow description can also exclude people whose experience is needed. |
+| Participants' benefit and organisers' purpose | A sponsor may sustain the arrangement, while its preferred behaviour may provide little value to participants. |
+| Relationship and independent use | Some results need continuing mutual help; others can be obtained by using an explanation or service independently. |
+| Early uncertainty and credible commitment | A small practical probe can clarify the proposal, but participants still need truthful expectations about help, effort and control. |
+| Diversity of situations and a feasible first action | One shared offer can contain several useful forms of participation; trying to serve every situation at once can prevent any exchange from working. |
+
+### CB.1:4 - Solution
+
+Start with the use the offer must support. A single request may end with a usable answer. A recurring service or a shared practice can require a reference, sustained interaction or contributions from several groups. Work out which results the users need separately or together and what makes the shared provision possible. Develop alternatives at that scale and make the proposed contribution concrete enough for affected people to question or try. Keep the cultural result, the mutual-participation result and the sponsor's result distinguishable.
+
+**Working reminder:** find whose situation should change; compare ways to help; establish the needed contributions; make one honest offer; revise it from the response.
+
+#### CB.1:4.1 - Recover the situation from people's work and experience
+
+Ask a person who might use the arrangement to describe a recent relevant occasion. What were they trying to do or experience? What happened? Where did they turn, what did they receive, and what remained difficult? For an opportunity without a recent occurrence, retain the proposed situation as a hypothesis and say what makes it worth exploring.
+
+Follow the detail that can change the proposal. A repairer saying “I need a community” may need help interpreting an unusual observation. Another may already know the diagnostic method but lack access to equipment data. A third may want colleagues with whom uncertainty can be discussed without embarrassment. These situations support different contributions even when all three people use the same occupational label.
+
+Ask about existing help, including arrangements the organiser does not provide. A professional contact, a paid adviser, a manual, a local group or a private conversation can already answer the question. Establish what is missing from those alternatives before proposing another maintained activity.
+
+Look beyond the founder's familiar contacts when their experience could misrepresent the intended use. Seek a consequential contrasting account: someone using another tool, working at another time, declining the original invitation, or facing a different access condition. Explain why their situation matters. This is purposeful inquiry, not a claim that a few conversations represent a whole population.
+
+Use OCE.2 when the proposal depends on actual organisational work, informal help, access or authority that an organisation chart does not establish. Its result can show, for example, that the person everyone consults has no time allocated for that help. Preserve what the evidence establishes, what someone reports and what remains a proposal.
+
+#### CB.1:4.2 - Separate the changes being sought
+
+Describe each relevant change in ordinary language. Examples include being able to perform a known diagnostic procedure, obtaining a qualified second view on an unusual case, finding company for an activity, having one's experience heard, or developing a better practice with others.
+
+For each proposed result, ask who values it and how they could recognise it. A participant can value a conversation or a sense of welcome without producing a document. In that case, ask about the experience under conditions in which an honest answer is possible. If the promise is improved professional work, obtain evidence about that work as well.
+
+Keep three distinctions when they change action:
+
+- **Access and capability:** possession of instructions or membership of a group does not establish that someone can use the practice.
+- **Participation and relationships:** attending one event can be useful without creating a continuing relationship.
+- **Participant and sponsor results:** product adoption or reduced support cost may matter to a sponsor, while the participant needs competent help or an opportunity to contribute.
+
+These results can support one another. They need not be maximised together. Record a consequential disagreement rather than converting the sponsor's preferred measure into everybody's purpose.
+
+#### CB.1:4.3 - Construct alternatives by how they would help
+
+Generate alternatives that change the way the result is obtained. STR.5 supplies the fuller method for developing contrasting accounts of a worthwhile contribution and how it can be sustained. For a small community decision, compare the serious alternatives already exposed by the receiving situation.
+
+| Receiving difficulty | A plausible arrangement | What must be available |
+| --- | --- | --- |
+| The answer is known and repeatedly needed | A usable explanation or maintained knowledge resource | Correct content, findability, an understandable scope and a way to notice outdated advice |
+| A particular person needs a qualified answer under a dependable service commitment | A professional consultation or existing support service | Competence, a feasible response arrangement, access and an accountable provider |
+| People need to perform a known practice independently | Suitable explanation, practice, feedback and access | A usable domain method, representative tasks, appropriate help and the conditions for later use |
+| Different people hold useful experience and want to exchange it | A bounded mutual-help arrangement | Relevant requests, willing capable contributors, permissible material and enough coordination |
+| People want continuing contact or shared activity | An accessible meeting or recurring shared practice | A purpose participants recognise, a workable form, welcome and an acceptable participation burden |
+
+An existing adequate arrangement remains a serious alternative. Combine arrangements when each supplies a necessary contribution: a reference resource can answer routine questions while a small peer group handles unusual cases. Explain where the person changes route, so that “community support” does not become an unlimited promise.
+
+Compare at the scale of the offer. For a first exchange, trace one use. For a recurring or joint commitment, include the preparation used across occasions, the distinct contributions each receiver can claim and the conditions under which those claims can coincide. A common operating rule can establish what works across the promised range. Include preparation, response, correction, coordination and the participant's effort, not only platform cost. Do not make a well-developed favourite defeat an alternative described only by its name. Before relying on a participant’s willingness or capacity, establish it for the proposed contribution.
+
+#### CB.1:4.4 - Build the contribution for the selected branch
+
+For **mutual participation**, identify the activity the participants want to carry out together and how their actions bring about the result. Consider what each needs to bring or be able to do. Where one helps another, explain what the recipient can do with that help. An independent vote can count toward a common decision even if no voter assists another. Membership criteria should follow the work and conditions of participation. A brand preference or friendship with the founder is insufficient when the promise concerns a wider professional group.
+
+For **people who need to learn a sufficiently known practice for independent use**, identify the population and later activity to be changed. C.36 distinguishes transmission, performance, selection and renewal; C.36.RP supplies the broader construction when access, a capable provider, tools or method development may answer the need. The learning branch below connects contributions for its particular result:
+
+1. Make the useful activity and participation demand understandable to potential learners. Show a relevant use and the available means of learning it.
+2. Establish that the domain method and its correctness criteria are available. If experts cannot supply a usable method, return that question to Method Engineering, and to Research Method Practice when unresolved evidence requires inquiry.
+3. Use HCD.5 to select learning activities for the relevant starting conditions and HCD.6 to construct representative practice and changed-condition attempts. Obtain missing material, help or access through HCD.7 and HCD.8; a teaching publication can use Learning Product LPF.
+4. Observe whether people can carry out the target activity under the support conditions of their later work. Keep course participation, helped performance and independent performance distinct.
+5. Arrange how revised instructions, questions or observed failures can reach the people concerned. They may receive these from a provider without joining a discussion group.
+
+This limited composition works when the professional practice is sufficiently known and the learning provision can be obtained. It remains a useful alternative to forming a community. If the needed result is available through direct performance, access or an adequate tool, use that contribution without imposing a learning programme. If the question is the design of a whole new service, return the contribution and delivery requirements to Systems Engineering. For an unavailable or no longer usable shared way, C.36.RP develops acquisition, reconstruction, provision and renewal. The organiser retains the question of whether the intended population can obtain and use the resulting provision; the direct supplier retains its substantive Method.
+
+#### CB.1:4.5 - Make an offer that people can assess
+
+Express the proposal in language potential participants use. Include the situation it addresses, the benefit being proposed, the first activity, the contribution requested from them, and what the organiser or provider will supply. State the boundaries that could change their decision: time, cost, confidentiality, commercial interest, limits of help and a feasible way to decline or leave.
+
+A conversation or short invitation can carry these contents. Distinguish a service that promises a response and a voluntary opportunity to ask capable peers.
+
+Ask recipients to explain what they expect to do and receive. Then invite a small action that fits the proposal: offer a permitted case, choose an available learning attempt, attend a first shared activity, or explain why the proposal does not fit. Agreement with an appealing idea is weaker evidence than a response to what it asks of them. A refusal can reveal an unsuitable condition; it does not by itself show that the underlying need is absent.
+
+Where people depend on an employer or organiser, examine what declining would actually cost them. A nominally optional activity with adverse consequences for refusal needs a different participation account.
+
+#### CB.1:4.6 - Choose the next action and a return condition
+
+Continue when the contribution is sufficiently worthwhile and feasible for the bounded action being proposed. For mutual help or a joint activity, use CB.2 with the participants’ purpose, agreed result, people needed, material and access limits, and available organising effort. When people need to learn the practice for independent use, pass the target work and provision conditions to the selected HCD use.
+
+Stop or change the proposal when an existing alternative answers the situation better, a necessary contribution cannot be obtained, or the apparent common purpose hides a material unresolved conflict. An unanswered question can be the next useful result: who can provide the required access, whether the intended recipient values the proposed result, or whether any capable person wishes to help.
+
+Reopen the affected choices and their dependencies when later responses change the population, desired result, available competence, burden or terms of participation. One failed invitation does not require rethinking the whole cultural purpose; repeated inability to obtain the central contribution may.
+
+### CB.1:5 - Archetypal Grounding
+
+#### CB.1:5.1 - Independent repairers compare four ways to obtain help
+
+This constructed case concerns twenty independent repairers who sometimes encounter unfamiliar equipment faults. A supplier offers a branded forum. Some repairers service competing products, and the supplier would prefer discussions that favour its own equipment.
+
+The organiser first examines three stipulated accounts. One repairer spends time locating an already documented procedure. Another needs a second interpretation of an unusual observation. A third understands the procedure but lacks permitted access to the needed data. Faster repair may serve all three. The accounts distinguish what has to change to achieve that result, which lets the organiser compare a combined offer with separate routes. The frequency of each difficulty remains unknown.
+
+The organiser develops four alternatives. A maintained index to approved procedures could help the first person. A paid specialist could provide an accountable response to the second. A voluntary case exchange could also help that person when timing is flexible and suitable peers choose to participate. Neither discussion nor training supplies the third person's missing access.
+
+The first proposal therefore combines a reference route with a small, brand-neutral case exchange. Its initial case must be shareable and within the participants' competence. The organiser explains the sponsor's involvement, permits relevant discussion of other brands and obtains agreement on what material can be retained. If the sponsor requires promotional control inconsistent with that promise, the organiser changes the sponsorship arrangement or narrows the offer honestly.
+
+The offer is: bring one permitted diagnostic question; a small group will try to identify a justified next step during an agreed window; the case owner will report whether that step was usable. It promises a bounded attempt at peer help. It does not promise repair completion or a guaranteed response to every future case.
+
+CB.2 receives that proposal. An urgent customer case requiring a dependable specialist response uses the service alternative instead.
+
+#### CB.1:5.2 - More carriers without a discussion group
+
+The same association wants more repairers to recognise one well-understood fault condition. In this constructed variant, the diagnostic method, correctness criteria and authorised training examples already exist.
+
+The organiser makes the use and prerequisites understandable, obtains a demonstration and a practice task through the relevant HCD methods, and ensures that repairers have access to the required information in their own workshops. A changed example tests whether they can select and use the diagnostic procedure under the stated help conditions. The training provider collects fault reports and distributes corrections to the material.
+
+This arrangement can produce the intended cultural contribution even if the repairers never talk to one another. If their remaining difficulty is interpreting new cases, the organiser can later compare peer exchange and expert consultation. If the method is unsettled, more enrolments would not settle it; that question returns to method development.
+
+#### CB.1:5.3 - A voluntary activity changes the criterion of usefulness
+
+Neighbours want a quiet place to read and talk together. The proposed result is enjoyable company and an accessible opportunity to participate. The organiser asks about timing, travel, noise and the kinds of conversation people welcome. A smaller nearby meeting may fit better than a large online group. Attendance and participants' accounts help revise the arrangement; a count of completed books would answer another question.
+
+### CB.1:6 - Bias-Annotation
+
+Business-sponsored community accounts can privilege growth, retention and visible contribution. The receiving-situation inquiry keeps participants' purposes, quiet use and non-commercial arrangements available. The organiser's contacts can also make one convenient audience appear to be the whole relevant population; inspect a consequential missing perspective before generalising the proposal.
+
+### CB.1:7 - Conformance Checklist
+
+Before relying on the proposal, check that:
+
+- the intended participants or independent users and the useful change can be recognised in an actual or explicitly proposed situation;
+- the alternatives differ in how they would help, and an existing adequate route was considered where relevant;
+- each necessary contribution has an available supplier or a named unresolved question;
+- mutual participation is required only where it contributes to the result;
+- the offer exposes the effort, interests and participation conditions that could change a person's decision;
+- the next action and evidence can distinguish usefulness from registration, activity or agreement with an idea.
+
+A small proposal can satisfy these questions in ordinary prose. For a recurring offer, establish which future uses it must cover, what they draw on together and why the provision works across those uses.
+
+### CB.1:8 - Common Anti-Patterns and How to Avoid Them
+
+| Common wrong turn | Practical repair |
+| --- | --- |
+| “We have a platform, so we should build a community.” | Recover a receiving situation and compare ways to improve it before selecting the platform's role. |
+| One active customer's preferences define the whole offer | Obtain a relevant contrasting account and narrow the claim to what the evidence supports. |
+| A sponsor's retention target is presented as participants' purpose | Explain both purposes and the terms under which participants receive a worthwhile contribution. |
+| No one accepts the first invitation, so people are judged unmotivated | Inspect relevance, requested effort, timing, trust and available alternatives; change the proposal or stop. |
+| More discussion is prescribed for missing access or an unknown professional method | Take the access question to its permission holder or the method question to a qualified source and retain any remaining community question separately. |
+
+### CB.1:9 - Consequences
+
+The organiser can explain why a particular community or cultural contribution is worth attempting and what would change the choice. Participants can assess a concrete offer. The work may produce a smaller arrangement, a combination with an existing service, or a useful route without mutual interaction.
+
+This inquiry costs attention before recruitment and can expose conflicts a broad slogan concealed. Its result remains conditional where people's willingness, provision or effects have not yet been observed.
+
+### CB.1:10 - Rationale
+
+A useful contribution connects a person's situation to an obtainable result. Starting from that connection makes the form of association a design choice. Starting from a forum or membership label makes it difficult to notice when the required contribution is instruction, access or professional service.
+
+Comparison also protects legitimate variation. A community for shared company and one for technical help need different criteria; neither needs to imitate a commercial support programme. Separating participant, cultural and sponsor results permits a reasoned combination without assuming that all interests coincide.
+
+### CB.1:11 - SoTA-Echoing
+
+The practical comparison here is between ways of obtaining the proposed contribution under comparable participant and organiser effort.
+
+| Source line or developed treatment | Adopted or adapted contribution | Boundary and effect on the method |
+| --- | --- | --- |
+| David Spinks, The Business of Belonging (2021), physical PDF pp.77–100 | Ask whom the arrangement serves, inspect recognisable identities and unmet opportunities, include missing voices, and distinguish industry participation from a product brand. | These are practitioner heuristics and reported cases. The identity cycle does not establish that every participant should become more active or that identity formation is the goal of every cultural intervention. |
+| A. Levenchuk, essays on community ontology and systemicity (27–28 September 2024) | Preserve development of carriers of a practice without requiring mutual communication or a collective agent. | Used as a conceptual distinction and engineering proposal, not evidence of intervention effectiveness. |
+| C.36 and STR.5 | Distinguish cultural relations and construct contrasting accounts of a worthwhile contribution with its supporting conditions. | The community-specific work connects those results to potential participants, a credible offer and an obtainable first action. |
+| HCD.5, HCD.6 and OCE.2 | Match learning to the required action; reconstruct actual work, help and access rather than infer them from labels. | Reuse their concrete results. A community offer supplies neither domain correctness nor a missing permission. |
+
+Source returns: [David Spinks, The Business of Belonging (2021)](https://www.wiley-vch.de/en/areas-interest/finance-economics-law/the-business-of-belonging-978-1-119-76612-4); [community ontology](https://ailev.livejournal.com/1735885.html); [systemicity discussion](https://ailev.livejournal.com/1736164.html). Reconsider the choice when new evidence changes the receiving situation, the useful mechanism or the feasibility of a serious alternative.
+
+### CB.1:12 - Relations
+
+- **Supplies CB.2:** a bounded proposal for mutual help or joint activity, with the first result, participant conditions and organising capacity. A failure to obtain the central contribution returns from CB.2 to the affected choice here.
+- **Uses [FPF C.36](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36---cultural-evolution-and-cultural-evolution-engineering):** the cultural relations and result being sought. [FPF C.36.RP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c36rp---sustain-and-renew-shared-ways-of-working) supplies the wider Method for making a shared way obtainable, usable and renewable; CB.1:4.4 retains the narrower known-practice learning alternative.
+- **Uses [STR.5 (STR.5:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/STRATEGY-PRINCIPLES-FRAMEWORK.md#str54---solution):** contrasting useful contributions and their provision conditions when that choice needs further development.
+- **Uses [OCE.2 (OCE.2:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce24---solution):** evidence about actual organisational work and relations when the proposal relies on them.
+- **Uses [HCD.5:4 and HCD.6](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd54---solution):** selected learning activities and representative tasks for people learning a practice for independent use. HCD.2 serves a person's programme choice; HCD.7 and HCD.8 serve missing support and access.
+
+- **Returns missing contributions to [Method development in Core (FPF C.39)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39---find-and-develop-a-way-to-obtain-a-result), [Research Method Practice (RMP)](https://github.com/ailev/FPF/blob/main/DPFs/RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md) or [Systems Engineering (SYSE)](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md):** respectively, a usable professional method, an answer requiring inquiry, or a feasible whole provision/service construction. State the missing result when making the return.
+
+### CB.1:End
+
+## CB.2 - Arrange the First Useful Exchanges
+
+> **Type:** Community-building method pattern
+> **Status:** Stable
+
+### CB.2:1 - Problem frame
+
+Use this pattern when a group could benefit from mutual help or shared activity, but people have not yet found a workable way to participate together. A new professional group has interested names but unanswered questions. A local gathering attracts visitors who leave without making a useful connection. An existing group starts a new activity for which its old habits do not suffice.
+
+The organiser’s task is to arrange an exchange or joint activity the participants want and can carry out. Establish what they will do together or what one needs from another, and how they will recognize completion. The result may be an answer, a comparison, an introduction, an agreed action or a valued conversation. Choose it from the participants' purpose.
+
+This is the mutual-participation branch of Community Management. It begins with a credible purpose and participation conditions, such as those supplied by CB.1. It creates a first workable relationship around an activity; it does not require a formal organisation or equal contributions from every participant.
+
+**First useful result:** the agreed introduction, answer or joint activity, with any limitation that matters to its use. When the participants want to continue, establish what the occasion required and what must be available for the next one.
+
+**Ordinary non-use.** When people can obtain the needed result independently from a resource or learning provision, use that route. When a timely accountable answer is required, obtain the appropriate service. Use CB.1 if the proposed mutual activity has no credible benefit or cannot obtain its essential contribution.
+
+### CB.2:2 - Problem
+
+Potential participants often wait for one another. A question is too broad for anyone to answer, a capable helper does not know it exists, or a newcomer sees activity but cannot tell how to join. Public invitations alone may leave these conditions unchanged. Conversely, an organiser can keep every conversation moving so effectively that the group appears self-sustaining while depending on unrecognised work.
+
+How can the organiser obtain a useful first exchange, learn what makes it possible, and support continuation without manufacturing demand or promising unavailable help?
+
+### CB.2:3 - Forces
+
+| Force | Decision it changes |
+| --- | --- |
+| A small feasible start and relevant variety | A bounded group permits careful matching; selecting only familiar enthusiasts can hide missing perspectives and conditions. |
+| Mutuality and unequal contributions | Participants can benefit in different ways and at different times; immediate repayment requirements can exclude useful participation. |
+| Organising support and independent initiative | Early preparation can enable a relationship, while invisible constant prompting can conceal dependence. |
+| Quality of help and willingness to help | A willing participant may lack the relevant competence; an expert may have no available time or permission. |
+| Reach and usable attention | More invitees increase possible connections, but also unanswered requests, preparation and moderation burden. |
+
+### CB.2:4 - Solution
+
+Choose a useful exchange and secure the contributions it requires. Agree with the participants what each will prepare or provide within the time and resources available, then connect them and return the result. Use what they obtained and the support it took to decide whether to repeat or adapt the exchange.
+
+
+
+#### CB.2:4.1 - Choose an exchange that can finish
+
+Take the purpose from the current proposal rather than inventing an entertaining activity to fill a calendar. Name a small useful result and its recipient. A repair case might end with a justified diagnostic next step. A writers' group might end with an author understanding one reader's difficulty. A neighbourhood meeting might end with two people agreeing a feasible shared action.
+
+For a joint activity, bound what those taking part can accomplish together in the time available. For a help request, allow the recipient to supply the relevant material and a contributor to respond in time. A request to “share your expertise” gives neither party enough direction. A request to inspect one permitted observation and explain which of two next steps it supports can.
+
+State what would count as a usable result and what must remain outside the exchange. Use the target practice's criteria for a technical answer. A community organiser can arrange access to a qualified judgement without being qualified to make it. For a social activity, a wanted opportunity to speak and be heard may be the result; do not impose a technical deliverable on that purpose.
+
+If the original request needs a missing domain method, unavailable data or a decision that the participants cannot make, obtain that contribution or revise the activity.
+
+#### CB.2:4.2 - Find the contributions needed on each side
+
+Start from the result and work backward to the participants, material and conditions that could produce it. For a help request, this normally means a recipient with a question and a contributor with relevant competence, experience or access. For a joint activity, identify the different contributions that make it worthwhile.
+
+Approach potential participants with a specific reason their contribution could matter. Explain the purpose, requested preparation, likely effort, available support and limits. Ask whether they want to participate under those conditions.
+
+Obtain enough information to make a defensible match. The contributor may need to know the kind of case, the question, the material available and the recipient's starting knowledge. The recipient may need to know the contributor's experience and the limits of the proposed help. Use only information relevant to the match and permissible to share.
+
+Include a consequential contrast when it changes the work: another practice setting, a novice's difficulty, a different schedule, or a perspective the first group lacks. Limit the conclusion to the perspectives and conditions examined.
+
+Keep the exchange voluntary in its actual terms. A person may ask without yet being able to answer other people's questions. Another may contribute by describing a failure, finding a source, listening carefully or testing an explanation. State the contribution needed for this activity.
+
+#### CB.2:4.3 - Prepare the request, material and participation conditions
+
+For a joint activity, agree what participants will do together and what each needs to prepare. When one person is seeking help, help them formulate a request a suitable contributor can act on. For a case discussion, include the situation, what has already been tried, the uncertainty or choice, the permitted material and the requested kind of response. Distinguish an observation from its interpretation. Remove detail that burdens the exchange without changing the question, while preserving conditions that change the answer.
+
+Confirm that the contributors have the necessary material and understand the requested result. If they need preparation, include it in their time commitment. Offer a smaller or different contribution when the whole request is too demanding. An explicit refusal or unavailable contribution is useful information about the arrangement.
+
+Choose the simplest medium that supports the work:
+
+- use asynchronous exchange when participants can supply interpretable material and respond at different times;
+- use a bounded live conversation when rapid clarification or joint attention to the same material matters;
+- use a private or smaller setting when the permitted material or participants' conditions make a broad space unsuitable.
+
+A written case can prepare a live discussion, and a short conversation can produce a written result. Make the connection between the two explicit.
+
+Agree how people ask for clarification, decline a question, signal uncertainty and obtain help with the interaction. Explain what may be shared beyond the exchange and who decides that. These minimal conditions let the first activity proceed; a wider or continuing arrangement may need more developed entry, norms and governance.
+
+#### CB.2:4.4 - Facilitate the exchange where support is actually needed
+
+At the start, restate the purpose, result and limits. Use the question the recipient already brings. They may ask a colleague to develop a diagnostic question from their account, or they may be learning to frame it themselves. In the latter case give them the opportunity and support to make that choice. For a shared activity, confirm what the participants have come to do and give them the opportunity to do it. Make the relevant material available to everyone whose contribution needs it.
 
 Use prompting to repair a specific obstacle. Invite a qualified person to address an unanswered question, ask a contributor to explain the observation behind a conclusion, or help the recipient distinguish two incompatible suggestions. Give enough time for a response and make declining permissible. Repeated unsolicited reminders are not a substitute for an agreed contribution.
 
@@ -12,23 +473,23 @@ Make the organiser's contribution visible in the account of the activity: findin
 
 #### CB.2:4.5 - Close the return to the recipient and contributors
 
-Ask the recipient what the exchange enables them to do next. When the order concerns application, use evidence from the work itself, including use during the exchange. Seek a later response when it can answer an outstanding question. If application has not occurred, record that limit rather than treating silence as failure or treating a promising answer as a completed result.
+For a joint event, establish whether the agreed activity took place. That may complete the order. For help with a subsequent action, ask the recipient what the exchange enables them to do next. When the order concerns application, use evidence from the work itself, including use during the exchange. Seek a later response when it can answer an outstanding question. If application has not occurred, record that limit rather than treating silence as failure or treating a promising answer as a completed result.
 
 Return a response to the contributor when agreed or useful to their next contribution. It may be a short account of how the advice changed the next step, a clarification of what remained difficult, or an explanation that the proposed action could not be tried because a condition was absent. This closes an information gap and can improve the next contribution. It is not a debt requiring the recipient to praise the helper or perform an equal favour.
 
-For a social or shared-interest activity, ask about the experience and whether participants want a next contact. Keep that judgement with them. The organiser cannot infer a valued relationship solely from attendance.
+For a social or shared-interest activity, ask about the participants’ experience when that is at issue, and whether they want a next contact when continuation is being considered. Keep that judgement with them. The organiser cannot infer a valued relationship solely from attendance.
 
 Retain a reusable explanation or case only when its use is appropriate and the necessary permission exists. Preserve the conditions that made it valid. A participant's consent to a small conversation does not automatically supply consent to publishing an attributed account. If no reusable record is needed, a completed private exchange can remain private.
 
 #### CB.2:4.6 - Support the next exchange without hiding its cost
 
-Use what happened to decide what should continue. Did the recipient obtain a useful result? Was the contributor's effort acceptable? Which part needed organising help? What would make a similar exchange easier or more reliable?
+When continuation is at issue, use what happened to decide what to repeat or change. Did the participants attain the shared result or receive the help they requested? What effort did it take, whose support mattered and what would make a future occasion workable?
 
 The next step may be another deliberately arranged exchange, a modest adjustment to the request, a reusable reference, a change of timing, or a different route under CB.1. Invite continuation on the strength of a concrete useful experience. A member can introduce another suitable person when that person also receives enough information to choose.
 
 Watch for initiative that is compatible with the purpose: a participant brings a new relevant question, offers help under stated limits or arranges contact without the organiser supplying every step. Treat such observations as local evidence of the arrangement's current operation. They do not establish a universal growth stage or the long-term independence of the group.
 
-Reduce or redistribute a particular organising contribution only when the needed work can still be done. If questions are now understandable but contributor matching still needs help, retain matching and stop rewriting every question. If recurring support has no willing, capable provider, reduce the activity, obtain resources or change the promise. Formal responsibilities and broader decision rights require their own agreement.
+Reduce or redistribute a particular organising contribution only when the needed work can still be done. If questions are now understandable but contributor matching still needs help, retain matching and stop rewriting every question. If recurring support has no willing, capable provider, limit new offers to what people can provide. For an accepted exchange, establish what remains due under its terms and who can resolve any open choice. Formal responsibilities and broader decision rights require their own agreement.
 
 Do not use group size as the sole continuation test. A small group can deliver the desired contribution. A larger one can become less usable if the relevant questions no longer receive attention.
 
@@ -40,7 +501,7 @@ Do not use group size as the sole continuation test. A small group can deliver t
 | A relevant question, but no willing capable contributor | Revise the request or terms, obtain another supplier, or return the offer to CB.1. |
 | A helpful discussion, but no evidence of application yet | Preserve the useful discussion result and the unanswered application question. |
 | Conflicting advice with no available deciding basis | Give the recipient any step and grounds common to the remaining accounts. If a required choice depends on the difference, return the open question to a qualified contributor. |
-| Results depend on organising work that exceeds available support | Reduce scope, redistribute accepted contributions, fund the required work or stop the unsupported promise. |
+| Results depend on organising work that exceeds available support | Obtain provision, agree a feasible division of work or use the terms of the exchange to settle what participants are still owed. |
 | A resource or individual service would answer the recurring need more directly | Use that route and retain only the mutual activity that still adds value. |
 
 For stronger claims, obtain the evidence that claim requires. A useful answer is not proof of learning; a few useful exchanges are not a causal estimate of programme benefit; a successful small activity does not establish available capacity at a larger scale.
@@ -97,7 +558,7 @@ A defensible first exchange has:
 - sufficiently prepared and permissible material;
 - understandable participation and response conditions;
 - a result or limitation returned to the people involved;
-- a continuation decision that accounts for organising support and the limits of the observations.
+- a decision about continuation, when required, grounded in the available support and what the occasion established.
 
 A proposed exchange may satisfy the planning conditions while its practical outcome remains unknown. Preserve that distinction when deciding whether to repeat or enlarge it.
 
@@ -105,8 +566,8 @@ A proposed exchange may satisfy the planning conditions while its practical outc
 
 | Common wrong turn | Practical repair |
 | --- | --- |
-| Invite a large audience and wait for useful conversation | Arrange one relevant request and the contributions needed to answer it; expand only where the activity can still be supported. |
-| Ask volunteers to “engage more” | Name a worthwhile action, the person it helps and the effort it requires; make refusal informative and permissible. |
+| Invite a large audience and wait for useful conversation | Agree a worthwhile joint activity or help request with the participants. Arrange what it takes and expand only where the activity can still be supported. |
+| Ask volunteers to “engage more” | Name a worthwhile joint result or the help requested, who wants it and the effort it requires. Leave participants free to decline. |
 | Select helpers by visible status alone | Establish their suitability, availability and permission for the specific question. |
 | Treat every answer as equally valid to maintain harmony | Compare the assumptions and domain basis; retain uncertainty or seek a qualified contribution where needed. |
 | The organiser answers, prompts and follows up everything, then declares the community independent | Identify the organising contributions, retain necessary support and test a specific redistribution. |
@@ -241,7 +702,7 @@ Use OCE.6 when a real organisational appointment, resource allocation, permissio
 
 On return after absence, recover what has changed that affects the next action: the current material, contact, convention, access or responsibility. Supply a short update and a suitable next use. Do not require repeating unaffected orientation or explaining a private reason for absence. If the old contribution is no longer wanted or feasible, agree a smaller one or its end.
 
-When stepping back would leave a relied-on activity unsupported, arrange the handover or change the activity's promise. Permission to leave remains meaningful; continuity requires another feasible contribution, not an indefinite obligation on the departing person.
+When stepping back would leave a relied-on activity unsupported, the organiser checks who can take over and which commitments remain under the terms of participation. Permission to leave remains meaningful; continuity requires another feasible contribution, not an indefinite obligation on the departing person.
 
 #### CB.3:4.6 - Close on usable participation and revise locally
 
@@ -301,7 +762,7 @@ A workable entry or change of participation makes it possible to answer:
 | A reassuring message covers real exclusion or missing support | Change the response, access or protection condition behind the exclusion or missing support. |
 | Subject expertise is treated as organising competence | Prepare and observe the new responsibility with appropriate support. |
 | Returning members must repeat everything | Supply the changes that affect their next use. |
-| A volunteer can leave only after finding their own replacement | Put continuity work with the organiser and revise the unsupported promise. |
+| A volunteer can leave only after finding their own replacement | The organiser arranges cover for work still due or applies the agreed terms for its ending. |
 
 ### CB.3:9 - Consequences
 
@@ -448,7 +909,7 @@ Establish the sharing and participation conditions that the material requires. E
 
 Open by making the purpose, current conditions and next action clear. Give an example when participants cannot cheaply infer how to contribute. Allow a person to pass or take another relevant form of participation where the activity permits it. Do not require personal disclosure or an emotional performance as proof of involvement.
 
-LDR.1 supplies a developed construction for a brief before work, a short reassessment when the situation changes and a debrief afterwards. Use its relevant contribution: confirm what people will do, make an obstacle or change intelligible, and return the needed adjustment to the person who can make it.
+LDR.1 supplies a developed construction for a brief before work, a short reassessment when the situation changes and a debrief afterwards. Use its relevant contribution: confirm what people will do, make an obstacle or change intelligible, and return the needed adjustment to whoever can authorize or make it.
 
 During the activity, address the difficulty participants encounter. Ask for the observation behind a conclusion, give a quieter contributor a usable entry, recover a lost question, clarify which configuration an answer concerns or separate clarification from advice. If the selected form is preventing the work, change it openly and preserve the intended result. Breaking a large discussion into smaller groups also requires a way to bring their relevant results back.
 
@@ -571,7 +1032,7 @@ Use this pattern when a community has a question or piece of work that participa
 
 The subject is the arrangement for obtaining a useful contribution from participants and returning its result. Contributions can include advice, practical support, a description of experience, a candidate recommendation, an improved requirement, teaching material or a permissible piece of maintenance work. Their domain methods and receiving responsibilities remain distinct.
 
-**First useful result:** an agreed contribution reaches its recipient in a usable form, with an understandable acceptance, application, revision or limitation returned to the contributor. An unresolved requirement or unavailable supplier can be the warranted result.
+**First useful result.** For a promised delivery, the recipient obtains the contribution in usable form. For a promise of availability, the intended users can obtain it on the agreed terms. When a response is part of the exchange, the contributor learns what the recipient accepted, used, wants revised or could not assess. If the contribution cannot be obtained, identify what remains unavailable.
 
 The organiser needs access to the receiving question, relevant participants and whoever can judge or accept the contribution. CB.1 helps decide whether this is a worthwhile community contribution; CB.2 obtains an initial exchange; CB.3 and CB.4 support participation and the activity's form.
 
@@ -589,13 +1050,13 @@ How can an organiser connect the need, suitable voluntary or agreed work, its re
 | --- | --- |
 | Broad willingness and specific competence | Many people may want to help; a particular contribution needs relevant knowledge, access and effort. |
 | Contribution and receiving authority | Participants can offer valuable material while the product, employer or equipment owner retains the relevant decision. |
-| Quick help and reusable material | A response fitted to one case can be useful immediately; reuse needs its conditions and a maintained source. |
+| Immediate advice and later use | A reply can settle the present case. For reuse, establish its continued applicability, permitted use and any maintenance the later users will need. |
 | Voluntary contribution and dependable commitments | Peer help can remain optional; a service promise requires a provision arrangement able to meet it. |
-| Learning from feedback and unpaid repair burden | A returned reason can improve the contribution; repeated revisions consume real time and need renewed agreement. |
+| Learning from feedback and unpaid repair burden | A returned reason can improve a contribution. Check which revisions and follow-up are covered by the agreed effort. |
 
 ### CB.5:4 - Solution
 
-Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient and tell the contributor what the recipient decided and why, or what is missing for a decision. Use the applicable professional judgement and authority, and state the limits of the available evidence.
+Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient or make it available as promised. Where the exchange calls for a response, return the recipient’s decision and grounds, or explain what is still open. Use the applicable professional judgement and authority.
 
 
 
@@ -603,7 +1064,7 @@ Start with the result the recipient needs. Agree on feasible work with a suitabl
 
 Ask who will use the contribution, for what next action, and under which conditions. Replace “we need more content” with the question a reader cannot yet answer or the action they cannot perform. Replace “we need ideas” with the use difficulty and the kind of proposal the receiving team can consider.
 
-Choose the result before recruiting contributors. For a case, establish the subject and relevant configuration, what has been tried, the uncertainty, permitted material and useful response window. For a shared resource, establish its intended users, applicable content and who can maintain it. For a recommendation, establish what the recipient needs to decide and what the recommender actually knows.
+Choose the result before recruiting contributors. For a case, establish the subject and relevant configuration, what has been tried, the uncertainty, permitted material and useful response window. For a shared resource, establish who will use it and which content serves their purpose. If that use depends on updates, establish who can make them in time. For a recommendation, establish what the recipient needs to decide and what the recommender actually knows.
 
 Agree how the recipient will recognise a useful contribution. A case owner may need a justified next step; a design team may need a testable use account; a service owner may need evidence that a permissible intervention restored the required function. The criteria come from the receiving work and its domain, not from the number of responses or the contributor's popularity.
 
@@ -613,19 +1074,19 @@ Distinguish accepted, usable and applied. A recipient can accept a technically s
 
 Find contributors whose competence, experience or access matches the needed contribution. Ask for a bounded piece of work, explain its recipient and criteria, and disclose the relevant interests of the organiser or sponsor. Confirm willingness, available effort, preparation and a useful return window.
 
-Make the scope negotiable. A person can provide an observation without writing the whole guide, review one claim without maintaining the product, or answer a question without accepting a permanent service obligation. If the receiving promise requires more than anyone can commit, narrow it, obtain funded provision or use an accountable supplier.
+Make the scope negotiable. A person can provide an observation without writing the whole guide, review one claim without maintaining the product, or answer a question without accepting a permanent service obligation. If the promise exceeds the effort available, look for funded provision or another accountable supplier. To reduce a commitment already made, use the agreed right to change it or obtain the agreement of those whose claim would change.
 
 Obtain the material, tools, access and permissions needed for the chosen work. OCE.6 supplies the fuller method when the work requires organisational assignments or enabling relations. Its central distinction matters here: selecting a capable contributor, agreeing a contribution and establishing permission are different achievements.
 
 Provide the preparation the contributor needs. A peer can help formulate a case or inspect an example. A qualified HCD contribution can develop a missing human capability. If the underlying professional method is unavailable, return that development or inquiry question to Method Engineering or Research Method Practice.
 
-Identify the recipient before the contribution is made. Agree when and how they will inspect it and give a useful response. An open suggestion box without a receiving decision can invite effort the organisation is not prepared to use.
+Identify the receiving work. For a contribution promised to a particular person or team, establish who will receive it and any response that is due. A public reference can serve a defined class of users through a place they can reach. Making an entry available there can complete a publication request before any individual uses it. If people are invited to submit work for a decision, arrange who can inspect it and on what terms contributors can expect a reply.
 
 #### CB.5:4.3 - Choose the work and its acceptance conditions
 
 The following branches illustrate different contributions. Select the branch that matches the receiving result and combine branches only with an explicit connection.
 
-**Answer a question or provide peer support.** Prepare the question, connect it with a competent willing respondent and compare the response with the case's conditions. Ask for the basis and applicability of the answer when these change its use. The case owner returns what became possible, what was tried or which condition still prevents action. Use the relevant service route when a response or escalation must be dependable.
+**Answer a question or provide peer support.** Prepare the question, connect it with a competent willing respondent and compare the response with the case's conditions. Ask for the basis and applicability of the answer when these change its use. If the exchange calls for a report on later use, the case owner can return what they tried, what it enabled or which condition still prevents action. Use the relevant service route when a response or escalation must be dependable.
 
 **Enable self-service.** Give the user an applicable instruction, necessary access and a recognisable result or stopping point. Try the route under the user's conditions and provide a route for exceptions. A public reference may serve many people who never join the discussion. OPS.6 supplies the action and return discipline when this is an operational case; the applicable domain method supplies the action itself. A confusing or obsolete instruction returns to its owner for correction.
 
@@ -633,9 +1094,9 @@ The following branches illustrate different contributions. Select the branch tha
 
 **Recommend an offer to a potential user.** Connect a real receiving need with an accurately described offer. State the experience or evidence behind the recommendation, its limits and the recommender's relationship to the provider. Let the recipient inspect the terms and decide whether to continue. CB.1 supplies the honest-offer discipline; the provider remains responsible for product claims. A community relationship supplies no obligation to promote a sponsor, and a purchase alone does not demonstrate that the recommendation served the person.
 
-**Co-design a result or product.** Choose what contribution is wanted: a use account, requirement, concept, design alternative or tested part. Give contributors the relevant problem, constraints, available material and acceptance question. SYSE.2 helps connect the use situation to a candidate concept and compare changes on either side of the system boundary. The receiving product specialist must examine the contribution and return an adoption, revision, rejection or unresolved question with a reason. A popular proposal still needs the applicable engineering judgement.
+**Co-design a result or product.** Choose what contribution is wanted: a use account, requirement, concept, design alternative or tested part. Give contributors the relevant problem, constraints, available material and acceptance question. SYSE.2 helps connect the use situation to a candidate concept and compare changes on either side of the system boundary. A set of alternatives can fulfil a commission before the product specialist chooses one. The role authorised to decide on adoption assesses the alternatives when that choice is due. If a response is owed, return what the agreement calls for to its intended recipients. They may be due the name of the selected option, the grounds for the choice or a technical assessment while the choice is still open. A popular proposal still needs the applicable engineering judgement.
 
-**Produce or improve material.** Establish the reader's intended action, the subject method and correctness basis, and who can review and maintain the result. Ask participants for useful cases, explanations, corrections or a bounded authored contribution. Inspect the result through a representative use before presenting it as a reusable answer. For a teaching publication, obtain the relevant HCD learning design and use Learning Product LPF for the publication under the access condition in [CB.Reference:8](#cbreference8---actual-supplier-returns); different contributors can supply the subject expertise, authorship, learning design and provision. If a necessary contribution cannot be obtained, preserve the gap instead of treating submitted material as a complete learning product.
+**Produce or improve material.** Establish the reader’s intended action and how to judge the material’s correctness for that use. Obtain the subject expertise it requires. Arrange upkeep if users will depend on current content. Ask participants for useful cases, explanations, corrections or a bounded authored contribution. Inspect the result through a representative use before presenting it as a reusable answer. For a teaching publication, establish the learning design needed for the reader’s intended action. Use Learning Product LPF when the commission calls for that production practice, under the access condition in [CB.Reference:8](#cbreference8---actual-supplier-returns). Different people can supply the subject expertise, authorship, learning design and provision. If a necessary contribution cannot be obtained, preserve the gap instead of treating submitted material as a complete learning product.
 
 **Maintain an object or a shared resource.** Name what must remain usable and who can authorise the actual work. For technical maintenance, MNT.1 establishes the unit, configuration, required functioning and the question being decided. Obtain the applicable professional method and permissions before an intervention; return functioning evidence and the separate decision to resume use where required. For a knowledge resource, obtain a capable maintainer, correction criteria and a route for obsolete or disputed content.
 
@@ -661,11 +1122,11 @@ These forms can be combined. A story can clarify a case, a demonstration can tes
 
 #### CB.5:4.5 - Prepare an external contribution without losing the question
 
-Invite an external expert or neighbouring practitioner when the group lacks a needed perspective or competence. Give the guest the question, relevant material, participant preparation and expected result. Check that the guest can address it and agrees to an interaction that lets participants clarify and examine the contribution.
+When the group needs outside expertise, start with what participants still need for their task. An accessible, qualified written answer may settle their question. When a further contribution is needed, give the expert the question, relevant material and intended use. Establish what they can supply and how the group can use it.
 
-A prepared presentation can be useful, but leave enough time for the community's questions and their application. The guest may need to observe the work first, respond to selected cases, or join a small group after a general explanation. Choose the arrangement with the guest rather than presuming that a familiar lecture supplies it.
+When participants need discussion or a promised opportunity to ask questions, arrange the exchange with the guest and allow time for it. The guest may need to observe the work first, respond to selected cases or join a small group after a general explanation. Give participants the material and opportunity to make any judgement entrusted to them.
 
-Connect preparation, shared work and continuation. Participants can submit questions in advance; the guest can identify missing context; afterwards, the recipient can return what was used or still needs clarification. Obtain agreement on retained material and attribution. A recording serves later use only when it contains the relevant question and can be accessed under the agreed conditions.
+Connect preparation, shared work and continuation. Participants can submit questions in advance; the guest can identify missing context; afterwards, the recipient can return what was used or still needs clarification. Check which later uses of retained material and which forms of attribution the agreement covers. A recording can support a new question about an observable action. To recover the answer to an earlier question, identify that question from the recording or a connected source.
 
 If the desired result is a continuing course, service or research project, obtain its provider and resource arrangement. The community can contribute domain expertise and cases, but a single guest visit does not supply the whole undertaking.
 
@@ -673,9 +1134,9 @@ If the desired result is a continuing course, service or research project, obtai
 
 Give the recipient the contribution together with what determines its use: the question, applicable conditions, evidence or domain basis where needed, and unresolved limits. Use the existing discussion or work record when it can carry these facts.
 
-Ask the recipient to return a meaningful disposition. Examples include: used as supplied; accepted for a stated later use; useful after a specified change; declined because a condition or requirement differs; or not yet assessable because a needed basis is missing. Explain the reason that can improve the contribution or prevent inappropriate reuse.
+When the receiving decision is part of the exchange, establish what happened on the agreed terms. A decision or use already recorded can supply the return. If the outcome is open, ask the recipient what they could use, accept, decline or still need changed. Relay the reason when it will help the contributor improve the work or understand the decision.
 
-Agree further work rather than silently extending the original commitment. A small correction within the accepted task can proceed with the contributor's available effort. A materially different request, repeated revisions or a new maintenance obligation needs a revised arrangement.
+Read the agreement for the work that comes next. It can already provide for another review, several revisions or recurring maintenance. Establish that the promised effort and support are available when due. If the new work exceeds the agreed result, period or effort, obtain a further commitment from whoever would undertake it.
 
 Close a failed contribution honestly. When no suitable helper is available, return the unanswered question and a possible source or service route. When the user cannot act, distinguish missing access from an unusable answer. When the product team will not inspect suggestions, stop inviting that kind of work until a receiving arrangement exists.
 
@@ -683,13 +1144,13 @@ For an operational case, OPS.6 separates selection, performance and the resultin
 
 #### CB.5:4.7 - Make useful material reusable and support continuation
 
-Retain a contribution when another receiving use warrants it and the relevant permissions allow it. Preserve the situation, method or explanation, applicability conditions and limits. Give later users a way to find it and report a changed condition or error.
+For later use, identify what may be shared, with which recipients, for which actions and for how long. An existing permission or a decision by the authorised holder may cover the new group or edition. If a contributor permitted a demonstration at one meeting, establish the basis for circulating a recording or adapting it for another group. Preserve the situation, method or explanation, conditions of use and limits. Give later users a way to find the material and report a changed condition or error.
 
-Choose a capable owner for correction and maintenance. For professional method content, use the relevant Method Engineering contribution; for a resource containing existing qualified advice, use its established subject review and publication route. If no one can maintain a changing answer, limit its stated use and avoid making an indefinite currency promise.
+Where users will rely on current advice, arrange capable correction and maintenance. For professional method content, use the relevant Method Engineering contribution. For existing qualified advice, use its established review and publication route. A dated record may already serve a historical use. If no one can maintain a changing answer, state the period and conditions it can serve.
 
 Observe how the arrangement works for both recipients and contributors. Are useful questions reaching suitable contributors? Are answers used or returned with reasons? Does preparation and follow-up exceed the available effort? Repeated reliance on one generous contributor is a provision question even when the contribution is voluntary.
 
-Change the specific failed connection: improve the request, recruit another qualified helper, make a reusable answer accessible, change a response promise or stop an unsupported activity. Return to CB.1 when a service, resource or another contribution better serves the purpose. Keep enough information for the next participant to continue without requiring everyone to repeat the whole exchange.
+Repair the connection that failed. This might mean clarifying the request, recruiting a qualified helper or making a reusable answer accessible. Pause or stop the affected activity if it has become infeasible or its permission has ended. Establish what the recipient is still owed and which remedy the terms allow. Return to CB.1 when a service, resource or another contribution better serves the purpose. Keep enough information for the next participant to continue without requiring everyone to repeat the whole exchange.
 
 ### CB.5:5 - Archetypal Grounding
 
@@ -745,8 +1206,8 @@ A usable contribution arrangement establishes:
 - a suitable contributor and a feasible accepted scope;
 - required material, preparation, access and permission;
 - a construction that fits the kind of work;
-- a recipient able to inspect and return a disposition;
-- the result obtained, any remaining gap and any agreed continuation. For joint work, identify the contributions and the rule or working relationship by which they formed that result.
+- an accessible means of receipt and, where a disposition is due, a recipient able to give it;
+- the result obtained, any remaining gap and any agreed continuation. A delivery record can establish receipt of a joint result. To explain how participants produced it, credit particular work or arrange to repeat it, identify the contributions and relationships that conclusion needs.
 
 A plausible match is enough to begin a bounded invitation. Reliance on correctness, performed intervention, restored functioning or acquired capability requires the relevant domain evidence.
 
@@ -796,7 +1257,7 @@ The clinic and external-contribution variants are analytical adaptations of the 
 - **Uses [OPS.6 (OPS.6:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops64---solution):** a permissible next action, its performance evidence and the returned case result.
 - **Uses [SYSE.2 (SYSE.2:4.3)](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse243---develop-the-use-claim-and-candidate-system-concept-together):** connected use and system-concept proposals for co-design contributions.
 - **Uses [MNT.1 (MNT.1:4)](https://github.com/ailev/FPF/blob/main/DPFs/Engineering%20DPF%20Suite/MAINTENANCE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#mnt14---solution):** the bounded technical-maintenance question, operating conditions and relevant control.
-- **Uses [HCD](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) and Learning Product LPF:** learning and publication contributions when those are needed.
+- **Uses [HCD](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) and Learning Product LPF:** HCD guides learning design where needed. Learning Product LPF gives the production method for commissions that require this local practice.
 - **Returns to [Method development in Core (FPF C.39)](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39---find-and-develop-a-way-to-obtain-a-result) or [Research Method Practice (RMP)](https://github.com/ailev/FPF/blob/main/DPFs/RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md):** an unavailable professional method or an unresolved inquiry needed by the contribution.
 
 ### CB.5:End
@@ -836,17 +1297,17 @@ How can an organiser recognise a real contribution, choose a response that matte
 
 ### CB.6:4 - Solution
 
-Identify what the person contributed and what is known about its use. Choose a response suited to its purpose and the person’s circumstances. Deliver what you offer and find out how it was received. Correct a mistake, an unwanted burden or a failure to provide the promised benefit.
+Identify the contribution the recognition concerns and what is known about its use. A community may thank a service for keeping a joint undertaking. If the award concerns a particular member’s work, establish that member’s contribution. Choose a response suited to its purpose and recipient. Deliver what you offer and find out how it was received. Correct a mistake, an unwanted burden or a failure to provide the promised benefit.
 
 
 
 #### CB.6:4.1 - Find the useful contribution behind the visible activity
 
-Start from an episode or result. Ask the person receiving the contribution what became easier, clearer or possible, and which part helped. A specific answer, a corrected explanation, preparation, translation, coordination or patient clarification can matter more than the most visible performance.
+Start from the work to be recognised. When its benefit to a recipient matters, use the available evidence or ask what became easier, clearer or possible and which part helped. A specific answer, a corrected explanation, preparation, translation, coordination or patient clarification can matter more than the most visible performance.
 
 Use the evidence proportionate to the claim. A case owner's account can support “your clarification helped me identify the missing information”. A claim that the advice prevented a technical failure needs the relevant technical basis. When the later outcome is unknown, thank the person for the contribution you can identify and leave the later question open.
 
-Recover joint work fairly. Ask who prepared the material, made access possible or performed a less visible part. Name the contributions in a way those people accept. Do not assign all credit to the person who presented the result merely because their work is easiest to see.
+Fit the credit to what it is for. A record of the event or an eyewitness can identify who gave a talk. To credit development of the underlying work, recover the contributions to its preparation and their connection to the result. A team acknowledgement can be appropriate when the rules and evidence concern the group. Identify individual contributions when the claim or award turns on them.
 
 Distinguish useful effort from a successful result. A careful attempt can expose why a proposed approach will not work. Explain that value without relabelling the attempt as successful implementation. Conversely, extensive effort alone does not make incorrect advice fit for reuse.
 
@@ -858,7 +1319,7 @@ Decide whether the present need is to make the contribution's effect visible, co
 
 Begin with the least elaborate response that fits. A private message explaining a concrete use may be more valuable than a generic public accolade. Returning a recipient's permitted account of what changed can give the contributor information that the organiser could not supply alone.
 
-Find out how the person wants to be recognised when the choice matters. They may welcome a named example, prefer collective credit, want an introduction, or decline publicity. Existing preferences and the relationship may be sufficient for a routine thank-you; a new public profile, attribution of sensitive work or substantial opportunity warrants an explicit agreement.
+For a public acknowledgement or offered opportunity, establish the terms that apply to the people, material and audience involved. An existing preference, agreement or authorised representative can settle the decision within its scope. Ask the person when the choice is theirs and still open. They may welcome a named example, prefer collective credit or decline publicity. If an award itself grants access under its terms, establish what the recipient can obtain and when.
 
 People can contribute because they enjoy the activity, because they value its outcome, because they accept a responsibility or because provision is paid. A fitting response does not require the organiser to declare one motive authentic and the others defective. Ask whether the response respects the person's choice and helps them understand their contribution.
 
@@ -926,7 +1387,7 @@ In a constructed repairer association, one participant corrects a misleading app
 
 The contributor prefers a private message and agrees to a brief credit on the corrected page. The response names the distinction they clarified and the use that the recipient reported.
 
-For a later public summary the organiser establishes what each contributor permits for that audience. With their agreement the summary credits the person who found the problem and the maintainer who checked and incorporated the correction. If a use report contradicts the correction, the subject review reopens; the acknowledgement of the contributed work does not settle the technical question.
+For a later public summary the organiser checks which uses the existing permissions cover and obtains any further decision from the appropriate holder. Here both contributors have agreed to be named for their respective work. The case owner permitted its use only within the association. The summary can credit the person who found the problem and the maintainer who incorporated the correction. To publish the original case outside the association, the organiser needs the case owner’s further permission under those terms. If a use report contradicts the correction, the subject review reopens. The acknowledgement still records who supplied the work.
 
 #### CB.6:5.2 - A leaderboard rewards the wrong work
 
@@ -972,7 +1433,7 @@ An ordinary thank-you can rely on a known episode. A public competence claim, sc
 | Wrong turn | Practical repair |
 | --- | --- |
 | Praise activity without finding its useful contribution | Obtain the relevant receiving account and name what it supports. |
-| Credit only the person who presented joint work | Recover preparation and other contributions and agree the attribution. |
+| Attribute joint authorship or development to the presenter on the strength of the presentation alone | Establish who presented for a presentation credit. For credit for the underlying result, recover the joint or individual work the award recognises and apply its terms. |
 | Make every acknowledgement public | Choose the audience with the person's circumstances and preferences in view. |
 | Promise an introduction or learning place without its provider | Obtain a bounded commitment and feasible access first. |
 | Treat popularity or message volume as contribution quality | Inspect the contribution and its use; revise the misleading incentive. |
@@ -1025,7 +1486,7 @@ Use this pattern when useful participation depends on one organiser, when capabl
 
 The governed work is organising participation through capable, willing participants and usable relationships. It includes finding those participants, preparing a bounded contribution, enabling temporary groups of participants to support the activity, and arranging continuation or handover. Some organisers hold formal positions; others help without one. The source and scope of any authority to decide for others must be established separately.
 
-**First useful result:** a willing organiser or temporary participant group can perform an agreed organising contribution at the next relevant occasion, with the access, preparation, time, help and decision boundaries it requires. Where continuity matters, another feasible performer or an honest reduced promise is also available.
+**First useful result:** a willing organiser or temporary participant group can perform an agreed organising contribution at the next relevant occasion, with the access, preparation, time, help and decision boundaries it requires. For a longer commitment, establish who can cover the work on the required occasions and what the agreed terms provide if support falls short.
 
 Start with the useful activity and the contribution currently missing. A general ambition to "develop leaders" is insufficient to choose whom to involve or what to teach. CB.5 can identify the receiving contribution; LDR.1 develops the explanation, working conversation or preparation that enables it.
 
@@ -1055,15 +1516,15 @@ The practical problem is to obtain the needed contribution and its continuation 
 
 ### CB.7:4 - Solution
 
-Construct the next organising contribution around those who can supply and receive it. Investigate relationships only far enough to choose a useful action; prepare performance around a representative episode; then arrange a sustainable next occasion.
+Construct the next organising contribution around those who can supply and receive it. Investigate relationships far enough to choose a useful action. Establish how the next occasion will be covered. Prepare or rehearse a representative episode where the organiser needs it.
 
 #### CB.7:4.1 - Name the contribution and the failure it should remedy
 
 Describe what participants need to receive. For example, a local session needs an attainable place and a prepared host; new members need an answer from someone who can help; a reference needs corrections returned to its maintainer. Recover what currently happens, including work performed before and after the visible event.
 
-Identify which part depends on a particular person and why. They may hold the only key, know the relevant specialist, settle a disputed responsibility or supply the explanation nobody else can give. These are different replacement problems. Reassigning the meeting chair will not replace an unavailable specialist. When capable organisers cannot notice or support several aspects of the activity at once, consider the variant for temporary participant groups in CB.7:4.7.
+Identify what the activity depends on and who could supply it. An association’s duty service may already be able to receive questions and return corrections throughout the season, choosing its own shifts. Where a particular person is needed, establish why. They may hold the only key, know the relevant specialist, settle a disputed responsibility or supply the explanation nobody else can give. These are different replacement problems. Reassigning the meeting chair will not replace an unavailable specialist. When capable organisers cannot notice or support several aspects of the activity at once, consider the variant for temporary participant groups in CB.7:4.7.
 
-Make the commitment small enough to understand and large enough to complete. Agree the intended result, next occasion, expected effort, relevant conditions, available support and a point at which the person can reconsider. Name any preparation, follow-up or emotionally demanding incident work; an hour hosting a meeting may require several hours beyond the meeting itself.
+Make the commitment small enough to understand and large enough to complete. Recover the terms already in force and settle what is still open about the result, next occasion, effort and support. Establish who can reconsider the commitment and when. A duty service may be committed for the season while assigning its own shifts. When inviting a volunteer, agree when they can reconsider their part. Name any preparation, follow-up or emotionally demanding incident work; an hour hosting a meeting may require several hours beyond the meeting itself.
 
 Separate the work from the authority it needs. A volunteer may arrange an event within an existing offer but need a venue owner to approve access and a community decision-maker to change membership conditions. Use the effective arrangements supplied by CB.13 or the relevant organisation. OCE.6 can obtain an assignment and enabling contributions where those need to be established.
 
@@ -1082,10 +1543,10 @@ Use the inquiry to choose an action:
 | A group already obtains reliable help from a willing local practitioner. | Ask whether that person wants a bounded organising contribution and what support it needs. |
 | Two groups have useful knowledge but no workable exchange. | With their agreement, obtain an introduction or a joint case through CB.2 or CB.5, according to the contribution needed. |
 | The central organiser hears only one group's account. | Determine which perspectives could change the offer. Obtain the missing group’s own account when its experience or preference is at issue. |
-| Several people rely on one overburdened intermediary. | Reduce the promise, prepare another contributor or provide an additional route that participants can use. |
+| Several people rely on one overburdened intermediary. | Prepare cover, give participants another usable route or seek an agreed reduction in what they can claim. |
 | People understand the proposal but find the practice unsuitable. | Return the substantive problem to its owner; changing the messenger will not repair the practice. |
 
-With a willing participant who understands the receiving group's work, prepare the explanation of the proposed change. Start from a familiar case: what could people do differently, what useful result is expected, and which conditions or commitments would change? Use language and examples the recipients can inspect. Return a substantive objection to the person who can change the practice or offer.
+With a willing participant who understands the receiving group's work, prepare the explanation of the proposed change. Start from a familiar case: what could people do differently, what useful result is expected, and which conditions or commitments would change? Use language and examples the recipients can inspect. Take a substantive objection to whoever can change the practice or offer, jointly where its terms require a joint decision.
 
 Ask a recipient to work through that case and explain what they would do next and where they would seek help. If the action or consequence is misunderstood, repair the explanation and try the affected part again. If it is understood but infeasible or unwanted, return that condition instead of repeating the message. Later use can show whether the explanation was sufficient for the actual circumstances; agreement with the organiser is not the test of understanding.
 
@@ -1095,7 +1556,7 @@ Distinguish evidence used to select an organiser from changes to the relationshi
 
 #### CB.7:4.3 - Invite and select for the actual work
 
-Make an individual, intelligible offer: the contribution, its recipient, available freedom, expected burden, support and way to leave or reduce it. Ask what the person wants from the work and which conditions would make it feasible. Declining the role can leave their existing participation valuable.
+For a service working under agreed terms, establish what it undertakes and which decisions about staffing and shifts belong to it. When inviting a volunteer, make an individual, intelligible offer: the contribution, its recipient, available freedom, expected burden, support and way to leave or reduce it. Ask what the person wants from the work and which conditions would make it feasible. Declining the role can leave their existing participation valuable.
 
 Use evidence appropriate to the contribution. A potential host can work through a representative session; a prospective moderator can explain how they would respond to a difficult case; a maintenance organiser can show how they obtain and return a correction. Assess the needed work, rather than using visible enthusiasm or friendship as its proxy.
 
@@ -1103,11 +1564,11 @@ Select preparation and support from the gaps revealed. One person may need the l
 
 Make selection understandable when several people seek a role. State the work criteria, who selects, how relevant conflicts are handled and how an unsuccessful applicant can obtain a useful explanation. Keep the inquiry proportionate: a small voluntary hosting task may need one working conversation, while a role with consequential decisions requires the relevant mandate and preparation.
 
-Recognise the contribution through CB.6 in a form the person values. Distinguish that acknowledgement from compensation, expenses, access and time needed to make the work possible. If the community needs dependable service beyond willing voluntary capacity, change the provision or promise.
+Recognise the contribution through CB.6 in a form suited to its recipient. Distinguish that acknowledgement from compensation, expenses, access and time needed to make the work possible. If the community needs dependable service beyond willing voluntary capacity, obtain dependable provision or establish which service the community is entitled and able to offer.
 
 #### CB.7:4.4 - Prepare the first episode and make support obtainable
 
-Establish what already prepares the person for the assignment. Where further learning is needed, use LDR.1’s brief, practice and debrief around the next contribution. Explain the purpose and demonstrate the difficult part where that helps. Let the new organiser explain their own next actions and practise a representative difficulty. Return concrete feedback; if a person needs to develop or demonstrate a capability, obtain the corresponding HCD contribution.
+Establish whether the selected organiser can supply the promised work with the available help. For a duty service, check access for its shifts and the handover of outstanding questions. For a participant learning to organise the work, use LDR.1’s brief, practice and debrief around the next contribution. Explain or demonstrate a difficult part when that would help. During practice let the new organiser choose their next action and give feedback on what they do. HCD supplies further development or assessment of a person’s capability where needed.
 
 Make the working guidance useful at the point of action. A local host may need a room contact, an accessible invitation example, the session's purpose and shape, and a response to an interruption. Put a frequent action near its cue and a consequential exception near the decision it changes.
 
@@ -1132,7 +1593,7 @@ Let local observations change the shared offer where warranted. Ask organisers w
 
 Review the next contribution while there is still time to change it. Check willingness, effort and support as well as completion. If work repeatedly exceeds the accepted commitment, reduce the activity, obtain more provision or change the arrangement with its recipient.
 
-Prepare a successor through real work. Introduce the relevant people, transfer the permitted working material and ensure the successor has the access the work needs. Explain unresolved commitments and consequential exceptions. Agree when responsibility changes and tell the recipients whom to approach.
+Establish what the successor needs for the first occasion. Make needed introductions, transfer the permitted working material and provide access. Where the successor needs practice, give them an opportunity to do the work with appropriate support. Explain outstanding commitments and consequential exceptions. Establish when responsibility passes under the applicable terms and tell recipients whom to approach.
 
 Use comparable earlier work to judge readiness where it shows the successor’s own contribution with the help available. To establish that the activity continued independently after this handover, trace an episode under the new allocation of responsibility. Preserve the domain assistance, accessibility support and decision routes that the work legitimately requires. Inspect what the new organiser obtained, where they still needed help and what prevented completion.
 
@@ -1146,11 +1607,11 @@ Select this variant when sharing attention or follow-up among participants could
 
 Invite willing participants to one bounded task for a meeting or an agreed period. Explain what they should help the community obtain, the effort and access it needs, and when the task ends. People may continue their ordinary participation without joining a support group. In a small community, combine compatible tasks or select fewer; one person need not carry several simultaneous observation duties.
 
-Agree the group's scope with the people who can authorise it. Distinguish an action it may take during the activity from a suggestion requiring someone else's decision. A group may offer an already permitted way to submit questions, signal an agreed time limit or maintain an authorised summary. Changing membership conditions or settling a complaint still needs its proper decision route. Use CB.13 when the required mandate does not exist.
+Determine the group's scope under its current mandate. Obtain any extension from the party or parties entitled to grant it. Distinguish an action it may take during the activity from a suggestion requiring someone else's decision. A group may offer an already permitted way to submit questions, signal an agreed time limit or maintain an authorised summary. Changing membership conditions or settling a complaint still needs its proper decision route. Use CB.13 when the required mandate does not exist.
 
 Provide time for members to confer before, during or just after the activity, or at a feasible interval for a longer task. Include that time when designing the activity through [CB.4](#cb4---design-a-space-and-shared-activity-for-its-purpose). Agree how they will obtain the relevant observations without collecting unnecessary personal information. Silence can mean wanted quiet participation; ask about an apparent obstacle before treating it as exclusion. Incident details belong in CB.8's handling route.
 
-At the agreed occasion, compare what members noticed and what it could mean for their task. Select a feasible response, act within the agreed scope and observe what the response enables. Where the change needs another person's decision, return a concrete proposal to that person and obtain a response. A group with no time to confer has not supplied this shared interpretation merely by collecting individual notes.
+At the agreed occasion, compare what members noticed and what it could mean for their task. Select a feasible response, act within the agreed scope and observe what the response enables. Where the change needs a further decision, take the proposal to its authorized holder. Use the resulting decision for any action it permits. A group with no time to confer has not supplied this shared interpretation merely by collecting individual notes.
 
 Return what happened to the participants or organisers who can use it. A proposed change to the next agenda or participation format goes to CB.4's activity construction; a question about what the activity helped people do goes to [CB.10](#cb10---understand-the-value-of-participation-and-cultural-work). Keep an observation, its interpretation and a claim of benefit distinct. For example, a newly used question route shows access to that exchange; whether it changed later practice needs the recipient's account and appropriate further observations.
 
@@ -1214,7 +1675,7 @@ For an ordinary next contribution, ask:
 - Which choices are local, and where does an unresolved exception go?
 - What establishes that the assigned people can carry the agreed responsibilities with the available support? For a claim about a performed episode, what organising work did they actually do?
 - If a temporary participant group is used, can it confer, act within its scope and return a useful response before its assignment ends?
-- If continuation matters, can the successor perform the work, or has the promise been reduced honestly?
+- Can the people carrying the work meet the continuing commitment, including after a required handover? If it changed, what gave that change effect?
 
 A stronger claim about professional competence, influence or cultural continuation requires evidence appropriate to that claim. The ordinary result here is the obtained organising contribution and its supported next use.
 
@@ -1224,7 +1685,7 @@ A stronger claim about professional competence, influence or cultural continuati
 | --- | --- |
 | Appoint the most visible member and assume they reach everyone. | Recover the relationships relevant to the missing contribution and include the affected group's account. |
 | Give a title without access or a usable decision boundary. | Obtain the specific enabling condition and establish the decision right through its proper source. |
-| Treat an enthusiastic volunteer as permanently available. | Agree the burden and review point; change the promise when provision becomes insufficient. |
+| Treat an enthusiastic volunteer as permanently available. | Agree the burden and review point. If cover fails, tell users what is at risk and settle any change under the service terms. |
 | Supply a large playbook while the difficult action remains unexplained. | Develop that action around a representative episode and feedback. |
 | Let the founder rescue every trial of a successor. | Let the prepared successor perform while retaining the support the role actually needs. |
 | Centralise every exception under the name of consistency. | State the common commitment and give local organisers the choices and means compatible with it. |
@@ -1334,7 +1795,7 @@ Choose people able to understand the context and make the relevant judgement. Pr
 
 Provide a way to disclose and handle a consequential conflict of interest. The challenged moderator, their close collaborator or an opposing party in the dispute may have useful evidence while being unsuitable to decide the case. Identify a replacement or an agreed external route under CB.13.
 
-Keep the process small enough to operate. A small group may need two named contacts and an agreed alternate. A large or high-consequence setting may require trained staff and a more formal arrangement. If no adequate route exists for the claimed level of protection or review, change that promise and obtain the missing provision before relying on it.
+Keep the process small enough to operate. A small group may need two named contacts and an agreed alternate. A large or high-consequence setting may require trained staff and a more formal arrangement. If no adequate route exists for the claimed level of protection or review, tell participants which cases the available route can handle. Obtain the missing provision or an authorised change to the arrangement on which participants rely.
 
 #### CB.8:4.3 - Establish what happened and what needs action now
 
@@ -1471,7 +1932,7 @@ Recognising a possible participation difficulty can be quick. The evidence, hear
 
 Rules become instructions people can use, and an incident can end with a specific correction or supported restriction. A mistaken decision can be repaired without abandoning a useful expectation. Useful disagreement can continue while harmful conduct receives an effective response.
 
-Handling and review require time, judgement and protection of sensitive information. A community that cannot supply them must narrow its promise or obtain the missing service. More elaborate procedure is worthwhile only where it improves the relevant decision and participation.
+Handling and review require time, judgement and protection of sensitive information. If provision falls short, tell people which protection or review remains available and who is responsible for pending cases. Use the agreed review terms to settle any proposed change to an outstanding case. More elaborate procedure is worthwhile only where it improves the relevant decision and participation.
 
 ### CB.8:10 - Rationale
 
@@ -1567,7 +2028,7 @@ Express consequential requirements in usable units and time windows. Qualified f
 
 Use [MA.1 (MA.1:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma14---solution) to obtain a missing resource-consumption and cost account. It connects outputs, preparation, attempts and rework to resources and to the applicable payments. Use [MA.2 (MA.2:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma24---solution) when supplied, used, reserved and unavailable capacity have been confused. Keep donated time visible as a constrained contribution. Express its monetary value only when the receiving comparison needs and can justify that valuation.
 
-Recover what is already committed elsewhere. [OCE.11 (OCE.11:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce114---solution) helps arrange overlap with continuing work; [OPS.5 (OPS.5:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops54---solution) supplies admission against the provider's actual commitments. Obtain those results from those who can change the work or its provision. A community schedule by itself cannot release a contributor from their other duties.
+Recover what is already committed elsewhere. [OCE.11 (OCE.11:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce114---solution) helps arrange overlap with continuing work; [OPS.5 (OPS.5:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops54---solution) guides the check of whether the proposed work fits the provider’s actual commitments. Apply the effective admission rule and obtain a decision from its holder when that rule requires one. An applicable schedule or a competent assessment can establish how much capacity remains. If an assignment must change, obtain the change under the governing terms from whoever can make it effective. A community schedule by itself cannot release a contributor from their other duties.
 
 Use enough detail to decide. A small group may need only the next session's tasks and contributors. A programme with staff, several locations or uncertain demand may need alternative schedules and a fuller account. Deepen a quantity when its plausible range changes the promise or the support decision.
 
@@ -1597,11 +2058,11 @@ Make sponsor influence legible. Agree who selects activities, who controls contr
 
 #### CB.9:4.5 - Make the arrangement operable and try a shortfall
 
-Obtain the allocations, access and practical support needed for the next activity. OCE.6 helps establish assignments and enabling relations; the receiving provider must accept work that depends on its resources. Check that each contributor can perform the part they have accepted.
+Obtain the allocations, access and practical support needed for the next activity. OCE.6 helps establish assignments and enabling relations; use a resource already allocated when the activity falls within the applicable terms and the resource is actually available. For a further commitment, obtain the decision that binds the provider. Check that the contributors can deliver together when the activity needs them.
 
 For a question about actual delivery, follow the relevant occurrence from preparation through the result the user receives. For a prospective service, trace who can claim each contribution, what can coincide or consume the same resources over time, and who can adjust the work. Establish that the allocation works with the information its decision-makers will have. Inspect an ordinary delivery when its performance can resolve an uncertainty.
 
-For a risk decision, examine the probable shortfall and its consequence. For a guarantee, include any permitted demand or loss of provision that could defeat the agreed response. Typical changes include a key person's absence, a delayed payment, a loss of access or demand above the agreed limit. Decide who will reduce, postpone or cancel the affected promise and how participants will learn that decision. A simple backup may be enough. If no backup is feasible, make the limit part of the offer.
+For a risk decision, examine the probable shortfall and its consequence. For a guarantee, include any permitted demand or loss of provision that could defeat the agreed response. Typical changes include a key person's absence, a delayed payment, a loss of access or demand above the agreed limit. Establish what participants can still claim after a shortfall. Identify any decision the agreement leaves open, who can make it and what notice is due. A simple backup may be enough. If no backup is feasible, make the limit part of the offer.
 
 Keep the response proportionate to the reliance. A casual discussion can be postponed; a promised professional service may need a qualified replacement and explicit settlement with its users. Ask the relevant owner for the needed arrangement before accepting that reliance.
 
@@ -1611,7 +2072,7 @@ At a useful interval, compare the accepted promise, delivered result, resource u
 
 Distinguish a shortfall in supply from a change in the contribution itself. More applicants may require admission or a smaller promise. A sponsor's new sales objective may require a new agreement. An activity with little practical value needs CB.10 and possibly CB.1; simply funding more of it may preserve the wrong offer.
 
-Revise the affected commitment with its holder and receiver. Obtain the replacement allocation, payment or reduced expectation and communicate it to those who rely on the old one. Record only what people need to act and later settle the arrangement.
+Read the terms to establish what remains due after the shortfall. An agreed event may already have changed the obligation. If the promised service is still owed, establish whether recovery or a permitted replacement can supply it. Where the agreement leaves a choice, identify who can make it and when. When further agreement is needed, obtain it from the parties whose obligations or claims will change. Tell those relying on the service what they can now expect, including any delivery still owed. Record only what people need to act and later settle the arrangement.
 
 Before an important support period ends, establish whether renewal is real, conditional or absent. Use CB.11 for continuation, transfer, separation or ending that changes the arrangement as a whole. Preserve useful resources and settle current commitments even when the future programme is reduced.
 
@@ -1659,7 +2120,7 @@ For an arrangement on which others will rely, establish the following at the det
 - Contribution terms, benefits and sponsor influence are understandable to the affected people.
 - Volunteers can decline or revise their contribution, and any dependable service has appropriate provision.
 - An ordinary use and a consequential shortfall have a workable response.
-- Actual burden and the end of the support period can change the promise before it becomes unsupported.
+- Does the arrangement give those who must act the information they need in time? If an agreed event determines the outcome, can those settling the case establish that event and give any notice due?
 
 The arrangement can support reliance when the contributions, permissions and terms hold. Its description makes those conditions inspectable. Delivery and later value require their own observations.
 
@@ -1670,7 +2131,7 @@ The arrangement can support reliance when the contributions, permissions and ter
 | Count a grant as complete provision | Recover the qualified work, access and timing that the money still needs to obtain. |
 | Treat donated time as unlimited | Agree a contribution and its limit with the person who will perform it. |
 | Promise every department a different benefit from one organiser | Reconcile the receiving results and provide the work each requires. |
-| Use gratitude to carry a continuing service deficit | Provide the missing work, reduce the service or end the unsupported promise. |
+| Use gratitude to carry a continuing service deficit | Obtain cover or establish what the agreement provides for when the service falls short. |
 | Count an allocated cost reduction as spendable cash | Obtain the actual capacity and payment consequences through the applicable MA and OPS methods. |
 | Accept a sponsor's new condition under members' old agreement | Return the changed offer and obtain the affected decisions. |
 | Keep a schedule by silently shifting the burden to the remaining volunteer | Apply the agreed reduction, replacement or postponement and revise the arrangement. |
@@ -1757,7 +2218,7 @@ Begin with the decision and what could settle it. A record or bound can answer a
 
 Recover the question with whoever will use the result. Continuing a monthly exchange, correcting an invitation, funding a guide and claiming reduced service cost require different evidence. Name the period and the change being considered, including leaving an adequate arrangement alone.
 
-Ask those affected what would count as useful and what would count as an unacceptable burden. Keep differences visible. A participant may value a dependable answer, an organiser a manageable workload, and a sponsor a competent workforce. A gain for one party can coexist with a loss for another.
+Establish whose benefit or burden the question concerns. An agreed service criterion and a complete register may settle how many members received a timely answer. Seek participants’ own accounts when their experience, judgement or preferences matter and the evidence leaves them open. Keep differences visible. A participant may value a dependable answer, an organiser a manageable workload, and a sponsor a competent workforce. A gain for one party can coexist with a loss for another.
 
 Distinguish the claims before selecting observations. Useful questions can concern experience and inclusion, relationships, access to a resource, ability to perform a practice, actual use, results in that use, or the provision and governance of the arrangement. Choose the question that matters to the receiving decision.
 
@@ -2013,7 +2474,7 @@ Construct alternatives that answer the change at hand. The following forms have 
 | Alternative | What must become true for it to work |
 | --- | --- |
 | Continue the present arrangement | Its useful purpose and the threatened provision remain or are restored. |
-| Reduce or change activities | A smaller or different promise has willing contributors, adequate support and understandable effects on current users. |
+| Reduce or change activities | The revised offer has willing contributors and adequate support. Any change to what a current user is owed takes effect under the applicable terms. |
 | Pause for a stated period or condition | People know which services stop, who handles current obligations and what decision will restart or end the pause. |
 | Transfer to another host | A willing capable receiver obtains the necessary access, authority, resources and means of work. |
 | Separate into different arrangements | Each group can operate its chosen contribution, and any remaining shared resource or mandate has workable terms. |
@@ -2021,7 +2482,7 @@ Construct alternatives that answer the change at hand. The following forms have 
 
 Compare benefit, burden, timing and transition loss with the people affected. Include retaining the arrangement when its difficulty can be repaired. Include ending when no worthwhile and feasible continuation is available. Growth, retention of every participant and a larger institution are not universal completion conditions.
 
-Separate a promising alternative from a provided one. A person interested in taking over may still lack time, capability or resource permission. Use CB.7 to develop willing organising work and CB.9 to obtain support. If the needed contribution cannot be provided before the old one ends, reduce or suspend the dependent promise.
+Separate a promising alternative from a provided one. A person interested in taking over may still lack time, capability or resource permission. Use CB.7 to develop willing organising work and CB.9 to obtain support. If the needed support ends, revise what you can offer and tell people relying on it. For an existing commitment, establish what the parties can still deliver and use the terms of the agreement to settle any change.
 
 [ECO.9 (ECO.9:4)](https://github.com/ailev/FPF/blob/main/DPFs/ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco94---solution) develops a change to economic rules through the practices people can actually perform, including entry, exit, transition burdens and wider dependencies. Use it when those rules are the obstacle. [OCE.14 (OCE.14:4)](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce144---solution) supplies a needed organisational revision.
 
@@ -2029,11 +2490,11 @@ When the effect is uncertain and reversal is practical, try a bounded continuati
 
 #### CB.11:4.4 - Obtain the decision and prepare its practical consequences
 
-For each required decision, identify who has authority to make it. Obtain the resource owner's access decision, the successor's agreement and the community decision where one is required. Keep objections and accepted losses visible through CB.13. A departing volunteer may state the end of their own contribution while others decide how to replace it.
+For each required decision, identify who has authority to make it. Establish which access rights, assignments and community decisions already take effect under the arrangement. Obtain any further decision from its authorised holder under the applicable decision rule. Keep objections and accepted losses visible through CB.13. A departing volunteer may state the end of their own contribution while others decide how to replace it.
 
 Translate the chosen alternative into what affected people need to do. Name the ending and starting dates, the remaining activities, how to reach the new receiver, which promises cease and where unfinished matters will go. Explain a change before users continue relying on the old offer.
 
-Agree the handover work and its limit with both the departing and receiving contributors. Include the time needed to explain an unusual case, obtain access and practise a consequential operation. CB.7 and C.36.RP help obtain capability where it is missing; a title or a folder transfer cannot supply it.
+Work back from what the successor must receive or do. Authority, keys and material can pass under a standing arrangement even if the former custodian is unavailable. When the transition needs someone’s explanation, permission or work, establish how and when they can provide it. CB.7 and C.36.RP can help a successor develop a missing capability.
 
 Recover rights and permissions for the material that will move. Public instructions, contributed examples, private discussions and contact details can have different permitted uses. Obtain the relevant permission or leave the restricted material with an appropriate existing receiver. A useful summary can sometimes carry a lesson without carrying the personal account.
 
@@ -2136,7 +2597,7 @@ A first use can establish a particular performance. For a transfer of responsibi
 | --- | --- |
 | Keep the founder's preferred format because it once worked | Recover current uses and compare feasible arrangements with affected people. |
 | Claim that relationships will survive loss of the platform | Obtain willing contact and activity arrangements and observe their use. |
-| Name a successor without providing time, access or capability | Establish and try the contributions their receiving work needs. |
+| Name a successor without providing time, access or capability | Establish what the successor needs at the agreed transfer. Try the work when a demonstration is due or an unresolved capability matters to the decision. |
 | Copy every discussion and contact into a new space | Recover permitted uses and transfer only what the receiving arrangement may use. |
 | Treat separation as failure while keeping an unresolved common resource | Allow different purposes and provide terms for the dependency that remains shared. |
 | Preserve every old document as current guidance | Retain useful explanations with their conditions and distinguish an archive from maintained support. |
@@ -2331,7 +2792,7 @@ The repairer instead needs an easy-to-find request route, a permitted way to pre
 
 The repairer does not visit on days when no such question occurs. When a suitable case does arise, they use the route. For a later case needing an urgent response, the repairer uses the accountable service. The arrangement has improved access to help without adopting a daily habit as its objective.
 
-If no one can answer the relevant class of question, the organiser changes the promised scope.
+If no one can answer that class of question, the organiser tells the repairer what help is available and checks what the service still owes for an accepted request.
 
 #### CB.12:5.3 - A changed schedule interrupts completion
 
@@ -2385,7 +2846,7 @@ A feasible first episode is enough to try the arrangement. A claim about automat
 | Choose daily participation before identifying the recurring need | Identify when the need arises and consider a simple accessible route. |
 | Treat every missed action as weak motivation | Distinguish absent opportunity, unnoticed occasion, unavailable conditions and an unwanted result. |
 | Make starting easy but leave completion unsupported | Obtain the necessary material, time, method and receiving response. |
-| Increase reminders when nobody can supply the promised help | Repair provision or change the promise. |
+| Increase reminders when nobody can supply the promised help | Obtain support or settle the outstanding request under its terms. |
 | Report visits or a streak as a formed habit | Preserve the occurrence claim and obtain an appropriate basis for automaticity if it matters. |
 | Withdraw a useful support merely to prove independence | Test only the condition the receiving use needs, with agreement and an adequate fallback. |
 | Keep a person returning because they have already invested effort | Preserve useful access and make a new choice from current value and burden. |
@@ -2553,7 +3014,7 @@ Present the resulting proposal and its consequences to those who can adopt it un
 
 If this is the first limited voluntary agreement, make acceptance and its boundary explicit. Provide a way to decline. Record whose activity and contributions it governs and what happens to a person who leaves. Leave external obligations with their holders. A discussion of a proposal is not its adoption.
 
-For a commission to introduce the arrangement, complete the required appointment or acceptance, provide access, obtain the promised resource contribution and tell participants where decisions and challenges go. Use OCE.6 for assignments and enabling relations when needed. A person can be selected while an essential condition remains unavailable; retain that distinction and reduce the dependent promise.
+For a commission to introduce the arrangement, complete the required appointment or acceptance, provide access, obtain the promised resource contribution and tell participants where decisions and challenges go. Use OCE.6 for assignments and enabling relations when needed. A person can be selected while an essential condition remains unavailable; tell users which service is available and refer any proposed change in their entitlement to whoever has the mandate to decide it.
 
 Keep the usable rule and current appointments discoverable. A short agreement can suffice for a small joint activity. A larger association may need its established constitutional and decision records. Use the existing form that preserves the needed scope, term, result and amendment route.
 
@@ -2658,7 +3119,7 @@ A small voluntary agreement can answer these questions briefly. A stronger insti
 | Give local groups autonomy while retaining every usable decision centrally. | Allocate specific subjects and provide the means to act on them. |
 | Adopt a vote rule without eligibility, notice or a way to handle no result. | Complete the procedure around a concrete ordinary case and a dispute. |
 | Extend a small team's decision protocol to everyone attending a community activity. | Obtain the actual adoption and mandate, or choose a procedure whose participation terms the affected people can accept. |
-| Let the deciding body be the sole judge of every challenge to its own mandate. | Establish an alternate or return to the people who can constitute the mandate. |
+| Let the deciding body be the sole judge of every challenge to its own mandate. | Establish an alternate or take the challenge to the holders entitled to constitute or review the mandate. |
 | Treat an attractive revision as effective after a term has expired. | Preserve the proposal and obtain a current authorised disposition. |
 | Require a governing council for all carriers of a practice. | Identify any decision the users need to make jointly; retain independent use where no such decision is needed. |
 
@@ -2840,7 +3301,7 @@ Invite reports that can change the advice: an unlike case, missing input, succes
 
 Revisit the affected entry when evidence, tools, practice conditions or available support change. Preserve an older variant if another use still needs it. Retire or qualify misleading guidance and inform the people known to rely on the affected claim.
 
-If no one can maintain a resource that requires continued support, reduce its promise, obtain a successor or withdraw that use through CB.11. A small resource with a clear limit may remain useful; an unsupported promise of ongoing advice will not.
+If no one can maintain a resource that requires continued support, look for another maintainer or use CB.11 to settle how that use ends and which obligations survive. A small resource with a clear limit may remain useful; an unsupported promise of ongoing advice will not.
 
 ### CB.14:5 - Archetypal Grounding
 
@@ -3062,7 +3523,7 @@ Check what the recipient can do with the result. Can the recipient act on the re
 
 Do not turn one observation into an unearned competence or effectiveness conclusion. A visitor may understand a practice without being able to perform it. HCD can supply preparation when a person needs to learn the practice, while A.3.1.FT can qualify a method's fit or transfer. Keep that further result separate from the successful visit.
 
-When the action fails, return the failure to the relevant part of the arrangement. Repair an unclear request, obtain a missing decision or stop the unworkable promise. Use CB.8 if conduct prevents the exchange; a legitimate difference in professional judgement belongs to the subject question.
+When the action fails, return the failure to the relevant part of the arrangement. Repair an unclear request or obtain a missing decision. Where delivery has failed, establish what each participating practice is still owed. Use CB.8 if conduct prevents the exchange; a legitimate difference in professional judgement belongs to the subject question.
 
 #### CB.15:4.6 - Return the contribution to both practices
 
@@ -3072,7 +3533,7 @@ For a new shared instruction or practice contribution, use CB.14 to obtain quali
 
 Where representatives took part, return the result to their groups and distinguish observations, proposals and agreed commitments. The account should allow those groups to correct a mistaken interpretation or decide whether to support further work.
 
-Make the next contact usable when continued exchange is wanted: who can answer which question, by what route and within what realistic availability. Reduce the promise if it depends on a single overloaded person.
+Make the next contact usable when continued exchange is wanted: who can answer which question, by what route and within what realistic availability. When one overloaded person is the only contact, arrange cover or agree what availability the two groups can rely on.
 
 #### CB.15:4.7 - Choose a proportionate continuation
 
@@ -3142,7 +3603,7 @@ An unexplained referral failure or a promising contrast is enough to recognise t
 
 | Failure in practice | Repair |
 | --- | --- |
-| Begin with a broad partnership agreement while the shared work is unclear. | Find one contribution both sides can use and try it under a small commitment. |
+| Begin with a broad partnership agreement while the shared work is unclear. | Identify the result that gives the practices a reason to work together. Show what each could supply, how their work would fit and what each intended recipient could receive. A feasible proposal can complete a design request. If a trial is needed, agree its purpose, permissions and return with those involved. |
 | Use a common word as evidence of common practice. | Compare its meaning and consequence in each side's actual case. |
 | Resolve a resource conflict by rewriting terminology. | Return the allocation or commitment question to its owner. |
 | Fill a visit with presentations that could happen anywhere. | Arrange practitioner-guided access to the work and questions that need situated observation. |
@@ -3477,7 +3938,7 @@ Through CB.5, the organiser prepares a short case clinic with a capable contribu
 
 Under CB.9, the provider assigns a qualified employee to the thirty-minute clinic every other week and supplies the moderator's preparation time. Volunteers choose whether to contribute examples. The provider obtains a separate agreement before treating an occasional contribution as scheduled production work.
 
-The customer then wants to construct these configurations independently. With the HCD methods, the learning provider supplies a changed task, practice and feedback. The provider supplies the changed project conditions and the receiving teams’ requirements. Before seeing a worked configuration, the learner determines how to select records, which recipients can receive them, when to resolve membership and what to do with a missing project. The provider assesses the learner’s choices and grounds against the promised digests. One attempt succeeds with a hint, so the provider arranges another attempt before judging independent performance. The earlier clinic answer remains useful help, while this work addresses the person's capability.
+The customer then wants to construct these configurations independently. The clinic showed that they could test and correct a supplied configuration. It left open whether they could choose the rule. Suitable earlier work could answer that question. In this case the learning provider offers a task with different project conditions and supplies the receiving teams’ requirements. Before seeing a worked configuration, the learner determines how to select records, which recipients can receive them, when to resolve membership and what to do with a missing project. The provider assesses the learner’s choices and grounds against the promised digests. One attempt succeeds with a hint, so the provider arranges another attempt before judging independent performance. The earlier clinic answer remains useful help, while this work addresses the person's capability.
 
 Using CB.10, the organiser follows the separate returns. The customer's report leads to a template that makes the project-specific field explicit. The learning provider uses the observed attempts for its bounded capability judgement. A later commercial inquiry would need suitable grounds to explain subscription retention; clinic activity and favourable stories alone do not settle that explanation.
 
@@ -3491,7 +3952,7 @@ A voluntary community brings together practitioners who want to become better at
 
 Use [CB.1](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb1---choose-a-useful-cultural-or-community-contribution) to ask what each route should supply. A participant with a settled question may need only the existing explanation. Another wants a qualified specialist answer that the peer exchange cannot promise. A third wants help forming a next problem after a successful transition. Direct them to the contribution they need, including an external subject provider where necessary. Membership is not a condition for using a public resource.
 
-For a first shared undertaking, two participants offer permitted contrasting cases about obtaining and interpreting expert advice. Use [CB.15](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb15---connect-practices-through-a-useful-joint-contribution) to agree the joint work and useful return to each practice. Through [CB.13](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb13---establish-a-workable-mandate-for-shared-decisions), the participants give a small organising group a mandate for this activity and its shared resource; that mandate does not let the group commit their employers or speak for all practitioners. Use [CB.9](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb9---provide-for-community-work-and-agree-its-terms) to obtain the contributors' time for preparation, participation and follow-up. A promised response that exceeds willing capacity must be narrowed or separately provided.
+For a first shared undertaking, two participants offer permitted contrasting cases about obtaining and interpreting expert advice. Use [CB.15](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb15---connect-practices-through-a-useful-joint-contribution) to agree the joint work and useful return to each practice. Through [CB.13](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb13---establish-a-workable-mandate-for-shared-decisions), the participants give a small organising group a mandate for this activity and its shared resource; that mandate does not let the group commit their employers or speak for all practitioners. Use [CB.9](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb9---provide-for-community-work-and-agree-its-terms) to obtain the contributors' time for preparation, participation and follow-up. If their time falls short, the group can seek another provider where substitution would still deliver the agreed result. Before changing what it offers, it checks what the participants are still owed and which decisions their mandate leaves to the group.
 
 During the exchange, one participant reconstructs why a specialist's conclusion applied to one configuration and not another. A second participant needs further subject knowledge. The community returns that bounded question to a competent provider. Another participant understands the distinction but needs practice applying it under pressure; the human-development contribution through [HCD.6](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd6---design-representative-practice-tasks) and [HCD.9](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd9---perform-deliberate-practice-with-feedback) remains separate from the intellectual answer.
 
@@ -3649,7 +4110,7 @@ The financial relations of corporate activity and methods for valuing investment
 
 The connected cases below follow a financial question through the results it needs: dated cash into funding and execution, the value of an acquired interest into a transaction comparison, and a changed receipt into a treasury response. Enter where the missing result lies and reuse adequate supplied accounts. The short project-value example at the end also shows where a direct calculation can finish.
 
-These are constructed examples. Use the Table of Contents for a known PatternID or another financial question. When working with a colleague or assistant, describe the payment, investment or exposure and the answer you need in ordinary language.
+These are constructed examples. Use the Table of Contents for a known PatternID or another financial question. When entrusting work to a colleague or service, describe the payment, investment or exposure and what you need to decide. An authorized service may calculate a draw or carry out a payment. A valuation engagement may require the appointed valuer’s own judgement. Use the terms and actual capabilities to decide which work can be supplied by someone else.
 
 ### FIN-E1 - A profitable order leaves a day-7 cash gap
 
@@ -4038,7 +4499,7 @@ FIN.2–FIN.23 supply the selected financial answers. [FPF C.11][CHOICE] helps c
 
 ### FIN.2:0 - Use this when
 
-A payment is approaching and a bank balance, profit figure or unused credit limit does not yet tell you whether the corporation can pay. Start with the money and commitments at the relevant dates; obtain a dated funding requirement before selecting a response. A sufficient existing cash forecast can be used directly.
+Use this method to establish whether the named payer can meet an obligation by its due time, how much funding it needs, or whether a proposed arrangement covers the payments in the commission. Use an adequate dated account or bound directly. If a response is wanted, identify which dated condition it must change.
 
 ### FIN.2:1 - Problem frame
 
@@ -4054,12 +4515,12 @@ Protect payment continuity without keeping unnecessary idle cash. Retain decisio
 
 ### FIN.2:4 - Solution
 
-1. Choose the paying entity, currencies, payment dates and minimum usable cash required at each date. Include the whole baseline of other receipts and payments. Use daily or intraday intervals around tight dates, even when the remaining horizon is monthly.
+1. Fix the payer, currency, deadline and any required reserve. For example, suppose a payment of 100 is due and at most 80 can be available for it after other obligations and the reserve, even with every feasible combination of timely receipts and funding. The payment is uncovered by at least 20. This bound settles coverage. To determine the exact shortfall or compare arrangements, recover the material balances and flows at the times where they affect the answer. Use the following timeline where those details matter.
 2. Reconcile opening bank and cash balances to the usable amount: remove restricted, pledged, trapped or unsettled amounts as their terms require. Identify an intercompany transfer by its source, permitted route, cost and earliest usable time; common ownership alone supplies none of these.
-3. Place material operating payments, collections, taxes, debt service, investments and distributions on the timeline. Distinguish agreed dates from expectations. Keep alternative collection or draw assumptions as scenarios; do not add a hoped-for receipt to a committed one.
+3. Place material operating payments, collections, taxes, debt service, investments and distributions in the scenarios where they occur. Where a customer order, its invoice and settlement describe the same incoming amount, trace it to a single receipt at the time it becomes usable. Two possible settlement dates for the same amount are alternatives. Two distinct receipts can both enter the account if they can arrive together under the conditions assumed. A right to payment establishes what is due. Evidence of collection or of expected settlement supports its use in the corresponding account.
 4. For each facility, establish the remaining commitment, borrower, currency, expiry, draw conditions, notice period, cutoff, collateral and fees. Count a draw as available only on the scenario whose conditions support it. A revocable indicative line contributes a possible funding alternative, not current cash.
 5. Calculate each closing balance as opening usable cash plus usable inflows minus payments. For a required reserve, funding need at a date is the positive amount by which the pre-funding balance falls below that reserve. Solve for the gross draw when fees are withheld; include later interest and repayment.
-6. Recalculate the whole timeline with the proposed response. A draw that cures today's gap can create a larger maturity gap. Return the amounts, dates, conditions and affected commitments. Use FIN.3 for working-capital alternatives, FIN.10 for financing terms, or FIN.15 for a selected permitted treasury action.
+6. When a response is requested, recalculate the affected dates under its actual terms. For a series of payments, carry the balances forward through later requirements, fees and repayments. A draw that cures today’s gap can create a maturity gap. Return the amounts, dates and conditions that settle the question. Use FIN.3 for working-capital alternatives, FIN.10 for financing terms or FIN.15 for a selected permitted treasury action.
 
 Stop when the decision-maker can identify a funded path, an uncovered payment or the condition on which funding depends. If the right to money or the contract's event behavior is unclear, obtain that specific account through [FDM.1 through FDM.3][FDM]. If profit and cash disagree materially, use FIN.4 and the applicable [MA.4][MA] reconciliation.
 
@@ -4116,7 +4577,7 @@ Compare the cost of holding or arranging protection with the consequences it pre
 #### FIN.2:4.5 - Change the attainable plan and keep the return visible
 
 
-If the account fails, construct a remedy that changes a dated receipt, payment or available financing action. Accelerating a customer payment has a price and requires acceptance. Extending a supplier term changes an obligation only when the arrangement permits it. Reducing inventory may undermine delivery and hence later receipts. FIN.3 compares these operating terms; FIN.10 constructs or compares finance; FIN.12 identifies restrictions and remedies. When another entity's cash could help but no adequate transfer or support exists, FIN.23 constructs that financial relation and tests both entities' needs. Carry the resulting receipts, payments and availability conditions back to the same account before relying on the repair.
+If the commission is to remedy a shortfall, construct an obtainable change in a dated receipt, payment or financing action. For earlier collection, check the applicable terms. An existing agreement may give the corporation a right to call for earlier payment at a stated cost or free of charge. For newly negotiated terms, establish the customer’s agreement and any discount or fee. In either case the funding plan needs grounds for when usable cash will arrive. Extending a supplier term changes an obligation only when the arrangement permits it. Reducing inventory may undermine delivery and hence later receipts. FIN.3 compares these operating terms; FIN.10 constructs or compares finance; FIN.12 identifies restrictions and remedies. When another entity's cash could help but no adequate transfer or support exists, FIN.23 constructs that financial relation and tests both entities' needs. Carry the resulting receipts, payments and availability conditions back to the same account before relying on the repair.
 
 Allow for the time needed to execute each remedy. Check whether an asset sale can settle before payroll, a lender’s conditions can be met by the draw cutoff and any required consent has been granted. If authorized sources cannot cover an obligation at its due date, report the shortfall at the precision the decision requires. An upper bound on obtainable money below the payment due establishes insufficiency. FIN.22 becomes relevant when the commission includes finding a recovery route beyond ordinary adjustments.
 
@@ -4191,7 +4652,7 @@ Using profit as payment capacity hides noncash items and timing; recover the cas
 
 ### FIN.2:9 - Consequences
 
-The result identifies the amount and date that a response must cover and the conditions under which it works. Finer timing and conditional flows add forecasting effort, so retain only detail that can change payment, reserve or funding advice.
+The result can establish coverage, a bound on the shortfall or the amounts and dates a funding response must cover. Use the precision the conclusion requires. A series of payments can depend on an early draw and its later repayment.
 
 ### FIN.2:10 - Architectural Rationale
 
@@ -4894,11 +5355,11 @@ FIN.4 provides missing projections and accounting bridges; FIN.6 constructs the 
 
 ### FIN.7:0 - Use this when
 
-A decision needs the value of an asset, operating enterprise or ownership interest at a stated date. Identify what is being valued and choose methods that answer that purpose. A qualified supplied valuation can be used without recreating it.
+A decision needs the value of an asset, operating enterprise or ownership interest at a stated date. Identify the interest and the purpose of the valuation. A qualified supplied valuation may already answer the question. If a new valuation is commissioned, establish who is to develop it and which inputs may be reused. Where an independent judgement by a specified valuer is required, obtain that valuer’s judgement. If you hold that appointment, perform the work reserved to you under the terms of the engagement.
 
 ### FIN.7:1 - Problem frame
 
-An income valuation requires familiarity with present value and required returns; market and asset approaches require comparable or asset-value evidence and the relevant adjustments. Obtain any additional expertise your chosen approach requires, or use an adequate supplied valuation.
+An income valuation requires familiarity with present value and required returns; market and asset approaches require comparable or asset-value evidence and the relevant adjustments. Choose an approach suited to the purpose and any applicable requirements. Obtain additional expertise where needed. An existing valuation can supply the result or the inputs that the engagement permits you to use.
 
 
 The object is a value estimate for an identified interest under a stated premise and purpose. Operating enterprise value, equity value, transaction price and book amount can concern related objects while answering different questions.
@@ -5286,7 +5747,7 @@ Start with the corporation's choice and the work or service it must accomplish. 
 
 Identify which whole alternatives the question asks you to compare and what would exclude others. To admit one package, its own fit to the conditions can suffice. To establish an optimum, a bound can rule out entire classes of alternatives. Projects may be independent, mutually exclusive, complementary or prerequisites for later work. Two projects using the same site can exclude each other; a shared facility can make the combined cost lower than the sum; a first stage can create a later choice. FIN.8 can supply its value when the comparison depends on it.
 
-Recover the baseline used by each valuation. If two projects each count the full benefit of replacing the same old process, adding their NPVs double counts that improvement. If one project presumes that another has already paid for a facility, its apparent standalone value belongs to a different alternative. Rebuild the whole cash account or adjust the contributions explicitly before comparison. FIN.6 supplies the incremental cash calculation. Here the analyst decides which complete alternatives and combinations to compare.
+Recover the baseline used by each valuation. If two projects each count the full benefit of replacing the same old process, adding their NPVs double counts that improvement. If one project presumes that another has already paid for a facility, its apparent standalone value belongs to a different alternative. Rebuild the whole cash account or adjust the contributions explicitly before comparison. FIN.6 supplies the incremental cash calculation. Use alternatives already specified by the decision holder. When their construction or selection is entrusted to the analyst, identify the complete alternatives and combinations needed for the decision and explain their selection. Finding a shared cost in two specified variants is the analyst’s contribution even when the decision holder chose the variants.
 
 A resource shortage can be a genuine external limit or a chosen internal budget. If the budget can be changed, compare the obtainable financing or additional resource with the gain it enables and the costs it creates. Do not silently relax a binding limit because the projects have positive NPV, and do not treat a discretionary budget as an immutable physical fact. Use FIN.10–FIN.12 to establish obtainable financing that could change the available set.
 
@@ -5872,7 +6333,7 @@ Preserve access and flexibility while avoiding unnecessary idle capacity or expe
 
 A covenant is a condition of a financing agreement, with a defined subject, calculation, test time and consequence. Recover the applicable signed terms, amendments and relevant consents. Identify who must satisfy it and which entities, assets or obligations enter the calculation. FDM.3 supplies the event logic, while FDM.1–FDM.2 supply positions and group boundaries. A public description of a typical covenant cannot establish the corporation's obligation.
 
-Translate the rule into the quantities needed for its test. Contractual debt may include or exclude leases, guarantees, subordinated amounts or cash netting. Contractual earnings may use a trailing period, permitted adjustments, caps or a prescribed acquisition treatment. Recover those definitions and reconcile them to the accounts; do not substitute a familiar ratio label. If a term is disputed, retain the alternative interpretations or obtain the responsible specialist's answer before relying on one.
+Translate the rule into the quantities needed for its test. Contractual debt may include or exclude leases, guarantees, subordinated amounts or cash netting. Contractual earnings may use a trailing period, permitted adjustments, caps or a prescribed acquisition treatment. Recover those definitions and reconcile them to the accounts; do not substitute a familiar ratio label. If a term is disputed, retain the alternatives the evidence leaves open. Apply a qualified interpretation that settles the question within its scope. Obtain a determination from the designated holder where the terms or the assignment require that decision.
 
 Distinguish a condition tested periodically from one triggered by a proposed action, and a condition that becomes active only after a stated utilization or other event. A borrower can pass its last quarter-end test yet be unable to draw, acquire or distribute today. Conversely, a projected future breach is not the same as an existing breach. Record the relevant test dates, information cutoffs, certification, notice and remedy dates because they determine when an action remains possible.
 
@@ -6339,7 +6800,7 @@ The [World Bank's 2022 workout toolkit][WB-WORKOUT], especially its financial-mo
 
 ### FIN.22:12 - Relations
 
-FIN.2 establishes cash urgency, FIN.7 supports route-specific values, FIN.10–FIN.12 supply financing and covenant facts, and FIN.16 returns conditional advice. Use [FDM][FDM] to identify the parties, positions and conditional events in the financial model. If rights are disputed, compare routes conditionally and establish the applicable treatment with the competent authority before relying on one as enforceable. The responsible parties use the applicable restructuring and legal methods to negotiate or conduct a proceeding.
+FIN.2 establishes cash urgency, FIN.7 supports route-specific values, FIN.10–FIN.12 supply financing and covenant facts, and FIN.16 returns conditional advice. Use [FDM][FDM] to identify the parties, positions and conditional events in the financial model. If rights are disputed, compare routes conditionally. Before relying on enforceability, establish the applicable treatment on adequate legal grounds. Obtain a decision from the competent authority where the operative process requires it. The responsible parties use the applicable restructuring and legal methods to negotiate or conduct a proceeding.
 
 ### FIN.22:End
 
@@ -7029,7 +7490,7 @@ Netting also needs its actual scope. Two trades that offset economically may sti
 
 After submission, observe the stages needed to establish the promised result. Match accepted terms with confirmations, expected cash movements with bank or settlement evidence, and those movements with the affected obligation. Verify amount, currency, party, date and charges at the relevant scope. A payer debit may support “cash left this account”; it supports “the creditor received the required amount” only with sufficient evidence under the applicable payment rule.
 
-Reconcile discrepancies while their consequence can still be limited. A different effective date may explain a timing difference. A fee or partial allocation may explain an amount difference. An unexplained transaction requires investigation even when recorded in a statement. Retain the supported cash movement and the unresolved cause, then correct the responsible account or instruction when the cause is established.
+Reconcile discrepancies while their consequence can still be limited. A different effective date may explain a timing difference. A fee or partial allocation may explain an amount difference. An unexplained transaction requires investigation even when recorded in a statement. Retain the supported cash movement and any unresolved cause. When the discrepancy is established, correct the account or instruction if that is your responsibility. Otherwise give the commissioned recipient the finding and its consequence, and follow any applicable notice or recovery procedure.
 
 
 
@@ -7181,7 +7642,7 @@ When the financial results are adequate, the six steps in §4.1 can suffice. Sec
 #### FIN.16:4.1 - Short working route
 
 
-1. Recover the receiver's actual question and available choices. Use FIN.1 or [FPF C.11.DUA][DUA] if the intended use of advice is unclear.
+1. Recover the recipient’s question, the work the advice is to support and the choices still open to the people or bodies entitled to make them. Use FIN.1 or [FPF C.11.DUA][DUA] if the intended use of advice is unclear.
 2. Select the material completed financial results and reconcile their shared conditions. Include the recommended action, expected consequence, relevant alternative and any constraint that could change the preference.
 3. Distinguish established facts, model assumptions and unresolved conditions. Retain disagreement when a different value or perspective changes the choice. Do not present an average of incompatible conclusions as consensus.
 4. State a specific information need only when its answer can change the receiving action or warranted reliance. Compare the whole burden, delay and displaced work with the obtainable gain; a supported conditional recommendation may be enough.
@@ -7193,9 +7654,9 @@ When the financial results are adequate, the six steps in §4.1 can suffice. Sec
 #### FIN.16:4.2 - Build the recommendation around an available decision
 
 
-Start with the action the receiver can still change and the time at which the answer is needed. “Assess the investment” can mean choosing whether to bid, setting a maximum price, arranging finance for an agreed purchase or deciding whether to abandon it. Those questions can share a valuation while requiring different advice. Establish the actual alternatives with the receiver. Include continuing the feasible baseline and any smaller, later or conditional action that could meet the need. An already binding payment remains an obligation in every alternative unless an attainable amendment changes it.
+Establish what decision or other work the advice must inform and when the recipient needs the answer. “Assess the investment” can mean choosing whether to bid, setting a maximum price, arranging finance for an agreed purchase or deciding whether to abandon it. Those questions can share a valuation while requiring different advice. Recover the available alternatives from the commission, the applicable terms and the circumstances. Consult the receiver when their choice, information or assent is needed. Include continuing the feasible baseline and any smaller, later or conditional action that could meet the need. An already binding payment remains an obligation in every alternative unless an attainable amendment changes it.
 
-Recover whose financial consequence governs the recommendation. A gain to an acquiring corporation, a gain to its existing shareholders and a gain to the combined business can differ. So can the interests of a subsidiary and its parent when money cannot move freely between them. State the relevant perspective and retain another claimant's consequence when it changes consent, feasibility or the selected criterion. FIN.1 supplies the fuller framing when that question is unresolved. A recommendation can identify a conflict between objectives and return that particular choice to the receiver.
+Recover whose financial consequence governs the recommendation. A gain to an acquiring corporation, a gain to its existing shareholders and a gain to the combined business can differ. So can the interests of a subsidiary and its parent when money cannot move freely between them. State the relevant perspective and retain another claimant's consequence when it changes consent, feasibility or the selected criterion. FIN.1 supplies the fuller framing when that question is unresolved. If a recommendation depends on an unresolved preference, state the alternatives it supports and who can settle the choice. Give that conditional advice to the commissioned recipient. Obtain a decision when doing so is part of the undertaking.
 
 The decision deadline determines useful detail. Before a nonrefundable deposit, the receiver needs the conditions that could make the commitment unacceptable. After the deposit has been paid, the advice compares the remaining continuations and their consequences. An investigation that finishes after the commitment can still improve later work, but it cannot be presented as information available for this decision. Identify what can be decided now and which later choice will use the next result.
 
@@ -7269,7 +7730,7 @@ Before returning the advice, read it as the receiver: what would I do, with what
 #### FIN.16:4.8 - Carry the advice to its proper stopping point
 
 
-Return the recommendation to the recipient who needs it for a decision or ongoing work. If the recipient chooses an alternative, preserve the chosen premises in the receiving financial work and pass the needed terms to its performer. Advice, authorization, instruction and observed financial effect have different completion conditions. The adviser should not report a successful transaction merely because the recommendation was accepted.
+Return the recommendation to the recipient who needs it for a decision or ongoing work. A confidential opinion may finish with its delivery. If the work entrusted to you includes implementation, carry out your part and give other authorized performers the inputs they need in time. Give any required notice to its designated recipient at the time the duty specifies. Advice, authorization, instruction and observed financial effect have different completion conditions. The adviser should not report a successful transaction merely because the recommendation was accepted.
 
 A rejected recommendation can still contain useful analysis. Recover which assumption, objective or constraint drove the different choice before treating it as a calculation failure. Conversely, acceptance is not evidence that the recommendation was financially sound. Later outcomes can inform FIN.17 or FIN.18, with the information available at the original decision kept distinct from hindsight.
 
@@ -7458,7 +7919,7 @@ If a check fails, distinguish an implementation error, an inadequate method and 
 #### FIN.17:4.7 - Replace stale reliance as well as the model
 
 
-Give the receiver the changed result, its effective basis and the consequence for the earlier instruction or recommendation. Identify the previous result that is no longer adequate where coexistence could cause action on obsolete grounds. An updated workbook stored elsewhere does not repair a payment request or investment memo still using the old amount. Update the account that uses the result or tell its owner what needs to change.
+Give the receiver the changed result, its effective basis and the consequence for the earlier instruction or recommendation. Identify the previous result that is no longer adequate where coexistence could cause action on obsolete grounds. An updated workbook stored elsewhere does not repair a payment request or investment memo still using the old amount. For an assessment, return the discrepancy and identify which dependent use it affects. Update the account, inform its holder or carry out a recovery when that work is entrusted to you or a standing duty requires it.
 
 When a transaction is already committed, the refresh must start from that commitment. The updated result can support a proposed amendment, a plan to fund the remaining duty or a different future action. Replacing a forecast leaves the contract in force on its existing terms. Separate the instruction that can still be withdrawn from the financial effect that has already occurred. FIN.15 supplies execution and recovery; FIN.14 handles a changed protection arrangement.
 
@@ -7513,7 +7974,7 @@ A convenient new datum can be adopted before its meaning or reliability is under
 
 ### FIN.17:7 - Conformance Checklist
 
-Is the changed fact distinguished from the financial event or agreement it describes? Are all action-changing dependent results updated, and unaffected results retained? Does the return name the actual updated object or a specific no-update reason? Is any ongoing observation justified by continuing use?
+Is the changed fact distinguished from the financial event or agreement it describes? Does the return identify the affected uses and distinguish the reported consequence from any correction actually made? For each revision or notice entrusted to this performer, what establishes its completion or what obligation remains open? Are unaffected results still usable? Is any ongoing observation justified by continuing use?
 
 ### FIN.17:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -7574,8 +8035,8 @@ With adequate financial grounds, the six steps in §4.1 can suffice. Sections 4.
 2. Compare variants that differ in how they produce the financial result, including continued use or a smaller repair. Recover the relevant current professional or research contribution and its conditions; a task syllabus establishes repertoire, not method effectiveness.
 3. Choose a comparison appropriate to the claim. For forecasting, use information available at the forecast date and periods withheld from method selection when estimating predictive performance. Include the errors that change cash or action, not only an aggregate fit measure. For valuation or exposure, compare assumptions, limiting cases and decision reversals on the relevant objects.
 4. Include implementation, data, explanation, review, runtime and participant burdens. If a trial could improve the choice or the evidence for relying on it, compare what it could add to available evidence with its whole cost and delay using [FPF C.11.DUA][DUA] as needed.
-5. Select the method, qualify its narrower use, propose a bounded trial or continue the supported method. Preserve unresolved claims.
-6. If a change is selected, make it usable in the finance procedure and explain when to reopen it. FIN.17 updates the affected models; FIN.20 addresses transmission and continued use when those become the problem.
+5. Return the comparison or recommendation within its supported conditions. If choosing the method is part of your remit, select it for those uses, propose a bounded trial or continue the existing method. Preserve unresolved claims.
+6. When implementation is entrusted to you, make the adopted change usable in the finance procedure and explain when to reopen it. FIN.17 updates the affected models; FIN.20 addresses transmission and continued use when those become the problem.
 
 
 
@@ -7664,7 +8125,7 @@ A useful trial can end in adopting a narrower use, retaining the incumbent, repa
 #### FIN.18:4.8 - Make the selected method an obtainable way of working
 
 
-State the chosen operation, the uses it supports and the conditions that would make it unsuitable. Give the inputs, preparation, judgement and tool support the performer needs. If the method changes, update the working procedure and use FIN.17 for the financial results affected. A new model in an unused folder is not an implemented finance method.
+In the assessment, state which operation the evidence supports, its suitable uses and the conditions that would make it unsuitable. Give the inputs, preparation, judgement and tool support the performer needs. If the adopted change is yours to implement, update the working procedure and use FIN.17 for the financial results affected. A new model in an unused folder is not an implemented finance method.
 
 Carry the choice into its receiving advice. Explain why an output may differ from the earlier method and which differences are expected consequences of the new construction. Retain comparable earlier results where they help establish whether the change works. Avoid switching methods halfway through a decision comparison without recomputing the alternatives on an adequate common basis.
 
@@ -8064,11 +8525,11 @@ Include the work demanded from everyone affected. Preparation, training, duplica
 #### FIN.20:4.6 - Make the operation learnable in the situations that matter
 
 
-Teach the action and its reason through a representative financial situation. A learner should be able to distinguish the observation, calculate the consequence and make the appropriate return. For a collection change, that includes leaving the loan due date intact, carrying partial receipts into remaining claims and identifying finance needed before repayment. Recalling the words “update the forecast” does not establish that the learner can perform those operations.
+Where a participant needs to learn, provide a way to understand and practise the operation their work requires. Keep relying on colleagues and services for the contributions they can already supply. For a change in collections, the customer manager may establish the revised date and tell treasury. Treasury can then account for the remaining claim after a partial receipt and identify the finance needed before the unchanged repayment date. If one person is to handle the whole sequence, give them a case in which they must make and connect those judgements. Recalling the words “update the forecast” leaves their ability to do that open.
 
 Use a changed case to expose whether the condition has been understood. A person who can repeat that a facility is 20 should also recognize that an upfront fee can leave less than 20 usable. A person who can compare two ending cash totals should notice an earlier payment that makes one path infeasible. FIN.16–FIN.19 provide such examples and the fuller explanations. Appropriate domain expertise can supply ordinary arithmetic; the new connection being taught must remain available.
 
-Give feedback on the consequential action. If a learner treats a revised forecast as lender consent, recover the distinction and retry with a different date or contract condition. Keep the first response and the help supplied distinct when deciding whether independent use is supported. A correct answer after coaching supports assisted performance under those conditions, not every later unassisted case.
+Give feedback on the consequential action. If a learner treats a revised forecast as lender consent, recover the distinction and retry with a different date or contract condition. Keep the first response and the help supplied distinct when deciding whether independent use is supported. A learner may notice a changed receipt date after a helper gathers the statements, or may apply a formula after the helper points out the change. To assess development, establish what the learner previously did and which distinction, choice or calculation the learner now makes under the stated assistance. A claim that coaching produced the change needs grounds for that attribution.
 
 Place the needed explanation where the work can retrieve it. A short reminder can serve an experienced operator, with an accessible worked case for an unfamiliar exception. Keep the meaning of the retained example current when terms, systems or methods change. A lengthy manual that nobody can locate before a payment deadline may supply less useful support than one clear local instruction with the necessary financial conditions.
 
@@ -8378,7 +8839,7 @@ The framework belongs to the [Management DPF Suite](https://github.com/ailev/FPF
 
 These are selected examples of using the language. Bring the question from your work. If no example fits, search the Table of Contents by the difficulty, action or result and open the corresponding pattern.
 
-You can ask an assisting agent: “Explain this and give me your comments in ordinary language, without framework jargon.” Supply the facts and applicable rules needed for your question; the agent must preserve uncertainty where those inputs do not settle the answer.
+When involving a collaborator, commission the contribution your governance question requires. An assistant able to obtain and interpret the applicable rule and resolution can recover the recorded decision, work out whether the voting threshold was met or explain what remains unresolved. Acting on behalf of the corporation requires the authority for that act.
 
 ### CGOV-DELEGATION - Can this director sign the proposed commitment?
 
@@ -8825,7 +9286,7 @@ Separate the authority to decide from the authority to communicate, sign or impl
 
 Apply the governing conditions to the act and its participants. If the recipient needs a route to authorization, identify who can perform each required act and which consents remain outstanding. For a question confined to one power, a decisive condition can establish its presence or absence. Distinguish a known act still to be performed from uncertainty over the applicable rule.
 
-Return the authority answer to the practitioner who will perform or arrange the corporate act. For a proposed appointment or delegation, the answer identifies who can make it and what governs its effect. It does not make the appointment or delegation; the authorized participants must perform that act under the applicable procedure.
+Return the supported answer to the person or body for whom the authority question was commissioned. A question about an earlier act can end with the authority effective at the time. For a proposed appointment or delegation, the answer identifies who can make it and what governs its effect. It does not make the appointment or delegation; the authorized participants must perform that act under the applicable procedure.
 
 For a routine matter, a short answer can suffice: “The existing purchasing delegation covers this purchase of 80; the limit is 100 and its stated conditions are met.” A disputed major transaction may need the provisions and reasoning retained so another practitioner can examine them. A new matrix or legal opinion is useful only when the receiving question needs it.
 
@@ -8898,7 +9359,7 @@ OCE.6 uses a corporate appointment or authority result when establishing an orga
 
 Use this pattern when a corporation's board and executive management cannot explain what they need from one another, when directors take over delegated work, or when the board receives a completed proposal too late to influence it.
 
-Begin with the matters the arrangement must handle, the people entitled to bring them, and the power or duty of each participant. A commission for one investment decision may finish with an allocation of its contributions. A standing arrangement must support the range of matters and combinations of requests those participants may bring. Determine which preparation, scrutiny, decision, action and review each requires and how their results reach the responsible parties. Reuse a sufficient existing arrangement.
+Begin with the matters the arrangement must handle. Identify the holder of the right to bring each matter and the power or duty of each participant. When another party submits on the holder’s behalf, establish its mandate to the extent the validity of the submission depends on it. A commission for one investment decision may finish with an allocation of its contributions. A standing arrangement must support the range of matters and combinations of requests those participants may bring. Determine which preparation, scrutiny, decision, action and review each requires and how their results reach the responsible parties. Reuse a sufficient existing arrangement.
 
 ### CGOV.4:2 - Problem
 
@@ -8966,7 +9427,7 @@ A familiar national or listed-company model can be mistaken for the corporation'
 
 ### CGOV.4:7 - Conformance Checklist
 
-Does the design allocate the contributions needed for the commissioned matter or range of matters, under the governing powers? Can the responsible people obtain their information and support in time, including when independently permitted calls occur together? What establishes the design, its introduction and its subsequent use respectively? Existing authority and sufficient support can sustain ordinary delegated action.
+Does the design allocate the contributions needed for the commissioned matter or range of matters, under the governing powers? Can the responsible participants obtain and use their information and support in time, including when independently permitted calls occur together? What establishes the design, its introduction and its subsequent use respectively? Existing authority and sufficient support can sustain ordinary delegated action.
 
 ### CGOV.4:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -9517,9 +9978,9 @@ Reuse adequate observations and current results. Select another test only when i
 
 #### CGOV.9:4.5 - Correct and return the governing result
 
-Send a material deficiency to the participant able to correct it and to the governing recipient who needs it. Distinguish an implementation error, inadequate design, missing capability and an objective that is no longer attainable under the assumed conditions.
+Report a material deficiency and its consequences to the commissioned recipient and to anyone entitled to notice under the applicable duties. Distinguish an implementation error, inadequate design, missing capability and an objective that is no longer attainable under the assumed conditions.
 
-Apply a correction within existing authority when available. Use CGOV.11 for a corporate decision required for the correction, and CGOV.14 if the governance arrangement itself must change. Routine reassignment under adequate existing powers need not become a constitutional change.
+Carry out a correction when it is entrusted to you or required by duty, within your authority and means. For an assessment, explain what could be corrected and who can authorize or carry out the change. Use CGOV.11 for a corporate decision required for the correction, and CGOV.14 if the governance arrangement itself must change. Routine reassignment under adequate existing powers need not become a constitutional change.
 
 Return which controls are operating, the conditions under which they are relied on and the deficiencies that remain. Keep proposed corrections separate from completed changes. Choose follow-up by the failure and receiving decision.
 
@@ -9635,7 +10096,7 @@ When several providers contribute, identify their different coverage and any jus
 
 Recover the opinion’s subject, criteria, period and strength. Distinguish an adverse finding, a qualified conclusion, inability to conclude and a matter outside the engagement. When the board asks a different question, identify what the opinion contributes to it. If an issued opinion satisfies a renewal condition, the signed opinion can establish issuance. If the condition requires receipt by a named participant by a given date, establish that receipt. A copy bearing a sufficient receipt record may establish both events. A judgement about a different activity requires a premise that connects the opinion to that activity.
 
-Carry assumptions and limitations into the board paper or other receiving communication. Ask the provider to explain a material ambiguity. Neither a short summary nor a confidence label should enlarge the report's scope.
+Carry assumptions and limitations into the board paper or other receiving communication. Settle a material ambiguity from the engagement terms, report or competent explanation where those grounds suffice. Seek the provider’s clarification or amended opinion when the question or an applicable duty calls for that provider’s own act. Carry any unresolved limit into the receiving decision. Neither a short summary nor a confidence label should enlarge the report's scope.
 
 For example, an opinion on statements for a completed year may support the stated reporting use. A later process change needs its own applicability question. The historical conclusion does not become false merely because it cannot answer that later question.
 
@@ -10001,11 +10462,11 @@ A.2.8.PER distinguishes a permission result from exercise. Financial methods com
 
 ### CGOV.13:1 - Problem frame
 
-Use this pattern when a board or another authorized corporate organ must follow implementation, performance or exposure and decide how those responsible should respond. A project may be reported as complete while promised services remain unavailable. An approved course may still be followed even though a condition for continuing it has failed. A loss may prompt blame before anyone asks what was reasonably knowable or controllable.
+Use this pattern when a board or another authorized corporate organ needs an account of implementation, performance or exposure, an explanation of a result, or a decision about how to respond. A project may be reported as complete while promised services remain unavailable. An approved course may still be followed even though a condition for continuing it has failed. A loss may prompt blame before anyone asks what was reasonably knowable or controllable.
 
-Start from the corporate decision, duty or policy whose consequences matter now. Compare what was required with what has happened, ask the responsible participants for the explanation needed to choose a response, and act through the applicable authority.
+Start from the corporate decision, duty or policy whose consequences matter now. Compare what was required with what happened, using existing evidence where it answers the question. Obtain an account from the responsible participants when it is due or their contribution is needed to explain the discrepancy. Act through the applicable authority.
 
-The useful result is a governing response: continue under stated conditions, require a correction, limit an activity, seek an answer to a remaining question, or initiate a change that the current arrangement cannot supply. Identify who must do what and when the matter returns for attention. Where the response requires another corporate act, obtain that act through its proper procedure.
+If the duty is to report, delivery of the required account to the governing recipient on the agreed terms can discharge it. If the board asks why the result arose, return the explanation the evidence supports and any material uncertainty. When a governing decision is due, it can allow the work to continue, require a correction, limit an activity or initiate a change. Identify who can carry out any action still owed and when it is due for review. Where the response requires another corporate act, obtain that act through its proper procedure.
 
 Routine allocation and correction within an executive's existing powers can proceed directly. Use this method when corporate oversight or accountability is the unresolved work. A disputed breach of law or duty needs the applicable legal contribution; an operating dashboard alone cannot settle it.
 
@@ -10023,7 +10484,7 @@ Results depend on choices, implementation and circumstances beyond the participa
 
 ### CGOV.13:4 - Solution
 
-Connect the undertaking, observations, account and authorized response. Follow the consequence that matters to the corporation and affected parties. Having received a report does not establish that the undertaking was fulfilled.
+Start with the duty in question. Receipt of a complete quarterly report by the board on the agreed terms can discharge the reporting duty. Reliable acceptance data in that same report can also establish which sites received service. If a reported total omits outstanding deliveries, recover the comparison the undertaking requires.
 
 #### CGOV.13:4.1 - Recover what is being followed and who must answer for it
 
@@ -10035,39 +10496,39 @@ Use existing decision records, operating reports and assigned reporting duties w
 
 #### CGOV.13:4.2 - Recover what the reported result means
 
-Compare the relevant intended and observed results. Retain the population, period, measure and exclusions needed for that comparison. Separate completed work, current forecasts, commitments, resource use and consequences where the difference changes the response.
+Compare the relevant intended and observed results. Retain the population, period, measure and exclusions needed for that comparison. Distinguish completed work, forecasts, commitments, resource use and consequences where their meanings affect the account, explanation or decision.
 
 For example, completing every site that remains on a revised list may conceal sites removed from the original undertaking. A spending total can remain within budget while a cash condition fails. Ask for the missing comparison rather than collecting every available measure.
 
 Consider consequences borne by others when they affect duties, the intended result or the choice. An apparent improvement can transfer delay, cost or exposure to customers, workers or another company in the group.
 
-Use sufficient current observations. Obtain an additional comparison, explanation or assurance contribution when its answer can change the response and is worth obtaining, or when an applicable duty requires it.
+Use sufficient evidence for the period in question. Suppose the next installation date is settled and the board still asks why the earlier one was missed. Crew assignments, site access and the dispatch record for that date can distinguish a scheduling conflict from an inaccessible site, or establish that both played a part. If only the quarterly figures were requested, a complete account can answer that request directly.
 
 #### CGOV.13:4.3 - Require the account needed for the response
 
-Use the information already available about the discrepancy. A confirmed threshold crossing and a standing instruction may be enough to take the required action now. When an explanation or a personal account is commissioned, establish what occurred, the information the responsible people could use, their choices and the effects they could influence. Ask them for their account where that contribution is due or the evidence leaves their part open.
+Use the information already available about the discrepancy. A confirmed threshold crossing and a standing instruction may be enough to take the required action now. For an explanation of a discrepancy, establish the sequence or mechanism that produced it. Operating records may suffice. A resolution that records the effective act may settle what the organ decided and when. If the question concerns its reasons, judgement or responsibility, establish which information and choices were available to the organ and which consequences it could influence. To attribute a choice or failure to an individual, examine that participant's circumstances and conduct. Obtain a response from the organ or officeholder when it owes the account or its contribution is needed to settle the question.
 
 Keep the findings distinct. A missed result can arise because necessary work was never assigned or was left undone, means were insufficient, execution was poor, an assumption was wrong, or an accepted uncertainty materialized. More than one can apply. An adverse outcome by itself does not establish misconduct, while a favourable outcome does not erase a violated condition.
 
-Challenge an explanation where its unsupported premise matters. If the explanation points to another participant or a resource constraint, follow that relation far enough to establish a useful response. Before attributing fault, establish the relevant choices and circumstances.
+Challenge an explanation where its unsupported premise matters. If the explanation points to another participant or a resource constraint, follow that relation far enough to support the requested finding or response. Before attributing fault, establish the relevant choices and circumstances.
 
 Where legal liability, dismissal, a contested duty or a remedy is at issue, obtain the competent contribution for that question. Preserve any immediate protective or corrective action that is already warranted and authorized.
 
 #### CGOV.13:4.4 - Select and perform the governing response
 
-Choose the response that addresses the finding under the current powers. Possible responses include accepting continued performance within the stated uncertainty, requiring a correction and later account, limiting commitments under an existing rule, revising a decision, or asking the competent organ to change an arrangement.
+When a decision falls to the governing organ, choose a response to the finding within its powers. Possible responses include accepting continued performance within the stated uncertainty, requiring a correction and later account, limiting commitments under an existing rule, revising a decision, or asking the competent organ to change an arrangement.
 
-Keep an operational repair with those who can perform it under existing authority. Changing a queue, allocating available capacity or fixing a report need not change positions, delegation or corporate instruments. Conversely, asking a manager to act beyond their power does not repair the arrangement.
+If the executive already has the duty and authority to correct the problem, leave that work with the executive. The board may need only the observation prescribed by its oversight duty. Changing a queue, allocating available capacity or fixing a report need not change positions, delegation or corporate instruments. Conversely, asking a manager to act beyond their power does not repair the arrangement.
 
 Make any required corporate decision using CGOV.11. Where the needed change concerns the governing instruments or powers themselves, use CGOV.14. If the response needs a further act, identify who can perform it and whether it has occurred.
 
-Tie further inquiry to the response it can change. A sufficient known defect can justify correction without a complete study of all its causes. Retain a material uncertainty when proceeding with it is permitted and preferable to further inquiry.
+For a discretionary inquiry, ask what its result could change and whether obtaining it is worthwhile. An existing finding can justify an immediate correction while a separately requested explanation is still owed. State the uncertainty that remains if the evidence cannot settle the cause.
 
 #### CGOV.13:4.5 - Follow the response to its consequence
 
-Communicate the required action, responsible participant, relevant deadline or return condition, and limits. Use the normal decision and reporting arrangements.
+For an action that still needs assigning, communicate the responsibility, deadline or return condition, and limits through the normal arrangements. Use a standing assignment and review date when they already cover the finding.
 
-At the next useful observation, establish whether the correction happened and whether it achieved the required result. A promise to repair, a revised procedure and an operating correction are different findings. Escalate an unresolved condition through the applicable authority; revise the action when its premise changes.
+Match follow-up to the duty. If it calls for implementation, establish whether the correction happened. If it also calls for evidence of effect, examine what the recipients obtained. A promised correction, a revised procedure and the result of operating under it support different findings. Return an unresolved condition to its responsible holder when escalation is due.
 
 Identify which obligation the correction discharges. A late delivery may settle what the recipient is still owed while the original deadline and any consequences of missing it remain in the account. Continue the oversight required by the decision or duty. State what result would resolve any exception that remains open.
 
@@ -10075,7 +10536,7 @@ Identify which obligation the correction discharges. A late delivery may settle 
 
 #### CGOV.13:5.1 - A completed list conceals four unfinished deliveries
 
-This constructed case supplies its corporate and operating conditions. VestraCo's board approved delivery of a service to forty named sites by quarter end. The chief executive may reallocate up to ten units of cost within the approved budget. A standing rule permits new customer commitments only while forecast free cash remains at least forty. The board receives the rollout account and may require corrections.
+This constructed case supplies its corporate and operating conditions. VestraCo's board directed management to deliver a service to forty named sites by quarter end. The company also accepted an order from each site promising service by that date. The chief executive may reallocate up to ten units of cost within the approved budget. A standing rule permits new customer commitments only while forecast free cash remains at least forty. The board receives the rollout account and may require corrections.
 
 At quarter end, thirty-six sites have the service. Four were deferred because the installation team had conflicting assignments. The dashboard removed those four from its denominator and reports 36/36, or 100% completion. Forecast free cash is forty-five.
 
@@ -10083,7 +10544,7 @@ The governing comparison retains the original undertaking: 36/40, or 90%, with f
 
 At the weekly review, installation and customer-acceptance records establish service at all forty sites. The board closes the four outstanding deliveries. The quarter-end report records 36 of 40 served on time. The weekly report can record 40 of 40 now served and address any further obligation arising from the delay.
 
-Now vary one condition: before that completion, forecast free cash falls to thirty-eight. The standing rule bars new customer commitments. The four deliveries already owed still require a response. The executive can use existing powers for an affordable rescheduling, report the changed forecast and prepare permitted alternatives. Successful rescheduling does not waive the cash condition. A proposal to change that condition must reach whoever has the power to decide it.
+Now vary one condition: before that completion, forecast free cash falls to thirty-eight. The standing rule bars new customer commitments. The four deliveries already owed still require a response. The executive can use existing powers for an affordable rescheduling, report the changed forecast and prepare permitted alternatives. The cash condition still applies to any new promise. Now suppose the board had only authorized offers to as many as forty sites and the company had made delivery commitments to thirty-six. Under those terms the unused authorization gives the other four sites no claim to delivery. At thirty-eight, the rule bars taking on those additional commitments. If management instead had an instruction to serve all forty while only thirty-six promises had taken effect, it would owe the board an account of the four outstanding sites and the constraint on new commitments. A proposal to change the cash condition must reach whoever has power to decide it.
 
 #### CGOV.13:5.2 - An accepted uncertainty materializes
 
@@ -10102,9 +10563,9 @@ Measures can privilege short-term financial results and suppress consequences bo
 - The undertaking, duty or policy and the governing recipient are identifiable.
 - The comparison preserves the relevant population, horizon and conditions.
 - The account distinguishes observations, explanations, uncertainty and responsibility.
-- The response addresses the finding and remains within the acting participants' powers.
+- The account or explanation answers the governing question. A required response addresses the finding within the acting participants' powers.
 - Ordinary operating corrections use existing authority where sufficient.
-- The follow-up distinguishes promised correction from performed correction and its consequence.
+- Follow-up satisfies the applicable duty. Claims about carrying out a correction and about its effect have grounds for each result claimed.
 - Any conclusion about breach or liability has its own applicable basis.
 
 ### CGOV.13:8 - Common Anti-Patterns and How to Avoid Them
@@ -10134,7 +10595,7 @@ The [G20/OECD Principles, chapter V](https://www.oecd.org/en/publications/g20-oe
 
 [COSO's Internal Control framework](https://www.coso.org/internal-control) contributes the distinction between monitoring findings and deficiencies that require a response. This pattern extends the working question to the corporate undertaking and its responsible participants; a control report is one possible input.
 
-OCE.13, Observe and Compare Organization-Change Consequences, supplies a qualified comparison when an organization change is the subject. Reuse it for that contribution. Continuing corporate oversight additionally needs the duty to account and the authorized response. The trade-off is attention: demand further explanation where it can change that response, while using an already sufficient finding for a permitted correction.
+OCE.13, Observe and Compare Organization-Change Consequences, supplies a qualified comparison when an organization change is the subject. Reuse it for that contribution. For corporate oversight, identify who owes an account, what it must establish and which response, if any, falls to the governing organ. A qualified comparison can supply the requested information or support a permitted correction. An explanation commissioned in its own right requires grounds for the cause in question.
 
 ### CGOV.13:12 - Relations
 
@@ -10649,7 +11110,7 @@ C.32.MWA.PP compares materially different arrangements for performing and suppor
 
 Use this pattern when corporate participants need to preserve, transmit or change a shared way of governing. A board may retain its papers and procedure while newcomers cannot challenge a proposal's assumptions. A committee may know how to raise an exception but stop doing so when challenge is discouraged. A professional association may distribute guidance without knowing which practices recipients can use.
 
-Start with the corporate contribution that must remain obtainable and the participants who need it. Recover how participants perform it, locate a consequential gap, and choose how to sustain or renew the practice.
+Start with the corporate contribution that must remain obtainable and the participants who need it. Establish what the present arrangement supplies. When continuation or repair is due, identify which contributions must remain obtainable and what, if anything, needs to change.
 
 The first result can be a qualified account of the practice, a supported decision to continue it, or a proposed change. When implementation is assigned, establish which change must take effect. Restoring access can be complete when the recipient can use it in time. Restoring actual participation requires evidence of the participant’s contribution. Claims that a practice persists or improves governance need observations of those further consequences.
 
@@ -10671,7 +11132,7 @@ Several participants can supply the capabilities a practice needs. Allocate thei
 
 ### CGOV.17:4 - Solution
 
-Follow a needed corporate contribution through its performance, means of acquisition and conditions of continued use. Change the part that prevents participants from obtaining it.
+Follow the contribution far enough to answer the question about its use or availability. If a change is warranted, identify the obstruction and what would supply the missing contribution. Arrange it when implementation is entrusted to you or required by an applicable duty.
 
 #### CGOV.17:4.1 - Bound the practice and the question
 
@@ -10713,7 +11174,7 @@ C.11.DUA governs additional inquiry. Include the effort of access, confidentiali
 
 #### CGOV.17:4.5 - Carry the contribution into receiving work
 
-For an assignment to provide support, establish that the participants can obtain the appropriate help when they need it. For an assignment to put the practice into use, trace its use in the receiving matter. Give participants the information and participation conditions needed for that work.
+For an undertaking to make support available, establish that participants can obtain capable help when needed. For a requested contribution to a particular matter, establish that the agreed analysis, answer or other work reached the recipient as promised. For an assignment to put the practice into use, trace its use in the receiving matter. Give participants the information and participation conditions needed for that work.
 
 Observe the contribution relevant to the original difficulty. Can newcomers recover the assumption and use it in deliberation? Does an exception reach a participant able to respond? Does an eligible participant take part in the collective act? For a claim about the whole course of a matter, link the contributions to that matter. If an authenticated outcome already settles the commission, stop at that outcome.
 
@@ -10765,9 +11226,9 @@ Continuity can protect valuable practice or exclusionary habits. Compare whose c
 
 - The practice, participants, receiving work and relevant period are identified.
 - Does the account establish the team result, the connection between its component operations, or a participant’s own choice, according to the commission?
-- The repair answers a consequential gap in operation or its conditions.
+- When a repair is required, does it address the gap in the operation or its conditions?
 - Responsibility, decision power, information access and confidentiality remain respected under their applicable basis.
-- The selected learning, support or change reaches the result the assignment requires.
+- For an undertaking to provide learning, support or change, establish which result it requires and whether that result was obtained.
 - Any claim of persistence or improved consequences stays within its observations.
 
 ### CGOV.17:8 - Common Anti-Patterns and How to Avoid Them
@@ -10857,7 +11318,7 @@ Search by the working question or required result. CUST identifiers are stable p
 
 ## Practical entries
 
-Bring the question you need to answer. These three entries are examples. If none fits, search the Table of Contents or enter a pattern directly. You can ask an assisting agent: “Explain this and give me your comments in ordinary language, without framework jargon.”
+Bring the question you need to answer. These three entries are examples. If none fits, search the Table of Contents or enter a pattern directly. An authorized configurator can select and apply a supported variant for a customer. An adviser can compare fit when the choice belongs to the customer. Ask for an explanation when you need to understand which provisions make the variant usable.
 
 ### CUST-ENTRY-DELIVERY - Turn a successful delivery into an obtainable method
 
@@ -10935,12 +11396,12 @@ The framework is a repertoire of related Methods, including a large immediately 
 | The request is expressed only as features | CUST.2 reconstructs consequential differences from the supported basis and their dependencies. CUST.1 uses them to compare complete continuations. |
 | A useful local result might become common | CUST.3 constructs the family, its invariants, variation and exclusions. It can receive CUST.5 field evidence without treating a successful case as admission. |
 | The family exists but selection or delivery timing is unclear | CUST.4 makes the customer's choice meaningful and places common and customer-dependent work. The result constrains actual operating capacity and support. |
-| A decision-changing premise remains unknown | CUST.5 obtains a bounded local and shared answer. The answer can narrow a promise, exclude a member or end further inquiry. |
+| A particular delivery needs explaining, or a choice depends on an unknown condition | CUST.5 establishes what the available field evidence supports for the customer and the family owner. An explanation can complete the inquiry. Where a promise or family boundary is at issue, use the finding to decide its scope. |
 | Repetition depends on its author | CUST.6 constructs a usable method, preparation and support, then performs the receiving connection. It can reveal a false family assumption rather than a documentation defect. |
 | Growth appears attractive but its burden is unclear | CUST.7 compares complete provision over a stated population and period. The result can change the family, assistance, differentiation point or growth decision. |
 | A common change affects current users | CUST.8 constructs compatible customer continuations and an attainable transition. Its result changes the family and its support burden. |
 
-Start with the decision about the customer’s work. What must the provider supply if an input is missing? It may be responsible for establishing the input, entitled to request it from its owner, or able to use an earlier qualified result. This determines how far back to trace the operations in the delivery method. For a change to the shared offer, also trace which uses of that input in other configurations would be affected. Keep the distinctions that could change the decision or the reason the recipient must give. The actual work of one delivery and the method proposed for future deliveries can then be related through what was performed and what the method requires.
+Start with what the recipient needs to know or decide about the customer’s work. What must the provider supply if an input is missing? It may be responsible for establishing the input, entitled to request it from its owner, or able to use an earlier qualified result. This determines how far back to trace the operations in the delivery method. For a change to the shared offer, also trace which uses of that input in other configurations would be affected. Keep the distinctions that could change the decision or the reason the recipient must give. The actual work of one delivery and the method proposed for future deliveries can then be related through what was performed and what the method requires.
 
 **Method composition.** The whole method requires a way to obtain its component results. If the provider must determine the meaning of unfamiliar status codes as part of delivery, it needs an operation for establishing that meaning. If the customer supplies an authoritative mapping, delivery needs a way to check and use it. The same report could result in either arrangement. A field inquiry contributes to family development when that work uses its conclusions about allowed variation. The customer’s permission to investigate a local record may still exclude using the record in a partner package.
 
@@ -11114,7 +11575,7 @@ This document declares DocID CUST within FPF Library. Its CUST pattern addresses
 
 The Readme gives three examples of where to start: CUST-ENTRY-DELIVERY, CUST-ENTRY-CHANGE and CUST-ENTRY-GROWTH.
 
-Use the complete current supplying treatment when a consequential condition has changed. Reopen the affected CUST contribution when a family invariant no longer holds, ordinary delivery needs different preparation or help, a permission changes, an operating constraint defeats a promise, or an old customer dependency alters the support tail. Preserve adequate unaffected contributions.
+Establish what the changed condition does to the choice. A known permission withdrawal can already exclude an option that requires it. Consult the current supplying treatment if its method or conditions are needed to settle what follows. Reopen the affected CUST contribution when a family invariant no longer holds, ordinary delivery needs different preparation or help, a permission changes, an operating constraint defeats a promise, or an old customer dependency alters the support tail. Preserve adequate unaffected contributions.
 
 External source limits remain part of their use. An abstract can orient a question; obtain the full treatment when its procedure is needed. An official offer or job description can change or disappear; verify its current form before relying on that organizational fact. A relevant new result can change a particular construction, boundary or comparison.
 
@@ -11198,7 +11659,7 @@ Use [CUST.5](#cust5---run-field-learning-and-return-a-productization-candidate) 
 
 When sharing could help, build the family through [CUST.3](#cust3---develop-a-repeatable-offering-family): common result and conditions, invariants, allowed variations, forbidden combinations and the local residue. The same artifact can belong in one family and be unusable in another because support, permission or customer work differs.
 
-Make the customer choice through [CUST.4](#cust4---configure-a-customer-solution-and-place-differentiation) and trace what [CUST.6](#cust6---establish-repeatable-deployment-and-service-delivery) must provide for delivery. A qualified specialist whose time is secured can give a recurring service. If the promise also covers their absence, another team or a partner, establish what the intended performers can do with the materials, authority and help available there. A successful delivery by the original author can reveal the work that needs providing. Qualification of the next arrangement depends on its own conditions.
+Establish which choices the customer retains. Make the selection or recommendation entrusted to you through [CUST.4](#cust4---configure-a-customer-solution-and-place-differentiation) and trace what [CUST.6](#cust6---establish-repeatable-deployment-and-service-delivery) must provide for delivery. A qualified specialist whose time is secured can give a recurring service. If the promise also covers their absence, another team or a partner, establish what the intended performers can do with the materials, authority and help available there. A successful delivery by the original author can reveal the work that needs providing. Qualification of the next arrangement depends on its own conditions.
 
 A technical platform decision remains with its engineering method. Obtain the architecture, interface or supported-use result and use it to define the family and delivery conditions. If it supports only a narrower class, narrow the offering rather than treating technical approval as permission for every customer promise.
 
@@ -11758,9 +12219,9 @@ CUST.3 supplies the supported solution space; CUST.2 receives differences outsid
 
 Use this method when work in a customer setting can resolve an uncertainty that matters to local delivery and to a possible shared contribution. It applies to a bounded probe and to repeated inquiries within a continuing field function.
 
-Start with the decision that could change, the smallest attainable answer and the current work that must remain supported. A customer site is not automatically a research setting, and a field engineer's presence does not authorize every experiment or reuse.
+Start with what the local customer and the shared-development recipient need to understand, test or decide. A customer site is not automatically a research setting, and a field engineer’s presence does not authorize every experiment or reuse.
 
-If a known method already obtains the needed result, perform it. If further inquiry cannot change the decision at reasonable effort, retain the supported choice or state the limit.
+Use a known method or a qualified finding when it fulfils the commission. If the cause remains uncertain, report what the evidence establishes about the particular delivery and what the agreed inquiry leaves open.
 
 ### CUST.5:2 - Problem
 
@@ -11780,19 +12241,21 @@ Local delivery produces rich experience but often returns only requests, anecdot
 
 #### CUST.5:4.1 - Establish the live question and protected work
 
-Name the local decision and the shared-development decision. They may need different answers. “Can this private environment support the monthly service?” is local. “Which setup and support conditions can define a repeatable private-hosting profile?” is shared.
+Establish what each receiver is asking. Their questions can coincide, or each may need a different answer. “Can this private environment support the monthly service?” is local. “Which setup and support conditions can define a repeatable private-hosting profile?” is shared.
 
-Describe what a useful answer would change: proceed, alter the scope, choose another way, keep the result local or stop. Identify the uncertainty that prevents that choice. Recover already available evidence before designing new work.
+For a choice, identify the unresolved condition that could change the choice or its grounds. For an explanation, identify what would distinguish the possible causes of the observed result.
 
-Protect the operating baseline: current service, support commitments, access conditions and participants whose work the attempt could disrupt. Set a bounded resource and observation window, a recipient for each answer and stop conditions tied to harm, exhausted means or lack of decision value. When the receiving decision changes, state any change to these bounds.
+A customer and the family owner ask why a row is missing from the first delivery report. Both will keep the installed profile through Friday. The selection record from that delivery may show that the applicable policy excluded the row before conversion. That gives the customer a reason for the omission and the family owner an instance of the policy operating as intended. Alternatively, the converter may have received the eligible row and omitted it from its output despite the mapping that required it. That locates a loss in this conversion. The final report alone looks the same in both cases. A later trial can show what happens under its test conditions. Using it to explain the first delivery also requires grounds that connect the finding to that delivery.
+
+Protect the operating baseline: current service, support commitments, access conditions and participants whose work the attempt could disrupt. For field work still needed, agree on resources, an observation window and when to stop. The answer may already be established, the permitted work may be exhausted or continuing may endanger current service. Revisit the bounds if the commission changes.
 
 [IS.1 — Agree a Useful Implementation-Support Undertaking](../IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md#is1---agree-a-useful-implementation-support-undertaking) supplies an agreed implementation-support undertaking; [IS.2 — Find the Implementation Difficulty and Obtain the Next Useful Contribution](../IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md#is2---find-the-implementation-difficulty-and-obtain-the-next-useful-contribution) supplies inquiry into the difficulty and selection of the next useful contribution. Obtain those results where needed, then state how the proposed field action will serve both receivers.
 
 #### CUST.5:4.2 - Construct a discriminating attempt
 
-List the plausible explanations that imply different actions. For a deployment failure, candidates might include missing access, inadequate preparation, an incompatible interface, an unsuitable family assumption or insufficient support. Choose observations or small changes that can distinguish them.
+Compare the plausible explanations that give different answers to the receiving question. For a deployment failure, candidates might include missing access, inadequate preparation, an incompatible interface, an unsuitable family assumption or insufficient support. Choose observations or small changes that can distinguish them.
 
-Use [MKT.12 — Investigate a Customer or Market Question for a Decision](MARKETING-PRINCIPLES-FRAMEWORK.md#mkt12---investigate-a-customer-or-market-question-for-a-decision) for a customer or market question and its evidence/permission conditions. Use the relevant engineering method for a technical trial. A live intervention is not necessary when an existing trace, safe simulation or qualified analysis answers the question adequately.
+Use [MKT.12 — Investigate a Customer or Market Question for a Decision](MARKETING-PRINCIPLES-FRAMEWORK.md#mkt12---investigate-a-customer-or-market-question-for-a-decision) for a customer or market question and its evidence/permission conditions. Use the relevant engineering method for a technical trial. For a question about feasibility or cause, an applicable trace, simulation or analysis may already give the answer. When the assignment calls for a new performance or an independent judgement, carry out the specified work under the applicable conditions. Use earlier material for what it establishes and preserve the choices entrusted to the performer.
 
 Preserve the conditions needed to interpret the result: relevant configuration, input meaning, performed actions, observed outcome, help supplied and significant deviations. Record enough to distinguish a product limitation from exceptional rescue. Do not accumulate personal or sensitive information merely because the setting makes it accessible.
 
@@ -11800,7 +12263,7 @@ The connected example in [Engineering.Reference:22 — How can a team organise s
 
 #### CUST.5:4.3 - Arrange people, decisions and permitted information use
 
-Compare using the current team, a bounded field team and an outside contributor against the same result and protected work. Include access, domain understanding, time away from existing delivery and the ability to return learning. A separate FDE unit is one possible arrangement.
+Use the appointed or existing field team when it can do the commissioned work. If the choice is open, compare the current team, a bounded field team and an outside contributor against the same result and protected work. Include access, domain understanding, time away from existing delivery and the ability to return learning. A separate FDE unit is one possible arrangement.
 
 Use the decision-bearing contributions in CUST.1:4.3. Field performers may propose a common change without having authority to admit it; the product holder may reject a shared form without cancelling a separately supported local service. An assurance contribution should have the independence required by the consequential claim.
 
@@ -11816,23 +12279,23 @@ If successive improvisations change the object of the trial, re-establish the qu
 
 #### CUST.5:4.5 - Produce two qualified answers
 
-For the local receiver, explain whether the intended result is obtainable, what help and conditions it needs, what remains unresolved and what can happen next.
+For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty.
 
-For the shared-development receiver, recover the consequential deltas, the proposed transferable function or method, the supporting conditions, the local residue and what establishes the proposed range. A contrary case can expose a false boundary. When the argument already covers the permitted combinations, give its conditions. Include hidden work, permission limits and a suggested next construction or inquiry. CUST.3 receives a family candidate; CUST.6 receives a delivery-method candidate.
+If the family owner requested an explanation, state what this delivery establishes about the shared profile on the permitted evidence. For a proposed transferable contribution, recover the consequential deltas, the proposed transferable function or method, the supporting conditions, the local residue and what establishes the proposed range. A contrary case can expose a false boundary. When the argument already covers the permitted combinations, give its conditions. Include hidden work and permission limits. Identify the next construction or inquiry if the commission calls for it. CUST.3 receives a family candidate; CUST.6 receives a delivery-method candidate.
 
 | Local answer | Shared answer | Valid continuation |
 | --- | --- | --- |
 | Supported | Supported candidate | Continue local provision and construct or qualify the common contribution. |
 | Supported | Not transferable or not permitted for the next use | Retain the local result; seek a different common basis only if worthwhile. |
 | Not yet supported | Useful negative or limiting knowledge | Protect or end the local attempt; revise the shared assumption without claiming delivery success. |
-| Uncertain | Uncertain | Obtain one decision-changing answer, narrow the promise or stop within the agreed boundary. |
+| Uncertain | Uncertain | Seek evidence that could resolve the commissioned question, narrow the promise or stop within the agreed boundary. |
 | Unsupported | No useful further answer | End the attempt and preserve the customer's feasible remaining continuation. |
 
 Stopping can protect resources and expose a boundary that prevents a broader false claim.
 
 #### CUST.5:4.6 - Return the result into actual product and practice work
 
-Return the field finding in a form its recipient can use to revise a family boundary, build a member, change delivery, keep a local service or reject a proposed common form. A supported recommendation delivered by the agreed time can finish an advisory assignment before the owner decides. For adoption, establish the effective decision of the authorised owner. For actual use, trace the finding to the action that used it, including action under authority already in force.
+Return the field finding in a form its recipient can use to revise a family boundary, build a member, change delivery, keep a local service or reject a proposed common form. A supported explanation or recommendation delivered by the agreed time can complete an advisory assignment. For adoption, establish the effective decision of the authorised owner. For actual use, trace the finding to the action that used it, including action under authority already in force.
 
 A permanent field function repeats this method across changing questions. It needs ongoing connections with product and operating work. Review recurring results for general knowledge implications: does the pattern of cases challenge a claim about transfer, support or scale? Keep that knowledge revision distinct from a change to one customer's configuration.
 
@@ -11856,13 +12319,13 @@ The method can favor what product teams can incorporate. Preserve local benefits
 
 ### CUST.5:7 - Conformance Checklist
 
-- Do local and shared receivers have distinct questions and attainable answers?
+- Is it clear what each receiver needs to know or decide and which findings each is permitted to use?
 - Is current work protected by actual resources and stop conditions?
-- Can the attempt distinguish the explanations that change action?
+- Do the available grounds distinguish the explanations that matter to the question? If a fresh attempt was commissioned, what did that attempt establish?
 - Are deviations, assistance and evidence limits recoverable?
 - Are collection, use and transfer permitted for the receiving purpose?
 - Can the inquiry end with a local-only, negative, uncertain or stopped result?
-- Is the answer usable for the receiving decision by the time it is due? If a change or actual use is claimed, what decision or action establishes it?
+- Can the recipient use the answer for the stated purpose by the time it is due? If a change or actual use is claimed, what decision or action establishes it?
 
 ### CUST.5:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -11882,7 +12345,7 @@ It can conclude that a promising local solution should remain local. That result
 
 ### CUST.5:10 - Architectural Rationale
 
-Two receiving decisions explain why field work needs both delivery and learning boundaries. A single “handover to product” output loses local continuity; a local-only report loses the transferable conditions.
+Local delivery and shared development can use the same field finding for different purposes. Those purposes set the boundaries on delivery and learning. A single “handover to product” output loses local continuity; a local-only report loses the transferable conditions.
 
 ### CUST.5:11 - SoTA-Echoing
 
@@ -11977,7 +12440,7 @@ When material comes from a customer case, receive the permitted common contribut
 
 Establish who can supply the next service, which decisions the performer makes and what assistance will be available. A qualified duty roster can supply the service before a particular individual is named. Where adaptation depends on the performer’s judgement, establish that the person or agent on duty can recognize the condition and make the required choice in time with that support. Earlier comparable work may already show this performer's choices, the result and the help used. Use it when the conditions fit. If the uncertainty concerns tacit work another person or agent must now take over, give that receiving performer an appropriate case, the intended materials and the ordinary support. Observe the contribution at issue, including any intervention by the original author.
 
-Record how the result was obtained, which method the performer used and what help they received. They may use the intended method, use a different permitted method, obtain additional help or leave the work unfinished. Success with a different method can settle an order for the service while leaving competence in the intended method open. An order to perform that particular method still requires its use. Determine whether the observed help was necessary before making it a permanent requirement.
+Record how the result was obtained, which method the performer used and what help they received. They may use the intended method, use a different permitted method, obtain additional help or leave the work unfinished. Success with a different method can settle an order for the service while leaving competence in the intended method open. An order to perform that particular method still requires its use. Honor promised support. When the arrangement is open, compare the benefit of continuing help with the work, access and time required of both recipient and provider. Establish that they can carry it out on the applicable terms. To conclude that the service depends on that help, establish what the performers can deliver without it.
 
 To promise adaptation, identify a variation that could change the receiving action and what enables the performer to handle it. Use a sufficient prior comparison, a justified property of the method or a trial of the operation whose transfer remains open. A separately ordered fresh trial belongs to the delivery. If several teams will depend on the same specialist, check that assistance can reach each under their service terms.
 
@@ -12007,7 +12470,7 @@ In a public literacy programme, repeatable delivery may require prepared facilit
 
 What can be written is easier to package than tacit skill, trust, preparation or continuing support. Examine actual receiving work before deciding the carrier.
 
-The original expert can also overstate uniqueness. Try explaining and practising the operation before concluding that only the author can do it. Preserve specialist help when it is a suitable way to provide the needed contribution.
+If an operation appears to depend on the original expert, establish why. A skill can be taught, access can be granted and a decision may be reserved to its holder. Use an explanation or practice trial for an unresolved skill question. When the contract calls for approval by a named specialist, using a substitute requires whatever change those terms provide for. Preserve specialist help when it is a suitable way to provide the needed contribution.
 
 ### CUST.6:7 - Conformance Checklist
 
@@ -12270,7 +12733,7 @@ For an engineered platform migration or retirement, use the complete [SYSE.29 �
 
 Choose the next increment by dependencies and available resources. Several customers may need to move together because they share state or an operating window; others can move independently. The smallest useful increment preserves a complete receiving result, not necessarily one customer or one component.
 
-Agree the work with the parties who must perform it. Include customer preparation, permitted data or material transfer, training through actual use, acceptance, support and the disposition of local adaptations. Retain a qualified return path only where it restores the required result. Where effects are irreversible, use the supported forward repair, restoration with stated loss or authorized interruption; do not promise a generic rollback.
+Use assignments and commitments already in force. Obtain any new agreement from those entitled to bind each contribution. Establish that performers have the access and time to deliver and that any required personal participation is available. Establish what changes in the customer's work. Include the preparation, permitted transfers, acceptance, support and handling of local adaptations the move requires. Arrange practice with feedback when the changed work or the agreement calls for learning. Retain a qualified return path only where it restores the required result. Where effects are irreversible, use the supported forward repair, restoration with stated loss or authorized interruption; do not promise a generic rollback.
 
 Compare ordinary service, transition, coexistence and later support together through CUST.7. A specialist cannot be counted as fully available for each at the same time. If the joint demand is infeasible, change the increment, obtain capacity, narrow the new promise or defer the change.
 
@@ -12433,7 +12896,7 @@ Search for the asset decision or result you need. The Dependencies column shows 
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [EAM.1 - Frame the Engineered Assets and Required Outcomes](#eam1---frame-the-engineered-assets-and-required-outcomes) | Stable | *Keywords:* single asset, asset System, portfolio, service, horizon. *Query:* "Which options should we compare for this asset or portfolio, for what service and period?" Agree the asset options, required service, comparison period and decision maker. | [EAM.2](#eam2---relate-assets-to-strategy-services-and-required-capability), [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis); [FPF A.1.SCR](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a1scr---finding-the-acting-or-changed-system) |
+| 1 | [EAM.1 - Frame the Engineered Assets and Required Outcomes](#eam1---frame-the-engineered-assets-and-required-outcomes) | Stable | *Keywords:* single asset, asset System, portfolio, service, horizon. *Query:* "Which options should we compare for this asset or portfolio, for what service and period?" Establish the required service, applicable period, decision authority and any options the commission leaves open. | [EAM.2](#eam2---relate-assets-to-strategy-services-and-required-capability), [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis); [FPF A.1.SCR](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a1scr---finding-the-acting-or-changed-system) |
 | 2 | [EAM.2 - Relate Assets to Strategy, Services, and Required Capability](#eam2---relate-assets-to-strategy-services-and-required-capability) | Stable | *Keywords:* strategy, service, stakeholder, required capability. *Query:* "What required contribution must the assets support?" Relate proposed asset work to an actual service outcome and its authority. | [EAM.1](#eam1---frame-the-engineered-assets-and-required-outcomes), [EAM.4](#eam4---assess-demand-and-service-need-for-asset-decisions), [EAM.6](#eam6---assess-asset-capacity-resilience-and-interdependence); [OPS.1](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops1---identify-the-operating-system-commitments-and-flow-units) |
 | 3 | [EAM.3 - Establish the Asset Information and Configuration Basis](#eam3---establish-the-asset-information-and-configuration-basis) | Stable | *Keywords:* unit identity, configuration, effectivity, source applicability. *Query:* "Which information applies to this asset and comparison?" Resolve the answer-changing mismatch with a sufficient information basis. | [SYSE.13](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse13---establish-configuration-identity-variants-and-effectivity); [EAM.1](#eam1---frame-the-engineered-assets-and-required-outcomes), [EAM.5](#eam5---assess-asset-condition-and-performance); [FPF A.10](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a10---evidence-graph-referring-claim-bound-evidence-and-provenance-graph) |
 
@@ -12537,7 +13000,7 @@ If the information is adequate but the selection rule fails, [EAM.15](#eam15---d
 
 Begin with a pattern's Problem frame and Solution. Its worked case shows a minimally useful result and a consequential branch. Read its assurance questions, alternatives and source comparison to judge a more consequential use.
 
-The methods draw on the sources below. The worked cases use assumed inputs. An equipment-specific assessment, financial input, operating condition or actual authorization must come from the practice or authority responsible for it.
+The methods draw on the sources below. The worked cases use assumed inputs. For an actual case, use evidence applicable to the asset’s condition and operation and to the costs in question. Establish any permission or change to a commitment from its governing terms or authorized decision.
 
 ## Citation
 
@@ -12675,7 +13138,7 @@ A narrow boundary makes comparison manageable, while a missing dependency can re
 
 ### EAM.1:4 - Solution
 
-Name the recipient and the requested result. Distinguish advice about options, a choice among them and authorization to act. For advice, identify what the recipient needs to decide; the practitioner can finish by giving a sufficient supported recommendation.
+Name the recipient and the requested result. Distinguish advice about options, a choice among them and authorization to act. For advice, identify the decision or other work the advice should support. A comparison can equip the recipient to advise someone else. A supported recommendation can complete the assignment.
 
 Identify the engineered asset, interacting asset System or portfolio. State the service it contributes to, the receiving population and the conditions that matter. Use actual unit and configuration identifiers where differences can change the answer. A portfolio is a management grouping; establish functional interaction separately when the comparison relies on it.
 
@@ -12847,7 +13310,7 @@ Use this practice when you can read asset and supplier records but still need to
 
 Choose an available edition containing [Use a record for one configuration-dependent claim (SYSE.13:4.4)](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse1344---use-a-record-for-one-configuration-dependent-claim), including its uncertain-time explanation, and keep that copy available for the exercise. Read that bounded fragment with your attempted answer in view. Return here with the supported installed state, the quotation's subject and conditions, and the period needed by the decision. Use the rest of [SYSE.13](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse13---establish-configuration-identity-variants-and-effectivity) if another configuration question requires it.
 
-**Compare your reasoning.** Q2 supports the specified cost claim at 15: it covers the actual V2 modification, the needed scope and the applicable commercial period. Q1 remains a quotation for V1 despite its later issue date. Q2's issue before installation does not prevent it from describing the later installed configuration. If your actual records leave V2 or interface coverage unsettled, ask the supplier that specific question or retain a conditional cost. A quotation alone does not establish future service performance; independently applicable water-demand information remains usable.
+**Compare your reasoning.** Q2 supports the specified cost claim at 15: it covers the actual V2 modification, the needed scope and the applicable commercial period. Q1 remains a quotation for V1 despite its later issue date. Q2's issue before installation does not prevent it from describing the later installed configuration. If the installed version is uncertain, use a record or inspection that identifies this unit’s configuration. If the quotation’s coverage is uncertain, use its terms or seek clarification from the supplier. Keep the cost conditional while either uncertainty matters. A quotation alone does not establish future service performance; independently applicable water-demand information remains usable.
 
 Revise your answer where its grounds differ from this account. Then try the following changes before reading their discussions.
 
@@ -12952,7 +13415,7 @@ Form an unchanged-policy baseline before crediting a proposed demand-management 
 
 Compare a demand estimate with the precise service promise and the capacity available in the same period. With 100 units of spare capacity, a justified upper bound of 100 can settle the load condition if there is a feasible way to deliver the service. If an entitled and attainable demand of 150 can occur and every available response supplies at most 100, the option cannot guarantee service throughout the permitted demands. Tomorrow's exact load may still be unknown. If tomorrow's supported minimum exceeds even the greatest supply available that day, tomorrow's shortfall is already established. A forecast interval of 90–170 may only enclose the possibilities. If its high end combines incompatible peaks, its crossing of 100 does not establish an overload. For a risk target, use an adequately supported distribution or bound on the frequency of exceedance.
 
-A more elaborate forecast is needed when an important dependency, changing population or response to price, weather or restrictions cannot be supported by the simple account. Ask the specialist for the demand at the required boundary and periods, the relevant driver combinations, uncertainty and limitations. Use those conditions to compare the asset options against the forecast.
+A more elaborate forecast is needed when an important dependency, changing population or response to price, weather or restrictions cannot be supported by the simple account. Construct or obtain the forecast for that boundary and those periods. Retain the combinations of drivers, uncertainty and limits relevant to the decision. Use those conditions to compare the asset options against the forecast.
 
 #### EAM.4:4.4 - Return the demand and the premise that could change it
 
@@ -13046,7 +13509,7 @@ Earlier interpretation can improve response while false signals cause unnecessar
 
 Identify the asset, installed configuration, required functioning and decision horizon. Recover the condition account from [MNT.4](../Engineering%20DPF%20Suite/MAINTENANCE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#mnt4---monitor-and-interpret-system-condition-for-maintenance) when available. Check the measurement location, method, units, operating state, observation window and relevant limitations before comparing values.
 
-Keep observed, inferred and forecast claims separate. State what changed in the observations, what the applicable diagnostic evidence supports and what future-duty assumptions a forecast requires. If the decision depends on the mechanism, obtain a specialist’s diagnosis. An alarm can trigger the inquiry.
+Keep observed, inferred and forecast claims separate. State what changed in the observations, what the applicable diagnostic evidence supports and what future-duty assumptions a forecast requires. If the decision depends on the mechanism, use the applicable diagnostic evidence or obtain the further qualified diagnosis it needs. An alarm can trigger the inquiry.
 
 Recover the relevant service-performance evidence. The useful content from [OPS.18](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops18---control-operating-quality-and-reliability) might be an affected population, observed loss, quality result or reliability evidence, with its requirement and window. Check the condition evidence separately before drawing a conclusion about the asset’s condition. Locate each reading in the service system. The district meter may establish the service delivered to the district when the contribution of a particular unit is unknown. If the decision concerns that unit, determine what links its operation to the reading: a branch measurement, a known isolation of the standby unit or a qualified account of the flows can supply the missing relation.
 
@@ -13345,7 +13808,7 @@ Keep technical eligibility separate from preference. Label an option conditional
 
 Follow the work and use whose differences matter to the requested comparison. These can include initial preparation and integration, recurring operation and support, subsequent interventions, interruptions and temporary provision, and the intended ending. Attach each consequence to its cause and date. For an intervention, include the entire outage through the return to service. If you need to determine its duration, use [MNT.7](../Engineering%20DPF%20Suite/MAINTENANCE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#mnt7---coordinate-maintenance-intervention-and-continuing-operation). The physical repair can take less time than the service interruption. Carry the resulting work and service conditions into EAM.11.
 
-Determine the economic consequences at the precision the question requires. An agreed whole-service price or a bound on the difference between complete policies can settle preference without a breakdown of each cost. [FIN.6](CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin6---value-capital-projects) develops a dated incremental cash account: compare the proposed policy with its actual alternative, include changed operating and investment cash, and distinguish historical expenditure from future avoidable consequences. Identify the asset and configuration, receiving service, comparison perspective and date, price and discount-rate basis, relevant tax and financing treatment, and ending premise. Ask the finance supplier to return the amounts and dates, significant assumptions and unresolved limits. Its corporate-finance assumptions apply only where appropriate to the receiving case.
+Determine the economic consequences at the precision the question requires. An agreed whole-service price or a bound on the difference between complete policies can settle preference without a breakdown of each cost. [FIN.6](CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md#fin6---value-capital-projects) develops a dated incremental cash account: compare the proposed policy with its actual alternative, include changed operating and investment cash, and distinguish historical expenditure from future avoidable consequences. Identify the asset and configuration, receiving service, comparison perspective and date, price and discount-rate basis, relevant tax and financing treatment, and ending premise. Where the comparison relies on a financial contribution from another party, obtain the amounts, dates, assumptions and limits it needs. Use corporate-finance assumptions where they apply to the receiving case.
 
 A recurring service price may already include maintenance, response or replacement. Check those inclusions before adding separate allowances. Conversely, a required future overhaul is still a consequence when it falls outside the current capital request. Preserve unpriced service loss, safety, environmental or other material consequences for [EAM.9](#eam9---compare-asset-alternatives-and-reconcile-decisions-when-they-conflict) instead of silently treating them as zero. A finance result values the stated policy; it does not establish that the policy can supply the service.
 
@@ -13433,7 +13896,7 @@ Using a valuation for a different date or continuation can create a false change
 
 ### EAM.8:9 - Consequences
 
-Decision makers receive alternatives they can compare, explain and recalculate. Some options are excluded, some remain conditional and some investigations stop. The maintenance team carries out the intervention and returns the equipment to service under the applicable maintenance and operating decisions.
+Decision makers receive alternatives they can compare, explain and recalculate. Some options are excluded, some remain conditional and some investigations stop. If an intervention is selected, establish who will carry it out, who will verify functioning and who can accept control or permit resumed use under the applicable terms.
 
 ### EAM.8:10 - Architectural Rationale
 
@@ -13711,7 +14174,7 @@ Place the complete demands in actual windows. A necessary resource bound is tota
 
 If the arrangement fails, return that finding to the decision maker. If the commission includes choosing another arrangement, compare a different window, supported option, qualified provider, service-preserving fallback or justified deferral, including the burden moved to other work.
 
-State what happens if an important condition changes during the window. Identify the time, personnel, access or fallback needed to return this asset to a supported operating state, and keep those resources available. Agree with those authorized to control maintenance and operation on the latest time to decide on a supported hold or return. Obtain the required allocation or operating decision before relying on reassigned resources, an extended window or changed service.
+State what happens if an important condition changes during the window. Identify the time, personnel, access or fallback needed to return this asset to a supported operating state, and keep those resources available. Use the applicable deadline and decision arrangement for a supported hold or return. If either needs to be set or changed, obtain that decision from the authorized holders. Obtain the required allocation or operating decision before relying on reassigned resources, an extended window or changed service.
 
 Return the timing arrangement to those responsible for controlling the work and operation. Stop when the requested planning question is answered. Actual protected work and resumption require their own applicable permissions and evidence.
 
@@ -13788,7 +14251,7 @@ Resolve conflicting assumptions before combining conclusions. If engineering sup
 
 Distinguish advice from the conditions it uses. A finance practitioner can estimate cost and assess affordability against a funding allocation; the allocation sets the spending limit. A service mandate states the required delivery; engineering evidence supports what an arrangement can deliver. Identify who has the authority to change the allocation or mandate. A revised allocation or mandate alone does not establish that the proposed arrangement can deliver the service under the conditions of use.
 
-Present the supported option, reasons, conditions and displaced alternatives to whoever has authority to decide. A concise recommendation can be sufficient. When uncertainty can change the decision, identify the missing result and the inquiry worth undertaking to obtain it.
+Give the commissioned recipient the supported option, reasons, conditions and displaced alternatives. Submit them to the decision holder when submission is part of the assignment or required by an applicable duty. A concise recommendation can be sufficient. When uncertainty can change the decision, identify the missing result and the inquiry worth undertaking to obtain it.
 
 The authorized decision maker selects an asset option within the actual spending, service and other applicable conditions. State what was selected and the conditions of its use. Maintenance and operating authorities separately settle the permissions for protected work and resumption when that work is to occur.
 
@@ -13843,7 +14306,7 @@ The common professional source account connects asset value decisions to multidi
 
 Use this pattern when observations can change an asset plan or the explanation for its results. Work has been completed or money spent, but the practitioner needs to know whether the required service and expected value have been obtained.
 
-Begin with the assumption or outcome at issue. Return a supported decision to continue, revise, stop or reframe the plan. An adequate operating observation can answer the question without a new monitoring programme.
+Begin with the assumption or outcome at issue. Report the supported finding. When the commission includes a decision about the plan, establish whether the evidence supports continuing, revising, stopping or reframing it. An adequate operating observation can answer the question without a new monitoring programme.
 
 ### EAM.13:2 - Problem
 
@@ -13861,11 +14324,11 @@ Obtain the applicable observations. Match the actual configuration, duty, measur
 
 Compare observed and expected quantities on the same basis. Explain changes in exposure, demand, prices or accounting boundaries before treating a difference as an intervention effect. Keep a descriptive variance separate from a causal conclusion that needs more evidence. Preserve the service relation specified in the requirement. If each district is owed a quantity in each period, separate totals by district and by period can conceal a shortfall in a particular district during a particular period. A verified finding covering the required district-period pairs can settle compliance. A total for the service as a whole can be sufficient when that is the commissioned result.
 
-Determine which decision changes. Continuing the current policy can be justified even when an explanation remains uncertain. A service failure or invalid engineering qualification can require a supported immediate response while its cause is investigated. A changed cost assumption can reopen the option comparison without erasing evidence of functioning.
+Where a decision is due, identify what the observation changes. Continuing the current policy can be justified even when an explanation remains uncertain. A service failure or invalid engineering qualification can require a supported immediate response while its cause is investigated. A changed cost assumption can reopen the option comparison without erasing evidence of functioning.
 
 Consider further inquiry by its attainable contribution. Identify what answer could change the plan or warranted claim, when it could arrive and the full burden of obtaining and using it. Existing observations may support the necessary update.
 
-Return the revised or retained plan with the condition that justifies it and the next action-changing observation. Use [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system), [EAM.15](#eam15---decide-whether-and-how-to-change-engineering-asset-management-methods) or [EAM.16](#eam16---deliberately-continue-and-change-engineering-asset-management-culture) only when the recurring arrangement, reusable Method or cultural process is the object needing change. Stop when the present outcome question is answered.
+Report what the observations establish. If a decision about the plan is due, explain what the evidence warrants keeping or changing, or what still prevents that decision. Identify the condition that would change the next action. Adopt a revision when the assignment and authority cover it. Use [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system), [EAM.15](#eam15---decide-whether-and-how-to-change-engineering-asset-management-methods) or [EAM.16](#eam16---deliberately-continue-and-change-engineering-asset-management-culture) only when the recurring arrangement, reusable Method or cultural process is the object needing change. Stop when the present outcome question is answered.
 
 ### EAM.13:5 - Archetypal Grounding
 
@@ -13905,7 +14368,7 @@ When the question concerns attributable effects, consider an experimental or qua
 
 ### EAM.13:12 - Relations
 
-[EAM.12](#eam12---integrate-specialist-results-for-an-asset-recommendation-or-decision) supplies the selected decision and conditions. [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis), [EAM.5](#eam5---assess-asset-condition-and-performance) and relevant MNT/OPS results supply observations and applicability. [EAM.4](#eam4---assess-demand-and-service-need-for-asset-decisions)–[EAM.11](#eam11---time-asset-interventions-and-manage-dependencies) receive changed assumptions; [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system)–[EAM.16](#eam16---deliberately-continue-and-change-engineering-asset-management-culture) address recurring practice questions when they arise. [FPF C.11.DUA](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11dua---make-advice-and-evidence-demands-worth-their-burden) supports the inquiry decision.
+[EAM.12](#eam12---integrate-specialist-results-for-an-asset-recommendation-or-decision) can be used to integrate advice or to reach a decision within the commissioned authority. When comparing observations with the adopted plan or acting on it, obtain the effective decision and its conditions from the applicable act or record. [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis), [EAM.5](#eam5---assess-asset-condition-and-performance) and relevant MNT/OPS results supply observations and applicability. [EAM.4](#eam4---assess-demand-and-service-need-for-asset-decisions)–[EAM.11](#eam11---time-asset-interventions-and-manage-dependencies) receive changed assumptions; [EAM.14](#eam14---decide-whether-and-how-to-change-the-asset-management-system)–[EAM.16](#eam16---deliberately-continue-and-change-engineering-asset-management-culture) address recurring practice questions when they arise. [FPF C.11.DUA](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11dua---make-advice-and-evidence-demands-worth-their-burden) supports the inquiry decision.
 
 ### EAM.13:End
 
@@ -13936,13 +14399,13 @@ Recover the arrangement needed for that result: the participants and other syste
 
 Compare plausible alternatives for the arrangement. These might include retaining the current arrangement, repairing one information correspondence, changing a responsibility, providing a capability, altering a decision interface or replacing a tool. Explain what each alternative would mean for the needed result and what it moves elsewhere.
 
-Include the whole burden: design, access, migration, training, disruption, operation and maintenance of the changed arrangement. Preserve applicable authority and obligations. Obtain any decision needed to implement the proposed change or trial from the party authorized to make it.
+Include the whole burden: design, access, migration, training, disruption, operation and maintenance of the changed arrangement. Preserve applicable authority and obligations. Identify who can authorize the proposed change or trial and on what terms. Obtain that decision when approval or implementation is part of the assignment.
 
 Recommend retention or a change whose expected result meets the stated need and whose supported gain warrants its whole burden. Compare adequate alternatives under the relevant priorities, retaining unresolved trade-offs for whoever has authority to decide them. If the cause is uncertain and can alter the choice, obtain the worthwhile discriminating evidence. A conditional recommendation or authorized bounded attempt can be the useful result. If an obvious correctable mismatch already explains the difficulty, give the decision on that repair.
 
 Choose the realizing practice by what must change. An information correspondence can be corrected through EAM.3. Use [OPS.11](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops11---coordinate-interacting-operating-structures) to compare already assigned work with available resources and adjust case allocation, release or coordination within existing responsibilities and authority. This includes giving another case to an already qualified and authorized performer. OPS.11.1 helps identify the activities, shared resources and completion conditions when that operating model is unclear.
 
-Use [OCE.9](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) for a change to organizational responsibilities or decision rights, or to establish agreed responsibilities that participants cannot yet exercise. Supply the selected arrangement or authorized bounded attempt, receiving result, participants, representative work, service conditions and recovery needs. The change practitioner exercises one complete request-to-result path and its exception return, obtains missing access, support or authority from their responsible providers, and observes the relevant later use.
+Use [OCE.9](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) for a change to organizational responsibilities or decision rights, or to establish agreed responsibilities that participants cannot yet exercise. Supply the selected arrangement or authorized bounded attempt, receiving result, participants, representative work, service conditions and recovery needs. When a trial or implementation is entrusted to you, arrange for the responsible participants to carry a request through to the receiving result and handle the relevant exception. Establish who can supply missing access, support or authority. Use evidence of those participants’ subsequent work when continued capability is at issue.
 
 Bring back the capability that the evidence supports, with its participants, work conditions, retained support and limits, or the missing condition and next repair. Use that result to judge whether the changed arrangement can supply the asset decision on time. When correcting the mismatch under [EAM.3](#eam3---establish-the-asset-information-and-configuration-basis) answers the recipient's information question, the practitioner can provide that answer and finish the inquiry. Selection, implementation and observed effect remain different facts; preserve the fallback needed by current decisions.
 
@@ -14027,7 +14490,7 @@ Compare the whole burden of obtaining, using and maintaining the proposed techni
 
 State the selected disposition. Retain a sufficient Method, adopt a supported change within actual authority, keep a candidate for a bounded trial or return the specific unresolved result. A current answer to one asset question need not wait for a general field-effectiveness study.
 
-When later users need to distinguish a reusable variant, candidate lineage, changed description or tool, use [FPF A.3.1.MV](../../FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant)'s provenance and reuse guidance. Preserve which operations are proposed, where they came from, the conditions and tests supporting them, and what remains untried. A desk calculation can establish how a proposed comparison works on supplied inputs. For a report of actual application, establish that the operations were used on the appraisal occasions covered by the claim. A trusted count of distinct qualifying occasions can settle a threshold. To attribute an appraisal decision to a particular practitioner, trace what that person decided, with the information and help then available.
+When later users need to distinguish a reusable variant, candidate lineage, changed description or tool, use [FPF A.3.1.MV](../../FPF-Spec.md#a31mv---construct-and-maintain-a-method-variant)'s provenance and reuse guidance. Preserve which operations are proposed, where they came from, the conditions and tests supporting them, and what remains untried. A desk calculation can establish how a proposed comparison works on supplied inputs. For a report of actual application, establish that the operations were used on the appraisal occasions covered by the claim. A trusted count of distinct qualifying occasions can settle a threshold. To attribute an appraisal decision to a particular person, service or decision body, establish which choice that participant made with the information and assistance then available.
 
 Keep the applicable repertoire and its reconsideration conditions discoverable to users. Reopen it when a new problem, evidence or technical result changes its contribution; avoid mandatory refresh merely because a date or publication changed.
 
@@ -14112,7 +14575,7 @@ Return which practice each group may continue or is proposed to adopt, the decis
 
 In a constructed example, three CityWater planners receive a common-horizon appraisal template and attend a documented explanation. Those records establish distribution and teaching. The practice leader asks what is known about continued use. The investigator reports those facts and states that later use by planners and recognition by the committee have not yet been established.
 
-Suppose two later appraisal records are then available. One uses the stated horizon and compares eligible combinations; the other ranks interventions by condition alone. The investigator can report that the two records show different appraisal practices. That is evidence about those occasions, not retention across the whole population or a causal effect of the teaching.
+Suppose two later appraisal records are then available. One uses the stated horizon and compares eligible combinations; the other ranks interventions by condition alone. The records show how each appraisal presents the options. To credit a planner or the committee with using either approach, establish what the records or other evidence show about their actions on those occasions. A record can include the decision itself. Continued use across the population and an effect of the teaching each need further grounds.
 
 If a decision about continuation needs more evidence, the investigator considers later comparable appraisals and committee decisions whose interpretation is attainable and useful. If change is selected, the practice leader can propose a worked example or a changed appraisal instruction within their authority. The committee's actual choice of the FFMK programme remains separate from any decision to retain the combination-comparison rule for future work.
 
@@ -14197,7 +14660,7 @@ The D continued-use policy is a supported five-year service policy with the spec
 
 ### EAM.Application:1.2 - The request about D and its answer
 
-The infrastructure committee asks the EAM practitioner whether D should continue under the supported maintenance policy or be replaced now, assuming both choices have funding and a suitable window. MNT can adequately recommend the 0.50 intervention for maintained functioning. EAM asks the additional value question at the same service and horizon.
+The infrastructure committee asks the EAM practitioner whether D should continue under the supported maintenance policy or be replaced now, assuming both choices have funding and a suitable window. A maintenance planner can use the functioning evidence to recommend the initial 0.50 intervention. The committee has asked the asset practitioner to compare the value of that policy with replacement over the same service horizon.
 
 Continued use costs `0.50 + 1.00 × a = 5.079707`. Replacement costs `3.00 + 0.35 × a − 1.20 × d = 3.567767`. Replacement saves 1.511940 in present cost within the admitted comparison. The practitioner can therefore recommend replacement under the supplied service, engineering, funding and timing conditions. Ordering the work and accepting the asset back into service are separate actions.
 
@@ -14349,7 +14812,7 @@ Framework text: Anatoly Levenchuk, with AI assistance. [CC BY 4.0](https://creat
 
 ## Practical entries
 
-These entries help you find a useful first operation. If you have been asked to choose what to improve, GOALS.1:4.1 starts from the work of the person who will use the result. If the goal has already been adopted, start with the decision you still have to make. The Table of Contents gives further routes. You can ask an assisting agent: “Explain this and give me your comments in ordinary language, without framework jargon.”
+These entries help you find a useful first operation. If you have been asked to choose what to improve, GOALS.1:4.1 starts from the work the result must serve. If the goal has already been adopted, start with the decision you still have to make. The Table of Contents gives further routes. If you involve an assistant, ask for the contribution you need. A planning service with access to bookings can compare a proposed service objective with capacity already committed. Changing those commitments requires a decision by whoever holds that authority. An explanation in the working language may be enough when the question is how the objective was derived.
 
 ### ACHIEVEMENT — The numbers improved, but the wanted result is missing
 
@@ -14410,7 +14873,7 @@ Work-related personal aims and mixed human–AI work are included. Clinical trea
 
 **Connect the wanted result to evidence, reliance and shared means; use what happens to revise the affected connection.** This reminder names five questions whose answers constrain one another.
 
-First, recover what has already been decided and what the person using the goal leaves you to choose. To propose an aim, follow the recipient's next action to the condition it needs. Consider a change, preservation of an adequate condition, an inquiry into an unknown or acquisition of a capability according to what would help that action. GOALS.1 explains how to choose its scope and who may settle or change it. A hypothesis about the means remains revisable even when the purpose is stable.
+First, recover the governing decisions, the needs of those who use the result and the choices your mandate leaves open. To propose an aim, follow the recipient's next action to the condition it needs. Consider a change, preservation of an adequate condition, an inquiry into an unknown or acquisition of a capability according to what would help that action. GOALS.1 explains how to choose its scope and who may settle or change it. A hypothesis about the means remains revisable even when the purpose is stable.
 
 Second, construct evidence of achievement in GOALS.2. Asking how a result would be recognized often changes the proposed goal. “Resolve the refund problem” becomes an identified population of customers receiving their due refunds, together with the agreed treatment of genuine exceptions and continuing care of unfinished cases. An information page can help that work without being its completion criterion. A new observation is needed only if present evidence cannot support the decision it serves.
 
@@ -14590,7 +15053,7 @@ Start with a decision or operation the recipient needs to carry out. What lets i
 
 For example, a repair workshop asks what would help schools use their instruments again. Follow a repaired instrument to the next lesson. Finishing the bench work earlier helps if repair time is what prevents its use. If the repair is already on time but the pickup desk closes before the school can collect, choose a goal about the instrument being available for the lesson. Changing pickup hours or arranging delivery are possible means. If the school only wants to avoid a wasted trip, an accurate notice before departure can meet that purpose even when the instrument is still at the workshop. One school's timetable grounds a goal for that school. For a promise to every booked school, find out what each is entitled to and which bookings can coincide. If schools draw on the same pickup or delivery service, its promised capacity must cover those combinations.
 
-Choose whom the goal serves, what should change or stay adequate, and the horizon from that use. Keep a useful contribution separately assignable when its recipient and completion basis are clear. Where several contributions jointly produce the result, retain the relations that make them work together. Protect other obligations, deadlines and conditions that the proposed aim could displace. Explain why the improvement is worth pursuing now. If priorities conflict, present the consequential alternatives to the person who can choose, or decide within your own mandate. A commission to propose a goal can finish when its holder receives the recommendation and the reasons needed to decide. If the commission calls for an adopted goal, establish which authorized decision or event actually put it into effect under the applicable terms.
+Choose whom the goal serves, what should change or stay adequate, and the horizon from that use. Keep a useful contribution separately assignable when its recipient and completion basis are clear. Where several contributions jointly produce the result, retain the relations that make them work together. Protect other obligations, deadlines and conditions that the proposed aim could displace. Explain why the improvement is worth pursuing now. If priorities conflict, establish which choices your mandate covers and take any remaining alternatives to the holders of those decisions. A collective decision may settle a common aim while leaving a necessary resource under a member’s control. A commission to propose a goal can finish when its holder receives the recommendation and the reasons needed to decide. If the commission calls for an adopted goal, establish which authorized decision or event actually put it into effect under the applicable terms.
 
 #### GOALS.1:4.2 - Distinguish the uses of the statement
 
@@ -14701,7 +15164,7 @@ A numerical criterion needs a defined numerator, denominator, inclusion rule, ti
 
 When choosing a new objective, first establish why it is worth pursuing. For an adopted objective, use its terms. Trace each condition to what the KRs establish for the eligible recipients and period. A refund can require either payment or a credit chosen by the customer, with confirmation required on either route. Could the KRs all pass while a condition of the objective fails? A single admissible counterexample exposes a gap. To establish sufficiency, explain why the whole set passing establishes each required condition.
 
-Test whether the proposed rule admits legitimate successes. If it rejects one, repair that rule. Then consider what the available people, means and time can actually achieve. A sound test can describe a valid settlement that this service cannot currently deliver. For a feasibility question, an established incompatibility can complete the answer. For a proposed objective, state the missing provision or change its scope under the sponsor's authority. For an existing obligation, report the shortfall and seek a remedy under its terms. Judge what was achieved from evidence of the result by its due time.
+If the rule will decide achievement for every eligible case, test whether it recognizes every permitted way to succeed. For a sufficient sign of achievement, establish what its presence proves. When the sign is absent, another permitted way may still have succeeded. Obtain the evidence needed to decide that case or leave the judgement open. Then consider what the available people, means and time can actually achieve. A sound test can describe a valid settlement that this service cannot currently deliver. For a feasibility question, an established incompatibility can complete the answer. For a proposed objective, state the missing provision or change its scope under the sponsor's authority. For an existing obligation, report the shortfall and seek a remedy under its terms. Judge what was achieved from evidence of the result by its due time.
 
 Explain how the KRs combine. Some are jointly necessary conditions; some express independent contributions; others are alternatives or diagnostic signals. A mandatory privacy, safety or contractual condition retains its force even when other scores are high. Average scores can summarize a defined compensable set, but an average must not decide a claim whose logic is conjunctive. Keep this decision visible when a tool offers averaging by default.
 
@@ -14730,7 +15193,7 @@ Available data tend to privilege easy-to-count and easy-to-reach cases. Include 
 ### GOALS.2:7 - Conformance Checklist
 
 - Does the return deliver the requested test, judgement about achievement, or basis for a decision about continuing work? Does the evidence cover the relevant result, population, horizon and support conditions?
-- For a designed KR set, why does passing it establish all necessary conditions of the objective, and does it admit the permitted ways to succeed? For a judgement on a group threshold, does the evidence or a bound settle it over the eligible group?
+- For a designed KR set, why does passing it establish all necessary conditions of the objective? If it is the complete decision rule, does it also admit each permitted way to succeed? For a judgement on a group threshold, does the evidence or a bound settle it over the eligible group?
 - Is each apparent exception final under the applicable terms, with unfinished cases still visible?
 - Do combination rules preserve required conditions and uncertainty?
 - Can existing evidence answer the question without unnecessary new collection?
@@ -14889,14 +15352,14 @@ Use available data at their actual age and scope. When information is delayed or
 
 #### GOALS.4:4.2 - Interpret what happened before selecting the repair
 
-Compare the actual result with the achievement basis and the relied-on explanation. A brief review can establish what changed, what is now expected, what explains the difference and which decision follows. Investigate rival explanations only when they lead to different useful responses. The following distinctions direct the investigation.
+Compare what happened with the achievement criterion and the explanation on which the goal relied. Establish whether the result settles the question the recipient asked. Examine competing explanations when a difference matters to the commissioned finding or could change a decision. A report of achievement may already be complete while the cause remains open.
 
 | What changed or failed | Receiving response |
 | --- | --- |
 | Evidence is missing, stale or refers to another population. | Repair or qualify the observation before making the dependent judgement. |
 | Suitable action was not performed because a needed condition was unavailable. | Obtain the condition, change allocation or revise the commitment through its holder. |
-| Performed action does not obtain the expected result. | Examine the method and causal assumption; select another way or a warranted inquiry. |
-| The goal is difficult but still valued, and useful means remain available. | Keep the aim and revise the next action, help or provision. |
+| The action was performed and the expected result did not follow. | Establish what that outcome shows about the goal and the method under the agreed conditions. Report it. If another decision remains, consider continuing, changing the method, investigating the cause or stopping on the grounds available. |
+| The goal remains difficult and worthwhile, and useful means are available. | Keep a justified next action or revise the action, help or provision where the evidence warrants a change. |
 | The recipient's need or governing priority changed. | Reconsider the goal with the authorized owner and affected participants. |
 | The result meets the achievement criteria for the specified population and period. | Close the finite goal or accept this period of service. Continue outstanding or recurring duties under their terms until their agreed ending or an authorized change. |
 
@@ -14932,9 +15395,9 @@ Visible targets can focus attention away from people who bear the cost or from o
 
 ### GOALS.4:7 - Conformance Checklist
 
-- Can the observation still affect a useful action in time?
-- Does the diagnosis distinguish the premise whose failure changes the response?
-- Were the continuations compared from present conditions, including other goals and remaining obligations?
+- Does the observation establish the commissioned result? Where action is still needed, can the person responsible receive and use the observation in time?
+- When an explanation is needed, does the evidence distinguish the grounds that matter to it or to the ensuing action?
+- Where a choice of continuation remains, what distinguishes the feasible courses under current conditions, other goals and outstanding commitments?
 - Is a pause, completion, cancellation or revised promise reported with its actual meaning?
 - Does the advice identify who is affected, what the existing terms already determine and who may make any decision still needed? If the change is reported as effective, did it take effect under those terms, including any required notice?
 
@@ -14987,7 +15450,7 @@ Focus competes with breadth of current responsibilities. Transparency aids coord
 
 #### GOALS.5:4.1 - Decide what the practice must improve
 
-Name the recurring difficulty in the present arrangement: unclear priorities, late cross-team dependencies, misleading completion, weak follow-through, or another concrete failure. Examine a recent episode and identify what a better practice would change. Compare competent present goal work with the proposed OKR arrangement over the same scope. Existing useful meetings, data and decisions belong in the comparison.
+Identify the recurring decision the participants need to make together and the result it must provide or preserve. When a joint practice is new, follow a forthcoming occasion. Which teams owe results, and which decision, evidence or resource must they share in time? In an existing practice, a recent episode can reveal a difficulty such as late discovery of dependencies or misleading completion reports. Compare the proposed OKR arrangement with the workable alternatives over the same scope, including meetings, data and decisions the participants can already use.
 
 Choose an initial scope that can perform a complete useful cycle of the required contributions. A team can be enough when its dependencies can be obtained; an isolated team is too narrow when the unresolved problem is a shared organizational priority. Determine who can choose direction, accept commitments, allocate means and change the practice. Capable performers can take on these contributions in existing positions. Use GOALS.9 to develop missing capability or establish the needed organizational arrangement.
 
@@ -14995,7 +15458,7 @@ Choose an initial scope that can perform a complete useful cycle of the required
 
 Start with the useful changes the organization seeks and the current conditions it must preserve. Invite proposals from people close to the work as well as those responsible for direction. Their knowledge can expose a missing opportunity, an infeasible demand or a needed alternative. Clarify the strategic ground through STR when it is unresolved; writing OKRs is not a substitute for that choice.
 
-Select objectives from the decisions that the improved work would make possible. Follow an actual use through any handovers to find what still prevents it. Compare the gains from changing that condition with what other recipients must retain, then use GOALS.1 to choose the beneficiaries, horizon and scope. A goal can concern an improvement, an inquiry, a capability or maintenance of an adequate condition. Keep continuing service and other obligations in the capacity account even when the published agenda highlights only change.
+Select objectives from the results the participants need to achieve or sustain. Follow an intended or observed use through its relevant handovers. What must be available at each handover, and can the existing or proposed arrangements supply it? When a change is needed, compare its gain with what other recipients must retain. Use GOALS.1 to choose beneficiaries, horizon and scope. A goal can concern an improvement, an inquiry, a capability or maintenance of an adequate condition. Keep continuing service and other obligations in the capacity account even when the published agenda highlights only change.
 
 Limit the active agenda through actual capacity, dependencies and the cost of attention. Decline or defer lower-value proposals with intelligible reasons. A small fixed count is an optional local convenience, not the basis of focus. A team with one unsupported objective is no more focused in practice than a team with five incompatible ones.
 
@@ -15025,9 +15488,9 @@ Use CFR—conversations, feedback and recognition—to make help, learning and c
 
 At the useful end or review horizon, interpret the results under the agreed criteria. Keep the mode, starting conditions, changes, assistance and remaining work visible. A numerical score may summarize a defined comparison. Use written interpretation when the score hides an important condition; do not average away a required failure. Self-assessment can recover context and explanations, while the claim still needs its evidence.
 
-Decide separately what was achieved, what was learned, how to continue and what people decisions are justified. Retire an obsolete goal, preserve a worthwhile unresolved one with a new arrangement, or select a new direction where warranted. Carryover is a decision, not the default consequence of a low score. Notify the affected recipients when a goal or commitment ends.
+State what the group achieved on the agreed basis. If the commission also asks what someone learned, how to continue or whether to make a personnel decision, establish each conclusion on its own grounds. A worthwhile unresolved goal can continue under a sufficient existing arrangement. Agree a change when the terms or the evidence call for it. Retire an obsolete goal or choose a new direction where warranted. A low score alone does not authorize carryover. Notify affected recipients when a goal or commitment ends.
 
-Examine the practice itself. Did it expose and resolve the chosen difficulty? What did it cost, including data production, preparation, participants' time and support? Which earlier reports or meetings actually ceased? Use GOALS.9 to repair missing capability or organizational conditions. A complete replacement is justified only when the alternative preserves the functions still needed. The useful result is a continuing practice suited to the work, not completion of a calendar cycle.
+Examine the practice itself. What recurring result did the participants need, and what shows whether they obtained it? If they meant to improve an existing arrangement, what changed in the difficulty that led to the redesign? Account for data production, preparation, participants’ time and support, including earlier reports or meetings that actually ceased. Use GOALS.9 when capability or organizational conditions need repair. A complete replacement is justified only when the alternative preserves the functions still needed.
 
 Recognition identifies where goal display has separated from joint action. Assurance requires the actual definitions, provider agreements, evidence and decisions behind the claimed results, with stronger inquiry only for stronger effect or reliability claims.
 
@@ -15050,7 +15513,7 @@ The practice can overrepresent participants who write persuasive objectives or c
 
 ### GOALS.5:7 - Conformance Checklist
 
-- Does the selected scope address a real recurring coordination or pursuit problem?
+- Does the scope include the participants and dependencies needed to make the recurring decision and deliver its result?
 - Do the objectives express worthwhile results and the KRs establish them under stated conditions?
 - Are committed and aspirational meanings understood by dependent parties?
 - Does the full workload, including service and acquisition of the practice, fit the available means?
@@ -15078,7 +15541,7 @@ OKR is treated as a whole organizational practice because its useful parts depen
 
 ### GOALS.5:11 - SoTA-Echoing
 
-Doerr's complete practitioner account supplies focus, alignment, tracking, stretch, CFR and acquisition, including the resource guide and difficult adoption cases. Contemporary software-team and organizational studies add formulation, data, discoverability and integration difficulties, with limits of setting and design. These studies identify questions to examine when introducing OKRs elsewhere. A claim that OKRs improve performance there needs evidence that applies to that setting. Compare the proposed practice with competent existing goal work; another local arrangement becomes preferable when it supplies the same useful results at lower total burden or better supported conditions.
+Doerr's complete practitioner account supplies focus, alignment, tracking, stretch, CFR and acquisition, including the resource guide and difficult adoption cases. Contemporary software-team and organizational studies add formulation, data, discoverability and integration difficulties, with limits of setting and design. These studies identify questions to examine when introducing OKRs elsewhere. A claim that OKRs improve performance there needs evidence that applies to that setting. Compare the proposed practice with competent goal work already in place or another feasible way to provide the recurring result. Consider another arrangement when it supplies the same benefits at lower total burden or under conditions the participants can better sustain.
 
 ### GOALS.5:12 - Relations
 
@@ -15093,7 +15556,7 @@ GOALS.1–4 construct and regulate the goal set. GOALS.8 supplies conversations 
 
 ### GOALS.6:1 - Problem frame
 
-**Use this when** a person wants or is expected to pursue a professional goal, yet adopting it, beginning, continuing or changing course remains difficult. The object is that person's goal pursuit under actual work and participation conditions. The result is an intelligible and feasible next action, support arrangement or revised aim.
+**Use this when** a person wants or is expected to pursue a professional goal, yet adopting it, beginning, continuing or changing course remains difficult. The object is that person's goal pursuit under actual work and participation conditions. The practical question may be whether to take on a voluntary contribution at all. For work the person will pursue, the result can be a feasible next action, support arrangement or revised aim.
 
 The method concerns professional and work-related learning aims. Clinical treatment and a general diagnosis of personality require other qualified practice. An established routine that works needs no additional personal-goal programme.
 
@@ -15109,9 +15572,9 @@ Personal purposes and role obligations can differ legitimately. Demanding aims c
 
 #### GOALS.6:4.1 - Relate the person's aim to the actual undertaking
 
-Ask what the person wants to obtain or protect through the work and what the assignment requires. Use their account; avoid inferring private purposes from a score. Distinguish voluntary adoption, an effective work obligation and a negotiated development opportunity. LDR.1:4.4.1 supplies the role conversation when that connection is unclear.
+Establish what the assignment requires and where the person has a choice. If the decision depends on their aims, willingness or experience, use their account or ask what is still open. A known loss of access to work already assigned can be addressed directly. Distinguish voluntary adoption, an effective work obligation and a negotiated development opportunity. LDR.1:4.4.1 supplies the role conversation when that connection is unclear.
 
-Work through a real next episode. What action is required, what discretion and help are available, what others rely on, and what other work competes? If the person legitimately declines a voluntary contribution, choose another contribution or revise the undertaking. If an obligation governs the work, use its actual decision and challenge route. Labelling an assignment “your aspiration” does not settle its participation conditions.
+Work through a real next episode. What action is required, what discretion and help are available, what others rely on, and what other work competes? A person can decline a voluntary contribution. Establish what depended on it. If the current arrangement already provides what was promised, the joint undertaking can continue as agreed. If a necessary contribution is still missing, obtain it elsewhere or revise the undertaking with those who can agree to the change. If an obligation governs the work, use its actual decision and challenge route. Labelling an assignment “your aspiration” does not settle its participation conditions.
 
 #### GOALS.6:4.2 - Locate the difficulty that changes the remedy
 
@@ -15131,7 +15594,7 @@ Compare the relevant goals together, including current obligations, recovery and
 
 When pursuit becomes less worthwhile or feasible, consider a change of means, a narrower next contribution, a pause or relinquishing the goal. Distinguish the specific target from the wider purpose it serves. Ending one route can preserve another; persisting can remain justified when the purpose and available way still warrant it. Include the remaining opportunity costs and the person's values. Use GOALS.4 to make any affected commitments and continuation explicit.
 
-Return the next action and any help or decision it needs. When developing an ability, arrange feedback from the work in time to inform another attempt. For a decision about present capability, use sufficient evidence of the person's own work with the support permitted in the assignment. A claim that ability changed needs a comparable earlier basis. To credit a particular learning arrangement for the change, compare with what the person's ordinary work would have produced.
+Return the decision the person and the people relying on the work need. A decision about taking on optional work can settle the question. When further action is needed, state who can take it and what help or agreement it requires. When developing an ability, arrange feedback from the work in time to inform another attempt. For a decision about present capability, use sufficient evidence of the person's own work with the support permitted in the assignment. A claim that ability changed needs a comparable earlier basis. To credit a particular learning arrangement for the change, compare with what the person's ordinary work would have produced.
 
 ### GOALS.6:5 - Archetypal Grounding
 
@@ -15163,7 +15626,7 @@ People differ in purpose, constraints, available help and the cost of disclosure
 
 ### GOALS.6:9 - Consequences
 
-The person obtains a feasible way to proceed or a justified change in the undertaking. The arrangement can clarify what to do next and may involve assistance, learning or a different performer.
+The person can decide whether to take on voluntary work. For an undertaking that continues or changes, the participants know what they can now do and which contributions they can rely on. These can include assistance, learning or a different performer.
 
 ### GOALS.6:10 - Architectural Rationale
 
@@ -15312,29 +15775,31 @@ Candid reporting supports useful action while real consequence rules influence w
 
 Identify what this interaction must produce: clarify a result, understand an obstacle, supply help, learn from an episode, recognize a contribution, or inform a personnel decision. Tell participants the material purpose, audience and use of observations. Reuse established arrangements when they are sufficient. A later new use of private learning data needs its own grounds and permissions.
 
-Recover the actual goal mode, evidence, starting conditions, allocation, changes and material contributions. OPS.22 supplies an operating performance interpretation where needed. Distinguish the observed result from an explanation of it and from a judgement about a person. An unfavorable forecast should expose a response decision; if the actual consequence rule penalizes truthful reporting, obtain the relevant change or acknowledge the constraint rather than offering a false assurance of safety.
+Use the evidence that can settle the receiving question. Recover the goal mode, starting conditions, allocation, changes and particular contributions where they affect the finding or its permitted use. OPS.22 supplies an operating performance interpretation where needed. Distinguish the observed result from its explanation and from a judgement about a person. Where an unfavorable forecast calls for action, identify who can still respond. If the applicable consequence rule penalizes truthful reporting, seek a change through its owner or acknowledge the constraint.
 
 #### GOALS.8:4.2 - Conduct a useful conversation and feedback exchange
 
-Use LDR.1's smallest sufficient working conversation. Begin with the concrete episode and the participant's account. Ask what happened, what they were trying to do, which conditions helped or hindered, and what next contribution would change the work. Supply a clear observation and its consequence rather than an unexplained personality label. The participant can correct factual mistakes or offer another supported explanation.
+Use a conversation when it is part of the undertaking or can settle something that matters. Start with the episode. Give the participant room to explain what they were trying to do, which conditions mattered and what contribution would help. A sufficient record may already support a decision to recognize their work. Supply a clear observation and its consequence rather than an unexplained personality label. The participant can correct factual mistakes or offer another supported explanation.
 
-Agree the next useful action, help and response occasion. The needed contribution may be a clearer assignment, resource decision, subject answer, changed method or learning opportunity. Assign it to someone able to provide it. A manager's advice cannot on its own change another team's commitment or supply a teacher's missing competence. If the conversation settles the work, end there.
+Identify who can take any further action. If that work needs help, establish what contribution is needed, who can provide it and when it will be useful. Agree a further response if the undertaking calls for one. A clearer assignment, a resource decision, a subject answer, a changed method or a learning opportunity can require different providers. A manager's advice cannot on its own change another team's commitment or supply a teacher's missing competence. If the conversation settles the work, end there.
 
 For development, distinguish supported practice from performance used for consequential appraisal. Use HCD when the person needs a new capability and agree the use of its observations. Feedback should let the learner change an operation and try again under suitable conditions. A conversation about learning is not evidence that learning occurred.
 
 #### GOALS.8:4.3 - Recognize an evidenced contribution
 
-Name the contribution, the result or continuation it helped and the available basis for that account. Acknowledging someone who surfaced an unworkable promise, helped a neighbor or repaired a bad assumption can make useful work visible alongside headline outputs. Keep the claim proportional: contribution to a team result is different from sole causation, and ownership of an OKR is different from performing all its work.
+Start with what you can acknowledge about this person's work. A record of a timely warning can be grounds to thank the person who gave it even when its effect is unknown. When the recipient used it, find out what decision was still open and what they did in light of the warning. It might have confirmed an action already chosen, supplied a missing reason to proceed, or changed the action or its timing. Credit the change that the evidence supports. To say the warning prevented a loss, establish how the response averted it and why that loss would otherwise have occurred, taking the other protections then available into account.
 
-Choose recognition appropriate to the participant and setting, including preferences about publicity. Explain enough for colleagues to understand the practice worth retaining. Formulaic praise or a ranking detached from the contribution provides little guidance and can misattribute credit.
+A shared result can identify individual acts. Ask what the result establishes under the arrangements that actually operated. If a release could proceed only with approval from each of two named people, the completed release establishes both approvals. If either could approve and the record says only “approved”, the identity of the approver remains open. Evidence of who devised the solution or performed the checks answers further questions. Recognize the team's achievement at its own scope and the particular work that the evidence supports for each participant. The owner of the goal may have coordinated work performed by several people.
+
+Choose recognition appropriate to the participant and setting, including their preferences about publicity. When colleagues need to learn from the contribution and sharing it is appropriate, explain what they can reuse and under what conditions. Direct acknowledgement can serve the participant who requested it. A ranking detached from the contribution can misattribute credit.
 
 #### GOALS.8:4.4 - Return consequential people decisions to their complete grounds
 
 Goal evidence can inform a personnel decision when its interpretation fits that decision. HRM.2 supplies the actual work analysis, assessment inference, comparison and limits. HRM.3 supplies remuneration and progression through their applicable bases and terms; HRM.1 checks the coherent people/work arrangement. Include opportunity, assistance, scope, attribution and relevant changes when comparing contributions.
 
-Use goal evidence under the actual remuneration or progression rule. Identify the contribution the rule rewards and the evidence and authority it requires. A valid fixed rule can determine an entitlement once its conditions are met. A discretionary award requires the decision entrusted to its holder. HRM.3 supplies the relevant professional process and any further grounds a particular decision requires.
+Apply the remuneration or progression rule in force. Which result qualifies, who is eligible and what further decision, if any, does the rule require? The terms may reward a shared achievement or specify an act the individual must perform. A valid fixed rule can settle entitlement and amount as soon as its conditions are established. A discretionary award requires the decision entrusted to its holder. HRM.3 supplies the relevant remuneration process.
 
-Return the conversation result or qualified input to whoever will use it. Recognition flags an unjustified change of use. For assurance, establish what the evidence supports about the individual, how it may be used and who has authority to act on it for the proposed consequence.
+When someone proposes to use goal evidence for a different personnel decision, establish whether that use is permitted, what the evidence supports for this decision and who has authority to act. Give the recipient the supported finding and any uncertainty that matters to the choice.
 
 ### GOALS.8:5 - Archetypal Grounding
 
@@ -15342,16 +15807,16 @@ Two employees have scores of 1.0 and 0.6. The first had a committed goal with es
 
 In a CFR conversation, the second employee's evidence supports discussion of the search quality, the useful finding and the help provided. The team can recognize those contributions and decide what to pursue next. A promotion panel separately asks whether the employee can perform the proposed wider role. HRM.2 receives appropriate evidence, including relevant goal work, but needs the role-specific inference and comparison.
 
-Suppose a valid reward arrangement grants a specified payment when a defined contribution has been evidenced. Its conditions are met. The employee's entitlement and amount can now be established under that rule. A rule reserving the award to an authorized panel would instead require its decision. To report that the employee has been paid, use evidence of the transfer or receipt that the applicable terms require. Those responsible use HRM.3 to carry out the remaining work.
+Suppose these employees also belong to a team whose client has accepted its delivery. Under terms that grant the same fixed award to each eligible team member on acceptance, the accepted delivery and evidence of each person's eligibility settle both amounts. Under terms that reward the person who discovered the failed option, the evidence of who made that finding matters. If an award is reserved to a panel, its decision is still needed. To report that either employee has been paid, use evidence of the transfer or receipt required by the terms.
 
 ### GOALS.8:6 - Bias-Annotation
 
-Visible output can conceal helping, care, coordination and unequal opportunity. Interpret the evidence in the actual work configuration. Participants' preferences about recognition and disclosure differ. AI-generated work changes attribution and the relevant human contribution; it does not erase that contribution or establish it automatically.
+Visible output can conceal helping, care, coordination and unequal opportunity. Interpret the evidence in the actual work configuration. Participants' preferences about recognition and disclosure differ. For an AI-assisted result, establish which choices or checks the evidence attributes to the person when those are the grounds for recognition.
 
 ### GOALS.8:7 - Conformance Checklist
 
 - Is the purpose and material use of the conversation or evidence clear to participants?
-- Does feedback concern an observable, changeable contribution with usable help?
+- Does the feedback give the recipient the finding they need? If a change is sought, can they act on it with the means and help available?
 - Is recognition supported and appropriately attributed?
 - For a personnel conclusion, do the rule, evidence and authority establish what was asked, such as an entitlement, a discretionary decision or a payment already made?
 - Have changed data uses and applicable terms been handled through their actual grounds?
@@ -15413,11 +15878,11 @@ Inspect available results first. A skilled team with an adequate current practic
 
 Compare competent present practice, a capable internal or external provider, AI-supported performance, development of a human contribution and a different goal arrangement where those are feasible alternatives. Include preparation, participant work, coaching, data, tools, checking, correction, continuing support and displaced service. Keep any separately wanted human mastery or organizational independence in the result being compared.
 
-For human development, HCD.2 supplies the programme comparison. Choose complete representative tasks, identify missing operations, obtain capable teaching and feedback through HCD, and make time and access real. A learning provider needs the actual work criteria. For the organizational arrangement, OCE.9 supplies realization of the bounded contribution, including ordinary and exception paths. These can cooperate without making the organization and each person's capability the same claim.
+For human development, HCD.2 supplies the programme comparison. Identify the operations the learner needs to develop in representative tasks, how the learner can try them, and how to tell whether they worked. Provide the necessary time and access. If instruction or feedback from a specialist is needed, give that person the criteria of the actual work. For the organizational arrangement, OCE.9 supplies realization of the bounded contribution, including ordinary and exception paths. These can cooperate without making the organization and each person's capability the same claim.
 
 #### GOALS.9:4.3 - Learn and exercise the needed operations
 
-Give the participant access to the receiving work and let them exercise the choice being developed. If the aim is to choose a goal, give the participant the actual use and its conditions before suggesting an objective. If the objective is fixed and designing evidence is entrusted, let them decide what evidence would distinguish success and why. A supplied objective and test can still leave the participant a judgement about whether this case passed. Demonstrate a difficult operation with its reasons, give feedback on the participant's own attempt and allow a correction. HCD.9 supplies the practice episode. A comparable earlier attempt can also show a choice the participant made.
+Give the participant access to the receiving work and let them exercise the choice being developed. If the aim is to choose a goal, give the participant the actual use and its conditions before suggesting an objective. If the objective is fixed and designing evidence is entrusted, let them decide what evidence would distinguish success and why. A supplied objective and test can still leave the participant a judgement about whether this case passed. Let the participant use the consequences of the attempt or other accessible grounds to judge and revise it. Supply a demonstration, explanation or feedback when it contributes something the learner needs. HCD.9 supplies the practice episode. A comparable earlier attempt can also show a choice the participant made.
 
 Choose variation from the intended work. Varying only numbers will not show whether a person distinguishes research completion from delivery success or human mastery from agent output. HCD.10 supplies selection of variation, spacing and progression; HCD.11–12 qualify performance and transfer when those claims matter. Retain suitable guidance and tools if later work permits them. Observe independence only for the operation that later work requires the person to perform independently.
 
@@ -15425,9 +15890,9 @@ Place the practice in useful work when the conditions support both results. Prot
 
 #### GOALS.9:4.4 - Make routine use and exception handling available
 
-Use OCE.9 to trace the selected contribution from whatever starts it to the result someone uses. A team can initiate a periodic revision under its standing authority. Follow a request, referral or exceptional decision when the promised work depends on it. Obtain effective access, provider response, authority and service coverage at the crossings that can defeat it. Reuse matching observations already available. Perform another bounded attempt only for the remaining unsupported claim.
+Use OCE.9 to trace the selected contribution from whatever starts it to the result someone uses. A team can initiate a periodic revision under its standing authority. Follow a request, referral or exceptional decision when the promised work depends on it. Obtain effective access, provider response, authority and service coverage at the crossings that can defeat it. For a readiness decision, reuse matching evidence and identify what another attempt would need to establish. If the team is also commissioned to conduct the next revision, carry it out under the agreed allocation of work.
 
-Arrange access to the method, current definitions and help. Provide continuing support where it contributes, through a coach or another capable provider. To decide before the initiator leaves whether the team can take the next assignment, establish who can supply each necessary contribution and why the new arrangement can deliver them together. Earlier comparable work, qualifications recognized for a first assignment or authorized supervision can supply grounds where their conditions hold. Check that the remaining people have the authority, time and assistance to handle the permitted workload and exceptions by their deadlines, alongside current duties. To report that use actually continued after departure, follow the specified work in that later period. Deliberately retained support can be part of the required capability.
+Arrange access to the method, current definitions and help. Provide continuing support where it contributes, through a coach or another capable provider. To decide before the initiator leaves whether the team can take the next assignment, establish who can supply each necessary contribution and why the new arrangement can deliver them together. Earlier comparable work, qualifications recognized for a first assignment or authorized supervision can supply grounds where their conditions hold. Establish how the remaining team, its services and any retained providers can handle the workload by its deadlines alongside current duties. Follow delegated decisions and reserved exceptions to the parties authorized to settle them. A service may allocate capacity under the team’s standing rules. If the next assignment includes devising new priorities, establish who can develop them and who may adopt them. To report that use actually continued after departure, follow the specified work in that later period. Deliberately retained support can be part of the required capability.
 
 #### GOALS.9:4.5 - Revise the practice by its contribution and full burden
 
@@ -15453,7 +15918,7 @@ A successful enthusiastic team can conceal requirements absent elsewhere. State 
 
 - What use, scope and assistance define the target performance? If the claim extends to different work, what grounds the transfer?
 - Were adequate existing capability and alternative provision considered?
-- Does the selected development include needed practice, feedback, correction and real receiving work?
+- Can the learner practise the intended operation, judge its result and improve a later attempt, with the support needed in the receiving work?
 - For a forthcoming assignment, are routine and exception contributions available under the permitted workload and support? For a report of continuing use, what establishes the required work in the period claimed?
 - Does the comparison include transition, retained support and the work the change could displace? For a claim about realized savings, what work or spending actually ceased, and what replaced it?
 - Does replacing the practice preserve the functions and commitments still needed?
@@ -15566,7 +16031,7 @@ Anatoly Levenchuk, with AI-assisted development. Original framework text: [CC BY
 
 ## Practical entries
 
-If one of these situations fits, follow its starting link. If your question does not fit an example, use the [Table of Contents](#table-of-contents), search the complete text, or follow [Using FPF Library](../../USING-FPF.md) to find the relevant contribution.
+Choose the starting link by what the recipient needs from you in the situation described. More than one question can arise about the same appointment or pay decision. For other questions, use the [Table of Contents](#table-of-contents), search the complete text, or follow [Using FPF Library](../../USING-FPF.md) to find the relevant contribution.
 
 ### Connected conditions — One personnel change defeats another commitment
 
@@ -15582,11 +16047,11 @@ If one of these situations fits, follow its starting link. If your question does
 
 ### Selection — An assessment must support a consequential choice
 
-**Situation.** You must recruit, promote or allocate a person, and a course result, work history, interview or AI score is offered as evidence.
+**Situation.** You must judge a person's suitability for a post or choose people who can do a job together. Work histories, interviews, work samples or AI scores may be offered as evidence.
 
 **Question.** What does that evidence warrant for the actual work and decision?
 
-**First useful result.** A supported judgement about the person’s contribution to the specified work, a comparison or recommendation when required for the appointment, or a consequential evidence gap.
+**First useful result.** A supported finding about the person's contribution or about the work a proposed group can cover with the support available. Give a comparison or recommendation when the appointment calls for one. Identify any gap that affects it.
 
 **Start with.** [HRM.2](#hrm2---substantiate-a-personnel-assessment-and-selection).
 
@@ -15594,15 +16059,15 @@ If one of these situations fits, follow its starting link. If your question does
 
 ### Reward — The basis of a pay difference is unclear
 
-**Situation.** Jobs change, market rates diverge, a progression promise is disputed, or individual targets penalize the help the organization requests.
+**Situation.** An employee asks what they earned last quarter, changed work makes the basis of a pay difference unclear, or individual targets penalize the help the organization requests.
 
-**Question.** Which job, market, contribution and obligation grounds should determine the terms?
+**Question.** What do the terms in force entitle the person to for the work and period in question? If revised terms are needed, on what grounds should they change?
 
-**First useful result.** An explained reward arrangement with an implementable transition.
+**First useful result.** An answer about the entitlement and its grounds, or a supported proposal for new terms and how they could take effect.
 
 **Start with.** [HRM.3](#hrm3---design-and-revise-remuneration-and-progression).
 
-**Stop or return.** If the existing rule and entitlement are clear, use Organization Administration to correct provision. A contested rule or valuation can need HRM.4.
+**Stop or return.** An explanation can settle the employee's question. If the payment falls short and correction is due, use Organization Administration to obtain and verify the correction. A contested rule or valuation can call for HRM.4.
 
 ### Voice — A person needs to influence or challenge a personnel decision
 
@@ -15663,8 +16128,8 @@ This is a plural professional discipline. No single theory of motivation, econom
 | Method | Its own result | What it supplies to another Method |
 | --- | --- | --- |
 | HRM.1, coherent arrangement | A compatible combination of workforce practices, work, terms and provision, or an identified unresolved dependency | Relevant work and participation conditions for HRM.2–HRM.5; receives their findings when a combination must change |
-| HRM.2, assessment and selection | A justified personnel comparison and recommendation for a particular use | The supported capability and suitability inference; not an appointment, entitlement or clinical conclusion |
-| HRM.3, remuneration and progression | Explained reward terms and their transition | Obligations and incentives affecting selection, participation and helping work; receives changed job demands and qualified contribution findings |
+| HRM.2, assessment and selection | A warranted finding about a person's contribution or a group's ability to cover the proposed work, with a comparison or recommendation when commissioned | Grounds for assessment, including the support the selected people would rely on. Appointment requires the applicable decision. |
+| HRM.3, remuneration and progression | An explanation of what a person or group is entitled to under the terms applicable to the work and period, or proposed terms and a practicable transition | The amount or condition to apply in provision, or the obligations and incentives to account for when arranging work. Changed duties or contribution findings can reopen the relevant basis. |
 | HRM.4, voice and contested decisions | Obtainable influence, a qualified determination or a remedy | Participant knowledge, negotiated terms or a decision that can require any affected practice to change |
 | HRM.5, participation and transitions | A particular continuation, absence, return, movement or exit with actual work, support and effective terms | Individual conditions and consequences; returns recurring incompatibilities to HRM.1 |
 
@@ -15702,7 +16167,7 @@ Rest, leave, altered hours, workload limits or other adjustments can be part of 
 
 Culture can mean the ways of working that participants perform, explain, criticize, transmit and revise. Changing that culture requires changes in practice and its reproduction. Belonging and experienced support concern another aspect of participation. Voice, representation and remedy concern institutional influence. These can affect one another without becoming one measure. An enjoyable community event may leave work unchanged; a new reward rule may change willingness to help without changing anyone's capability.
 
-An organization can give HR broad responsibility for obtaining cultural contributions. Other participants also provide these contributions. HR’s decision powers depend on its mandate. Line managers must provide suitable work and time; specialists supply subject Methods; communities provide access to practitioners and criticism; participants retain their purposes and responses. A company, professional network and customer community can share some practices while retaining different commitments and powers.
+An organization can give HR broad responsibility for obtaining cultural contributions. Other participants also provide these contributions. HR’s decision powers depend on its mandate. Establish who can provide suitable work and time, which practitioner or service can supply a needed method, and how participants can obtain peer help or criticism when the work needs it. A community can offer those contributions under its own participation terms. Participants retain their purposes and responses. A company, professional network and customer community can share some practices while retaining different commitments and powers.
 
 Development also begins after success. A mastered operation can make a new product, harder problem or better way of developing attainable. Core's development Methods, Strategy and the relevant domain practice supply that continuation. HRM examines the resulting work opportunities, terms, access and personnel uses. A person's independent trajectory may lead away from the employer; that difference calls for an actual participation decision, not a diagnosis of disloyalty.
 
@@ -15800,7 +16265,7 @@ Individually plausible decisions can jointly promise impossible work, exclude ne
 
 #### HRM.1:4.1 - Recover the work and the actual relation
 
-Identify the contribution, its recipient and conditions: what work is needed, when, with what tools, assistance and uncertainty, and who may revise that need. Recover the affected participation relations, present terms, commitments and material alternatives. Ask affected people what work they do and what the proposed change would demand. A job title and nominal hours can conceal coordination, interruption, emotional demands or helping work.
+Identify the contribution, its recipient and conditions: what work is needed, when, with what tools, assistance and uncertainty, and who may revise that need. Recover the affected participation relations, present terms, commitments and material alternatives. Use available evidence of the work and its demands. Ask the people who do or depend on it about conditions still unclear, and provide the opportunity for participation or consultation due under the applicable terms. For a new role, identify the intended work and which estimates rely on experience in comparable roles. A job title and nominal hours can conceal coordination, interruption, emotional demands or helping work.
 
 Determine which work is newly needed, remains necessary, has disappeared or can be obtained differently. Strategy can propose a new opportunity after success; Operations supplies current demand and promises; OCE supplies organization and obtaining alternatives. Do not freeze an old task list and classify every difference as a human deficit. Keep effective commitments until their valid change: an eliminated task does not automatically eliminate a wage obligation.
 
@@ -15854,7 +16319,7 @@ Take the problem to whoever can resolve it. Invalid selection evidence needs ass
 
 Compare the remaining options using the relevant contribution, participant outcomes, costs, uncertainty and reversibility. State any material conflicts among proposed work, terms and participant interests. An employee can reasonably prefer an outside trajectory; the employer can decline a discretionary proposal it cannot supply. A supported bounded arrangement, refusal, formal determination or exit may follow.
 
-Use HRM.5 for particular continuation or transition arrangements and HRM.4 for required consultation, negotiation or contested decisions. Make clear which proposal requires agreement, which requires an authorized determination, and which follows a binding obligation. Obtain the real act and its effective date through the applicable process and ADM. Ensure that OCE and OPS supply the work, access, coverage and conditions on which that act relies. Communicate the resulting terms and how a problem can be raised.
+Use HRM.5 for particular continuation or transition arrangements and HRM.4 for required consultation, negotiation or contested decisions. Make clear which proposal requires agreement, which requires an authorized determination, and which follows a binding obligation. For a design commission, return the supported proposal, the decisions it requires and the conditions of provision. When implementation is due, obtain or apply the effective act under the applicable process and ADM. Arrange the work, access and coverage with OCE and OPS, then communicate the effective terms and how to raise a problem.
 
 #### HRM.1:4.6 - Observe the whole and reopen the defeated premise
 
@@ -15900,7 +16365,7 @@ This case uses an individual contribution because one person's timing changes th
 
 ### HRM.1:6 - Bias-Annotation
 
-Management records can omit unpaid and invisible work, and silence can reflect an unusable voice route. Obtain participant evidence and observe actual conditions. Do not infer that every difference in interest is opposition to change. The framework's employment-centered examples require adaptation for other participation relations.
+Management records can omit unpaid and invisible work, and silence can reflect an unusable voice route. Use participants’ accounts and observations that cover the relevant conditions. Seek further evidence where a demand may have been missed. A record that settles a factual question can still leave a participant entitled to be heard on the proposed change. Do not infer that every difference in interest is opposition to change. The framework's employment-centered examples require adaptation for other participation relations.
 
 ### HRM.1:7 - Conformance Checklist
 
@@ -16006,9 +16471,9 @@ Use the procedure for the person or group the decision concerns. When the select
 
 Distinguish minimum conditions from compensable preferences. A required professional permission cannot be compensated by a high interview score. Among candidates who meet binding conditions, use the explained comparison relevant to the work. Do not construct weights retrospectively to select a favored person. When candidates are not distinguishable on the evidence, use the applicable tie or further-evidence procedure and state what the evidence leaves unresolved.
 
-Construct the recommendation for the work actually commissioned. For one post, a supported choice of one person can finish the assessment. For a group, check that its members can supply the required coverage under the proposed terms. For example, several first appointments can depend on the same supervisor. Determine whether that supervisor can provide the help each needs at the permitted times. Report a supported partial recommendation when another post remains open. State the evidence, uncertainties and conditions that would change the choice.
+Return the assessment the receiving decision requires. A supported finding about one candidate’s contribution can answer that question. If selection for one post is commissioned, a supported choice of one person can finish the assessment. For a group, check that its members can supply the required coverage under the proposed terms. For example, several first appointments can depend on the same supervisor. Determine whether that supervisor can provide the help each needs at the permitted times. Report a supported partial recommendation when another post remains open. State the evidence, uncertainties and conditions that would change the choice.
 
-Use HRM.4 to communicate the decision and the applicable correction or challenge route. An authorized manager may assess and appoint in the same meeting. Establish what constituted the appointment under ADM and what OCE still needs to provide for the work to take place.
+Return the assessment to its agreed recipient. When a personnel decision has been made, the party charged with communicating it uses the applicable process, including the correction or challenge route in HRM.4. A manager authorized both to assess and to appoint can perform both acts at one meeting. Establish what made the appointment effective under ADM and what OCE still needs to provide for the work to take place.
 
 #### HRM.2:4.5 - Revisit the inference when its grounds change
 
@@ -16068,7 +16533,7 @@ HRM.1 supplies the connected work and terms; HRM.3 supplies reward terms; HRM.4 
 
 ### HRM.3:1 - Problem frame
 
-**Use this when** remuneration, benefits or progression need a justified design or revision: job demands have changed, external rates differ, pay relationships are unexplained, or reward undermines the contribution being requested. Begin by identifying the actual terms and which ground is unsettled. The first useful result is an explained, affordable and institutionally supportable reward arrangement with a usable transition.
+**Use this when** an entitlement or pay difference needs explaining, or remuneration, benefits or progression need design or revision. Start with the question. For an earlier period, use the terms then in force and the facts on which the entitlement depends. To propose new terms, establish which job demands, participation needs or obligations the present arrangement fails to meet, or which new opportunity it should support. Develop an affordable, supportable proposal and show how the transition could take effect.
 
 The object is the reward arrangement and its grounds. If a current entitlement is clear and only payment is wrong, use ADM directly. An operating appraisal alone does not determine a wage obligation.
 
@@ -16089,9 +16554,9 @@ Different questions hide under “fair pay.” Job value concerns the demands of
 
 #### HRM.3:4.1 - Recover the reward question and existing commitments
 
-Identify the affected jobs, people and time periods; the current terms; applicable agreements, minimums, equality and consultation requirements; the authority to alter them; and the available budget and payment capacity. Obtain qualified interpretation where an act depends on uncertain institutional grounds. Separate an owed amount from a prospective design choice.
+Identify the jobs, people, period and terms that matter to the question. For an entitlement, apply the governing agreements and requirements to the facts of that period. An owed amount can be established even when payment capacity is uncertain. For a proposed change, establish the continuing obligations, budget, payment capacity, applicable equality and consultation requirements, and who may give the change effect. Obtain qualified interpretation where the answer depends on disputed or uncertain grounds.
 
-State what work or participation the arrangement should support and who is expected to provide it. Identify who can receive or use the proposed rewards. An employer may seek scarce capability, predictable service, progression, shared learning or some combination. Employees can value money, time, security, flexibility and opportunities differently. Obtain their relevant responses instead of assuming a universal preference ranking. Non-financial conditions can matter to an offer, but do not erase an existing monetary or protective obligation.
+When designing an arrangement, state what work or participation the arrangement should support and who is expected to provide it. Identify who can receive or use the proposed rewards. An employer may seek scarce capability, predictable service, progression, shared learning or some combination. Employees can value money, time, security, flexibility and opportunities differently. Obtain their relevant responses instead of assuming a universal preference ranking. Non-financial conditions can matter to an offer, but do not erase an existing monetary or protective obligation.
 
 #### HRM.3:4.2 - Establish the different bases of comparison
 
@@ -16101,13 +16566,15 @@ For **market position**, select comparators that concern the role, labor market,
 
 For **individual progression**, specify the rule and evidence: for example, an agreed service condition, demonstrated capability in specified work, a changed responsibility or a defined contribution. These are different possible grounds, not interchangeable proxies. Distinguish eligibility to progress, assessment of the relevant condition, the authorized decision and its effective date. Use HRM.2 where the progression rests on a personnel assessment.
 
-For **variable reward**, establish what outcome or contribution qualifies, the period, attribution, thresholds or other rule, uncertainty and limits of participant control. An OPS.22 finding becomes a reward input only when its interpretation fits that rule. Output from an agent or a team does not automatically identify the individual contribution. Do not reward apparent speed by creating an incentive to conceal defects, move work to colleagues or exceed protected hours.
+For **variable reward**, identify the qualifying result, the period, who is eligible and how the amount is determined. A team outcome and the applicable membership rule can settle a person's entitlement. An agreed share of a pool specifies what that person receives. To reward a personal act or an effect attributable to it, use evidence for the condition the terms name. Where a threshold governs payment, a supported lower or upper bound on the person's work can settle whether they qualify while leaving their exact count open. An OPS.22 finding can supply the operating evidence within its scope.
+
+When designing the terms, examine what participants can influence, the uncertainty they bear and the choices the proposed rule encourages. An apparent gain in speed can come from concealing defects, moving work to colleagues or exceeding protected hours.
 
 ##### HRM.3:4.2.1 - Obtain a comparative evaluation of changed work
 
 Use this operation when the job-value basis remains unsettled. A sufficient current evaluation can be used directly when it covers the actual work, relevant comparison jobs and intended decision, explains its judgement, and leaves no unresolved condition that could change that decision. A changed title alone need not reopen it. A material change in duties, an omitted demand or an unsupported comparison does.
 
-**Establish the work being compared.** Identify the jobs and the period or proposed arrangement. For each job, describe what its holder is expected to accomplish and under what conditions. Use existing descriptions together with information from people who perform and depend on the work. Ask for concrete tasks, decisions, interactions and recurring difficulties; include help and coordination that the formal description omits. Resolve conflicting accounts through the people or observations that can distinguish them. Let affected workers check whether the resulting profile represents their work. State which demands belong to an intended future arrangement; evaluation of that profile applies under those proposed conditions.
+**Establish the work being compared.** Identify the jobs and the period or proposed arrangement. For each job, describe what its holder is expected to accomplish and under what conditions. Use available descriptions and evidence of tasks, decisions, interactions and recurring difficulties, including help and coordination the description may omit. Obtain the views of people who perform or depend on the work when their knowledge or participation is needed. For a proposed role with no current holder, distinguish its planned duties from evidence about comparable work. Resolve conflicting accounts through the people or observations that can distinguish them. Let affected workers check whether the resulting profile represents their work. State which demands belong to an intended future arrangement; evaluation of that profile applies under those proposed conditions.
 
 Choose the comparison scope from the decision. A revised job may be assessed against an adequate existing scheme and relevant comparison jobs. Designing a common structure, or discovering a biased factor definition, can require a wider set. Selecting only jobs with similar titles can exclude the very comparison needed to expose undervaluation. Keep actual pay and individual performance separate from the description of demands; both have later uses in the reward decision.
 
@@ -16145,9 +16612,9 @@ Where a difference raises an equality or other institutional question, obtain th
 
 #### HRM.3:4.5 - Give the arrangement effect and follow its consequences
 
-Obtain the required decision or agreement and specify the transition: who is affected, what changes, when, which prior commitments continue, and what information or action the person and providers need. Make the entitlement, effective date and payment instruction usable through ADM. Reconcile actual provision with the terms. A correct policy file and a payroll implementation can diverge.
+For a proposal, specify who would be affected, when the change would apply, which commitments continue and whose decision or agreement would give it effect. If payment or implementation is due, establish the effective act or existing obligation. Make the entitlement, effective date and payment instruction usable through ADM and reconcile actual provision with the terms. A correct policy file and a payroll implementation can diverge.
 
-Observe whether the arrangement obtains the intended participation and contribution under its conditions. Distinguish recruitment response, retention, helping behavior, burden, pay distribution and fulfillment of obligations. Reopen the relevant basis when jobs, markets, rules or consequences change. Do not infer that a person lacks motivation because an offer is unattractive, or change a progression rule retrospectively because its authorized result is inconvenient.
+To assess an arrangement in use, observe whether it obtains the intended participation and contribution under its conditions. Distinguish recruitment response, retention, helping behavior, burden, pay distribution and fulfillment of obligations. Reopen the relevant basis when jobs, markets, rules or consequences change. Do not infer that a person lacks motivation because an offer is unattractive, or change a progression rule retrospectively because its authorized result is inconvenient.
 
 ### HRM.3:5 - Archetypal Grounding
 
@@ -16175,6 +16642,8 @@ Job descriptions and market categories can omit work disproportionately performe
 
 ### HRM.3:7 - Conformance Checklist
 
+Choose the questions that bear on the result being delivered. For an explanation of entitlement, can the recipient trace the answer to the governing terms and the relevant facts for that period? For proposed or implemented terms, examine the decisions and effects that the work covers.
+
 - Can each material pay difference be traced to an applicable obligation or an explained job, market, progression or variable-reward ground?
 - Do actual job profiles and comparison populations support those grounds, with an applicable evaluation scheme and unresolved judgements made visible?
 - Are helping work, protection and other commitments compatible with the incentives and time allocation?
@@ -16194,13 +16663,15 @@ The arrangement becomes explainable and revisable by its grounds. It can expose 
 
 ### HRM.3:10 - Architectural Rationale
 
-Reward connects work, contribution, alternatives and institutional terms. It is distinct from measuring performance and fulfilling payment, while depending on both. This separation permits a pay correction without reassessment and a job revaluation without rewriting a person's past performance.
+Reward terms connect the work an organization seeks with what participants can receive. A performance finding enters the decision where the terms call for it. An effective rule can establish what is owed while payment is still outstanding. This permits a pay correction without reassessment and a job revaluation that preserves the account of a person's earlier work.
 
 ### HRM.3:11 - SoTA-Echoing
 
 ILO's 2026 treatment of gender-neutral job evaluation supplies the equal-value comparison of job demands and correction of omissions. The EC/EIGE 2026 toolkit develops a professional route from work information through factor-level judgements and comparison to classification and follow-up. The detailed factor definitions and level descriptors are available in that toolkit. Its European institutional discussion is context-specific; weights and grouping rules require justification for the actual comparison.
 
 CIPD's reward account supplies the broader combination of base pay, progression, variable reward, benefits and internal/external positioning. This Method connects those distinct contributions to the work arrangement, contested evidence and effective terms. The numerical example is an authored conditional calculation, not a result reported by those sources. Qualified local compensation provision can be sufficient when its terms, grounds and implementation conditions answer the receiving question.
+
+The U.S. Office of Personnel Management describes group awards tied to organizational performance and individual awards for a particular act. These are two concrete choices for what qualifies. The terms in force determine eligibility and amounts in the workplace using them. [OPM, Awards and Recognition](https://www.opm.gov/policy-data-oversight/performance-management/performance-management-and-accountability-playbook/awards-and-recognition/)
 
 ### HRM.3:12 - Relations
 
@@ -16268,7 +16739,7 @@ Translate the remedy into work. Assign correction of pay to ADM, reassessment to
 
 #### HRM.4:4.5 - Examine recurrence without suppressing voice
 
-Match the check to the requested result. For an opportunity to raise a concern by a deadline, establish the effective procedure, an available channel, a competent recipient and the remaining time. For a decision or remedy already due, establish which acts occurred and what the employee received. Obtain relevant participant response and examine recurrence or adverse treatment under the applicable protections. Where a concern reveals a shared defective premise, return it to HRM.1 or the owning Method. Do not treat fewer complaints as proof of improvement: access may have deteriorated. Likewise, one substantiated error does not justify discarding every adequate decision from the same practice.
+Match the check to the requested result. For an opportunity to raise a concern by a deadline, establish the effective procedure, an available channel, a competent recipient and the remaining time. For a decision or remedy already due, establish which acts occurred and what the employee received. Obtain the participant’s response when it is due or needed to judge the matter. Examine recurrence or adverse treatment when the question or an applicable protection calls for it. Where a concern reveals a shared defective premise, return it to HRM.1 or the owning Method. Do not treat fewer complaints as proof of improvement: access may have deteriorated. Likewise, one substantiated error does not justify discarding every adequate decision from the same practice.
 
 ### HRM.4:5 - Archetypal Grounding
 
@@ -16357,7 +16828,7 @@ Apply available and required interim support, leave and work-change arrangements
 
 For a work-related question, give the qualified supplier an accurate description of relevant tasks, demands, hours, exposures, tools and possible adaptations, with permitted information from the person. Ask for the usable functional conditions, their scope, uncertainty and review point, and any contribution that remains unresolved. Determine separately what the employer must or may do under the applicable institutional rules. A clinician's conclusion, a right to an adjustment and an authorized work assignment have different functions.
 
-Receive and disclose only information needed and permitted for the work decision. The work owner may need limits on hours, demands or particular tasks and a review condition. The underlying clinical history can remain with the appropriate professional holder. Set access and purpose for everyone handling the information, including AI agents. Do not use confidential health or personal-assistant material to infer promotion suitability merely because it is technically accessible.
+Receive and disclose only information needed and permitted for the work decision. Arranging access to an assessment leaves a separate question about consent to the assessment and to sharing its results. Establish any required consent from its holder for the specified purpose. Workplace measures owed under the applicable terms have their own grounds. The work owner may need limits on hours, demands or particular tasks and a review condition. The underlying clinical history can remain with the appropriate professional holder. Set access and purpose for everyone handling the information, including AI agents. Do not use confidential health or personal-assistant material to infer promotion suitability merely because it is technically accessible.
 
 #### HRM.5:4.3 - Construct a feasible continuation, absence or return
 
@@ -16534,7 +17005,7 @@ Framework text adapted from Anatoly Levenchuk's Organization Change Engineering 
 
 ## Practical entries
 
-Start with your question, a decision you face or a difficulty you want to explore. Who is to choose a direction, agree to a contribution or make something possible for someone else? Use the entry or the Table of Contents to find that work. Read the method for your question. When consulting a worked case, identify which choices its author has made and which choices are still yours. You can ask an assistant to explain, in the ordinary language of your work, what the method helps you understand or do and where its grounds run out.
+Start with your question, a decision you face or a difficulty you want to explore. Who is to choose a direction, agree to a contribution or make something possible for someone else? Use the entry or the Table of Contents to find that work. Read the method for your question. When consulting a worked case, identify what the case already fixes and which choices your situation leaves open. If you need help, ask for the contribution your joint work needs. An assistant with access to the rota might identify where agreed cover runs out. Arranging cover also requires someone able and authorized to secure it. Ask for an explanation in the language of the work when the grounds for that choice are unclear.
 
 ### OWN-ACTION — A chosen purpose is not becoming action
 
@@ -16556,7 +17027,7 @@ People agree that something matters, but interpret the situation differently or 
 
 - **Situation:** A customer accepts a date, a provider offers help and a manager promises time, but the full arrangement cannot yet be performed.
 - **Question:** What complete proposal can the affected parties accept and supply?
-- **First useful result or blocker:** The same feasible proposal accepted by the parties whose contributions it needs, or an explicit unresolved condition or refusal.
+- **First useful result or blocker:** A feasible joint arrangement covered by existing commitments and any further assent its terms require, or the particular missing contribution, decision or refusal.
 - **Start with:** [LDR.2](#ldr2---agree-feasible-joint-contributions).
 - **Stop or return:** Use an agreement that already covers the needed contributions. Reconsider the affected whole when a relied-on contribution changes.
 
@@ -16616,7 +17087,7 @@ Direction relates a worthwhile change to those who could undertake it and to the
 
 Leadership uses knowledge of the work and knowledge of how participants understand it and take part. Relevant grounds include a participant's account, an observed interaction, the consequences of a previous promise, an effective assignment, and research on comparable work. Their evidential uses differ. A person's explanation gives a reason to investigate or negotiate; it does not identify the sole cause of every missed contribution. An authorized instruction establishes what may be required, not whether it was understood or can be performed. An observed improvement after several changes does not isolate the effect of the conversation.
 
-Construct an explanation at the scale needed for the choice. If a contributor stops raising concerns, compare possible causes that imply different actions: the issue was resolved, the reporting route failed, reporting costs too much, earlier objections were punished, or the contributor no longer supports the work. Examine a relevant episode and the response to the concern. Seek the contributor’s account under conditions that allow disclosure. If the contributor cannot give an account, examine the available evidence, such as a trace of a failed transmission. Restore a known broken route directly. Where several explanations support the same warranted repair, act within that basis; a causal research programme is needed only for a stronger claim that depends on it.
+Construct an explanation at the scale needed for the choice. If a contributor stops raising concerns, compare possible causes that imply different actions: the issue was resolved, the reporting route failed, reporting costs too much, earlier objections were punished, or the contributor no longer supports the work. Examine a relevant episode and the response to the concern. A failed transmission can establish which route to restore. If the next decision turns on the contributor’s experience or reasons, seek their account under conditions that allow disclosure. Keep that question open when the evidence concerns only the transmission. Where several explanations support the same warranted repair, act within that basis; a causal research programme is needed only for a stronger claim that depends on it.
 
 Leadership theories can make an overlooked relation visible. The [CCL direction, alignment and commitment account](https://www.ccl.org/articles/leading-effectively-articles/make-leadership-happen-with-dac-framework/) directs attention to collective outcomes and the interactions producing them. Here it is a diagnostic comparison: agreement on direction, compatible work and personal willingness may fail separately. Examine what each participant would have to give up and whether they accept that cost.
 
@@ -16750,7 +17221,7 @@ Candour helps expose errors and consequences. Employment, status or dependence o
 
 #### LDR.1:4.1 - Find the contribution through the receiving work
 
-Recover a representative next task, the result it needs and what currently prevents it. When the participants cannot yet say what to undertake together, use LDR.5 to form the direction and participation needed for that next task. For an established task, ask the participants what help would change their next action. Useful answers include:
+Recover a representative next task, the result it needs and what currently prevents it. When the participants cannot yet say what to undertake together, use LDR.5 to form the direction and participation needed for that next task. For an established task, work out what help would change the participants’ next action. Use what the work already shows. Ask those affected when the remaining question concerns an unvoiced obstacle or the help they would accept. Possible contributions include:
 
 - making the intended result and its grounds understandable;
 - bringing an unvoiced concern into the decision;
@@ -16821,9 +17292,9 @@ Obtain the decisions that make the agreed opportunity real. Review it at an inte
 
 When a human cannot yet supply a needed contribution, identify the target person, the particular operation, the later situation and the evidence needed to rely on performance. HCD.1 establishes capability demand. HCD.3 asks whether the limitation is changeable through human development or calls for another remedy. HCD.4 relates the target to the person's simultaneous work profile. Use their actual answers rather than translating every failed episode into a learning deficit.
 
-Obtain a qualified learning provider. Through HCD.7, establish that the provider can diagnose the particular operation and can supply preparation, instruction, observation, feedback and assessment at the required time. A respected manager or subject expert is not automatically a capable teacher of this operation. If the provider's own capability is missing, HCD.8 addresses its development; another capable provider may be a better immediate answer.
+Establish what the person can learn using the material and opportunities already available. Obtain the help the remaining work requires. A subject specialist can settle what counts as an error, a colleague can observe the attempt and a qualified assessor can judge it where the assignment requires that decision. One provider can supply several contributions. Use HCD.7 to establish who can provide each needed contribution in time. If a provider still needs to learn the work, compare developing that capability through HCD.8 with obtaining help elsewhere.
 
-Construct the learning opportunity around the target. Let the learner see a demonstration with reasons, attempt relevant cases, receive feedback on the missed operation and practise a consequential variation. Observe a new attempt without supplying the very step whose independent performance is being claimed. Explain how these activities address the actual difficulty. A generic course may be a suitable part of that arrangement, but course attendance does not supply the target evidence.
+Construct the learning opportunity around the target. A demonstration can show how to perform an unfamiliar operation and why it works. Feedback on an attempt can help a learner locate and practise a missed step. Choose the activity that addresses the difficulty. If the learner must devise a way forward without a proposed answer, give them that opportunity first. If their role is to decide after receiving advice or options, give them that support and let them make and justify the choice that is theirs. Judge what the person can do with the support permitted in the later work. A generic course may be a suitable part of that arrangement, but course attendance does not supply the target evidence.
 
 Arrange later work in which the contribution can be used, with access, time, tools and help. Agree the allowed use of learning observations. If failure is punished under the ordinary performance system, recover a protected opportunity or another feasible arrangement before relying on candid practice. [OCE.18](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce18---arrange-capability-development-and-receiving-work-in-an-organizational-transition) supplies the additional connection for a career transition into receiving work; a development target alone is no appointment.
 
@@ -17016,7 +17487,7 @@ Apply C.11.DUA to the work of negotiation itself. Include preparation, represent
 
 #### LDR.2:4.4 - Resolve a choice-changing unknown, then rebuild the proposal
 
-Identify the question whose answer could change a proposal's feasibility or acceptance. Ask the qualified subject practitioner for the smallest sufficient inquiry, with its result, conditions, cost and possible consequences for the choice. Compare it with using current knowledge, a narrower commitment, another source, deferral or no agreement.
+Identify the question whose answer could change a proposal's feasibility or acceptance. The available evidence may settle it. If another contribution could change the choice, compare what the parties could obtain and the full cost of obtaining and using it. A specialist may already have a complete answer. A new inquiry, a narrower commitment, another source, deferral or no agreement can be appropriate under different conditions.
 
 Obtain permission and resources for the inquiry itself. A test authorization permits the stated test, not introduction into production. For a different configuration, identify the relation on which the finding depends and establish that it holds there. An explicitly commissioned test of that configuration still belongs in the work.
 
@@ -17050,7 +17521,7 @@ Give the receiving practitioners the accepted conditions and unresolved matters.
 
 For an order to reach agreement, return the feasible terms accepted by those whose assent they require, with any condition still to be met. If the order includes an effective start or delivery, obtain the acts that put it into effect and carry the contributions through to their receivers. LDR.4 helps arrange the first handover.
 
-Agree a practical response to foreseeable changes: who reports the loss, who can supply a substitute, which participants reconsider dependent terms and how an existing promise is handled. When support disappears, identify the contributions depending on it. Compare feasible substitutes, changed dates or scope with the affected parties; obtain renewed acceptance where reliance changes.
+Agree a practical response to foreseeable changes: who reports the loss, who can supply a substitute, which participants reconsider dependent terms and how an existing promise is handled. When support disappears, identify the contributions depending on it. Check which substitutes, dates or scope the existing agreement already permits. For a change outside those terms, obtain the decision or renewed agreement needed from those entitled to make it.
 
 Preserve unaffected results and commitments. A withdrawn support offer does not erase a valid test result. A failed proposed arrangement does not automatically cancel an existing obligation. If no feasible accepted alternative remains, return that impasse to the responsible decision makers before the unsupported work is relied on.
 
@@ -17504,7 +17975,7 @@ For formal assignments, retain the actual power and its limits. A manager can de
 
 #### LDR.5:4.5 - Establish a shared basis for the first action
 
-Identify whose direction is at issue. For a decision already binding on an organization, establish the deciding body’s mandate and its act. For advice on a proposed direction, give the professional and practical grounds for recommending it. For a claim about the course the organization has taken, follow the choices, resources and work that have given effect to it. To establish a person’s understanding or voluntary commitment, ask how that person relates the direction to their own intended action. For a claim of joint development, trace which participants chose the alternatives and grounds used in their common decision. If contributors are to decide such trade-offs themselves, ask how they would handle a user request that conflicts with a stability aim. Where the decision belongs to a designated body, establish that the contributors can act on its decision or refer the conflict in time. A justified decision to pursue separate work can close the inquiry without a joint first action.
+Identify whose direction is at issue. For a decision already binding on an organization, establish the deciding body’s mandate and its act. For advice on a proposed direction, give the professional and practical grounds for recommending it. For a claim about the course the organization has taken, follow the choices, resources and work that have given effect to it. A person's explanation or work can show what they understand about their part. To rely on a voluntary undertaking, establish what they accepted and how their words or action express that acceptance under the applicable terms. For a claim of joint development, trace which participants chose the alternatives and grounds used in their common decision. If contributors are to decide such trade-offs themselves, ask how they would handle a user request that conflicts with a stability aim. Where the decision belongs to a designated body, establish that the contributors can act on its decision or refer the conflict in time. A justified decision to pursue separate work can close the inquiry without a joint first action.
 
 Choose the first action at the scope the grounds support. It may obtain a missing observation, supply an initial service or test whether the proposed collaboration is workable. Obtain its time, access, capability and authority. Incompatible offers return to LDR.2; a proposed new arrangement still needing effective decisions and supported first use enters LDR.4. Reuse what has already been obtained instead of repeating it under each pattern's name.
 
@@ -17805,9 +18276,9 @@ Management Accounting develops and uses economic knowledge of an organization's 
 
 Begin with the work that needs to become understandable or possible. You may need an explanation of cost, an outlook, an economically supportable product or service arrangement, or information that helps participants coordinate their decisions. These questions lead to different combinations of methods. Management Accounting connects the intended results, work, resource provision, monetary consequences and use of information; the responsible operating, engineering, financial and organizational practices contribute their own constructions and decisions.
 
-These are selected connected examples. Enter where the explanation is missing; reuse an adequate model or account. The [Table of Contents](#table-of-contents) gives direct access to the methods, and the [Architectural Reference](#management-accounting-principles-framework-architectural-reference) explains the repertoire. You can ask an assisting agent to explain a pattern or comment on your case in the language of your work, without framework jargon. In MA.4:5, 4 identifies the pattern and 5 its section.
+These are selected connected examples. Enter where the explanation is missing; reuse an adequate model or account. The [Table of Contents](#table-of-contents) gives direct access to the methods, and the [Architectural Reference](#management-accounting-principles-framework-architectural-reference) explains the repertoire. A service with the needed access and capability can reconcile accounts or apply an agreed charging rule. If the question concerns a proposed price or rule, distinguish the contribution of whoever devised it from the decision required to adopt it. Ask for an explanation of the calculation when its grounds are in doubt. In MA.4:5, 4 identifies the pattern and 5 its section.
 
-The calculations below are constructed cases under supplied operating, contractual and accounting premises. When applying them, obtain the applicable facts, reporting rules and decisions from the responsible practitioners.
+The calculations below are constructed cases under supplied operating, contractual and accounting premises. When applying them, use the applicable facts, reporting rules and decisions. Where evidence or a decision is missing, obtain it from a source competent to supply it.
 
 ### MA-E1 — An order is priced below reported average cost
 
@@ -17838,15 +18309,15 @@ The calculations below are constructed cases under supplied operating, contractu
 
 ### MA-E3 — The forecast has become a resource negotiation
 
-- **Situation:** One number is expected to serve as demand outlook, ambition, resource request and authorization, concealing the decision needed when they differ.
-- **Question:** Which expectation should remain visible, and which action or resource decision could change the outlook?
-- **First useful result or blocker:** Distinguishable expectations, ambitions, requests and authorizations, connected to the resource or management decision that matters.
+- **Situation:** One number is expected to serve as demand outlook, ambition, resource request and authorization, obscuring the meaning of any difference.
+- **Question:** What do the numbers establish about demand, ambition and provision, and what decision, if any, follows?
+- **First useful result or blocker:** A supported comparison of expectation, ambition, request and authorization. If a decision is needed, identify who can make it and what the comparison supplies.
 - **Start with:** [MA.6 - Separate Forecasts, Targets and Resource Requests](#ma6---separate-forecasts-targets-and-resource-requests) for mixed meanings; [MA.5 - Construct and Update an Operating Forecast](#ma5---construct-and-update-an-operating-forecast) when the meanings are settled and the outlook needs construction or revision.
 - **Stop or return:** Keep an adequate expectation visible. A resource request, its authorization and usable provision remain different results.
 
 1. **Recover the use of each number.** MA.6's case has demand expected at 100 units, an ambition of 120, a request for provision covering a possible surge to 130, and authorization covering 110 under the supplied mix and scheduling assumptions. The authorization neither changes expected demand to 110 nor makes the ambition feasible.
-2. **Connect the gap to the result that can resolve it.** MA.5 constructs or obtains the warranted demand outlook and its uncertainty. Its MA.5:5.1 example joins sixty booked units with forty further units estimated on a nonoverlapping basis; a sufficient supplied forecast can be used directly. Where conversion is missing, MA.1 and MA.2 relate demand to resource quantities and payments, using the adequate operating capacity account. The responsible manager can then decide about provision, scope or ambition. When the ambition or its comparison lacks a meaningful basis, [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) constructs that missing result; an adequate supplied target can remain. Keep a proposed addition in the scenario where it occurs; do not make it available by editing the forecast.
-3. **Update the outlook when the expectation changes.** If a market action warrants a new expectation of 115, MA.5 updates that outlook and its assumptions. The gap against authorized capability is five units on the same basis; the target remains 120 and authorization 110 until their responsible participants change them. A fixed resource payment stays fixed under its terms even when demand changes.
+2. **Connect the gap to the result that can resolve it.** MA.5 constructs or obtains the warranted demand outlook and its uncertainty. Its MA.5:5.1 example adds forty further units requested for delivery to sixty booked for the period. A sufficient supplied demand forecast can be used directly. Where conversion is missing, MA.1 and MA.2 relate demand to resource quantities and payments, using the adequate operating capacity account. The responsible manager can then decide about provision, scope or ambition. When the ambition or its comparison lacks a meaningful basis, [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) constructs that missing result; an adequate supplied target can remain. Keep a proposed addition in the scenario where it occurs; do not make it available by editing the forecast.
+3. **Update the outlook when the expectation changes.** A market action raises expected demand to 115. On the same basis, authorized capability of 110 is five below the new mean. That answers a comparison of levels. To forecast unserved work, use MA.6:4.3 to find the requests left by the service expected in each situation. Combine those counts when the probabilities of the situations are supported. The target remains 120 and authorization 110 until revised by those responsible. The terms of a fixed payment still apply.
 4. **Use the later result without rewriting the earlier prediction.** Retain the earlier forecast's premises when learning from outcomes. MA.7 constructs comparable intermediate accounts to explain the difference. If product mix changed, MA.7:5.2 shows how to replace an aggregate usage term with mix and within-product usage; action taken in response may account for part of the observed change. If the reward or negotiation arrangement still suppresses unwelcome expectations, MA.9 examines that specific use and returns any wider organizational change to its responsible practice. The clarified accounts may already resolve the question. If the attained result still needs a performance judgement, [OPS.22](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops22---interpret-operating-performance-and-decide-the-response) helps the reader judge what the result establishes given target difficulty, changed conditions, actions and joint effects. If a response is called for, propose it to the decision holder or decide under the applicable authority. The [repair cooperative case (Engineering.Reference:7)](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference7---how-should-we-set-a-target-and-judge-a-miss-after-conditions-change) develops that continuation through an actual change in the local review rule.
 
 ### MA-E4 — Two customer cohorts share one paid service team
@@ -17949,13 +18420,13 @@ Economic knowledge is built from observations, models of work, applicable terms,
 
 Practice changes this knowledge. A trial can expose omitted rework; a new contract can change which payment is avoidable; a revised service design can change the relation between customer count and workload. Compare the observation with what the model predicted under its stated conditions. Determine whether to correct data, change a relationship, narrow its applicability or replace the arrangement. Success under one set of conditions supports reuse there; generalizing to other scales, populations or forms of work requires support for the relationships that carry the inference.
 
-The construction requires different intellectual operations. Select an abstraction that preserves the distinctions needed for the question: a common service-hour unit is adequate only while the work can draw on compatible provision. Synthesize contributions through their real relations: combining customer accounts must preserve their shared capacity and obligations. Generalize a supported relationship only to cases for which its necessary conditions hold. These operations determine what can be omitted, connected or reused, and what a changed condition would invalidate.
+The construction requires several intellectual operations. Select an abstraction that keeps the distinctions needed for the question. To report total person-hours worked, add the included hours on a common basis. To promise a particular service from that total, preserve the qualifications, availability and shared resources that determine whether one person's work can substitute for another's. Combining customer accounts requires a further step. Account for shared capacity and obligations across them. To generalize a supported relationship, establish where its necessary conditions hold. These choices determine what can be omitted, combined or reused and which conclusion would change if a condition changed.
 
 ### MA.Reference:1.4 - The discipline's boundary and its collaborators
 
 This framework covers economic explanation and construction for managing organizational activity, including the design and examination of accounting information in use. It therefore reaches from operational work to products, customers and commitments over time, and from observed consequences to proposed changes. It does not take over every professional task performed by a management accountant.
 
-Investment valuation, financing and financial-risk treatment have their own financial methods. Tax, external reporting and legal duties require their applicable rules and competent practice. Engineering practitioners establish how the technical system and service can be realized. Marketing practitioners investigate the offer and its use. Those responsible for operations establish executable work and make operating choices. Management accounting practitioners develop the economic relationships and consequences needed in these constructions. Obtain usable results from collaborators, connect their conditions and return a changed premise to whoever can resolve it.
+Investment valuation, financing and financial-risk treatment have their own financial methods. Tax, external reporting and legal duties require their applicable rules and competent practice. Engineering practitioners establish how the technical system and service can be realized. Marketing practitioners investigate the offer and its use. Those responsible for operations establish executable work and make operating choices. Management accounting practitioners develop the economic relationships and consequences needed in these constructions. Use collaborators’ results under the conditions that support them. When a premise changes, identify which parts of the comparison still hold. Obtain the missing contribution when the receiving work needs it.
 
 This boundary permits both a small warranted calculation and a substantial joint redesign. The receiving work determines which construction must be made and when it is sufficient.
 
@@ -18071,7 +18542,7 @@ Grouping resources makes an account usable. It loses value when the group hides 
 
 #### MA.1:4.1 - Begin with the missing explanation
 
-State the work being considered, the relevant result and the period over which the model must answer. Inspect the existing account with its user. Ask what it cannot presently explain: the resources required for another order, the effect of a changed batch size, the cost of unused provision or some other concrete dependency.
+State the work being considered, the relevant result and the period over which the model must answer. Use the recipient’s question to examine the existing account. Recover their judgement where the use or an assumption is still open. Identify any dependency the account cannot presently explain: the resources required for another order, the effect of a changed batch size, the cost of unused provision or some other concrete dependency.
 
 Choose the resource evidence by the decision it must support. For a proposed order, begin with the available ways to do the work. If every authorized route needs at least six hours on a rig and only five are available before the deadline, that bound can exclude the order on those terms. To accept it, establish a route that works throughout the promised conditions, or show who can distinguish the conditions, choose an authorized route and finish the work in time. An upper bound within the rig hours available in the required windows can settle that capacity question once a means of delivery is known. A verified meter reading can establish actual consumption directly. When inferring consumption from routes whose use changes the answer, establish which route was taken. For a reusable product-cost account, obtain the routes and variation its users need. A ledger category identifies recorded money. The method, units and conditions of the work explain its resource use.
 
@@ -18248,7 +18719,7 @@ MA.2 explains capacity use and its cost; MA.3 resolves shared assignment; MA.4 r
 
 Use this pattern when paid capacity, used capacity and apparently idle capacity have been treated as the same thing. A proposed efficiency saving, staff reduction or extra workload often exposes the difference.
 
-The pattern governs an account of resource supply, usable capability, its use and its monetary consequences. It returns an explanation of what is available, what is used or reserved, and what action could change supply or payments.
+Use the account to explain a payment, determine how much work the resource can support or assess a proposed change. The terms of a paid shift may already settle its price. A promise about the same shift can depend on who may call on it and how soon it can be made available.
 
 Use an adequate capacity account directly. Use the relevant [OPS][OPS] method when deciding about the constraint, reserve or feasible schedule.
 
@@ -18262,7 +18733,7 @@ These quantities do not have one monetary meaning. Released time can increase av
 
 An account that prices every unused hour as waste invites a reduction that may damage service. An account that treats every paid hour as available can promise work the resource cannot perform.
 
-Explain how capacity is used, what the organization pays to keep it available and what would change that payment. An operating choice also depends on the service conditions.
+For a question about payment, establish what the supply terms charge. For a question about use or a further commitment, establish the relevant operating conditions. A proposed saving may require both accounts.
 
 ### MA.2:3 - Forces
 
@@ -18276,13 +18747,13 @@ A reserve can displace other valuable work. Count the opportunity forgone when t
 
 Name the resource arrangement, capability, time window and receiving question. Recover the supplied quantity, the unit and the conditions under which it can serve the relevant work. Distinguish staff attendance, machine occupation and elapsed time.
 
-Use the current operating account for availability, commitments and reserve. If those results are disputed, obtain the missing OPS result before attaching a monetary conclusion to them.
+Use the operating account for availability, commitments and reserve when the conclusion depends on them. For example, a completed shift payable at a fixed 1,000 costs 1,000 even if use of its two reserve hours was never recorded.
 
 #### MA.2:4.2 - Explain the supplied, used and unused portions
 
-Reconcile the supplied quantity with its relevant uses and restrictions. Identify unavailable or differently committed provision, actual or expected consumption, protected reserve and remaining usable capacity available for ordinary work. Keep the categories mutually interpretable for this account; reserve can be part of available capacity while being unavailable for ordinary commitment.
+Reconcile the supplied time by counting each interval once. Establish what happened in it when use matters. A reservation also says who can call on the resource and with what notice. During two hours reserved for urgent calls, staff may do work they are permitted and able to interrupt. For a proposed promise, check whether they can release the resource in time for a call and still meet the terms offered for the other work. A promise of two uninterrupted hours needs a different basis from permission to work until a call arrives.
 
-Investigate the reason for an apparently idle portion. It may reflect demand variation, a necessary skill mix, downtime, a minimum supplier block or inadequate demand. If the cause is in dispute, say what remains unresolved.
+When the cause of apparent idleness matters to the account, investigate it. It may reflect demand variation, a necessary skill mix, downtime, a minimum supplier block or inadequate demand. If the cause is in dispute, say what remains unresolved.
 
 #### MA.2:4.3 - Connect a capacity change to a supply action
 
@@ -18294,13 +18765,13 @@ Retain the threshold. Removing five hours of work may leave the same supplied sh
 
 #### MA.2:4.4 - Return the capacity and monetary account
 
-Return the quantities, reasons and relevant supply options with their limits. If a unit cost is useful, state its denominator and purpose. Dividing the same payment by supplied, used or productive hours gives different rates.
+Return the payment, use or available provision the recipient asked about, with the conditions supporting it. If a unit cost is useful, state its denominator and purpose. Dividing the same payment by supplied, used or productive hours gives different rates.
 
 Supply the supported quantities and payment conditions to OPS for the capacity or incremental decision. Keep uncertainty about the operating reserve separate from uncertainty about a supplier's terms.
 
 ### MA.2:5 - Archetypal Grounding
 
-A service purchases 100 scheduled qualified staff-hours for 2,400 in a period. An adequate supplied operating account identifies 20 hours unavailable for the service, 50 used on service work, 10 held as justified reserve and 20 otherwise unused usable hours. The account reconciles **20 + 50 + 10 + 20 = 100**.
+A service purchases 100 scheduled qualified staff-hours for 2,400 in a period. An adequate supplied operating account identifies 20 hours unavailable for the service, 50 used on service work, 10 held idle as justified reserve and 20 otherwise unused usable hours. The account reconciles **20 + 50 + 10 + 20 = 100**.
 
 Dividing 2,400 by all 100 supplied hours gives 24 per supplied hour. Dividing it by the 50 service hours gives 48 per used service hour. Neither division establishes the payment avoided by releasing another hour.
 
@@ -18316,7 +18787,7 @@ The period account does not establish a long-run staffing result. A later horizo
 
 ### MA.2:7 - Conformance Checklist
 
-Examine whether the account identifies the resource, capability, unit and window; reconciles supply with relevant uses and restrictions; retains the operating basis of reserve; distinguishes released capability from changed payment; and names the action and conditions needed for a supply change.
+What settles the recipient’s question about the specified resource and period? Check a payment against its terms and a total of supplied time against distinct intervals. Where the same interval is reserved and partly occupied, examine both facts for a capacity claim. For an additional commitment, check who may release the resource, how quickly and which promises still hold after an interruption.
 
 These checks assess the explanation. The existence of paid capacity does not establish a feasible schedule or the adequacy of a reserve.
 
@@ -18342,7 +18813,7 @@ The accounting method explains quantities and money. Those responsible for opera
 
 ### MA.2:11 - SoTA-Echoing
 
-The selected line combines resource-based managerial costing with the distinction between productive, protective and excess capacity discussed in Tendon and Doiron's *Tame your Work Flow* (2020), chapter 7. It adapts the distinction to the actual operating account: the reason for reserve must be established, and elapsed flow time alone does not identify a constrained resource.
+The selected line combines resource-based managerial costing with the distinction between productive, protective and excess capacity discussed in Tendon and Doiron's *Tame your Work Flow* (2020), chapter 7. In the operating account, a claim about the protection a reserve affords needs grounds for that protection. A fixed shift charge can be known from the terms of supply. Elapsed flow time alone does not identify a constrained resource.
 
 In the historical fixture example in Caspari and Caspari's *Management Dynamics* (2004), a fixture transfers work between stations: it saves five minutes per unit at one station but adds two at the station that limits production. Total processing time falls from 55 to 52 minutes, while wages remain unchanged. When demand uses the limiting station's capacity, increasing its work from 25 to 27 minutes per unit reduces possible output. These contributions inform §§4.2–4.3 and the released-hours example.
 
@@ -18404,7 +18875,7 @@ Retain joint or sustaining costs at the level their explanation supports when th
 
 When the receiving purpose requires distribution beyond supported tracing, select or obtain the rule appropriate to that purpose. State the basis and why it is usable here. An applicable agreement or reporting rule may determine it.
 
-When the task is to design the rule, start from the decisions the recipients of the account will make. Establish which resource use can be traced to particular work and which costs remain shared. Construct alternative ways of assigning the shared amount. Hold the total fixed and follow what each party could gain, lose or cease to report under each rule. Recover what the joint service needs from all of them. Use MA.9:4.0 for the operating consequences and return a proposed change in agreed terms to those who may adopt it. For a charge already governed by an applicable rule, the rule and facts can settle the amount.
+When the task is to design the rule, start from the decisions the recipients of the account will make. Establish which resource use can be traced to particular work and which costs remain shared. Construct alternative ways of assigning the shared amount. Hold the total fixed and follow what each party could gain, lose or cease to report under each rule. Recover what the joint service needs from all of them. Use MA.9:4.0 for the operating consequences. Give the proposal to the recipient of the design work and identify whose agreement would make the changed terms effective. Seek that agreement when it is due. For a charge already governed by an applicable rule, the rule and facts can settle the amount.
 
 Apply the rule consistently to the defined source total and recipients. Retain rounding, excluded items or residuals where they affect reconciliation. Distinguish a change in the total from a change in its assignment.
 
@@ -18546,7 +19017,7 @@ Show enough intermediate amounts to expose an omitted term and reconcile to the 
 
 #### MA.4:4.4 - Return the reconciled views and any discrepancy
 
-Preserve each account for its warranted use and return the explanation connecting them. If a source is wrong, return the correction to whoever maintains it. A statutory account must be corrected through the applicable reporting process.
+Preserve each account for its warranted use and return the explanation connecting them. When a source entry is wrong, identify the discrepancy for the commissioned recipient. Notify its maintainer or correct the source as the assignment or an applicable reporting duty requires. Use the prescribed process for a statutory correction.
 
 Supply the required monetary basis to the receiving operating or financial method. If funding is at issue, identify the payer and determine what that payer can use at each required date after other obligations. A group total answers a consolidated reporting question. For a payment by one member, establish the availability, authority and timing of any transfer it relies on.
 
@@ -18654,11 +19125,11 @@ MA.1–MA.3 supply resource and assignment meanings. MA.5 uses reconciled assump
 
 ### MA.5:0 - Use this when
 
-Use this pattern when a coming workload, resource need or monetary consequence must be anticipated and a target or historical average cannot answer the question. Begin with the action the forecast could change and the lead time needed to act.
+Use this pattern when a coming workload, resource need or monetary consequence must be anticipated and a target or historical average cannot answer the question. Start with the quantity, dates and use the recipient has specified. Where the horizon is yours to choose, allow time for the action the forecast is intended to inform.
 
 The pattern governs a conditional operating forecast. It returns the relevant demand, resource and monetary outlook, the assumptions that can change it and the conditions for updating it.
 
-Use an adequate current forecast directly. Additional detail is useful only when it can change the receiving action or its assurance.
+Use an adequate current forecast directly. Seek greater detail when the requested outlook or a decision that relies on it needs that detail.
 
 ### MA.5:1 - Problem frame
 
@@ -18670,7 +19141,7 @@ A forecast expresses what is expected under stated conditions. A target expresse
 
 A forecast built by extending last period's totals can conceal a changed mix, resource threshold or collection delay. A forecast negotiated as a target can conceal expected difficulty.
 
-An elaborate model can still be unhelpful if its horizon is too short to act or its assumptions cannot be revised. Forecast the quantities and conditions that could change the receiving action, with enough detail to show the uncertainty that matters.
+An elaborate model can still be unhelpful if its horizon is too short to act or its assumptions cannot be revised. Forecast the requested quantities under the relevant conditions, including uncertainty that could change their interpretation.
 
 ### MA.5:3 - Forces
 
@@ -18682,19 +19153,19 @@ Actions taken in response to a forecast can change the outcome. Later evaluation
 
 #### MA.5:4.1 - Choose the receiving use and horizon
 
-State who will use the forecast, what decision or preparation it could change and when that action must occur. Choose a horizon long enough for the relevant response.
+Keep the forecast quantity, information cutoff, horizon and delivery date set by the recipient. For example, an update of the month-end outlook using orders known by Friday keeps that cutoff and month end. Where a choice is delegated, select dates that give the intended recipient time to prepare or act. Supplying the forecast on its agreed basis can complete the commission.
 
-Recover the adequate existing account and forecast. Determine whether the missing answer concerns demand, resource conversion, money, timing or uncertainty. Request further detail only if it could change the decision or preparation the forecast informs.
+Recover the adequate existing account and forecast. Determine whether the missing answer concerns demand, resource conversion, money, timing or uncertainty. Request the detail needed to support that answer or its intended use.
 
 #### MA.5:4.2 - Construct compatible demand inputs
 
-Fix the output being forecast, the population, period and information cutoff. A forecast of orders accepted next month differs from one of units delivered next month: carry the order backlog and promised delivery dates into the latter. Distinguish units, customers and transactions before combining them. MA.8 supplies the time and population account when several customer cohorts or product phases contribute.
+Fix the output being forecast, the population, period and information cutoff. Orders requested for next month can exceed the quantity delivered and accepted in that month. For delivered units, include the due backlog, work that can be completed in time and the applicable acceptance conditions. Distinguish units, customers and transactions before combining them. MA.8 supplies the time and population account when several customer cohorts or product phases contribute.
 
-Separate what is already included from what remains to be estimated. For a delivery forecast, begin with due work expected to survive cancellation or rescheduling, then estimate further work that can enter and be delivered in that period. Keep those components disjoint. If a supplied forecast already covers all deliveries, adding current orders to it would count part of the population twice.
+Separate work already included from work still to be estimated. For requested deliveries, begin with booked work due in the period that is expected to remain due. Add further requests for that period from the remaining population. If the supplied forecast already covers all requests, adding the booked quantity counts it twice. To forecast completed deliveries, follow both contributions through the feasible service arrangement for the same period.
 
 Construct the missing component from evidence suited to it. Comparable history can supply a simple benchmark, such as the average further orders received after the same cutoff when demand conditions are stable. Compare like populations and horizons; a seasonal series needs a relevant seasonal comparison, and a changed offer or sales channel can defeat an old average. Judgment can incorporate information absent from that history, but name the changed condition and how it affects the quantity. A specialist forecast can be used directly when its population, cutoff, horizon and assumptions fit.
 
-Begin with the simplest supported forecast that can change the decision usefully. Compare added complexity against that benchmark on observations not used to fit or choose the model when predictive accuracy is the claimed gain. Obtain a forecasting method or specialist contribution where estimation requires it. A few teaching observations, an attractive fit or three labeled scenarios do not establish predictive calibration.
+Begin with the simplest supported forecast that answers the receiving question. Compare added complexity against that benchmark on observations not used to fit or choose the model when predictive accuracy is the claimed gain. Obtain a forecasting method or specialist contribution where estimation requires it. A few teaching observations, an attractive fit or three labeled scenarios do not establish predictive calibration.
 
 Keep observed facts, commitments, estimates and proposed actions distinguishable. State whether a precise statistical claim reports a mean, quantile or another defined quantity. A central planning scenario is not automatically an expected value. Where the evidence supports only a conditional scenario, preserve that qualification instead of presenting the scenario as an evidenced expectation.
 
@@ -18716,9 +19187,9 @@ Represent uncertainty in forecast revenue and receipts at the detail needed for 
 
 #### MA.5:4.5 - Return the forecast and usable response conditions
 
-Supply the quantities, timing and assumptions in a form the recipient can use. Identify the condition that would require a decision, such as workload beyond usable capacity or a payment before available funding.
+Supply the quantities, timing and assumptions in a form the recipient can use. If a decision is at issue, identify the relevant condition, such as workload beyond usable capacity or a payment before available funding.
 
-The forecast does not authorize that response. Use the responsible operating or financial decision method. When payment feasibility is the question, connect the selected flows to the payer’s resources at the relevant dates, including other obligations and only transfers that can reach it in time.
+The forecast does not authorize that response. When a response is commissioned, use the responsible operating or financial decision method. When payment feasibility is the question, connect the selected flows to the payer’s resources at the relevant dates, including other obligations and only transfers that can reach it in time.
 
 #### MA.5:4.6 - Update from changed conditions and learn from outcomes
 
@@ -18726,7 +19197,7 @@ Revise the affected assumptions when new evidence or an actual decision changes 
 
 When comparing with actual outcomes, distinguish changed external conditions, estimation error, bias and actions taken in response. Action taken in response to a forecast can prevent the adverse outcome it describes and explain a numerical difference. This does not by itself prove the forecasting model was accurate. Choose a comparison that can test the forecast claim under its stated conditions.
 
-Choose refresh timing from the pace of relevant change and the receiving action. A rolling window can help; refreshing unchanged detail on a calendar alone can consume effort without improving the result.
+Meet the agreed reporting dates. When the timing of later updates is open, use the pace of change and the lead time for the receiving action. A rolling window can help; refreshing unchanged detail on a calendar alone can consume effort without improving the result.
 
 A target gap can initiate design work through MA.10. Preserve the outlook under the existing arrangement while constructing the proposed alternative's outlook from its changed offer, work and provision. The target is not a demand observation. If a design change affects both price and service behavior, revise both dependencies rather than changing only a cost assumption. MA.9 supplies a missing arrangement for participants to use and challenge the resulting expectations before commitments are made.
 
@@ -18734,29 +19205,31 @@ A target gap can initiate design work through MA.10. Preserve the outlook under 
 
 #### MA.5:5.1 - Obtain the missing demand input
 
-At the information cutoff, a service has sixty booked units due next month. Under the supplied teaching premises they will remain due and be delivered. Three comparable earlier months received another 35, 40 and 45 units after the same cutoff, all delivered in the respective forecast month. These counts exclude each month's already booked work.
+At the information cutoff, sixty booked units are due next month and are expected to remain due. In three comparable earlier months, customers requested another 35, 40 and 45 units for delivery in the respective month after the same cutoff. These requests came in addition to each month’s booked work. The historical units were delivered. Here the first question concerns the volume customers will request for next month.
 
-Assume unchanged demand conditions and no relevant trend or seasonality for this example. The average residual of (35 + 40 + 45) / 3 = **40** is a simple benchmark, so sixty booked plus forty further units gives **100**. Adding the sixty to a forecast of total deliveries would have been a different, overlapping calculation. These three observations illustrate the construction; they do not establish a calibrated distribution.
+Assume unchanged demand conditions and no relevant trend or seasonality for this example. The average residual of (35 + 40 + 45) / 3 = **40** is a simple benchmark, so sixty booked plus forty further units gives **100 units requested for delivery**. A forecast already covering all such requests includes the sixty. These three observations illustrate the construction; they do not establish a calibrated distribution.
 
-The account also considers two separate conditions. A channel interruption would remove twenty of the forty residual units, while a proposed campaign could bring twenty additional units beyond the benchmark. Neither changes the sixty booked units under the supplied premises. The interruption branch gives **80**; the campaign branch gives **120**. The campaign effect is additional to the normal residual population. These are alternative planning scenarios, not probabilities or effects to add simultaneously. In practice, obtain the channel and campaign evidence that makes their effects plausible. If the stable-demand premise fails and no replacement estimate is supported, retain conditional scenarios or obtain a better forecast.
+The account also considers two separate conditions. A channel interruption would remove twenty of the forty residual units, while a proposed campaign could bring twenty additional units beyond the benchmark. Neither changes the sixty booked units under the supplied premises. The interruption branch gives **80 units requested** and the campaign branch **120**. The campaign effect is additional to the normal residual population. These are alternative planning scenarios, not probabilities or effects to add simultaneously. In practice, obtain the channel and campaign evidence that makes their effects plausible. If the stable-demand premise fails and no replacement estimate is supported, retain conditional scenarios or obtain a better forecast.
 
-A reader who has adequate 80/100/120 scenarios can enter the following conversion directly.
+A reader with adequate scenarios of requested deliveries can use them directly to calculate the resources needed to fulfil them. The next comparison shows how much can be delivered and accepted under each supply arrangement.
 
 #### MA.5:5.2 - Convert and revise the supplied scenarios
 
-A service forecasts next period's workload using three planning scenarios: 80, 100 or 120 accepted units. These are supplied scenarios without probability weights. The adequate resource model requires ten setup hours plus 0.25 qualified staff-hours per unit. A supplied arrangement provides 38 usable hours for 120 currency units; a feasible extra five-hour block costs 80.
+For demands of 80, 100 and 120 units, the service calculates how much time it would take to fulfil every request. The scenarios carry no probability weights. One setup takes ten hours and each unit requires 0.25 qualified staff-hours. The base arrangement provides 38 usable hours for 120 currency units. A further five-hour block can be obtained for 80. In the following comparison the resources booked for the period are paid on day 1. Assume the hours fit the service windows, materials can be obtained in time and customers accept each conforming unit delivered by the cutoff.
 
 | Workload scenario | Required staff-hours | Relevant supply condition |
 | --- | ---: | --- |
 | 80 units | 10 + 80 × 0.25 = **30** | Fits the supplied 38 hours. |
 | 100 units | 10 + 100 × 0.25 = **35** | Fits the supplied 38 hours. |
-| 120 units | 10 + 120 × 0.25 = **40** | Needs an adequate additional arrangement; the supplied five-hour block is one option. |
+| 120 units | 10 + 120 × 0.25 = **40** | The base hours can cover at most 112 units. Obtaining the five-hour block allows all 120 to be served on the stated terms. |
 
-Materials require 3 per unit, and the service price is 10 per accepted unit. In the 100-unit scenario, materials are 300 and sales are 1,000. The supplied collection assumption places the 1,000 receipt on day 30, while the 300 material and 120 resource payments occur on day 1. A funding use needs the whole cash account. If the 1,000 is instead collected next month, current-period revenue can remain 1,000 under the same recognition rule while the closing receivable rises by 1,000 and this period has no corresponding receipt. MA.4 carries that receivable into the next period; it is not a second sale then.
+Materials cost 3 for each unit produced. The service recognizes sales of 10 per unit on customer acceptance. Suppose it buys on day 1 just the materials for the quantity it will deliver and the customers pay on day 30. With requests for 100 units and all 100 accepted, sales and receipts are 1,000. Material and resource payments on day 1 are 300 and 120. If collection moves to next month, the same 1,000 of sales becomes a closing receivable. MA.4 carries it forward to collection. A funding decision uses the payer’s whole dated cash position.
 
-The original workload fits the 38 hours through **112 units**, since (38 − 10) / 0.25 = 112. If twenty of the 100 units instead require 0.50 hour while eighty still require 0.25, demand becomes 10 + 20 × 0.50 + 80 × 0.25 = **40 hours**. Unchanged total volume therefore crosses the same supply threshold. This establishes the capacity threshold. To forecast the block payment, also establish who decides and when. If a block must be reserved in advance to guarantee service, it costs 80 even when demand is low. When the still-available block is bought after the signal, expected payment is 80 times the probability of purchase. If the rule requires buying one block whenever the qualifying demand crosses the threshold and in no other case, use the probability of that threshold event. These unweighted scenarios leave that probability open.
+At 120 requests, the base arrangement can deliver **112 units**, since (38 − 10) / 0.25 = 112. If the service uses all those hours and the 112 units are accepted, the stated purchasing and settlement terms give 336 for materials, 120 for base provision and 1,120 in sales and receipts. With the additional block obtained and all 120 units accepted, materials cost 360, resource payments total 200 and accepted sales bring 1,200 on day 30. Buying materials for all 120 while delivering 112 would still cost 360 for materials.
 
-If new evidence changes the central scenario to 96 units, its resource demand becomes **34 hours**, materials **288** and sales **960**. The existing supply payment remains 120. Updating every amount by four percent would wrongly reduce that unchanged payment.
+If twenty of the 100 units instead require 0.50 hour while eighty still require 0.25, demand becomes 10 + 20 × 0.50 + 80 × 0.25 = **40 hours**. Unchanged total volume therefore crosses the same supply threshold. This establishes the capacity threshold. To forecast the block payment, also establish who decides and when. If a block must be reserved in advance to guarantee service, it costs 80 even when demand is low. When the still-available block is bought after the signal, expected payment is 80 times the probability of purchase. If the rule requires buying one block whenever the qualifying demand crosses the threshold and in no other case, use the probability of that threshold event. These unweighted scenarios leave that probability open.
+
+If demand in the central scenario changes to 96 units and all 96 are made and accepted under the same terms, resource demand becomes **34 hours**, materials **288** and sales **960**. The existing supply payment remains 120. Updating every amount by four percent would wrongly reduce that unchanged payment.
 
 If the team instead obtains extra capacity in response to the high scenario, the revised forecast includes that decision under the terms on which the capacity was obtained. Later outcomes are compared with the conditions of each forecast.
 
@@ -18768,7 +19241,7 @@ A modeler can also mistake abundant historical data for stable future behavior. 
 
 ### MA.5:7 - Conformance Checklist
 
-Which quantity, horizon and receiving decision does the forecast serve? Check that the demand inputs refer to the right population without duplication, that the relevant resource or cash consequences follow under the assumed decisions, and that any uncertainty which could change the conclusion is visible. Identify what new evidence would warrant an update.
+Does the forecast answer for the requested quantity, cutoff and horizon? If it informs a decision, will it reach the recipient in time? Check that the demand inputs refer to the right population without duplication, that the relevant resource or cash consequences follow under the assumed decisions, and that any uncertainty which could change the conclusion is visible. Identify what new evidence would warrant an update.
 
 A constructed scenario demonstrates a conditional consequence. Forecast calibration, actual performance and the success of a response require their corresponding evidence.
 
@@ -18778,7 +19251,7 @@ A constructed scenario demonstrates a conditional consequence. Forecast calibrat
 
 **Scaling every cost with volume.** Preserve the supply thresholds and unchanged payments.
 
-**Treating an adverse forecast as a failed promise.** Recover its conditions and the decision it was intended to inform.
+**Treating an adverse forecast as a failed promise.** Recover the outlook that was requested, its assumptions and any action taken in response.
 
 **Improving the forecast by rewriting its history.** Retain the earlier premises needed for a valid comparison.
 
@@ -18790,7 +19263,7 @@ More uncertainty may remain visible than in a negotiated single number. The work
 
 ### MA.5:10 - Architectural Rationale
 
-The forecast is organized around the action it could change because accuracy at an irrelevant horizon has little practical value. Resource and monetary dependencies preserve consequences that total extrapolation can hide.
+The receiving question sets the forecast’s horizon. When the recipient must act on it, lead time also matters. Resource and monetary dependencies preserve consequences that total extrapolation can hide.
 
 A stable simple forecast can be adequate for a stable use. Scenarios are useful when different plausible conditions require different responses. A more detailed predictive model is justified by the additional decision-relevant distinction and evidence it can supply.
 
@@ -18852,7 +19325,7 @@ Read each number according to how it is used. A document called “forecast” c
 
 #### MA.6:4.2 - Give the meanings their own revision and decision rules
 
-Construct the forecast from adequate evidence and assumptions through MA.5. Use [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) when the responsible management practice needs to construct the operating aim, target or comparison; reuse a sufficient supplied basis. Obtain resource decisions from those authorized to make them, with [OPS.13](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops13---align-commitments-resources-and-service-outcomes) for supported service commitments and [OPS.19](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops19---reconcile-simultaneous-operating-work-across-cases-and-scales) when contributions compete for shared provision. State how each result is revised and who can make the relevant decision.
+Construct the forecast from adequate evidence and assumptions through MA.5. Use [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) when the responsible management practice needs to construct the operating aim, target or comparison; reuse a sufficient supplied basis. Use the resource decision already in force. If the commission requires a new decision, take it to those authorized to make it, with [OPS.13](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops13---align-commitments-resources-and-service-outcomes) for supported service commitments and [OPS.19](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops19---reconcile-simultaneous-operating-work-across-cases-and-scales) when contributions compete for shared provision. State how each result is revised and who can make the relevant decision.
 
 Separate a request from a granted resource amount and from actual usable provision. A forecast revision does not itself authorize spending.
 
@@ -18862,13 +19335,15 @@ The distinction can be made in one small table.
 
 Put comparable quantities on an adequate common basis. Use MA.1–MA.2 when a workload target must be translated into resource capability and payments.
 
-Ask what each gap means. Expected demand below a target can call for a different action or revised ambition. Required capacity above authorized provision can call for a resource decision, changed scope or an explicit adverse scenario. Preserve uncertainty and the conditions under which an apparent gap exists.
+Ask which difference the recipient needs. A comparison of expected demand with usable provision can end with their difference in the requested units.
 
-Do not close the gap by editing the expectation to equal the authorized number. Change the relevant action or decision, then forecast its warranted consequence. When the required result has no supported activity arrangement, MA.10 develops alternatives across the offer, work and provision. An economic allowance can direct that search; it does not create attainable cost reductions or usable capacity.
+To forecast unserved requests, establish which requests fall due in each relevant situation and how many will be fulfilled in their windows under the specified or reasonably expected operating response. Subtract that number from the requests due. Physical capacity places an upper bound on service and a lower bound on the number left. If the response remains open, return conditional counts or justified bounds. For an expected count, weight the shortfalls by the supported probabilities of the joint demand, supply and response conditions.
+
+Keep the expectation on its evidential basis. If a change of action or provision is being considered, forecast what follows under that change and leave the current forecast available. When the required result has no supported activity arrangement, MA.10 develops alternatives across the offer, work and provision. An economic allowance can direct that search; it does not create attainable cost reductions or usable capacity.
 
 #### MA.6:4.4 - Return the connected accounts and required decision
 
-Show the expectation, ambition, request and authorization at enough detail to locate the next decision. Preserve the forecast's original assumptions when a later choice changes them.
+Return the comparison or forecast the recipient commissioned. If the difference calls for a choice within that commission, show the available actions and who can choose. If an existing arrangement supplies the response, use its actual terms. Preserve the original assumptions when a subsequent choice changes the outlook.
 
 When the use of these accounts remains in question, observe whether participants can report an unwelcome expectation and whether decisions about resources take that expectation into account. MA.9 constructs a missing information-use arrangement and examines persistent behavioral effects; the responsible organizational practice supplies a wider change in management arrangements.
 
@@ -18881,11 +19356,15 @@ For one period and a supplied service mix, the team expects demand of **100 unit
 | 100 expected | The present demand outlook. | What action or new evidence could change it? |
 | 120 targeted | The intended ambition. | Is the action plan adequate, or should the ambition be reconsidered? |
 | Resources for 130 requested | Provision sought for the stated scenario. | Is that protection worth its cost under the applicable decision criteria? |
-| Resources for 110 authorized | The current authorized arrangement. | What can be promised and what additional decision is needed? |
+| Resources for 110 authorized | The current authorized arrangement. | What can this provision support on its terms? |
 
-The granted 110 does not make demand 110. It also does not establish that the ambition of 120 is feasible. The team returns the resource gap to the competent decision maker while keeping the 100 forecast available.
+The granted 110 does not make demand 110. It also does not establish that the ambition of 120 is feasible. A request to explain the figures can end here. A request to change provision goes to the participant authorized to decide, with the 100-unit forecast still available.
 
-If a changed market action warrants a new demand expectation of 115, update the forecast and explain its new assumptions. The gap against authorized capability is now five units under the supplied comparison basis. The target remains 120 and authorized capability remains 110 until those authorized to revise each one do so under the applicable rules.
+Suppose changed market activity raises mean demand to 115. It exceeds the authorized capability of 110 by five units, on the same period and service basis. The target remains 120.
+
+For a forecast of unserved requests, suppose each request requires one unit and the service will fulfil every request up to 110 by the deadline, with no other provision. If demand is certainly 115, five go unserved. If 100 and 130 requests are equally likely, the corresponding counts are zero and twenty, giving an expected ten unserved. Both outlooks have mean demand of 115. The difference between that mean and 110 answers the level comparison in either case.
+
+The response can matter even with fixed demand and enough capacity. Suppose all 100 requests could be served on time. Under the operating rule the team will serve 100 by the deadline in one condition and 90 in another. If the conditions are equally likely, the unserved counts of zero and ten give an expectation of five. If all 100 are served in both conditions, the expectation is zero.
 
 ### MA.6:6 - Bias-Annotation
 
@@ -18895,15 +19374,15 @@ A controller may interpret separation as loss of control. Distinguishing an expe
 
 ### MA.6:7 - Conformance Checklist
 
-Check each number’s use, period and assumptions. Can the reader distinguish forecasts, ambitions, requests and authorizations and compare them on a suitable basis? State the revision rules and decision authority where needed, and identify the decision the gap calls for.
+Check each number’s use, period, unit and assumptions. Does the comparison answer the stated question? For expected unserved work, check the demand due, the service expected under the operating response, and how the resulting shortfalls were weighted. If only maximum attainable service is known, state the bound it supports. For a resource change, establish the applicable revision rule and decision authority.
 
 Different labels alone do not establish the separation in practice. Actual use and incentives can combine the meanings.
 
 ### MA.6:8 - Common Anti-Patterns and How to Avoid Them
 
-**Making the forecast equal the approved ceiling.** Preserve the expectation and decide what to do about the resource difference.
+**Making the forecast equal the approved ceiling.** Keep the expectation visible. Bring a proposed change in provision to the appropriate decision holder when such a change is sought.
 
-**Replacing one confused number with disconnected accounts.** Retain the comparison and the decision each gap needs.
+**Replacing one confused number with disconnected accounts.** Retain the comparison the recipient needs and identify what it supports.
 
 **Treating separation as a spending grant.** Obtain the authorization and usable provision the action requires.
 
@@ -18915,7 +19394,7 @@ The change can expose previously hidden conflicts and depends on consistent use 
 
 ### MA.6:10 - Architectural Rationale
 
-The meanings are separated because expectation, aspiration and authorization have different truth and decision conditions. Their relationships show which management or resource decision is needed.
+The meanings are separated because expectation, aspiration and authorization have different truth and decision conditions. A comparison can settle a question about the outlook or expose a management or resource choice.
 
 A conventional budget remains usable when it preserves those distinctions for the required work. A broader Beyond Budgeting arrangement can be appropriate when its organizational and management changes address the actual problem.
 
@@ -19262,7 +19741,7 @@ The short cohort table exposes unrecovered acquisition; the product continuation
 
 ### MA.8:12 - Relations
 
-MA.1–MA.4 supply resource and account meanings, MA.5 the conditional outlook and MA.7 explanations of observed differences. [Financial Domain Modeling (FDM)][FDM] supplies a missing financial position or obligation through FDM.1 and a contractual event or conditional-flow model through FDM.3; FDM.4 establishes the effect of an actual event. OPS.14 and the relevant financial practice consume the future consequences for their comparisons and valuations.
+MA.1–MA.4 supply resource and account meanings, MA.5 the conditional outlook and MA.7 explanations of observed differences. [Financial Domain Modeling (FDM)][FDM] gives methods for establishing a position or obligation from its effective terms (FDM.1), modeling contractual events or conditional flows (FDM.3), and determining the effect of an event that occurred (FDM.4). If the proposed transaction still requires acceptance, establish whether and when the terms became binding. OPS.14 and the relevant financial practice consume the future consequences for their comparisons and valuations.
 
 ### MA.8:End
 
@@ -19274,9 +19753,9 @@ MA.1–MA.4 supply resource and account meanings, MA.5 the conditional outlook a
 
 ### MA.9:0 - Use this when
 
-Use this pattern when a new or changed decision arrangement needs accounting information its participants can use, or when the current use appears to encourage inventory building, cost transfer, concealed expectations or another harmful action.
+Use this pattern when a new or changed decision arrangement needs accounting information its participants can use, when someone needs to know whether and how a measure influenced an action, or when the current use appears to encourage inventory building, cost transfer, concealed expectations or another harmful action.
 
-The pattern governs the relation between information and the actions it is intended to support. It returns a workable account and use arrangement, a warranted repair, or a supported reason to retain the current arrangement. A proposed arrangement includes the consequences by which its actual use can be examined.
+The pattern governs the relation between information and the actions it is intended to support. It returns a workable arrangement, an explanation of the action and its causes, or grounds for a change or for keeping the arrangement. A proposed arrangement includes the consequences by which its actual use can be examined.
 
 Use an adequate arrangement directly. The existence of a target or allocation alone does not establish harmful behavior.
 
@@ -19318,13 +19797,13 @@ Connect the account to work: who supplies and interprets the input, when it is a
 
 Examine responsibility and joint consequences. Participants should be able to distinguish an outcome they influence from a common provision cost or an external change. Keep uncontrollable consequences relevant to the whole result in the account. Provide the distinction needed for the decision or attribution, and make relevant effects on other units visible. A transfer charge that helps one unit decide can still need a companion account of shared consequences.
 
-Test the account against the decision it will serve. Could two situations that look the same in the account call for different action, or different grounds for the recommendation? Follow any such difference to the information, participant or timing needed to resolve it. One recommendation may already be warranted across the situations still possible. For a rule used on future decisions, establish why the rule will work under the changes the participants are entitled to make, including effects on other units and the opportunity to report an unfavorable expectation. Existing work, an argument covering those conditions or a trial that settles an open question can support the design. A proposed change to rights, rewards or authority goes to the responsible decision maker.
+Test the account against the decision it will serve. Could two situations that look the same in the account call for different action, or different grounds for the recommendation? Follow any such difference to the information, participant or timing needed to resolve it. One recommendation may already be warranted across the situations still possible. For a rule used on future decisions, establish why the rule will work under the changes the participants are entitled to make, including effects on other units and the opportunity to report an unfavorable expectation. Existing work, an argument covering those conditions or a trial that settles an open question can support the design. Identify whose decision a proposed change to rights, rewards or authority requires. Bring the proposal to that party when a decision is sought.
 
 When the arrangement is put into use, examine what happens. Whether information arrived, was understood, changed the choice and improved the intended result are different questions. Observations can justify retaining a simple arrangement, revising its model or timing, or investigating a behavioral explanation through the operations below. The constructed comparison provides an initial basis; it does not establish a later causal effect.
 
 #### MA.9:4.1 - Recover the account and how participants use it
 
-Identify the measured quantity, calculation, participant and decision or reward it affects. Establish with the affected participants what actions they can take and how the account enters the choice. Use their accounts or records of the decision as the situation allows.
+Identify the measured quantity, calculation, participant and decision or reward it affects. Use the applicable rules and records to establish the actions open to the affected participants and how the account enters their choice. Seek their own accounts where the explanation depends on a judgement or experience the records leave open.
 
 Recover the intended result and the relevant resource, monetary and service consequences. MA.1–MA.4 supply missing meanings; MA.6 distinguishes a forecast from a target or resource request.
 
@@ -19336,19 +19815,19 @@ Look for a specific divergence: producing more can lower an assigned unit cost w
 
 #### MA.9:4.3 - Inspect actual effects and rival explanations
 
-Use records, participant accounts and other adequate evidence to establish what happened and why it may have happened. Examine rivals that would lead to a different repair, such as anticipated demand, a justified reserve, a supply constraint or a changed instruction.
+Use records, participant accounts and other adequate evidence to establish what happened. If the commission asks why it happened, examine credible explanations that imply different causes, even where the same correction would be warranted. Anticipated demand, a justified reserve, a supply constraint or a changed instruction may account for the same observed choice. For a decision confined to a proposed repair, resolve those differences on which its justification depends.
 
-Retain uncertainty about cause. If the contemplated change requires stronger evidence, use the applicable inquiry method. A bounded trial can be useful where it is appropriate and authorized.
+Retain uncertainty about cause. If the causal claim or contemplated change requires stronger evidence, use the applicable inquiry method. A bounded trial can be useful where it is appropriate and authorized.
 
 #### MA.9:4.4 - Change the account or its use where warranted
 
-Choose the smallest change that addresses the established problem: clarify a denominator, separate meanings, change the performance interpretation or provide a missing consequence alongside the existing figure. Preserve information still needed for legitimate reporting and decisions.
+For an inquiry into the consequences of a measure, return the supported explanation to its recipient. When repair is commissioned, establish who may select it and who may put it into use. Choose the smallest change that addresses the established problem: clarify a denominator, separate meanings, change the performance interpretation or provide a missing consequence alongside the existing figure. Preserve information still needed for legitimate reporting and decisions.
 
 When performance interpretation is the missing contribution, [OPS.22](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops22---interpret-operating-performance-and-decide-the-response) develops the judgement from the aim, result, changed conditions, participants' actions and joint consequences. If the aim or comparison itself is unsound, [OPS.21](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops21---choose-operating-aims-targets-and-comparisons) reconstructs it. Use an adequate existing interpretation directly.
 
-If the repair changes reward or authority arrangements, use [OCE][OCE] to plan the necessary organizational work and have those responsible make the change effective.
+If the repair changes reward or authority arrangements, use [OCE][OCE] to plan the necessary organizational work and identify the decision that can make the change effective. Carry it into use when implementation is entrusted to you.
 
-Specify what observable consequence would indicate improvement or a new problem. Revisit the actual use after the change, keeping changes in demand and other conditions available for interpretation.
+For a proposed change, identify an observable consequence that would indicate improvement or a new problem. When assessing a change in use, revisit what actually happened, keeping changes in demand and other conditions available for interpretation.
 
 ### MA.9:5 - Archetypal Grounding
 
@@ -19368,11 +19847,13 @@ If the target's use is the supported problem, the responsible manager can stop i
 
 Two service units are preparing commitments that use one pool of qualified specialists. Their current monthly profit reports do not show the coming week's shared workload before promises are made. The problem is initially a missing coordination arrangement, not an observed manipulation of a measure.
 
-The manager and the units construct a weekly account of expected work by due date and qualification, accepted commitments, available specialist time, and the terms of any obtainable extra provision. MA.5 supplies a missing expectation; MA.1 and MA.2 supply missing conversion and provision relationships. The account aggregates competing work before comparing it with common capacity. Each unit supplies its supported expectation and identifies changes; the manager decides about joint provision or commitment with the responsible operating practice.
+The manager and the units construct a weekly account of expected work by due date and qualification, accepted commitments, available specialist time, and the terms of any obtainable extra provision. MA.5 supplies a missing expectation; MA.1 and MA.2 supply missing conversion and provision relationships. Before adding the hours, identify the performances each commitment requires and which recipients can use the result of the same performance on time. Each unit supplies its supported expectation and identifies changes; the manager decides about joint provision or commitment with the responsible operating practice.
 
-Suppose the two units expect 80 and 100 specialist-hours in a week with 200 hours available and a required reserve of 20. The forecast uses all 180 unreserved hours and a further 30 would raise expected demand to 210. For a decision about promising 30 hours, establish which work recipients can demand in the same windows. If all 180 are already due, the extra 30 cannot fit without a change. If 30 of the forecast hours are discretionary and can be deferred in time, the same total can permit the new commitment alongside the 150 owed. Check specialist qualifications, windows and authority to defer before promising it.
+Suppose the units forecast 80 and 100 specialist-hours, with 200 hours available and 20 protected. When their plans require separate performances, 180 hours exhaust ordinary provision. A new order for a further 30 hours would raise the total to 210. If all 180 hours are owed in these windows, the new order needs a change in provision or commitments. If 30 are discretionary and the responsible participant can defer them in time, the order can fit alongside the 150 owed.
 
-The participants also test how the arrangement treats new information. If the second unit now supports an expectation of 110 hours, it reports that change rather than preserving 100 to appear on target. The whole expected load becomes 190, exceeding ordinary provision after reserve by ten hours in this forecast. Whether an obligation would be missed depends on the work due and the available response. The manager can act on it. A subsequent choice to defer work changes the conditions for the next expectation; the earlier forecast is not silently rewritten as if the deferral had already been known.
+Suppose instead that the two plans each include 30 hours to restore the same record. If the same restoration satisfies both commissions by their deadlines, count it once. The plans then require 80 + 100 − 30 = 150 hours and the additional order brings the total to 180. Test the actual specialist assignments and windows before making the promise. Two independently required restorations still consume two lots of 30 hours.
+
+The participants also test how the arrangement treats new information. If the second unit now supports an expectation of 110 hours, it reports that change rather than preserving 100 to appear on target. With the original separate performances the weekly load is now 190, ten hours above ordinary provision. If the same 30-hour restoration still serves both and the additional ten hours are distinct, the load is 160 before any new order. Whether an obligation would be missed depends on the work due and the available response. The manager can act on it. A subsequent choice to defer work changes the conditions for the next expectation; the earlier forecast is not silently rewritten as if the deferral had already been known.
 
 The initial exercise establishes that the account exposes the shared condition and distinguishes expectation from commitment. Subsequent use must establish whether the information arrives in time, whether participants can report adverse changes, and whether decisions preserve the service conditions. If the common calendar hours conceal different specialist qualifications, the account's unit is inadequate and must be split. If reporting is accurate but no participant has authority to alter the joint commitment, information alone has not supplied the missing organizational decision.
 
@@ -19390,7 +19871,7 @@ An arithmetic incentive example establishes a possible mechanism. To establish i
 
 **Celebrating the ratio while omitting the resource consequence.** Examine the numerator, denominator and actual result together.
 
-**Treating a plausible incentive as proven cause.** Investigate action-changing rival explanations.
+**Treating a plausible incentive as proven cause.** Test the rival explanations that could change the requested causal account. For a decision about a repair, establish what its justification requires.
 
 **Deleting a required report to repair its managerial misuse.** Preserve the legitimate account and change the use or companion information that caused the problem.
 
@@ -19430,7 +19911,7 @@ MA.1–MA.4 explain resource and account effects; MA.5–MA.6 clarify forecasts,
 
 Use this method when an intended product, service or other activity must satisfy an economic requirement, but no adequately supported arrangement yet does so. Examples include an offer that cannot earn the required return at an acceptable price, a service that exceeds available funding, or an improvement whose local savings leave the whole activity uneconomic.
 
-Develop the alternatives with those who design the offer, work and provision. The result is an economically explained design or set of alternatives, with the conditions needed for its use. If you establish that the available arrangements cannot deliver the required result under its conditions, return the incompatibility to whoever can reconsider the requirement, scope or provision. Launching a design or changing others’ work requires the applicable authority.
+Develop the alternatives from what the offer, work and provision actually require. Involve their designers where the alternatives depend on a contribution still to be made. The result is an economically explained design or set of alternatives, with the conditions needed for its use. If you establish that the available arrangements cannot deliver the required result under its conditions, report the incompatibility to the recipient of the assessment and identify who can reconsider the requirement, scope or provision. Seek a further decision when the commission or an existing obligation calls for it. Launching a design or changing others’ work requires the applicable authority.
 
 If adequate alternatives already exist and only their operating consequences need comparison, use OPS.14. Use MA.8 when the unresolved contribution is their product or customer account over time. A short supported calculation can finish this method; a cross-functional redesign is needed only where the actual dependencies require it.
 
@@ -19500,7 +19981,7 @@ An unresolved premise can leave a conditional alternative, a justified next expe
 
 #### MA.10:4.6 - Use the result and revise the economic knowledge
 
-Return the supported alternatives and remaining conditions to those who choose or authorize the work. Make clear which commitments the chosen arrangement needs and which conclusions would change if they are not obtained. MA.9 arranges the use of the account when participants otherwise lack a workable way to act on it.
+Give the supported comparison to the recipient of the accounting assignment. If the assignment includes a choice or new commitment within your authority, make it under the applicable terms. Where another party holds the decision, identify who can decide and what would give that choice effect. Submit the alternatives to that party when the assignment or an applicable duty calls for it. Carry out any implementation entrusted to you. Make clear which commitments the chosen arrangement needs and which conclusions would change if they are not obtained. MA.9 arranges the use of the account when participants otherwise lack a workable way to act on it.
 
 If the commission is to assess feasibility, identify which arrangements the parties are allowed to change. A bound common to all of them can settle the question, as can a comparison that covers the whole permitted set. If only one design has been ruled out, return the finding about that design and identify the alternatives that could still change the decision. A commission to compare specified designs can finish when their comparison is complete.
 
@@ -19550,7 +20031,7 @@ A stated target can anchor attention on cost reduction and obscure a better resu
 - **Optimize one phase and retain the old whole.** Reconstruct later work, provision and obligations affected by the change.
 - **Preserve revenue after changing the offer by assumption.** Revisit the customer-use and demand grounds that support it.
 - **Call a transferred burden an eliminated one.** Show who now provides the work, bears the obligation and agrees to the terms.
-- **Treat a passed monetary condition as permission to act.** Return the candidate to the responsible decisions with its remaining conditions.
+- **Treat a passed monetary condition as permission to act.** Identify the decisions and commitments the proposal still needs before it can be put into use.
 
 ### MA.10:9 - Consequences
 
@@ -19741,7 +20222,7 @@ At the portfolio scale, [STR.16](STRATEGY-PRINCIPLES-FRAMEWORK.md#str16---constr
 
 These connected Methods help practitioners construct and revise **jointly supportable management commitments**. A good direction, a valid budget and an achievable local schedule can still be incompatible when they rely on the same unavailable resource, an unmade decision or a participant who has not agreed. Examining the whole means retaining these shared conditions and their consequences through the decision.
 
-To design an arrangement, start with the work that someone must be able to do. Establish whose decision could give it effect, who will use the result and what those participants can change themselves. The people entitled to speak for an organization, those whose work supplies the result and those affected by it can form different groups. A partner can make an indispensable contribution under an agreement without belonging to the same organizational unit. Follow the relevant relations for each question. A claim about the enterprise may turn on one delegated decision, several contributions that must fit together, or how the rules allow participants to change the arrangement for future work.
+To design an arrangement, start with the work that someone must be able to do. Establish whose decision could give it effect, who will use the result and what those participants can change themselves. Those authorized to act for an organization, those doing the work and those affected by it can be different participants. A partner can make an indispensable contribution under an agreement without belonging to the same organizational unit. Follow the relevant relations for each question. A claim about the enterprise may turn on one delegated decision, several contributions that must fit together, or how the rules allow participants to change the arrangement for future work.
 
 For an assessment, work back from the promised use through the existing arrangement. Locate the choices that could change the outcome, the information and authority they require and the work on which they depend. A sufficient reason to rely on the arrangement, or a reason it cannot deliver within its terms, can complete the assessment. When participants ask you to design or revise the arrangement, use those dependencies to choose what to keep, change or obtain. Trace the proposed arrangement forward while participants exercise the choices they will retain. If two arrangements look the same in the organization chart or local reports, vary who can act, what each knows in time, or how the results meet at the recipient. Retain the distinction when the action or its grounds change. Conversely, the same successful delivery may have relied on a standing method or a one-time intervention. That difference matters to a commission about what the parties can do again. For a question about a single act, an effective mandate and a record of the act may already give the answer. [Choosing the relevant scope and model](https://fpf.tools/C.39.SA:4)
 
@@ -19911,7 +20392,7 @@ The following application connects that systemic account to the Suite's existing
 
 #### Management.Reference:3.5.1 - Connect the proposed local change to the work it enables
 
-The immediate entry may be a decision to obtain a calculation service, change an allocation, release people for learning, repair an administrative operation or retain a sufficient arrangement. Examining the project with the mantra can reveal a missing contribution before anyone complains; B.5.PI supplies that general inquiry move. In either entry, first recover or reuse the intended receiving use, its operating time and the outcome on which the choice relies. From the created system's proposed boundary, examine the larger whole in which the system is intended to function as a part. Derive the system's required contribution from the joint functioning of that whole's parts. Use those grounds to justify a local construction or an improvement to its creators. Keep existing obligations and participants' rights in this comparison. A label such as growth, efficiency or employee comfort does not yet explain the choice.
+The immediate entry may be a decision to obtain a calculation service, change an allocation, release people for learning, repair an administrative operation or retain a sufficient arrangement. Examining the project with the mantra can reveal a missing contribution before anyone complains. B.5.PI supplies that inquiry move. In either entry, recover the intended receiving use, its operating time and the outcome on which the choice relies. What will the recipient do with the created system, and what must it interact with for that to work? When the result depends on its being part of a larger whole, establish that relation and derive the required contribution from how the relevant parts work together. An agreed interaction can settle a local decision even when wider composition remains open. Use the resulting grounds to justify the local construction or change to its creators, taking existing obligations and participants’ rights into account.
 
 Use that receiving basis to work backward to the contribution needed now, and test the proposed local result forward into the next receiving work. A calculation can support a design decision; that decision can determine a construction whose qualified functioning permits the intended use. A financial operation can release a payment that makes a necessary supplier contribution available. Follow the requirements backward as well: what must the next participant receive, in which form, with which grounds, under what conditions and when? Use STM and STR.8 to expose a missing connection rather than assume that all activities in the same company contribute equally.
 
@@ -20022,7 +20503,7 @@ Four results can arise in the same undertaking. Select the results the participa
 | --- | --- | --- |
 | A useful work result | A customer or another recipient can use the product, decision or service | The relevant domain criteria and evidence of fitness for the stated use |
 | A person's capability | The person can perform a specified action with the permitted means | Observed action under the stated conditions; a transfer claim additionally concerns a meaningful change of task or conditions |
-| A team or company's capability | The collective undertaking can repeatedly obtain a result through coordinated human, AI and external contributions | Available performers, effective access, authority, means and coordination, together with relevant performance evidence |
+| A team or company's capability | The organization can obtain the specified result on the occasions in question through the contributions available under its working arrangement. Repeatability requires grounds that the necessary provision will remain available | Available performers, effective access, authority, means and coordination, together with relevant performance evidence |
 | Cultural reproduction or development | Participants keep shared ways of working in use, pass them on or improve them | Further episodes in which continuing or other participants use those ways with obtainable support, adapting or developing them where needed |
 
 The recipient's experience is another relevant result. A helper can make a task pleasant and deliver a correct answer by performing its difficult operation. That may satisfy a service request while leaving the person unable to perform the promised action. Conversely, learning that is technically possible can become practically unavailable through excessive burden or adverse participation conditions. Ask whose result is being obtained and which observation supports it.
@@ -20055,7 +20536,7 @@ Cultural reproduction needs further occasions and support for people to use the 
 
 When two groups want to reuse a result, ask which decision each group faces. A joint referral may give the workshop enough information to decide whether to accept a job. The workshop's acceptance remains a further decision. When a visitor recommends the host's method at home, establish the conditions for that local use. A documented equivalent can supply a missing source. To recommend the change as faster, compare both ways of reaching the same usable answer on cases the receiving team handles. [CB.15:4.5](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb1545---perform-the-action-and-inspect-what-each-side-receives) develops this choice. For an order to design a shared way of working, recover who chose the connection between practices and which differences across their future work it must preserve. For an order to carry out one referral, the agreed handover may already give its receiver everything needed.
 
-After sufficient success, [C.40.NP](../../FPF-Spec.md#c40np---continue-from-a-result-to-new-attainable-problems) helps the recipient examine the new starting position, select another worthwhile attainable problem and obtain a first action. Success can make a different direction possible. Continuing development can therefore include reducing or ending the present undertaking. When initiative is part of the intended acquisition, a helper who always chooses the next problem has left that contribution to be developed.
+After sufficient success, [C.40.NP](../../FPF-Spec.md#c40np---continue-from-a-result-to-new-attainable-problems) helps the recipient examine the new starting position, select another worthwhile attainable problem and obtain a first action. Success can make a different direction possible. Continuing development can therefore include reducing or ending the present undertaking. If a helper chose every next problem, those episodes establish the helper’s choices. An earlier choice made by the participant may already support a claim about that participant’s initiative. Provide an occasion for the participant to choose when the undertaking calls for that work. Arrange development when the needed ability is missing.
 
 The helpers' practice can need development as well. Repeatedly supplying a correct answer while recipients cannot make their intended contribution calls for examining the help, participants' preparation, domain Method and provision. [HCD.15](../Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd15--sustain-continuing-human-capability-development) reopens the affected human-development question; C.40.JD connects a needed change in the helping way with its performers and support. Continued dependence may remain a useful arrangement, provided that the promise names it.
 
@@ -20065,11 +20546,11 @@ These connections allow entry at the missing contribution. A ready programme can
 
 A company can assign HR general responsibility for its employee community and culture. That responsibility spans entry into the company, participation in ordinary work, feedback and recognition, development, movement between roles and change or ending of the employment relationship. Its cultural subject extends beyond training and beyond the development branch described here.
 
-HR must obtain the contributions its remit requires, including those supplied by others. HR can obtain method help, learning provision and subject expertise from colleagues or external suppliers. Line managers retain their professional work and delegated decisions; participants and local organizers retain their contributions and participation terms. The actual corporate allocation must supply the authority needed to change conditions.
+HR must obtain the contributions its remit requires, including those supplied by others. HR can obtain method help, learning provision and subject expertise from colleagues or external suppliers. Line managers retain their professional work and delegated decisions; participants and local organizers retain their contributions and participation terms. Use the table to identify the contributions this arrangement needs. Establish who can actually supply each one, when, and under which mandate or participation terms. A title alone leaves that allocation open.
 
 | Contributor | Work needed in the development arrangement |
 | --- | --- |
-| Company leadership | Select corporate direction and authorize resource and cross-unit commitment changes that exceed existing mandates |
+| Company leadership | Set direction and authorize changes within its mandate. For a proposed change to reserved decisions or another party’s commitments, obtain the required decisions or consents, or revise the proposal within existing powers. |
 | HR | Connect employee-community and cultural responsibility to development access, recognition, staffing and employment conditions; obtain the professional HR contributions needed by those decisions |
 | Line managers and subject specialists | Managers provide suitable work, time, means and use of the result; specialists provide the professional Method and criteria where those are missing |
 | Development helpers, including a possible office | Help recipients formulate worthwhile problems, obtain or develop ways to address them, acquire missing actions, arrange provision and continue from success; improve their own way of helping |
@@ -20086,7 +20567,7 @@ For a first bounded undertaking, inspect what the existing organization can alre
 | Existing HR, line work and communities, with occasional specialist help; no new office | The necessary contributions are obtainable and their commitments fit together | Distributed work still needs visible time, preparation, feedback and support |
 | Local helpers with a small common development group | Recurring needs for Method construction, preparation of helpers, common means or cross-team coordination warrant a continuing shared contribution | Common queues, maintenance, coordination and dependence can exceed the saved duplication |
 | A central office performing difficult projects | Concentrated rare capability supplies an urgently needed work result | The delivered service may replace recipients' practice; their acquisition needs separately supported work |
-| An external development provider | Help is intermittent, specialized or not yet reproducible internally | Include adaptation, access, the intended learning and later use, and the cost of continued reliance |
+| An external development provider | The provider can deliver the contribution at the times and frequency the work requires, including as a continuing service | Compare adaptation, access, capacity, continuing terms and cost with internal or mixed provision. Preserve any learning or judgement entrusted to the recipient. |
 
 AI can supply selected operations in any of these arrangements. Compare what the actual configuration performs, what people must still supply, and how access, checking and recovery are provided. AI capability can change the useful division of work; its presence does not determine the organizational form or establish the person's mastery.
 
@@ -20136,9 +20617,9 @@ Several independent groups want to develop and exchange a better diagnostic prac
 
 [STR.16](STRATEGY-PRINCIPLES-FRAMEWORK.md#str16---construct-a-feasible-portfolio-with-shared-or-branch-specific-support) compares those arrangements over the same period while preserving the distinct inquiry and practitioner uses. [CB.14](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb14---develop-and-maintain-a-shared-repertoire-of-practice) organises the joint work on the repertoire; [RMP](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md) supplies a needed research result, and [FPF C.40.OD](../../FPF-Spec.md#c40od---construct-and-continue-open-ended-development) supplies the larger development construction when continuing development is the purpose. Management must make the chosen contribution supportable without deciding its scientific conclusion by agreement.
 
-In this constructed situation, a qualified reviewer has eight available hours in the relevant week. Each of two proposed activities requires five of those hours, including preparation and return. Each fits alone; together they require ten. [MA.2](MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma2---explain-the-cost-and-use-of-capacity) keeps the relevant capacity distinct from nominal availability, [CB.9](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb9---provide-for-community-work-and-agree-its-terms) exposes the participants' other commitments and support terms, and [LDR.2](LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr2---agree-feasible-joint-contributions) constructs a feasible whole. A qualified external contribution, different timing or a smaller promise can resolve the shortage. Shared administration alone supplies none of the missing review hours.
+In this constructed situation, a qualified reviewer has eight available hours in the relevant week. Each of two proposed reviews needs five hours of the reviewer’s work, including preparation and return. In this case the work has to be done separately for each review, so both together require ten hours. If the same two hours of preparation suffice for both and each then needs three hours of separate review, the eight hours suffice. [MA.2](MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md#ma2---explain-the-cost-and-use-of-capacity) keeps the relevant capacity distinct from nominal availability, [CB.9](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb9---provide-for-community-work-and-agree-its-terms) exposes the participants' other commitments and support terms, and [LDR.2](LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr2---agree-feasible-joint-contributions) constructs a feasible whole. A qualified external contribution, different timing or a smaller promise can resolve the shortage. Shared administration alone supplies none of the missing review hours.
 
-[CB.13](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb13---establish-a-workable-mandate-for-shared-decisions) establishes who may make the common allocation, where a mandate is missing. Each group retains the powers and commitments it has not delegated. Suppose the groups give the coordinator authority to allocate this week's eight hours. An allocation of five hours to the first review leaves three for the second. If the second review is still a proposal, the group can decline it, find the missing two hours or offer a different result. If the full review was already promised, the shortfall affects delivery. Reducing the work then requires the agreement specified in the commitment. To use the same priority next week, the groups need an existing mandate that covers next week or a decision adopting the recurring rule. [LDR.4](LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr4---prepare-a-proposal-for-decision-and-first-use) helps carry the chosen proposal into effective decisions and first use. Existing adequate access and arrangements can be retained; [ADM.9](ORGANIZATION-ADMINISTRATION-PRINCIPLES-FRAMEWORK.md#adm9---provide-a-usable-administrative-result) supplies a missing administrative condition. A no-office arrangement can be sufficient. Help from a qualified person or AI can supply a contribution without requiring every participant to learn its Method; consent, information permissions and the actual means to rely on that help remain conditions.
+[CB.13](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb13---establish-a-workable-mandate-for-shared-decisions) establishes who may make the common allocation, where a mandate is missing. Each group retains the powers and commitments it has not delegated. Suppose the groups give the coordinator authority to allocate this week's eight hours. In the case where each review requires five separate hours, allocating five hours to the first leaves three for the second. If the second review is still a proposal, the group can decline it, find the missing two hours or offer a different result. If the full review was already promised, the shortfall affects delivery. Reducing the work then requires the agreement specified in the commitment. To use the same priority next week, the groups need an existing mandate that covers next week or a decision adopting the recurring rule. [LDR.4](LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr4---prepare-a-proposal-for-decision-and-first-use) helps carry the chosen proposal into effective decisions and first use. Existing adequate access and arrangements can be retained; [ADM.9](ORGANIZATION-ADMINISTRATION-PRINCIPLES-FRAMEWORK.md#adm9---provide-a-usable-administrative-result) supplies a missing administrative condition. A no-office arrangement can be sufficient. Help from a qualified person or AI can supply a contribution without requiring every participant to learn its Method; consent, information permissions and the actual means to rely on that help remain conditions.
 
 If a volunteer withdraws an offered contribution, the management question is which promises depend on it and what can now be agreed. The research findings can still be used within the limits of their evidence. [CB.11](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb11---continue-change-transfer-or-end-a-community-arrangement) can support reduction, transfer or ending if no feasible continuation remains. This preserves voluntary participation while making the common undertaking dependable within its stated limits.
 
@@ -20331,7 +20812,7 @@ Search by the working question or required result. Use the MKT identifier to cit
 
 ## Practical entries
 
-Bring your working question. If none of these examples fits, search the Table of Contents or enter a pattern directly. Each body explains its situation, construction, limits, worked cases and source returns. You can ask an assisting agent: “Explain this and give me your comments in ordinary language, without framework jargon.”
+Bring your working question. If none of these examples fits, search the Table of Contents or enter a pattern directly. Each body explains its situation, construction, limits, worked cases and source returns. If you need assistance, ask for the work your decision requires. A service may compare supported offers or complete a purchase under terms the buyer has delegated. A customer whose choice is still open may instead need an explanation in the language of their work.
 
 ### MKT-ENTRY-QUESTION - Find out enough to make the next decision
 
@@ -20360,10 +20841,10 @@ Bring your working question. If none of these examples fits, search the Table of
 ### MKT-ENTRY-DISTRIBUTION - Make the offering obtainable through workable exchanges
 
 - **Situation:** People can discover a suitable offering but cannot obtain it where, when or on the conditions they need; an intermediary is proposed or its contribution has changed.
-- **Question:** Which arrangement connects the final customer's use to availability, selling, transfer or access, support and recovery?
-- **First useful result or blocker:** A supported route with distinct exchanges and effective contributions, or a supply or exchange condition that prevents reliance on the proposed route.
+- **Question:** How can customers obtain and use the offering and get help where and when they need it? Does the brief call for a route design, a comparison or a service ready to offer?
+- **First useful result or blocker:** A design showing how a customer could acquire and use the offering and obtain help under stated conditions. For an offer ready to make, establish which contributions are in force. Identify any condition that prevents the requested conclusion.
 - **Start with:** [MKT.11:4.2.1](#mkt11421---construct-a-distribution-arrangement-when-the-route-is-unsettled), using SYSE.8 and ECO.3/5; return its conditions to MKT.2/3/4 and use MKT.13 for ordinary repetition.
-- **Stop or return:** A settled sufficient route can be reused. A changed intermediary, availability or support condition returns to the affected promise and existing obligations.
+- **Stop or return:** One workable design can answer a design brief. Compare the relevant routes when a choice is required. Reuse a settled route while its conditions hold and address existing obligations when a contribution changes.
 
 ### MKT-ENTRY-PROGRAMME - Share preparation while keeping promises feasible
 
@@ -20385,7 +20866,7 @@ Bring your working question. If none of these examples fits, search the Table of
 
 Use a body when its practical problem is present. MKT.12 can end an inquiry without a new campaign; MKT.4 can support a single choice without a customer programme. Read the Architectural Reference when deciding how several contributions fit. The applications develop five connected uses and return to the separate suppliers of engineering, organisation, operations, learning and community work.
 
-The patterns describe ways of working. A proposed arrangement may still need performers, tools, access, time or a receiving decision before the work can take place. An AI assistant can help recover evidence, compare alternatives and draft wording. For any permission, commitment or human contribution the work depends on, establish what its holder has already granted, agreed or supplied. Obtain what is still needed from the responsible party.
+The patterns describe ways of working. A proposed arrangement may still need performers, tools, access, time or a receiving decision before the work can take place. A capable service may investigate demand with authorized sources, recommend a supported variant or transact within its delegated terms. Where responsibility for a choice matters, distinguish who set the terms, who selected the offer and who completed the transaction. For any permission, commitment or human contribution the work depends on, establish what its holder has already granted, agreed or supplied. Obtain what is still needed from the responsible party.
 
 # Marketing Principles Framework Architectural Reference
 
@@ -20417,7 +20898,7 @@ Marketing contributes the investigation and construction that connects these act
 
 Sales work helps a particular customer compare, decide and complete an acquisition on usable terms. MKT.4 distinguishes interpretation, suitability, authority, concern and transition because each can require a different response. In a major account, choosing criteria, negotiating a package and enabling implementation are consequential constructions. In an ordinary repeat purchase, those questions may already be settled. A commercial agreement can establish obligations while leaving the work, access or capability needed to fulfil them absent.
 
-Distribution makes the offering obtainable where, when and on the conditions that the intended use requires. It can include selecting intermediaries, locating availability, allocating selling and support work, arranging transfer or access, and connecting orders, payment, information, returns and recovery. Physical delivery is one possible contribution. A digital service also needs an effective route to authorised access and support. MKT.11 connects these commercial requirements to an actual provider arrangement; MKT.2 and MKT.4 receive the resulting offer and acquisition conditions.
+Distribution makes the offering obtainable where, when and on the conditions that the intended use requires. It can include selecting intermediaries, locating availability, allocating selling and support work, arranging transfer or access, and connecting orders, payment, information, returns and recovery. Physical delivery is one possible contribution. A digital service also needs an effective route to authorised access and support. MKT.11 connects these commercial requirements to a proposed or operating provider arrangement. MKT.2 and MKT.4 use the terms whose supply has been established for the offer.
 
 Say what a channel carries or makes possible. The route by which somebody encounters a claim can differ from the route through which they buy and receive the contribution. One platform can provide both; one retailer can advertise, sell, hold stock and support use. Establish which functions the intermediary performs. The provider and a merchant intermediary have one exchange; the intermediary and its customer can have another. Each exchange needs its own offer, feasible performance and grounds for interpreting observations.
 
@@ -20427,9 +20908,9 @@ These functions need not become separate departments, firms or levels of a syste
 
 A useful account explains what is known, how it was obtained and what decision or claim it can support. A customer's account can reveal a purpose, interpretation or reported difficulty. Observation can establish that an activity or event occurred. A provider can answer for a capability or commitment within its authority. Calculation can expose consequences under stated assumptions. A causal conclusion needs evidence and assumptions that distinguish the intervention's contribution from competing explanations. Use MKT.12 for a customer or market question that calls for inquiry. An existing dated record may answer what was paid. Use MKT.10 to assess an attributed effect or additional cost, combining them when the question requires both.
 
-A reusable method needs more than a successful instance. Explain the relation that made the result possible and the conditions on which it depended. For example, local availability helps an urgent replenishment need only if the right item is present, can be identified and can be obtained in time. More exposure cannot supply missing stock. An assisted trial can support meaningful choice only if the promised assistance and required customer participation are available. Its purchase count cannot by itself establish the participant's later competence or benefit.
+A reusable method needs more than a successful instance. Explain the relation that made the result possible and the conditions on which it depended. For example, local availability helps an urgent replenishment need only if the right item is present, can be identified and can be obtained in time. More exposure cannot supply missing stock. An assisted trial can support meaningful choice only if the promised assistance and required customer participation are available. Its purchase count leaves later competence and benefit open. When a customer goes on to help someone else, start with that person’s purpose. An introduction might suffice, or the newcomer may need help judging suitability or using the product. [CB.5:4.3](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb543---choose-the-work-and-its-acceptance-conditions) helps arrange the contribution. A completed introduction can fulfil the first undertaking. An introduction can give a newcomer access to a service before they use it. Establish the change in access if that is the question. For a gain in the newcomer’s own ability, compare what they could do before and after under the relevant support. To credit the help with that gain, establish its contribution to the difference.
 
-Develop alternatives from what the situation leaves unresolved. MKT.6 can help construct a useful result; MKT.2 compares proposed contributions and positioning; MKT.9 obtains or constructs a fitting variant; MKT.11 obtains the necessary joint provision. Use existing adequate results directly. Where no supported arrangement exists, engineering constructs alternatives with the receiving use and provider conditions together. Economic reasoning compares exchanges and consequential terms; the relevant authority establishes permissions. Select an arrangement by the whole result and burden, then obtain the decisions and work that make it effective.
+Develop alternatives from what the situation leaves unresolved. MKT.6 can help construct a useful result; MKT.2 compares proposed contributions and positioning; MKT.9 obtains or constructs a fitting variant; MKT.11 connects the contributions needed for a workable route and establishes joint provision for an operating service. Use existing adequate results directly. Where no supported arrangement exists, engineering constructs alternatives with the receiving use and provider conditions together. Economic reasoning compares exchanges and consequential terms; the relevant authority establishes permissions. For a comparison, judge the complete routes by the result and burden the recipient specified. Before offering a route to customers, establish the decisions and work that make it effective.
 
 Practice returns evidence to the account. A failed acquisition may expose an inaccessible payment route rather than an unattractive offer. A successful sale followed by unused access can expose missing preparation, a changed purpose or an unsuitable contribution. Investigate the difference before generalising. It may require a local remedy, a changed method, a revised customer group or a narrower claim about where the method works. Repeated use and maintained counterexamples improve the reusable account; repeating the same procedure does not establish its generality.
 
@@ -20461,7 +20942,7 @@ Start by naming the decision and what its recipient needs to act or to support a
 | An offer worth choosing | MKT.6 helps shape the useful result; MKT.2 constructs and tests an offer and its positioning. | MKT.3 can invite a meaningful response and MKT.4 can support choice. Missing provision returns to MKT.9/11 and its engineering owner. |
 | A connection between intended experience and actual activity | MKT.5 develops an experience concept; MKT.8 constructs a map for a specific decision. | MKT.11 obtains a change in real work. MKT.12 helps investigate the explanation of an observed connection when it matters to what the recipient can do or conclude. |
 | A fitting variant and supported continuation | MKT.9 compares options for a customer; MKT.11 aligns promises and contributions. | MKT.4 receives feasible terms and transition; MKT.6 supports useful use; MKT.7 handles continuation, restoration or ending. |
-| An offering obtainable through an intermediary | MKT.11 constructs the commercial connections with SYSE.8 and ECO.3/5: distinct exchanges, available provision, selling authority, support and consequential information. | MKT.2/3/4 receive the actual promise, encounter and acquisition route. MKT.13 distinguishes intermediary orders, final acquisition and use when judging repetition. |
+| Design or operate a route through an intermediary | MKT.11 constructs the commercial connections with SYSE.8 and ECO.3/5: distinct exchanges, available provision, selling authority, support and consequential information. | A design identifies the applicable terms and remaining arrangements. MKT.2/3/4 use the conditions actually in force for a customer-facing promise, encounter and acquisition route. MKT.13 distinguishes intermediary orders, final acquisition and use when judging repetition. |
 | An answer about an intervention or a proposed expansion | For a dated payment, a record covering the period and parties may suffice. MKT.10 assesses an attributed effect or additional cost against a specified alternative. MKT.13 examines whether ordinary provision can repeat at the proposed scale. | A recipient can report the supported conclusion about a completed campaign. A deployment decision also needs evidence about the proposed scale, available capacity and dated financial conditions. |
 | Work involving selected customer organisations | MKT.14 identifies results each party can accept on its own or only jointly, and constructs provision with the necessary common and local work. | Participants receive their agreed results. The programme owner can compare complete arrangements and identify what a change would reopen. |
 
@@ -20994,6 +21475,8 @@ Before the attempt, decide which observations can answer the live question. Use 
 | Reply, request or refusal | A particular response occurred, with its stated grounds when available. | The unstated reason for everyone else's silence. |
 | Later action | The named appointment, acquisition or use occurred. | That the message caused it or the promised benefit followed. |
 
+When the question concerns a change in how a person values the offer, compare their judgement on the feature or choice in question before and afterwards. Someone can buy as soon as a budget becomes available while holding the same opinion throughout. To attribute a change in judgement to the message, use the causal comparison in MKT.10.
+
 Observe meaning by asking a fitting recipient to explain what would be supplied and what they would need to do, or by using another suitable direct task. Do not teach the missing explanation during the probe and then credit the original message with the repaired understanding. A friendly colleague familiar with the product can help with drafting but may not expose the intended audience's inference.
 
 Retain the unit, denominator, period and selection conditions of any count. Distinguish ten replies from ten suitable recipients, and distinct recipients from repeated exposures. If two routes reach different populations at different times, their response rates do not isolate the effect of the route. Use [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision) for a missing evidence question and MKT.10 when a causal contribution or cost comparison is needed. A bounded communication attempt does not automatically require either inquiry.
@@ -21107,7 +21590,7 @@ Recover the live choices and what each requires. Help the customer understand an
 
 Ask what is being decided now: whether to investigate, compare alternatives, obtain permission, try, contract, pay, start use or continue an existing arrangement. Recover the relevant participants, what each can decide and what information or contribution they need. A sequence recorded in a CRM is a proposed or reported account; check the actual case before acting on it.
 
-Use a concrete recent event to establish where the decision stands. “We are ready” can mean that a user likes the demonstration while purchasing has not seen the terms. Preserve the user's interest and find out what purchasing still needs to review and decide. Do not invent a stage for an unknown condition.
+Establish which decision is still open and what the buyer has already done. For a first purchase, the current terms and an available approval may settle what can happen next. To report that an order was placed, look for evidence of that transaction. “We are ready” can mean that a user likes the demonstration while purchasing has not seen the terms. Preserve the user's interest and find out what purchasing still needs to review and decide. Do not invent a stage for an unknown condition.
 
 Define the attainable alternatives, including continuing the current way, another supplier, a narrower contribution and no action now. Investigate the reason for uncertainty when it can change the next move. [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision) supplies a choice-history inquiry when the reported obstacle is not yet understood.
 
@@ -21131,7 +21614,7 @@ These conditions can coexist. Resolve one without claiming that the others have 
 
 Put the live options on a comparable basis: the useful contribution, prerequisites, total relevant consideration, customer effort, timing, support and important exposure. Explain what changes if an option is declined or deferred. Do not count an unsupported future function as part of today's available alternative.
 
-Establish what the participants understand about the option in their own situation: what they expect to receive, what they must provide, what could fail and which choice they can make. In a conversation, ask them to explain it in their own words. Correct a consequential misunderstanding before relying on the decision. A customer can understand the offer and still prefer an alternative.
+Establish what the participants understand about the option in their own situation: what they expect to receive, what they must provide, what could fail and which choice they can make. An existing decision and its stated grounds may already show how they understood a condition. Invite them to explain it in their own words when a material interpretation is still uncertain or their response is part of the assignment. Correct a consequential misunderstanding before relying on the decision. A customer can understand the offer and still prefer an alternative.
 
 Use [ECO.3](../ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco3---discover-an-exchange-between-different-plans) to construct who gives what to whom, when and under which conditions. Use [ECO.5](../ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco5---choose-exchange-terms-for-private-information-and-effort) for a consequential choice among terms such as a limited trial, staged consideration or supported warranty when information and later effort differ. Obtain a competent legal or other specialist result when the relied-on condition requires it. Marketing coordination does not create that authority.
 
@@ -21147,7 +21630,7 @@ Choose the work from what is missing:
 
 | Situation | Useful move and its result |
 | --- | --- |
-| A useful need has been established but is absent from the comparison. | Derive a criterion from that need: what would distinguish an adequate result, under which conditions, and how could the customer judge it? Confirm the criterion with the affected parties or their authorized representatives. |
+| A useful need has been established but is absent from the comparison. | Derive a criterion from that need: what would distinguish an adequate result, under which conditions, and how could the customer judge it? Use an applicable criterion already agreed. Seek the affected parties’ judgement where the need or its meaning remains open. To adopt a new criterion, follow the decision and consultation arrangements for that choice. |
 | An important criterion is understood and an option meets it. | Make its warranted importance and that option's fit inspectable. Carry the same meaning and evidence into the later decision; repetition of a product claim is insufficient. |
 | A potentially consequential difference receives little attention. | Find out whether it was never considered or deliberately set aside. Examine the relevant consequence and evidence. Restore its importance only if that changes a justified comparison; retain the customer's reason for setting it aside when that reason still holds. |
 | An important criterion is not met by the present offering. | Establish whether a different comparison or provision can meet the receiving need. Use the alternatives below; retain another provider, deferral and refusal as possible answers. |
@@ -21505,7 +21988,7 @@ State the receiving result so that the participants can recognize its achievemen
 
 For example, “the operator can prepare the agreed report from approved inputs without re-entering the same fields” identifies an activity and change. It does not guarantee that the report's underlying data are correct, that preparation time falls by a particular amount or that managers use it well. Add such claims only with the required contribution and evidence. A system login would establish much less than the proposed result.
 
-Agree the provider contribution, customer and partner work, necessary access and support, timing, costs or consideration, and what happens when a required condition is absent. Establish the agreement through the people authorized to make it. Where use depends on a particular person understanding or choosing an action, find out what that person understands or can do. One representative’s assent may bind the organization without establishing each operator’s understanding. Resolve incompatible interpretations before making the promise. [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) can then express the supported offer, and [MKT.4](#mkt4---make-choice-and-acquisition-meaningful-and-feasible) can arrange its feasible acquisition.
+Agree the provider contribution, customer and partner work, necessary access and support, timing, costs or consideration, and what happens when a required condition is absent. Establish which terms already bind the parties. For a new commitment use a decision or action that binds the party within its authority. Obtain a particular person’s participation when the agreement calls for it. Where use depends on a particular person understanding or choosing an action, find out what that person understands or can do. One representative’s assent may bind the organization without establishing each operator’s understanding. Resolve incompatible interpretations before making the promise. [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) can then express the supported offer, and [MKT.4](#mkt4---make-choice-and-acquisition-meaningful-and-feasible) can arrange its feasible acquisition.
 
 If the customer does not want this form of collaboration, offer a suitable narrower contribution with clear limits or end the proposal. Consent to a purchase does not authorize an open-ended programme of goal intervention. An ordinary well-specified purchase may already contain enough agreement for use.
 
@@ -21517,9 +22000,9 @@ Construct the route from the acquired contribution to the receiving result. Work
 | --- | --- |
 | The required product or service does not exist. | Engineering develops a feasible contribution and the conditions of its supply. |
 | A required enabling condition is unavailable: materials, system access, working time or a decision by the holder of the required authority. | Obtain the missing condition from its provider or the decision from the authorized holder. |
-| A person cannot yet perform the required activity. | HCD develops the needed capability with suitable practice and evidence of performance. |
+| A person cannot yet perform the required activity. | If the person must perform it, identify the support they can use and arrange practice where their capability needs to develop. When another performer may supply the result, use or arrange that service. Preserve any choice the customer must make. |
 | A known action or service is not being carried out. | Operations arranges the actual work, performer and continuation. |
-| Several assignments conflict, or necessary work has not been assigned. | Organisation change and the responsible managers establish compatible work assignments and enabling conditions. |
+| Several assignments conflict, or necessary work has not been assigned. | The participants can agree on compatible contributions under their existing commitments and authority. Obtain a decision from the responsible holder when needed. Use organisation change where the way of arranging the work needs redesign. |
 | The useful result or its grounds remain unknown. | The relevant participants resolve the choice, or MKT.12 qualifies the needed inquiry. |
 
 Specify help around the actual point of difficulty. Identify how the customer can recognize the need, reach competent assistance and continue or stop while waiting. A help article can explain an action; it does not establish that the user can perform it, has permission or has time. Escalating every problem to training can hide missing design, access or capacity.
@@ -21987,9 +22470,9 @@ Return a supported selection with its grounds and conditions, or identify the un
 
 #### MKT.9:4.4 - Obtain a missing service configuration when selection is insufficient
 
-Give [SYSE.8](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) the receiving activity, needed result, differences between customers, constraints and candidate provider contributions. Ask for a feasible offering and provider arrangement. Where several methods or allocations must be combined, use [FPF C.32.MWA.PP](../../FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) to compare their actual relationships, simultaneous work and burdens.
+To develop an offering with [SYSE.8](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result), start from the receiving activity, needed result, differences between customers, constraints and candidate provider contributions. Use a suitable design already available, construct a feasible arrangement yourself or commission one. Where several methods or allocations must be combined, use [FPF C.32.MWA.PP](../../FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) to compare their actual relationships, simultaneous work and burdens.
 
-For a reusable service, these suppliers must develop the following connected construction:
+For a reusable service, work out how its provider will deliver it. Use what is already available and establish what still has to be arranged.
 
 1. Identify contributions that can be reused by their supplied results, required inputs and conditions. Do not divide the service solely by existing department names.
 2. Construct a combination that can give the receiving result. Compare alternatives where the selection depends on their differences. Keep an adequate existing arrangement in view. Explain the order, connections between outputs, shared resources and recovery that make the combination work.
@@ -22253,7 +22736,7 @@ C.28.CM supplies the causal model, MMP.15 the identification answer and appropri
 
 Use this pattern when a customer promise depends on several contributors, or when customer evidence reveals a mismatch between a promise and actual delivery. Examples include a consultation advertised without available specialists, a trial that needs another organisation's access decision, a service improvement that staff understand but lack the time or authority to perform, or an offering whose intermediary cannot support the promised acquisition, availability or help.
 
-The result is a supported promise joined to effective contributor arrangements and an executable continuation, or a precise limit on what can yet be promised. It includes what happens when a contribution fails and who receives the customer evidence that can change the arrangement.
+A design brief can end with one arrangement that could deliver the requested result, including access, support and recovery on its stated terms. A request to choose among routes also needs a comparison on the customer’s and providers’ terms. For an offer ready to make, establish the effective contributions that support it, its limits and what happens when a contribution fails.
 
 The intended reader can recover the offer and obtain the supply decisions it needs. For a routine offer whose supply is already established, you can use the existing arrangement. This method does not replace specialist engineering, operations, organisational design or the authority to commit another party.
 
@@ -22261,7 +22744,7 @@ The intended reader can recover the offer and obtain the supply decisions it nee
 
 Separate teams can each perform a local task while the customer receives an incompatible whole. Marketing describes a result, a partner provides only part of it, and support inherits a problem it was never equipped to solve. Naming a responsible contributor or sending feedback does not establish the missing contribution.
 
-Trace the promise to the work and conditions that make it attainable. Obtain the relevant provider decisions and enabling contributions, resolve conflicts in the whole arrangement and return the supported scope to every expression of the offer. When evidence calls for change, connect it to a responsible decision and performed work.
+Trace the intended use to the work and conditions that make it attainable. In a design, show how the contributions could be brought together and identify any condition still awaiting a decision. To put the offer into service, obtain the relevant provider decisions, resolve conflicts in the whole arrangement and align the offer with what the customer can rely on. When evidence calls for a change in operation, connect it to the responsible decision and work.
 
 ### MKT.11:3 - Forces
 
@@ -22277,9 +22760,9 @@ Trace the promise to the work and conditions that make it attainable. Obtain the
 
 #### MKT.11:4.1 - Recover the whole promise and the conditions it implies
 
-Take the offer, relevant communication and customer's understood result. Identify what is promised, to whom, when and under which conditions. Include access, support, customer work and later obligations where they change the result. [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) supplies the offer; [MKT.5](#mkt5---develop-and-align-a-customer-experience-concept) can reveal conflicting experience conditions; [MKT.6](#mkt6---jointly-shape-a-useful-result-and-help-achieve-it) supplies the agreed useful contribution.
+Start with the use that the proposed offer must serve or the terms on which a customer already relies. Identify the result, recipient, time and conditions. Include access, support, customer work and later obligations where they change the result. [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) supplies the offer; [MKT.5](#mkt5---develop-and-align-a-customer-experience-concept) can reveal conflicting experience conditions; [MKT.6](#mkt6---jointly-shape-a-useful-result-and-help-achieve-it) supplies the agreed useful contribution.
 
-Trace the promise from the customer’s intended use to the contributions that would make the result available. An actual order can show how this worked on one occasion. To design an offer, use the allowed situations, the work each participant is entitled to request or obliged to supply, and what must be ready before their own decisions. The provider can complete that design before receiving the first order.
+Trace the proposed or agreed promise from intended use through the work that would make the result available. For a design, determine who could confer each right, who could do the work, and what each subsequent participant would receive in time. Give grounds for feasibility where the brief asks for a workable route. An unresolved supply condition can remain explicit in a conditional proposal. A completed order can show how one actual arrangement worked.
 
 Keep a proposed new offer distinguishable from an existing commitment. A proposal can be narrowed before agreement; an existing obligation requires its applicable change or remedy decision. If the whole service arrangement is missing, obtain its construction through MKT.9 and SYSE.8 before treating a list of willing contributors as sufficient.
 
@@ -22287,25 +22770,29 @@ Keep a proposed new offer distinguishable from an existing commitment. A proposa
 
 Establish what the provider can supply and the inputs, capability, access, timing, volume, terms and support required. Use an adequate existing supply answer or obtain one from the provider. Identify who has authority to make the commitment. Separate a possible contribution, a decision to arrange it, an effective arrangement and work already performed.
 
-For a small known service, this can be a short confirmation of the changed condition. For a new or disputed arrangement, recover the needed relations explicitly. [OCE.6](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce6---establish-holder-assignments-and-enabling-relations-for-organization-change) helps establish assignments and the conditions for performing them. The assigned performer needs suitable capability, available time, permission, access and the authority relevant to the work. Obtain missing conditions from their responsible sources rather than assigning them by implication.
+For a small known service, this can be a short confirmation of the changed condition. For a new or disputed arrangement, recover the needed relations explicitly. [OCE.6](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce6---establish-holder-assignments-and-enabling-relations-for-organization-change) helps establish assignments and the conditions for performing them. For a design, establish whether suitable capability, time, permission, access and authority could be brought together for the proposed work. Before relying on a performer for customer service, confirm those conditions and the assignment with the responsible sources.
 
 Use a competent operating answer for the supported service volume and response conditions. An apparently free calendar does not establish that a team can handle variable arrivals, exceptions or a required service level. If the provider cannot yet answer, keep the dependent promise conditional or choose a smaller contribution whose supply is known.
 
-Do not assume the customer's work merely because it appears in the offer. Obtain the needed participation, preparation and decisions in a form appropriate to the relationship. A payer's approval may not provide a user's time or an access authority's permission.
+Do not assume the customer's work merely because it appears in the offer. In the design, establish what the customer would have to supply and whether that is attainable. For a live offer, secure the needed participation, preparation and decisions on the applicable terms. A payer's approval may not provide a user's time or an access authority's permission.
 
 ##### MKT.11:4.2.1 - Construct a distribution arrangement when the route is unsettled
 
 Start from where, when and under what conditions the intended recipient must be able to obtain the contribution. Recover the needed assortment or configuration, means of identifying a suitable option, acquisition, availability, support and recovery. Include customer travel, waiting, preparation and later work where they change usefulness. A route that reaches the intended recipients can still leave the required purchase or use unavailable.
 
-Construct a few arrangements that could satisfy the same receiving situation. The provider might sell directly and obtain a delivery contribution; a merchant might acquire an offering upstream and make its own downstream offer; an intermediary might arrange a transaction without acquiring the offering; or several parties might combine these contributions. These descriptions name possible relations. Establish which hold for the selected arrangement. A marketplace name or the fact that a party collects payment does not by itself identify the seller, the authority to promise support, or the provider of access.
+Construct a route that could satisfy the receiving situation, or use a suitable existing one. If the brief asks for a comparison or a choice remains open, develop the relevant alternatives for those same conditions. The provider might sell directly and obtain a delivery contribution; a merchant might acquire an offering upstream and make its own downstream offer; an intermediary might arrange a transaction without acquiring the offering; or several parties might combine these contributions. These descriptions name possible relations. Establish which hold for the selected arrangement. A marketplace name or the fact that a party collects payment does not by itself identify the seller, the authority to promise support, or the provider of access.
 
-Give [SYSE.8](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) the needed use, proposed offering, transfer or access conditions and candidate providers. Obtain coherent alternatives whose contributions cover availability, acquisition, use and recovery. For material goods, custody, ownership and exposure to unsold or damaged stock can be consequential different relations. For services, access rights, reserved capacity, activation and continuing support can play the decisive part.
+Give [SYSE.8](../Engineering%20DPF%20Suite/SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#syse8---develop-an-integrated-offering-and-provider-concept-for-using-an-engineered-result) the needed use, proposed offering, transfer or access conditions and candidate providers. Use the resulting design to connect availability, acquisition, use and recovery. Where alternatives are being compared, trace those connections for each. For material goods, custody, ownership and exposure to unsold or damaged stock can be consequential different relations. For services, access rights, reserved capacity, activation and continuing support can play the decisive part.
 
 For each exchange, establish who offers what to whom, who can accept or vary it, the relevant consideration and timing, and the obligations that continue afterwards. Use [ECO.3](../ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco3---discover-an-exchange-between-different-plans) to connect the parties' different plans. The final user's useful result can make an arrangement worth developing while leaving the intermediary's work or exposure unsupported. Compare terms through [ECO.5](../ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md#eco5---choose-exchange-terms-for-private-information-and-effort) when a participant can alter a consequential action or has relevant private information. For example, payment for accepted upstream deliveries can reward stock accumulation without securing availability at the point of use. Investigate the actual alternatives and information before selecting different terms.
 
 Identify the contributions that connect the exchanges. Who makes the item or capacity available, receives and confirms an order, supplies it, communicates a changed condition, resolves an unsuitable result and receives useful evidence from use? Establish what each participant can observe and is permitted to share. Distinguish an upstream order, a downstream acquisition, an activation, a return and a useful customer outcome. Settle the necessary meaning and receiving use of each observation before joining counts.
 
-Compare the complete alternatives with the customer's usable result and the full provider burden in view. A nearby intermediary can improve access while adding preparation, stock, coordination and support costs; direct supply can remove one exchange while increasing waiting or customer work. Obtain the availability and capability answers that determine feasibility. Use MKT.13 when ordinary repetition and economics remain in question. Select the supported arrangement, obtain its effective commitments through §4.2, and join them through §4.3. A settled satisfactory route needs only the affected condition checked.
+Check the complete route against the customer’s usable result and the burden on the people who must provide it. For a design, establish that the needed work, rights and resources can be arranged under the stated conditions. For a comparison, apply the same requirements to the routes in question. A nearby intermediary can shorten the customer’s trip while adding preparation, stock and support costs. Use MKT.13 when ordinary repetition and economics remain in question. To rely on the route as an operating service, obtain its effective commitments through §4.2 and join them through §4.3. A settled satisfactory route needs only the affected condition checked.
+
+Suppose a museum board asks for a design for its evening audio tour. Tickets must come from the box office, which closes before the tour begins. The museum's rules let its duty manager give the evening attendant authority to issue audio players and replace failed ones. For the permitted group size, the attendant has time to verify tickets, issue and exchange devices, and a secure counter with enough charged players and spares can be provided until the tour ends. Visitors could buy a ticket before closing, present it at that counter and return there for a working replacement during the tour. This answers the brief for one workable route. If the board asks to compare it with a partner kiosk, establish the kiosk's ticket access, issue and replacement rights, staffing, stock and opening hours as well. Compare what each route costs the providers and what the visitor would have to do.
+
+To sell the tour on those terms the museum needs authority to promise it and effective arrangements for the staff, stock and support the evening service requires. An authorized undertaking to grant issue and exchange rights before the evening shift can support the sale. The attendant needs those rights when issuing or replacing a player. A ticket already sold on those terms entitles its holder to the agreed service. If the counter becomes unavailable, arrange a supported continuation, an agreed change or the remedy due under those terms.
 
 #### MKT.11:4.3 - Join the contributions and resolve the whole conflict
 
@@ -22313,9 +22800,9 @@ Check the connections from the receiving result through the work that produces i
 
 Compare the combined demand at the times and resources that can constrain the promise. Count preparation, customer-specific work, coordination, help, exception handling and recovery as well as the visible delivery. Keep unlike resources separate. Two teams' total hours do not establish availability of the one specialist needed at a particular moment. When several customers retain choices, determine who can allocate shared work, when the choices become known, and which combinations the provider has promised to serve. One shared session may discharge several commitments if its result is usable by each recipient. Orders for separate sessions require the separate work. A forecast of likely calls also needs grounds for their joint demand.
 
-When contributions conflict, compare feasible alternatives: change scope or time, choose another provider, obtain a missing capability or access condition, change the arrangement, or decline the unsupported promise. Use [FPF C.32.MWA.PP](../../FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) when the choice concerns incompatible combinations of methods, work or allocation. Use the returned comparison where it is sufficient instead of repeating it as another marketing exercise.
+When contributions conflict, seek a workable change in scope, time, provider, capability or access. Compare alternatives if the assignment calls for a choice. If the promise cannot be supported, give the grounds and address commitments already made under their applicable terms. Use [FPF C.32.MWA.PP](../../FPF-Spec.md#c32mwapp---construct-and-compare-method-performance-and-provision-arrangements) when the choice concerns incompatible combinations of methods, work or allocation. Use the returned comparison where it is sufficient instead of repeating it as another marketing exercise.
 
-Obtain the decisions that make the selected arrangement effective. Then align the offer, invitation, customer-facing interface and staff explanation with its actual scope. A contradictory old invitation can continue to create expectations after the internal plan changes; revise the affected expression and address already made commitments through their applicable terms.
+Return the design or warranted comparison to its recipient if that completes the brief. When implementing the route or offering it to customers, obtain the decisions that make it effective. Align the offer, invitation, customer-facing interface and staff explanation with its actual scope. A contradictory old invitation can continue to create expectations after the internal plan changes; revise the affected expression and address already made commitments through their applicable terms.
 
 #### MKT.11:4.4 - Connect customer insight to a bounded change in work
 
@@ -22339,7 +22826,7 @@ Observe performance where a difference changes action. A provider's delayed inpu
 
 #### MKT.11:4.6 - Return the supported promise and maintain its dependencies
 
-Return what can now be promised and performed, its material conditions, how the work can continue and any unresolved contribution. Communicate changes to those responsible for the offer and the work. Keep a condition visible for as long as another contribution relies on it. When a team's task finishes, identify which obligations remain under the applicable terms, who must fulfil them and which receiving contributions depend on them. Include obligations retained by the supplying team as well as those of receiving teams.
+For a design, return the connected route, its feasibility grounds and any decisions still needed for use. For a comparison, also return what distinguishes the routes under the requested criteria. For an operating promise, return what the parties are committed and able to supply, how the customer can obtain help and how the work continues. Communicate changes to those responsible for the offer and the work. Keep a condition visible for as long as another contribution relies on it. When a team's task finishes, identify which obligations remain under the applicable terms, who must fulfil them and which receiving contributions depend on them. Include obligations retained by the supplying team as well as those of receiving teams.
 
 Review the arrangement when a provider, customer requirement, support capability or relevant demand changes. Reuse current sufficient confirmations. A recurring mismatch can reopen the service construction or the commercial model through MKT.9/13; a changed scale of work with organisations can reopen MKT.14. The result remains an account of supported contributions, not a claim that the entire customer's outcome is under provider control.
 
@@ -22388,12 +22875,12 @@ People can interpret willingness as capacity and the presence of an owner as evi
 ### MKT.11:7 - Conformance Checklist
 
 - Do the terms, recipients and material implications of the promise follow from the intended use? For a claim about an actual use, what establishes the work and its outcome?
-- Each consequential contribution is either supported by a provider and effective conditions or retained as an explicit limit on the promise.
+- For a design, can the required contributions be obtained on the proposed terms? For a promise ready to make, are they effective where the customer will rely on them?
 - Capability, assignment, access, authority, timing and actual performance are distinguished where they affect the work.
 - Handover and simultaneous-demand conflicts are resolved or returned as explicit limits.
 - Has the person charged with designing, authorising or operating the arrangement supplied the result of that commission? For a claim about what changed in use, trace the change to the affected customer activity.
 - Where intermediaries participate, their exchanges and contributions support the final acquisition and use; observations retain the events and parties they concern.
-- Failure handling and remaining obligations are usable by the customer and contributors.
+- Does the design give the customer a workable response to failure? For accepted orders, are the response and remaining obligations supported by those who owe them?
 - Dependent expressions and future starts change when the supported promise changes.
 
 ### MKT.11:8 - Common Anti-Patterns and How to Avoid Them
@@ -22424,11 +22911,11 @@ For the conditions that enable contributors to do the work, **adopt** OCE.6's es
 
 For distribution, the working question is how to construct an arrangement that makes the promised contribution obtainable in the customer's situation. **Adapt** the intermediary-contribution distinctions in [OpenStax, Principles of Marketing, §17.1](https://openstax.org/books/principles-marketing/pages/17-1-the-use-and-value-of-marketing-channels). A serious alternative is to choose among channels by buyer requirements, coverage, product conditions and profitability, as in [§17.3](https://openstax.org/books/principles-marketing/pages/17-3-factors-influencing-channel-choice), then select, support, motivate and evaluate the partners as in [§17.4](https://openstax.org/books/principles-marketing/pages/17-4-managing-the-distribution-channel). This approach can settle the decision when an existing route already specifies and supplies the required availability, exchanges, information and support. Reuse that route and check the changed condition; reconstructing it would add work without improving the answer.
 
-When those relations remain unsettled, select the end-use, exchange and provider construction in §4.2.1. **Adopt** SYSE.8's offering/provider alternatives and ECO.3/5's constructions of exchange between different plans and terms for consequential information or effort. Join their results through actual contributions and commitments in §§4.2–4.3. The additional result is a supported connection from the customer's required use to each party's offering, acceptance, provision, information and continuation. Channel-choice factors guide the alternatives, but do not supply an unanswered stock commitment, activation condition or agreement about support. A comparison using those factors can remain sufficient by consuming an already obtained answer to these questions.
+When those relations remain unsettled, select the end-use, exchange and provider construction in §4.2.1. **Adopt** SYSE.8's offering/provider alternatives and ECO.3/5's constructions of exchange between different plans and terms for consequential information or effort. Use §§4.2–4.3 to join the contributions in the design and establish the commitments on which an operating promise depends. The additional result is a supported connection from the customer's required use to each party's offering, acceptance, provision, information and continuation. Channel-choice factors guide the alternatives, but do not supply an unanswered stock commitment, activation condition or agreement about support. A comparison using those factors can remain sufficient by consuming an already obtained answer to these questions.
 
 Compare the ways of obtaining that answer for the same receiving use, demand, deadline and available contributors. The fuller construction adds inquiry, engineering and economic judgement, negotiation, coordination and testing of the receiving connections. Include the customer's preparation and waiting, each provider's transition and continuing work, exception handling and recovery. Accept this extra burden when an unresolved connection can change the feasible promise or selected arrangement; otherwise prefer the adequate existing route or its smallest repair. The deliberate trade-off is more preparation for an inspectable, supportable arrangement, not a claim of lower total effort in every case.
 
-The stock and activation cases in §§5.3–5.4 show what this choice changes: the urgent offer depends on actual reserved supply and separate upstream/downstream terms, while a subscription needs an authorised activation and first-use support beyond payment. These are constructed consequences of the chosen method. OpenStax supplies a substantive instructional comparator, not evidence of effectiveness in a particular market; the selected synthesis also needs actual supplier answers. Reopen the comparison when a provider loses a required contribution, information no longer reaches its user, a change of terms rewards a different action, or the combined burden defeats the promised timing or volume.
+The stock and activation cases in §§5.3–5.4 show what this choice changes: the urgent offer depends on actual reserved supply and separate upstream/downstream terms, while a subscription needs an authorised activation and first-use support beyond payment. These are constructed consequences of the chosen method. OpenStax supplies a substantive instructional comparator, not evidence of effectiveness in a particular market; a promise to a customer requires evidence that its providers can and will supply the stated contributions. Reopen the comparison when a provider loses a required contribution, information no longer reaches its user, a change of terms rewards a different action, or the combined burden defeats the promised timing or volume.
 
 ### MKT.11:12 - Relations
 
@@ -22533,11 +23020,11 @@ Include a contrasting case when it can defeat the explanation: someone who staye
 
 #### MKT.12:4.5 - Match the observation window to the experience question
 
-For a specific transaction, collect information close enough to recover the relevant event and send an actionable failure to the operating recipient. For a continuing relationship, observe use and changes over a period that can reveal the issue; a pleasant purchase does not settle later usefulness. For a new possibility, use a bounded exploration whose observations can change the proposed contribution. These are different choices of cadence and recipient, not obligatory successive phases.
+For a specific transaction, collect information close enough to recover the relevant event and return the supported finding to the commissioned recipient within its permitted use. For a continuing relationship, observe use and changes over a period that can reveal the issue; a pleasant purchase does not settle later usefulness. For a new possibility, use a bounded exploration whose observations can change the proposed contribution. These are different choices of cadence and recipient, not obligatory successive phases.
 
 Select the combination of observation, conversation and measures from what each can expose. A log may show that an action stopped without showing why. A conversation may explain a perceived difficulty without measuring its frequency. A rating records a response under particular wording and conditions. State what each contributes before joining them.
 
-Schedule inquiry around the decision and the participant's burden. Combine requests when their meanings remain clear; stop repetitive questioning when it no longer changes the answer. Give urgent operational failures their own response rather than making them wait for a periodic research report.
+Schedule inquiry around the decision and the participant's burden. Combine requests when their meanings remain clear; stop repetitive questioning when it no longer changes the answer. If the assignment or an existing duty calls for urgent operational notice, alert the authorized recipient in time and disclose what that action requires.
 
 #### MKT.12:4.6 - Obtain and interpret enough evidence
 
@@ -22557,7 +23044,7 @@ The answer can support proceeding, changing the offer, repairing supply, retaini
 
 #### MKT.12:5.1 - Positive onboarding scores, little subsequent use
 
-Consider a stipulated supplier of a file-transfer service. The team wants to choose between simplifying its purchase form and changing the service. A support record already shows that one customer cannot obtain an access approval. That case goes to the responsible access and service participants; another satisfaction survey cannot supply the approval.
+Consider a stipulated supplier of a file-transfer service. The team wants to choose between simplifying its purchase form and changing the service. A support record already shows that one customer cannot obtain an access approval. Under the service agreement the support team can take that case to the party responsible for approval. The research comparison can use the permitted account of the failure without identifying the customer.
 
 For the remaining question, the investigator follows permitted reporting attempts with an operator and reconstructs two contrasting buying episodes. Operators in both cases want less repeated entry. One purchaser can approve a short trial; the other needs a purchasing window and is reluctant to replace a familiar review process. The first observation concerns execution, the second set concerns acquisition and transition. They do not support one undifferentiated “easy to use” score.
 
@@ -22581,7 +23068,7 @@ The team can now compare supplying source validation with retaining the existing
 
 Easy-to-reach customers, recent complaints and vivid successful transitions can dominate the account. Look for a missing case that could reverse the decision or narrow the conclusion. A supplier can also prefer the question its existing dashboard can answer. Begin with the decision before deciding which available measure to use.
 
-An AI-generated synthesis can help find passages or propose contrasts. Keep its claims connected to obtainable source material and inspect meaning, disagreement and omitted cases. Fluency supplies no missing observation.
+An investigator, including a service working with authorized material, can select a contrast, compare accounts and draw an inference. Keep the claims connected to the sources and inspect meaning, disagreement and omitted cases. A buyer’s account can support what that buyer experienced. If you need to credit the investigation, establish who selected the contrast, drew the inference or independently checked it.
 
 ### MKT.12:7 - Conformance Checklist
 
@@ -22693,835 +23180,4 @@ Name the receiving work before the trial finishes. The operating team needs more
 
 For a claim about an actual attempt, trace it far enough to establish the result commissioned, from selection and terms through use or support where these matter. For a proposed repeatable service, identify what makes each required contribution available under the ordinary terms and variations. A binding restriction can already exclude the proposal, and an existing qualification can establish fitness under the conditions it covers. An expressly ordered new trial calls for that performance.
 
-Record material assistance and deviations. Identify whether the founder supplied a personal introduction, unusual discount, manual repair, omitted invoice or unplanned night work. These can be legitimate ways to learn; their cost and availability must enter the proposed repeatable arrangement if it still depends on them. Remove the dependency before claiming ordinary provision without it.
-
-Examine differences that could change provision. For uncertain routes, compare attempts under the affected teams, customers or channels. Preserve their refusals, assistance and eligibility. A rule common to those routes can establish the relevant conclusion across them. Show how its premises hold wherever the offer is intended to apply.
-
-Return the observed result and its limit. Distinguish “this attempt succeeded”, “the ordinary team repeated this bounded service under these conditions”, and “the proposed larger deployment is supported”. A few successful attempts can justify a limited next commitment under uncertainty. A population rate or a larger deployment needs evidence appropriate to that claim.
-
-#### MKT.13:4.5 - Test whether the proposed repetition can be sustained
-
-Join the customer result to acquisition, complete provision, continued use where relevant, and the means of funding the next period. Use [Account for Customer and Product Economics Over Time (MA.8)](MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md) for the population, dated flows, future obligations and prospective alternatives. Account for the help that each arrangement would actually use. In describing the pilot, include the founder’s time on the stated basis. For a replacement arrangement, price the replacement and any genuine overlap during transition.
-
-If continuation depends on a growing base, use STR.8's period account: define who is active, reconcile entries and exits, explain the source and delay of the next contributions, and locate the receipts that could fund them. Repeated visits are not new customers; referrals are not acquisitions until the relevant condition is met. A lifetime contribution forecast and a count of invitations do not finance next month's work.
-
-Check shared capacity at the proposed volume. Preparation may be reusable while qualification, adaptation, support or exception handling still grows with each customer. Several individually feasible promises can jointly exceed a specialist's available hours. Compare retaining the current volume, narrowing the service, pacing entry, adding supported capacity or obtaining a contribution externally. A sufficient total of hours does not resolve an impossible simultaneous assignment.
-
-Separate an economically attractive model from a currently feasible commitment. Unavailable funds, ineffective access or an unprepared receiving team can limit deployment even when expected contribution is positive. Return the missing condition and allow independent useful work to continue under its existing limits.
-
-#### MKT.13:4.6 - Decide what to deploy and what to learn next
-
-Return one coherent decision: continue the bounded arrangement, expand a supported part, revise a consequential claim, perform another discriminating attempt, pause the dependent commitment or stop. Identify the customer and offer scope, channel, volume, support, economic conditions and receiving team that qualify the decision.
-
-Keep any unresolved part separate from the supported offer. A file-based supported trial can be offered while continuous integration remains an engineering question, provided the offer makes the difference clear. A new segment reopens the affected assumptions; it does not erase evidence about the old one.
-
-Arrange observation and response at the limits that matter. New exceptions, acquisition costs, delayed payment, support queues or changed customer work can invalidate the next repetition. Return to the responsible method with that change. Stable adequate provision can continue without performing the whole discovery sequence again.
-
-### MKT.13:5 - Archetypal Grounding
-
-#### MKT.13:5.1 - Three founder sales do not yet define the ordinary service
-
-In this constructed case, a founder sells analysis trials to three acquaintances. All pay and receive useful reports. Each trial also consumes substantial undocumented night work by the founder to repair the input data. A proposal to advertise broadly treats the three sales as proof of a repeatable model.
-
-The team reconstructs the result and discovers two consequential claims: suitable customers can choose the offer without the founder's personal relationship, and ordinary staff can deliver it from stated inputs within the available burden. It narrows the trial to a supported batch-file analysis with explicit input conditions. Continuous integration remains outside this offer because no adequate service contribution has been obtained.
-
-Six independently reached organisations are considered. Two can supply the permitted input and choose the limited trial; two need continuous integration; two cannot yet meet the input conditions. This is useful qualification, not a general conversion-rate estimate. MKT.2 keeps the offer narrow, MKT.4 makes its terms and transition usable, and MKT.11 obtains the analyst's allocation and support arrangement.
-
-The ordinary analyst completed both eligible trials with the agreed support and no founder repair. Execution and customer support take four hours per trial against a six-hour planning allowance; separate qualification and preparation work is also recorded. These two completed trials do not establish that every new data source, operator or volume will behave likewise.
-
-For the next month, the analyst's supported envelope is 48 hours. Current commitments consume 14 hours, shared preparation and qualification for the proposed trials require six, and four hours remain protected for unexpected current-service support. Each trial retains the six-hour planning allowance for execution and ordinary trial support; the two observed four-hour executions do not replace that allowance.
-
-| Demand on the same analyst in the next month | Four trials | Five trials |
-| --- | --- | --- |
-| Current commitments | 14 hours | 14 hours |
-| Shared preparation and qualification | 6 hours | 6 hours |
-| Protected current-service support | 4 hours | 4 hours |
-| Trial execution and ordinary trial support | 4 × 6 = 24 hours | 5 × 6 = 30 hours |
-| Total against the 48-hour envelope | 48 hours | 54 hours |
-
-Four trials fit this local burden comparison; a fifth exceeds the envelope by six hours. In this constructed case, the other contributors, calendar compatibility and cash conditions have separately adequate supply answers. Their unlike resources are not added to the analyst's hours. The responsible decision maker therefore permits at most four compatible trials with explicit review of exceptions. The calculation supports that bounded commitment, not a statistically proven population rate or scalable demand.
-
-If compulsory trial preparation increases by three hours, four trials would require 51 hours. Three would require 45 while preserving the protected four hours. The team must reduce or reschedule the new work, or obtain additional supported capacity, before promising the fourth trial. Broad promotion waits because it could create unsupported integration expectations and exceed the receiving team's capacity.
-
-When a new customer needs a different input repair, the team does not restore hidden founder work. It either obtains that service contribution and its cost, changes the offer, or declines the incompatible trial. The original batch-file result remains valid within its conditions.
-
-#### MKT.13:5.2 - Positive future contribution arrives too late
-
-For an independent constructed expansion, acquiring and beginning service for each of 100 customers requires 12 monetary units now. A qualified forecast gives 15 units per customer of receipts net of later provision and support payments, collected after 60 days. The first group has separate funding. A proposed second group would begin after 30 days using only the first group's receipts, with no other available cash after existing obligations.
-
-The prospective three-unit contribution per customer does not fund the second group at day 30. The team compares a later start, a feasible change in payment terms and separately obtained funding. Each alternative must preserve the offer, customer feasibility and current obligations. Until one is supported, deployment stays within the first group's funded limit. Another enthusiastic interview cannot settle this timing gap.
-
-#### MKT.13:5.3 - A ready artifact changes what remains to be learned
-
-An AI-assisted team can produce an impressive prototype immediately. That artifact may be useful for explaining an offer, but its existence does not establish customer need, purchasing feasibility, the team's ability to operate the service or its economics. The team returns to the consequential untested claim and chooses an appropriate inquiry or trial. It keeps the artifact where useful and changes the means of learning when the artifact no longer discriminates the relevant possibilities.
-
-### MKT.13:6 - Bias-Annotation
-
-Founder reputation, selective pilot recruitment and hidden exceptional effort favour early success. Growth incentives can treat a viable small arrangement as failure, while fear of uncertainty can prevent a justified limited deployment. Preserve the purpose of the proposed deployment, disconfirming attempts and the distinction between evidence of a result and willingness to take a bounded risk.
-
-### MKT.13:7 - Conformance Checklist
-
-- The proposed repetition names the customer contribution, audience, acquisition means, provision, period and volume.
-- Any further inquiry is worth its cost for the commitment or the grounds on which it depends.
-- Search has adequate support and preserves continuing work and existing promises.
-- Observed attempts retain material assistance, refusals, exceptions and the scope of the conclusions they support.
-- The sustaining account includes complete burden, shared capacity, dated flows and remaining obligations.
-- The decision states what may proceed, any material question still open and which change requires reconsideration.
-
-### MKT.13:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Correction |
-| --- | --- |
-| Treating a finished prototype as validation of the whole business. | Recover the customer, acquisition, provision and sustaining claims that remain untested. |
-| Counting founder heroics as ordinary delivery. | Make the exceptional contribution explicit and obtain a repeatable provision condition. |
-| Launching more promotion to solve a missing service. | Construct or bound the service before multiplying its promises. |
-| Separating a search team without support or a receiver. | Compare organisational alternatives against the inquiry it needs to conduct, current work and handover. |
-| Financing next month with receipts due later. | Place flows at their dates and obtain a feasible timing or funding arrangement. |
-
-### MKT.13:9 - Consequences
-
-Deployment can advance in useful supported portions while unresolved assumptions remain visible. The method can prevent spending on acquisition that multiplies an unworkable promise and can protect a viable limited business from an unjustified growth requirement. It also requires honest accounting of assistance, unsuccessful attempts and the work of transferring a result to ordinary provision.
-
-### MKT.13:10 - Architectural Rationale
-
-Repeatability concerns a connected commercial arrangement. Customer inquiry, offer construction, service engineering, organisation and financial accounting retain their distinct results. MKT.13 joins them for a deployment decision and detects when a change invalidates that decision. It does not replace their specialist constructions or impose a universal sequence on every organisation.
-
-### MKT.13:11 - SoTA-Echoing
-
-For search before expansion, **adapt** the historical [Blank and Dorf Customer Development Manifesto](https://growthorientedsustainableentrepreneurship.wordpress.com/wp-content/uploads/2016/07/en-customer-development-manifesto.pdf): a consequential business-model assumption needs discriminating evidence, and ordinary repeated acquisition and provision differ from an exceptional sale. The present method bounds deployment without adopting a universal growth requirement or fixed trial quota.
-
-For changed learning conditions, **adapt** [Blank's 2026 account of AI-generated initial products](https://steveblank.com/2026/09/25/ai-killed-the-mvp-long-live-the-iup/): easy artifact production weakens the inference from an artifact to prior learning or competence. Retain the substantive question and choose a means that can answer it. A prototype can help test current use even when its construction supplies little evidence of prior learning.
-
-STR.8, MA.8 and OCE.11 supply developed sustaining, economic and organisational comparisons. Use them where the corresponding condition can change deployment; an adequate existing professional answer can be reused within its scope.
-
-### MKT.13:12 - Relations
-
-MKT.1/2/3/4/6/7/9/11 supply the commercial proposition and its actual continuation. MKT.12 resolves a focused customer or market uncertainty; MKT.10 supplies a bounded intervention evaluation. MKT.14 may organise repeated work with named customer organisations while using this method to qualify a proposed expansion.
-
-Strategy selects the wider direction and commitment; service and method engineering construct missing provision; organisation and operations obtain and perform the work; management accounting qualifies the temporal economics. A new customer promise requires their contributions where the model depends on them.
-
-### MKT.13:End
-
-
-## MKT.14 - Develop and Change a Programme for Selected Customer Organisations
-
-> **Type:** Marketing Method pattern
-> **Status:** Stable
-
-### MKT.14:1 - Problem frame
-
-Use this pattern when commercial work with named customer organisations requires a continuing programme: choosing where to invest attention, joining several opportunities, deciding which preparation can be shared, and maintaining feasible separate promises. Examples include a broad programme with one important organisation, a limited programme for one customer result, or repeated work with a justified group of organisations.
-
-The wider family is often called account-based marketing. This pattern governs the construction and revision of the programme: its selected organisations, useful results, individual and shared work, resource commitment and continuation. The result is an executable programme, or a bounded programme proposal with a precise missing contribution. Its contacts and communications serve that whole.
-
-The intended reader can obtain qualified customer knowledge, engage the relevant commercial and delivery participants, and compare the complete work. An ordinary direct request for a ready suitable offer can be fulfilled without a separate programme. This method does not itself construct a specialised service, confer authority to represent a customer, or develop an entire CRM or advertising system.
-
-### MKT.14:2 - Problem
-
-A list of attractive organisations and personalised messages can consume considerable effort without a coherent customer contribution or receiving team. Conversely, several similar opportunities can repeat expensive preparation unnecessarily. Calling them one segment does not establish that the common material, promised result or service conditions fit them all.
-
-Construct the programme from the results customers will accept and the work needed to produce them. Select the opportunities to be served and determine which contributions can be shared and which results must be obtained together. Compare the whole burden, arrange delivery and revise the programme when its grounds change.
-
-### MKT.14:3 - Forces
-
-| Tension | What the programme must preserve |
-| --- | --- |
-| A large customer can contain several independent opportunities. | Distinct purposes, buying groups, permissions, promises and results. |
-| Reusable preparation can reduce effort while hiding consequential differences. | A justified common basis and explicit local adaptations and exceptions. |
-| More contacts can improve access while consuming scarce delivery capacity. | The useful outcome and complete burden of responding and supplying it. |
-| Individual teams own parts of the work. | A feasible whole with effective contributors and separate customer commitments. |
-| A programme needs continuity while customers and conditions change. | A reason to retain, change, separate or finish each part. |
-
-### MKT.14:4 - Solution
-
-#### MKT.14:4.1 - Select organisations and recover the actual opportunities
-
-Begin with the commercial purpose and the useful customer contribution that could justify a programme. Use [MKT.1](#mkt1---qualify-a-market-problem-and-differences-between-customers) and [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision) to qualify the problem, relevant differences and uncertainty. Select named organisations because the contribution and feasible relationship warrant attention, not simply because they are large or visible.
-
-Identify which results the participants may accept independently and which require a joint decision or a result they can use only together. Recover the working group, affected users, purchaser or sponsor and conditions of delivery for each opportunity. Two departments of one organisation may commission separate results. Two organisations may commission one result jointly. Establish who can act for each, whose work is needed and what their agreement covers.
-
-Keep the organisation, its representatives, the commercial opportunity and its record distinct. A customer record can help preserve knowledge. Check who is authorized to represent the customer and which opportunities have their own commitments. Use only enough structure to maintain the differences that change action: a small programme may need a short opportunity table and connected explanation.
-
-State why each opportunity is included, which condition would exclude it and what further evidence, if any, could change or justify that choice. Consider the option of serving an ordinary request directly or leaving a weak opportunity outside the programme. Selection commits scarce attention; it is not merely a descriptive classification.
-
-#### MKT.14:4.2 - Choose the breadth and degree of shared work
-
-Choose the extent of the programme from the results its participants mean to obtain. Which operations must be coordinated for one result? For which separate results could the same preparation be used? These relations can cross company boundaries or lie entirely within one company. Compare the actual work, permissions and conditions that would make sharing useful. If the customer commissioned just one result and the existing arrangement supplies it, that decision can finish the inquiry.
-
-| Way of working | When it can be useful | What must be constructed |
-| --- | --- | --- |
-| Broad individual programme | Several related opportunities require a continuing joint change and coordinated investment. | Their common purpose, dependencies, separate results and sequence of supported commitments. |
-| Limited individual programme | One organisation or department needs a particular result under distinctive conditions. | The sufficient inquiry, contribution, participants and continuation for that result. |
-| Shared work for a qualified group | Participants can use a common contribution on the agreed terms. | The shared basis, any local adaptation, what the parties must obtain jointly or separately, and a way to handle exceptions. |
-| Repeatable work with a wider named population | Reliable organisation and opportunity information can support prepared choices and receiving work at the intended volume. | The information, action variants, selection conditions, performers and maintenance needed for repeated execution. |
-
-These are alternatives to compare, not mandatory stages. Wider repeatable work may include several groups and individual exceptions; it need not be fully automated. Broad individual work can finish with a small remaining problem that needs only a limited programme. A shared group can dissolve when its common basis no longer holds.
-
-Test the proposed commonality against the result each organisation needs. Similar sector or company size may help locate candidates but is insufficient when one needs batch-file analysis and another needs unavailable continuous integration. Ask which preparation transfers, what must change locally, and whether those changes still make sharing worthwhile. Preserve evidence from each consequential difference; information about one client does not automatically apply to the others.
-
-#### MKT.14:4.3 - Construct the reusable contribution and its permitted adaptations
-
-Recover what can be prepared once: a supported explanation, demonstration, method of diagnosing fit, a reusable service contribution, or preparation of the participating teams. Specify the result, conditions and audience that make it transferable. Remove identifying customer information unless its use is permitted and appropriate for the receiving purpose.
-
-Then name what remains local. Customer work, input samples, permitted uses, benefit, price, timing, responsible participants and stopping conditions may differ even when the demonstration is shared. Build an adaptation that preserves these differences instead of hiding them in a nominally personalised greeting. Where the result itself must be produced and accepted jointly, identify the operations and decision rights that join it. Reusing a demonstration across independent deliveries creates a different programme.
-
-Use [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) and [MKT.6](#mkt6---jointly-shape-a-useful-result-and-help-achieve-it) to obtain the supported offer and useful result. [MKT.9](#mkt9---select-an-offer-or-help-for-a-particular-customer) selects a suitable variant or obtains the missing service construction. Shared preparation cannot supply an absent technical or organisational contribution.
-
-Establish who will apply the shared contribution. Use or obtain the means to recognise eligible cases, adapt the contribution where needed, answer questions and refer exceptions to a recipient able to resolve them. Supply any missing access or updates, and learning or rehearsal for staff who need them. A reusable file on a shared drive does not establish that the resulting arrangement works.
-
-#### MKT.14:4.4 - Join each opportunity to its next meaningful action
-
-For every live opportunity, identify the next useful result and who can act on it. One customer may need to understand whether the offer fits; another may already have chosen it and need an input permission. A common sign of interest can therefore lead to different actions. Keep simultaneously true conditions visible instead of placing the entire organisation at one funnel stage.
-
-Use MKT.3 for a suitable contact and meaningful response, MKT.4 for choice and acquisition, MKT.6 for obtaining the useful result, and MKT.7 for continuation, restoration or ending. The programme relates these contributions across opportunities; it does not replace them with a count of meetings.
-
-Obtain effective contributors through [MKT.11](#mkt11---align-promises-partners-and-execution). Agree how a response reaches the party or service that can take the next action, what information it needs, and what happens if the promised work is unavailable. Reconcile calendars, specialist access and overlapping contacts from different teams. A marketing interaction should not create a promise the receiving sales or service team cannot support.
-
-When software selects or performs actions, specify the needed information, selection conditions, permitted action and receiving result. Check behaviour when information is missing, stale or contradictory and when an exception exceeds the prepared variants. The programme can use automation only to the extent that those conditions and the work needed to receive and act on its output are supported.
-
-#### MKT.14:4.5 - Compare the complete programme and obtain its resources
-
-Compare alternatives against the same useful results and period. Include research, qualification, common preparation, adaptation, team learning, contacts, coordination, provision, support, exceptions, updates and closure where required. Reuse may lower one component while increasing another. Compare a shared programme with the complete individual alternative, not with an individual alternative that omits its receiving work.
-
-Check the contributors' available capacity and the timing of simultaneous work. Use OCE.11 to preserve continuing service while preparing or changing the programme. A total within the available hours does not establish compatible calendars, capability, access or cash. Use [STR.8](STRATEGY-PRINCIPLES-FRAMEWORK.md#str8---relate-capabilities-dependencies-business-models-and-initiatives) for the sustaining contribution and [MA.8](MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md) for dated economic flows, shared resources and obligations.
-
-Select a complete, supported programme by the recipient’s criterion. A smaller programme can be preferable when it preserves the agreed result and avoids unnecessary work. If the recipient seeks better coverage or greater value, compare the qualified programmes on that basis. When an option would change the agreed result, obtain the decision of those entitled to change it.
-
-Use existing commitments within their scope and obtain any further resource or contributor decision from the party entitled to make it. A calculated proposal remains a proposal until those conditions hold. Return precisely which part can start and which part depends on an unresolved contribution.
-
-#### MKT.14:4.6 - Use the programme and learn at the receiving decisions
-
-Keep enough current information to act: the opportunity, supported useful result, present conditions, performed work, response, next action and its recipient. Preserve the reason for a stop or delay. Do not translate silence into refusal or a first purchase into achieved benefit without the relevant observation.
-
-Provide different receiving answers where their decisions differ. The party continuing a sale needs the specific customer's situation and next feasible action. The programme owner needs grounds to change inclusion, common preparation or resource commitment. The service provider needs the actual promise, inputs, timing and capacity conditions. One report may support several of these, but one engagement score cannot answer them all.
-
-Compare the observed result and whole burden with the proposed programme. Use [MKT.10](#mkt10---evaluate-the-contribution-and-cost-of-a-marketing-intervention) when a decision or a claim about the programme depends on its causal contribution; descriptive progress is sufficient for some operational adjustments. Use [MKT.13](#mkt13---test-commercial-model-repeatability-and-deployment-limits) before expanding a model whose ordinary repeatability or sustaining conditions remain uncertain.
-
-#### MKT.14:4.7 - Revise, separate or finish the affected work
-
-Reconsider the affected connection when a customer's goal, participants, data permission, available service, economics or provider capacity changes. Keep sound common preparation where its conditions remain valid; separate an exception when preserving it inside the group would distort the offer or burden the other work.
-
-Admit a new organisation only after checking its contribution, permitted use, necessary adaptation and complete additional burden. When repeated exceptions remove the advantage of sharing, compare an individual continuation or a newly justified group.
-
-End completed or no-longer-useful opportunities after settling their remaining commitments or arranging how the parties still obliged will fulfil them. A broad relationship can continue while one opportunity ends; an individual success does not automatically advance another opportunity in the same organisation. Preserve reusable learning.
-
-### MKT.14:5 - Archetypal Grounding
-
-#### MKT.14:5.1 - Four opportunities in three organisations
-
-In this constructed case, a provider considers Sever, Vector and Luch. Inquiry with the relevant participants and sample work reveals four opportunities. Sever's first department and Vector can use a supported batch-file analysis trial. Sever's second department and Luch require continuous integration that the provider cannot yet supply. The desired two-week programme result is two supported limited trials and two reasoned decisions about the missing integration contribution.
-
-The first two opportunities share compatible permitted input formats and a limited batch result. A rejected sample must be replaced before scheduling. Their permissions and commitments remain separate. For the other two, the programme owner must decide how to proceed about integration. Sever needs it within the two weeks. Engineering establishes that no permitted integration can be ready by then, so the owner declines that opportunity for this period. Luch can start later. Its technical owner has qualified an existing connector for the permitted inputs and supplied a feasible date for configuration. The programme owner recommends that route to Luch and states the remaining local authorisation. Both decisions and their reasons reach the respective recipients within the two weeks. Agreement to buy or deployment of the connector would be further work.
-
-The provider can reuse an anonymised demonstration, the explanation of its observation conditions, and preparation of the two customer-facing teams. Each customer retains its own sample, permission, agreed result, price, responsible participants and stopping condition. MKT.9 supplies the supported trial variant; MKT.11 joins it to the receiving analysts and support.
-
-The team compares complete alternatives for the same result. Forty additional person-hours are available over the two-week window after continuing service has been accounted for. The following numbers are illustrative planning inputs, not an empirical claim about account-based marketing.
-
-| Required work for the same programme result | Individual preparation | Shared preparation |
-| --- | --- | --- |
-| Scenario, material, trial explanation and preparation of the client-facing teams | 2 × 8 = 16 hours | 10 hours |
-| Qualification of three organisations and preparation of the two integration decisions | 9 hours | 9 hours |
-| Adaptation, performance and support of two trials | 2 × 6 = 12 hours | 12 hours |
-| Coordination, handover and updates through the window | 7 hours | 9 hours |
-| Total | 44 hours | 40 hours |
-
-Sharing saves six hours of preparation while adding two hours of coordination, a net saving of four. The individual alternative needs four more hours or a revised window. The shared alternative reaches the available ceiling without reserve. It can be chosen only after the relevant people confirm compatible timing, adequate capability, effective permissions and actual allocation. The hours comparison establishes neither profitability nor customer benefit; MA.8 and the trials answer their respective questions.
-
-Suppose an additional mandatory exception would require eight hours. The shared alternative now needs 48 hours. The team reduces scope by agreement, reschedules or obtains another qualified contribution before making the affected promise. Automatically generating cheaper emails does not remove the eight hours needed to handle the exception.
-
-Other changes reopen different parts. If Vector still wants the limited trial but requires different customer-local preparation, obtain the feasible preparation conditions and rebuild the complete programme comparison. If Vector instead refuses the service method or its required data use, reopen the opportunity and offer before deciding whether a trial remains possible. If Luch later obtains the missing integration contribution, it can return for selection and capacity qualification; availability alone does not put it into the current two trials. If one trial succeeds, the other opportunities retain their own evidence and continuation.
-
-#### MKT.14:5.2 - Repeatable actions with different receiving work
-
-A wider programme maintains reliable information about named organisations and prepares three actions: clarify suitability, arrange an already chosen trial, or return a delivery exception. A new interest signal is a reason to inspect the opportunity, not proof of need or purchase intent. Staff use the current customer's work and conditions to choose the action. Where the relevant information is absent, they obtain it or stop the dependent action. Expansion requires capacity for all three continuations and for keeping the information current, not only capacity to send more messages.
-
-#### MKT.14:5.3 - An educational community and an employer are different participants
-
-A learning community may help an employer explore a commercial offer for a particular work result. That programme concerns the employer's opportunity and agreed contributions. A learner's development and voluntary participation in the community retain their own purposes and conditions. Common educational material can be reused where appropriate, but participation does not imply purchasing authority or consent to an employer programme. HCD guides the learner’s development and Community Management helps organize voluntary participation; MKT.14 joins only the commercial work that has a justified place.
-
-### MKT.14:6 - Bias-Annotation
-
-Prestigious names, easy contacts and visible engagement can displace less conspicuous but more suitable opportunities. Pressure to standardise can conceal exceptions; pressure to personalise can repeat work that has a sound common basis. Compare attainable customer results and complete burden, preserving local refusals and constraints even when they make the apparent programme smaller.
-
-### MKT.14:7 - Conformance Checklist
-
-- Named organisations and separately actionable opportunities have qualified inclusion grounds and useful results.
-- Can the programme owner justify the work each result requires, any shared contribution and the connections that make a joint result usable by its recipients?
-- Shared preparation has stated application conditions, local adaptations, permitted information use and prepared performers.
-- Every promised continuation has an effective receiver and adequate delivery conditions.
-- Alternatives preserve the same required results and include complete burden, timing, economics and current obligations where consequential.
-- Observed progress supports the receiving decisions without treating contact as purchase or purchase as benefit.
-- Changes, exceptions and endings revise the affected opportunity and preserve other valid results.
-
-### MKT.14:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Correction |
-| --- | --- |
-| Treating one organisation as one buyer with one state. | Separate opportunities, participants and simultaneous conditions that change action. |
-| Calling a sector list a justified programme. | Establish the common useful contribution and conditions of use. |
-| Sharing a message while repeating or omitting all preparation. | Construct the reusable work, local adaptations and prepared receiving teams. |
-| Comparing communication costs while omitting service and exceptions. | Compare complete alternatives for the same result and period. |
-| Expanding automation before responses can be handled. | Obtain the information, action variants and capacity for the actual continuations. |
-
-### MKT.14:9 - Consequences
-
-The programme can reuse work without erasing separate customer purposes or promises. Its owner can choose, revise and finish opportunities on substantive grounds and see when apparent economies disappear under exceptions or support demand. More explicit preparation and coordination may be required, and a justified result may be a smaller programme or direct individual service.
-
-### MKT.14:10 - Architectural Rationale
-
-The programme has a distinct whole: selected organisations, related opportunities, shared and individual work, resources and continuing decisions. Offer construction, personal selection and contributor alignment each supply necessary results but do not themselves choose that whole. Keeping their outputs explicit preserves specialised competence while making the programme constructible and revisable.
-
-### MKT.14:11 - SoTA-Echoing
-
-For a bounded result within one organisation, **adapt** [Burgess's Scenario ABM](https://inflexiongroup.com/resources/what-is-scenario-abm/): relate the chosen outcome, preparation and available team effort. For shared work, **adapt** [Segment ABM](https://inflexiongroup.com/resources/how-is-segment-abm-used-today/): justify the group's common basis while retaining separate continuations. For broader repeated work, **adapt** [Programmatic ABM](https://inflexiongroup.com/resources/how-is-programmatic-abm-used-today/): prepare relevant organisation information, differentiated actions and their receiving work. These distinctions help choose a way of working; the reported engagement results alone do not establish causal benefit.
-
-STR.8, MA.8 and OCE.11 contribute the conditions for sustaining the programme, its costs and funding over time, and the demands of change alongside continuing service. Use their results to establish what the programme can support and identify any outstanding condition for funding or execution.
-
-### MKT.14:12 - Relations
-
-MKT.1/12 supply qualified customer differences and inquiry; MKT.2/6 supply the useful contribution and offer; MKT.3/9 supply suitable contact and help; MKT.11 supplies effective contributors. MKT.4/6/7 preserve acquisition, use, continuation and ending as different results. MKT.10/13 qualify effect and deployment where those questions govern the programme.
-
-Strategy and management accounting supply the wider sustaining and economic decisions. Service and method engineering construct missing provision; organisation and operations obtain and perform it. HCD and Community Management retain learning and voluntary cooperation when the same people also participate in a commercial programme.
-
-### MKT.14:End
-
-# Cross-pattern applications
-
-These are constructed working cases. They show how the methods work together and how a change in conditions affects the choice. The figures and outcomes are assumed for the examples. Reuse the methods after recovering the conditions of the actual case.
-
-
-
-## MKT.Application:1 - APP-MKT-SERVICE - Construct a service when a suitable variant is missing
-
-
-
-### MKT.Application:1.1 - Recover the customer's result and the provider's constraint
-
-A training provider has agreed to support a practical exercise in a booked room. The customer now requests an immediate move to another room. MKT.6 clarifies the intended benefit: participants need a quieter setting for their exercise. MKT.1 distinguishes the affected participants and their authority: the learner needs workable conditions, the organiser can agree the schedule, and the venue controls room access.
-
-MKT.9 compares available variants against that result. The only worker prepared to move and check the equipment is performing a check that cannot safely be interrupted. The requested move and continuing the check are separately possible, but cannot both rely on that worker at the same time. A catalogue entry saying “room change available” does not resolve this conflict.
-
-
-
-### MKT.Application:1.2 - Obtain a construction and compare whole alternatives
-
-The provider asks SYSE.8 for a service arrangement that preserves the needed learning activity and equipment conditions. Its request names the required room conditions, equipment readiness, timing, access and ongoing obligation. C.32.MWA.PP compares the proposed arrangements, including their demands alongside the ongoing equipment check and other commitments. The returned alternatives must identify the contributions that make each combination workable.
-
-| Alternative | What must be supplied | Consequence for the offer |
-| --- | --- | --- |
-| Continue in the original room with an adequate local adjustment | Evidence that the adjustment permits the intended exercise; agreed use of that room. | Preserve the original schedule only if the learning activity remains viable. |
-| Move after the equipment check | Room access, the worker's later availability, time to move and check, and a workable later learning sequence. | Obtain agreement to the changed schedule; retain consequences for participants who cannot stay. |
-| Use another prepared worker or an already prepared partner room | Capability, access, equipment readiness and compatible assignments, including any coordination and cost. | Offer immediate continuation only after those conditions are supplied. |
-
-Use HCD for a missing human capability or a changed learning arrangement, OCE for assignments and access, and Operations for admission and service continuation. An available worker without the relevant preparation is not an equivalent replacement. A suitably prepared partner room may be a new solution even if earlier configurations did not include it. Reuse prior reasoning to find relevant options and recheck it under the new conditions.
-
-
-
-### MKT.Application:1.3 - Turn the returned arrangement into a truthful choice
-
-Assume the later move is supplied, while immediate continuation remains unavailable. MKT.11 reconciles the changed service with existing commitments and names who will inform participants and perform the move. MKT.2 revises the relevant offer conditions. MKT.4 lets the customer compare the supported later move with an agreed deferral or cancellation. Offer an adjustment in the original room only if its learning conditions have also been established. The choice includes the changed time, assistance and venue access conditions.
-
-MKT.8 is useful only if the schedule change has unclear consequences across participant activities. Its map can expose, for example, a learner's fixed departure and the point at which feedback would arrive. That result may require another HCD arrangement. When the local choice and its consequences are already understood, omit the map.
-
-After the service, MKT.6 asks whether the intended useful result was obtained under the actual conditions. MKT.7 handles an unfinished obligation or necessary restoration. If the organisation later claims that the revised arrangement causes better outcomes, MKT.10 frames that additional question; that claim needs evidence comparing outcomes under the relevant alternatives.
-
-The practical change is an offer grounded in the whole service. The combination is revisited if the room becomes inaccessible, preparation fails or the worker receives another incompatible obligation. Unaffected customer knowledge and learning content remain usable.
-
-
-
-## MKT.Application:2 - APP-MKT-MEDIA - Keep a supportable offer through a changing intermediary
-
-Use this application when a platform, publisher or other intermediary changes who encounters an offer, how it is expressed, what the provider can control or what the returned observations mean. A fixed invitation may become a family of assembled advertisements; a new placement may lack the observation or correction the original plan required. The useful result is a supported arrangement for the encounter and its receiving work, with a way to revise or stop the affected part.
-
-The reader knows the offer and can obtain competent media, information-use and service contributions. Platform operations and applicable permissions must be available from those who operate the platform and those entitled to grant permission. When an agreed channel is adequate for an ordinary offer or a requested quotation, MKT.3 can supply the contact directly.
-
-
-
-### MKT.Application:2.1 - Start from the offer and the work that can receive a response
-
-Take MKT.2's supported contribution and MKT.3's intended audience, occasion and useful next response. MKT.11 supplies the receiving work and its limits. Distinguish a request for information, a suitable trial application and a purchase; the recipient must be able to recognize which result arrived and take the appropriate next action. Set the attempt's period and attainable volume from that work.
-
-Consider a constructed assisted batch-reporting trial. The provider can map one approved sample with an operator's participation; it cannot supply unattended integration. A useful first response establishes whether the sample and operator can be available. In a fixed professional newsletter, the stipulated participation terms permit the placement, the publisher supplies the agreed expression and a named person receives replies. The invitation keeps assistance and the limited sample visible and asks for a suitability conversation. It does not request working files in a public form.
-
-The initial arrangement is sufficient if those conditions hold. A different channel must preserve the supported contribution and receiving work, even when it changes the message's form or makes distribution cheaper.
-
-
-
-### MKT.Application:2.2 - Obtain the intermediary's actual contribution
-
-Ask the media practitioner to establish who selects the audience or context, combines or generates material, controls its placement, receives payment, reports events and can change or stop the exposure. Obtain the supported formats, information uses, available restrictions and important limits for this account and region. Compare only routes capable of serving the intended occasion. A fixed paid placement, an auction and organic visibility can require different work and supply different observations.
-
-The professional return must connect a proposed setting with what it permits. A selectable objective is not a guarantee of the customer's later result. A preview does not establish that every future rendering can be examined. If a needed fact is unavailable, retain its effect on the proposal instead of assuming control.
-
-For a programmatic purchase, [IAB Tech Lab's seller and supply-chain explanation](https://iabtechlab.com/sellers-json/) supplies identification and verification of sellers and intermediaries in its specified setting. Use that answer for the inventory being purchased. It does not establish that the intended person will notice or benefit from the offer. A closed platform may supply a different account of its intermediary work.
-
-
-
-When the same intermediary also lists, sells, fulfils or activates the offering, recover those contributions separately through MKT.11:4.2.1. The reporting trial's professional newsletter supplies exposure; it does not become the trial seller or provide the operator's time. A marketplace could supply additional contributions, but its advertising controls would not establish their terms or availability. Connect the actual seller, offer and provision to the response before changing the placement.
-
-### MKT.Application:2.3 - Construct the permitted family of meanings
-
-When material can be combined, judge the combinations the arrangement permits, not just each acceptable element or one favourable preview. Identify what can appear together, what can be omitted and what can be generated beyond the supplied elements. Group combinations by a difference that could change the inferred offer: assistance, scope, price, timing, expected result or required customer work. Apply MKT.3:4.3's meaning comparison to each consequential group.
-
-In the reporting case, a heading promising a ready report, an image of automatic synchronisation and an optional sentence explaining specialist assistance can each seem reasonable in their original setting. A rendering that omits the sentence can imply unattended work. Correct information on a later page does not undo the expectation already created by that rendering.
-
-Locate the condition where it can affect the initial interpretation. Revise an ambiguous element; separate incompatible material where the platform permits it; or use a format that keeps the necessary claim and condition together. Ask the operator to demonstrate that the constraint holds rather than write an instruction that the platform cannot enforce. Recheck the retained family's meaning after that change. Where ambiguity can change the proposal, obtain an intended recipient's interpretation without supplying the expected answer first.
-
-If generation or omission prevents a sufficient bound on the promise, choose a more controllable format or another route, narrow the supported claim where truthful, or decline that arrangement. Monitoring after exposure can reveal a failure, but cannot establish beforehand that uncontrolled expressions preserve the offer. The required assurance depends on the promise and consequences; this is not a demand to prove every possible human interpretation.
-
-[Yandex's combinatorial-ad instructions](https://m.yandex.ru/support/direct/ru/unified-performance-campaign/create-comb-ad) illustrate the technical supplier: elements are assembled into advertisements, with preview and element-based reporting operations. The instructions do not establish arbitrary controls over combinations or complete observation of future meanings. Confirm the controls needed by this offer in the selected format. In the constructed case, assume the operator cannot guarantee retention of the assistance condition in the proposed combination format. The team retains a supplied fixed placement whose agreed expression preserves that condition.
-
-
-
-### MKT.Application:2.4 - Connect observable events to the receiving decision
-
-For each event used to choose or optimise placement, establish what produces it, its unit, available denominator, period and information conditions. A submitted form can register a request while leaving suitability, informed choice and useful use unknown. Give the recipient the question and the evidence or means needed to establish each result the decision requires. Use permitted information needed for that purpose; a stronger optimisation signal does not itself authorise another use of customer records.
-
-A platform may offer a proxy for the desired result, a delayed signal or no suitable observation. Compare a qualified proxy with a separate receiving observation, a simpler arrangement or a narrower question. MKT.10 helps assess a claimed effect or compare costs when either question arises. MKT.12 can help resolve a missing customer or market fact. Neither produces an unavailable platform segment.
-
-For example, [Google's Ads and AI Overviews explanation](https://support.google.com/google-ads/answer/16297775?hl=en) currently provides no placement-only targeting, opt-out or segmented reporting for ads within AI Overviews. A plan to buy only that placement and compare its isolated conversion rate therefore cannot be performed on this basis. Compare a supported broader campaign, another route or a different question. Organic visibility does not supply the missing paid-placement observation. Recheck the supplier's current conditions before use; this example asserts neither availability in every market nor better commercial results.
-
-
-
-### MKT.Application:2.5 - Make exposure compatible with actual provision
-
-Connect the displayed invitation, response operation and its recipient before relying on distribution. Try the path as the recipient encounters it. Confirm needed access, usable information, response time and capacity, including an exception. Obtain a supported means to reduce or stop new exposure when that continuation fails. Where a selective stop is unavailable, compare the broader stop and its lost useful contacts with another arrangement. Existing enquiries and commitments retain their applicable response or remedy.
-
-Suppose the reporting provider has ten specialist-hours after existing obligations: two for common preparation, three for each of two trials including learning help, and two for exception support. Compatible customer windows and separate media and sales allocations are stipulated. Before commitments are made, the available specialist time falls to seven hours. One trial with the same preparation and reserve fits; two do not. MKT.11 obtains a later interval, another qualified provider or a supported one-trial offer. The media operator adjusts exposure or the invitation to that returned capacity. It is not enough to change an internal calendar while advertisements still invite reliance on two immediately available trials.
-
-If two trials were already agreed, reducing new invitations does not discharge them. Obtain the applicable revised arrangement or remedy with the affected parties and include its work. A customer withdrawing external-data permission instead changes the dependent sample operation: obtain a permitted adequate input or a supported local arrangement, or defer that trial. Keep the established customer question and unrelated permitted work.
-
-
-
-### MKT.Application:2.6 - Compare filtering and mistaken blocking from the affected purposes
-
-A receiving organisation can filter commercial messages to protect attention and information conditions. In the reporting case, suppose a purchaser has requested the supported trial quotation, but the filter blocks it. Delivery failure establishes neither a refusal by the purchaser nor permission for the sender to circumvent the filter.
-
-Use D.1–D.3 to recover the purchaser's need, the protection sought by the recipient organisation, the sender's contribution, other recipients' burdens and who can change the arrangement. Through D.4 compare retaining the block, disabling protection broadly, a narrowly authorised route for this requested quotation, or another agreed means. Ask the responsible operator what each option permits and requires.
-
-Assume an existing authenticated portal can deliver the requested quotation without exposing unrelated messages, and both parties can use it within the needed period. Under the stipulated concerns for obtaining this requested answer and protecting other attention, that route preserves both purposes better than broad disabling or losing the answer. The recipient supplies the permission and the operator the access; the sender's commercial benefit supplies neither. Keep any added effort visible.
-
-Now suppose the purchaser cannot access the portal and the authorised operator is unavailable before the deadline. The preferred route is no longer supplied. Check the other means permitted by the current agreement. If every such means misses the deadline, return the negative feasibility decision. Where an alternative might still work, identify the missing fact. A later deadline requires agreement and answers a revised order. Do not keep crediting the unavailable portal with its former result. If the value conflict or authority remains unresolved, return that question through D.4. D.5 is relevant to a separately claimed filtering or bias assurance. One blocked requested message neither establishes an overall filter error rate nor justifies abandoning protection.
-
-
-
-### MKT.Application:2.7 - Revise the failed connection and preserve the useful remainder
-
-Return a changed platform rendering rule to the permitted family and expression; a changed event definition to interpretation; an unsupported promise to offer and provision; and missing response access to its operator. If the cause is unknown and matters, investigate that question instead of assigning every silence to the message.
-
-Follow dependencies in both directions. A narrower service can require changed material, feed, destination page and staff explanation. A platform that drops a previously retained qualifier can require another format before further exposure. Retain adequate customer evidence, supported offers and already obtained use results; repeat only the work whose conditions changed.
-
-Recover the receiving result and the intermediary’s powers and limits. Use them to prepare permitted expressions, interpret observations for the decisions they can support and supply the response. If a connection fails, return to its missing condition or revise that connection. An adequate arrangement can continue when a new channel becomes available.
-
-
-
-## MKT.Application:3 - APP-MKT-ORGANISATIONS - Turn a programme comparison into actual customer work
-
-
-
-### MKT.Application:3.1 - Keep the programme's unit and result stable
-
-Use MKT.14's case of Sever, Vector and Luch. There are three organisations and four opportunities: two can use a limited batch-file trial; two need continuous integration that is presently unavailable. The intended result for the two-week period is two supported trials plus two reasoned decisions about the missing integration. Comparing four meetings with that result would change the question.
-
-MKT.12 asks what the programme owner must establish to decide about each opportunity. MKT.1 recovers users, decision holders, permissions and workflow. In the two integration cases, the same missing present capability has different consequences. Sever needs it during this period and receives a reasoned refusal. Luch can use a later qualified configuration and receives that recommendation and the authorisation still needed. The nine hours for qualification in MKT.14 include preparing these decisions from the engineering grounds. A question sent to engineering would leave those decisions outstanding.
-
-MKT.6 helps the trial participants state the useful result and what they must contribute to obtain it. MKT.2 then constructs an offer and positioning against the customer’s alternatives. The common demonstration can explain a shared contribution. State explicitly that continuous integration is unavailable when explaining that demonstration.
-
-
-
-### MKT.Application:3.2 - Compare the complete programme before promising its parts
-
-MKT.14 compares separately prepared programmes with justified common preparation. Its worked account includes research and qualification, materials and preparation of the people doing the work, adaptation, trial execution, support, coordination and updates. The two alternatives require 44 and 40 person-hours for the same stated result. Forty hours are available in addition to existing service obligations. The common arrangement fits that total with no reserve; calendars, capability and cash remain separate conditions.
-
-The programme owner uses that result with MKT.11 to secure the contributions and the work that will receive them. Sales receives the next action for each opportunity. Trial providers receive the accepted input, support and timing conditions. The programme owner receives the comparison, resource commitments and facts that reopen it.
-
-MKT.3 can now invite an appropriate response. For a qualified batch trial, that may be confirmation of an agreed sample and time. For Luch, it may be the local decision about the later connector. Contact with Sever can close the current opportunity on the stated time constraint. Sending the same purchase invitation to both would conceal the reason their actions differ.
-
-
-
-### MKT.Application:3.3 - Perform the supported continuations and revise the whole when needed
-
-MKT.4 makes each trial choice understandable and executable. It retains local consent, price, preparation, access and the receiving performer. MKT.9 selects the applicable variant. During delivery, MKT.6 checks the useful result and required help, while MKT.7 handles continued work or ending. The shared demonstration is prepared once; confidential samples and individual commitments remain separate.
-
-Suppose Vector still wants the limited trial but requires different customer-local preparation. The team obtains feasible preparation conditions and rebuilds the complete programme comparison. If Vector instead refuses the service method or its required data use, reopen the opportunity and offer before deciding whether a trial remains possible. In a separate variation of the original 40-hour programme, a compulsory exception adds eight hours, so the programme needs 48. The owner must obtain support, agree a reduced result or agree a change in timing before making the additional promise. If automation reduces preparation, recalculate the whole programme, including its setup, checking and coordination costs. If continuous integration becomes available for Luch, qualify and compare the revised programme before adding a third trial.
-
-MKT.13 asks whether the ordinary team can repeat this work at the proposed later scale. It uses observed preparation, exceptions and support, not merely the founder's successful intervention. STR.8 and MA.8 retain the actual business contribution and dated financial alternatives. A planned positive contribution does not pay an earlier supplier bill.
-
-MKT.10 is needed if a decision or a claim you need to support depends on the incremental effect of the common programme. Two completed trials alone describe what happened; they do not identify what the alternative would have produced. Retain the outcome, unit, comparison conditions and uncertainty appropriate to that question. A bounded programme can finish usefully without making that stronger claim.
-
-This application connects qualification, offer, execution and revision around MKT.14's full construction. Its ordinary alternative is a ready, independent enquiry: respond through the direct methods without creating a shared programme whose coordination adds no useful result.
-
-
-
-## MKT.Application:4 - APP-MKT-ACCOUNT - Carry a customer's changing question from first contact into useful work
-
-Use this application when work with one organisation spans several people, meetings and decisions, and a locally successful conversation leaves the next contribution unclear. The result sought is a supported customer choice and useful receiving work, including a justified refusal or ending. Use MKT.4 directly for a settled ordinary purchase; a single adequate contact needs no account programme.
-
-The [Reference explanation of understanding, agreement and ensuing work (Engineering.Reference:21)](../Engineering%20DPF%20Suite/ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference21---they-understand-or-agree-why-does-the-needed-work-still-not-follow) develops the shared distinction between explanation, judgement, contribution and performance. This application adds how to prepare and revise the commercial work across encounters, carry its case through other people, and connect criterion work and negotiation to implementation. Constituent methods remain independently usable.
-
-A working reminder is:
-
-> Find the present question and the sources that can answer it → prepare a useful next contribution → develop and carry the grounds for choice → compare or change the offering → settle supported terms → help the result become useful → retain what holds and reopen what changed.
-
-The phrases recall the connections below. They are not compulsory buying stages. One conversation can clarify criteria while exposing an implementation concern; the operator and purchaser can be answering different questions. Return to a question only when its answer is missing or has changed.
-
-
-
-### MKT.Application:4.1 - Prepare an encounter that can change the work
-
-Start from the customer's situation and the result still missing. Use a recent episode, current comparison or failed attempt to establish the question. Keep a reported problem, a possible explanation and a warranted reason for action distinct. Reuse sufficient knowledge before asking the customer for it again.
-
-Set a concrete attainable objective for the encounter: obtain an introduction to the problem owner, clarify a consequential criterion, obtain permission for a sample, or agree who will prepare a proposed trial. “Build the relationship” does not say what the other person can use or what changed. The proposed objective must allow a useful correction, refusal or different next action.
-
-Prepare from the question backward. Recover facts available elsewhere; identify the relationship, consequence or alternative that needs the participant's knowledge; prepare questions and suitable material for that relationship. For a consequence, trace the proposed connection before asserting a benefit: which extra work follows from this difficulty, for whom, under what conditions? Ask what would defeat the explanation as well as what supports it. MKT.12 supplies needed inquiry and MKT.1 the qualified customer situation; a domain expert supplies a missing technical or operating account.
-
-After the encounter, compare what the encounter produced with the objective. An introduction received, a criterion clarified and a demonstration requested are different results. Preserve the new fact and its limits, identify who will use it, and prepare the next contribution from that changed state. A cordial meeting can leave the objective unmet; an unwelcome correction can settle it usefully. What happens between meetings also matters: a colleague can reject the case, a provider can withdraw support, or the customer can propose a better trial after reflection.
-
-
-
-### MKT.Application:4.2 - Obtain access and let the case travel
-
-Consider a constructed warehouse that loses dispatch time while correcting identifiers. A technically interested engineer offers a scanner demonstration. That contact provides access and technical knowledge; it does not establish the dispatch problem or authority to change the work.
-
-The supplier asks for an introduction to dispatch staff and their supervisor. Before that meeting it learns enough about the identifier flow to ask useful questions. Dispatch describes a recent missed departure; the supervisor identifies which correction work mattered. The supplier checks the connection before counting benefits. Recorded downtime is not automatically saved cash, and the same loss described by two people is not two losses.
-
-The next contribution is a case the supervisor can discuss with the data owner and purchaser. It explains the receiving result, alternatives, expected burden, grounds and unresolved question. Ask the supervisor to explain it in their own terms and raise the questions their colleagues are likely to ask. Repair a missing explanation through EXD.4. If instructional preparation is needed, EXD.5 develops a generated explanation and correction; rehearsal is not a required sales ritual or evidence that colleagues will agree.
-
-An internal sponsor's willingness is distinct from ability to explain and authority to decide. Identify whose judgement, resources or permission the next step needs. When no one can settle the linked questions alone, propose a joint discussion or decision group to the customer's responsible owner. State the decisions and contributions it would connect; that owner determines its remit and participation. A committee can remove otherwise indefinite waiting, but an existing sufficient decision route is cheaper.
-
-Avoid making continuity depend on one person where a consequential change is plausible. With the customer's agreement, connect the other relevant participants and leave them a usable account. Do not contact everyone indiscriminately. If the sponsor leaves, recover who now owns the work and whether the case and authority still apply. The departure neither erases established technical facts nor transfers the old authority to the most receptive replacement. MKT.14 keeps separate opportunities within the organisation distinct.
-
-
-
-### MKT.Application:4.3 - Turn grounds for action into a usable comparison
-
-Once the warehouse accepts a reason to examine change, more emphasis on the old difficulty does not determine which option to choose. Compare retaining the current arrangement, improving identifier preparation, obtaining a reporting or correction service, and a supported scanner arrangement. MKT.2 makes what each alternative supplies and excludes clear; MKT.4 connects them to choice.
-
-An experienced data owner may begin with interface and data-use criteria. Enter through how they judge adequacy, then relate that judgement to dispatch work. Another participant may still need to establish why any change is worthwhile. Carry the relevant answer to each, rather than assigning one stage to the whole organisation.
-
-Use MKT.4:4.3.1 to choose criterion work. Derive an omitted condition from a qualified need; make an important fulfilled condition and its evidence usable; investigate an overlooked consideration; or address an important unmet condition through changed importance, meaning, an acceptable sacrifice or different provision. These choices have different inputs and results. The warehouse examples in MKT.4:5.3 explain why a continuity minimum selects provision work rather than a more persuasive price comparison.
-
-When a property such as reliability is hard for the customer to judge, define what it means in this work, refine it into inspectable distinctions and return to its justified importance. Obtain relevant evidence about the mechanism and conditions. General criticism of a competitor's technology supplies no comparative conclusion. A technically supported causal explanation can be useful even when brand labels are not. Send the qualified explanation with the case when it passes to another decision group.
-
-Compare vulnerability through importance, the customer's view of this offer and its view of alternatives. A competitor's improved model can erase an advantage without changing the customer's need. A faster device can outperform another and still fail the receiving workflow. Reopen the affected comparison when new evidence changes fit; retain unaffected criteria and facts. If a different arrangement is proposed, request the engineering and operating contributions it requires before inviting reliance.
-
-
-
-### MKT.Application:4.4 - Investigate a concern and prepare an attainable agreement
-
-A preferred option can still expose someone to an unacceptable consequence. The size of the decision for that person, its visibility, unfamiliar technology, replacing an established supplier or the reputation of an alternative can justify earlier inquiry. They establish neither a hidden motive nor a universal probability of hesitation.
-
-Look for a consequential discrepancy to discuss: an apparently settled question returns, a previously available decision maker stops meeting, or a needed fact no longer reaches the group. Ask what changed and listen to the answer. The first concern can be the complete problem, a tentative way of raising it, or a symptom of another difficulty. Clarify with the person; do not impose the most commercially convenient interpretation.
-
-In the warehouse, the purchaser asks for a discount after expressing preference for the scanners. The supplier asks which part of the proposed cost or exposure is unacceptable. The purchaser explains that an unsuccessful start would interrupt dispatch and leave operators without help. A cheaper unsupported launch does not answer that concern. The participants compare a supported bounded trial, a smaller start, another provider and deferral.
-
-A grounded recommendation can reduce unnecessary search when it names the reasons, limits and serious alternatives and leaves the customer the decision. Use PSDA.14 for that contribution. A decision-changing unknown remains a reason to inquire. A trial is useful only if its question, inputs, available help and end can support the later choice.
-
-If scope, price, timing or support can usefully change, use MKT.4:4.3.2 to prepare and revise the proposal. Carry the criteria into that preparation: which contribution matters to this customer, which reciprocal contribution is available, and which package each party can accept and perform? The training-and-data packages in MKT.4:5.4 show how this changes a conversation about discount into a feasible exchange. ECO.3/5 supply the exchange comparison; the required specialist and operating answers remain with their providers.
-
-Raise a genuine impossibility when discovered. A data restriction or unavailable service cannot wait for a later supposed negotiation stage. Conversely, a known suitable purchase with accepted fixed terms needs no invented bargaining phase. Before treating a package as agreed, resolve important ambiguities, obtain the relevant decisions and return its conditions to those who will deliver and use it.
-
-
-
-### MKT.Application:4.5 - Make implementation a receiving part of the agreement
-
-Preparation for useful use often begins before the order. Include the operators' knowledge, actual inputs, permitted data, preparation time, learning, support and a workable response to failure in the proposed arrangement. Customer participation supplies contributions and correction; it is not a device for making the customer feel responsible for a deficient product.
-
-In the warehouse, the trial must show that approved identifiers pass through the selected dispatch work with an available response to errors. It needs both a technically suitable configuration and people who can perform the relevant work with the permitted help. MKT.6 constructs this receiving result. MKT.11 obtains the provider's answer about support. OCE.6 addresses a missing assignment, access or authority; OCE.11 reconciles setup, practice and recovery with continuing dispatch when their demands conflict.
-
-Establish how the shared resource is allocated before making the promise. If an expert is needed for both the trial and an existing obligation at the same time, two separate statements of feasibility do not establish the joint arrangement. Change timing, scope or provision, or defer. The Reference's purchase case develops this conflict and the selective return when support is lost.
-
-A wrong identifier can come from source data, an unavailable correction rule, missing access, a configuration defect or the way someone performs the operation. For a restoration order, an authorised correction that works across the remaining possible causes may restore use. When diagnosis is commissioned or different causes require different remedies, establish which cause applies. If the person needs to learn part of the operation, use HCD.3 to locate it and HCD.9 to practise it with feedback. Correct an error and retry when needed. Timely assistance can keep dispatch working. To establish independent performance, observe the person performing the operation under the intended conditions of help.
-
-Observe what the dispatch operation receives. A valid scan, an installed device, a confident operator and an on-time useful dispatch answer different questions. MKT.6 returns an inadequate contribution to its owner and preserves sufficient results. Early enthusiasm may justify keeping a conversation open; it does not establish a reliable reference case. Ask permission before using another customer's account or contact, and keep any reported benefit within its observed conditions.
-
-
-
-### MKT.Application:4.6 - Choose continuation and reopen only the affected work
-
-MKT.7 compares supported continuation, restoration, pause and ending against present usefulness and outstanding commitments. A new sale requires a newly worthwhile contribution. Owed support remains owed even if the customer declines expansion.
-
-Suppose the agreed scanner installation works, yet improved identifier preparation elsewhere removes the reason to expand it. Reconsider the benefit and alternatives; more persuasion or training would repeat a settled question. The warehouse can end optional expansion while existing commitments are fulfilled.
-
-Other changes select different returns. A departing sponsor changes access and authority; a newly competitive device changes the comparison; unavailable storage changes the proposed consumables arrangement; lost support changes the start or restoration; failure to perform with adequate inputs changes the capability question. Preserve the other warranted answers. Several preparations can continue together when their inputs and shared resources permit.
-
-This application adapts the historical construction in Neil Rackham's *Major Account Sales Strategy* (1989), especially Chapters 2–9: preparation and revision between encounters, the internal passage of a case, criterion strategies, concerns, negotiation and implementation. Rackham's commercial objective includes winning and expanding accounts. Here the receiving result also permits declining an unsuitable purchase and ending optional work; selectively intensifying dissatisfaction or redefining criteria to favour the seller is not adopted as sufficient justification. The cases explain a construction under stated conditions, not its empirical superiority. The related MKT.4 source comparison qualifies the criterion and negotiation contributions; the Reference and supplying methods develop the other connected operations.
-
-
-
-## MKT.Application:5 - APP-MKT-LEARNING - Connect a learning offer with personal development and voluntary exchange
-
-
-
-### MKT.Application:5.1 - Recover the different purposes before building one arrangement
-
-An analyst encounters a discussion of modelling practice in an independent professional community. She tries one comparison on her own work, asks a question, pauses consideration of a paid course, obtains a useful explanation and later considers a programme. Her employer wants more dependable analysis; she wants to make better modelling choices without surrendering every evening. The provider needs a sustainable offer. Community participants want useful exchange and a maintained practice. These purposes can cooperate, but none stands in for the others.
-
-MKT.12 investigates the provider’s decision: which difficulty can a proposed programme help this audience address, and under what conditions? MKT.1 distinguishes the payer, learner, intended user of later work and holder of study time. MKT.6 helps formulate a useful result without turning the employer's chosen sales or productivity measure into the learner's personal goal. For this case, the proposed human contribution is to choose and justify an appropriate model on a later task under stated available help.
-
-The early useful explanation can finish a community exchange without a purchase. A pause may mean that the analyst has enough help, lacks time or is comparing alternatives. Use MKT.8 only when knowing the connections among those activities changes a decision. Its map retains the outside discussion and the analyst's own work; absence from the provider's records is not absence of activity.
-
-
-
-### MKT.Application:5.2 - Obtain the learning product and the personal programme
-
-The provider gives HCD.28 the later-work family, intended human contribution, candidate audience, subject material and service limits. HCD.28 distinguishes a missing subject method from missing teaching or help. It returns a connected route with meaningful entry differences, learning tasks, explanation, practice, feedback, later observation and provider conditions. Retain an adequate demonstration or supervised contribution when it supplies the learning action.
-
-Choose the next contribution from what is missing. Use [FPF A.3.1.DR:4](../../FPF-Spec.md#a31dr4---solution) when a proposed way in documentary guidance needs its source meaning or status recovered. When observations or evidence about performances leave a reusable operation or criterion unclear, [FPF A.3.1.MR:4](../../FPF-Spec.md#a31mr4---solution) recovers provisional source-traceable candidate accounts or returns the limits of what the material supports. Apply [FPF A.3.1:4](../../FPF-Spec.md#a314---solution) directly when a candidate way is ready for the Method identity test. If no available way supplies the required contribution, obtain the missing construction from the relevant subject practice or Method Engineering.
-
-Use [RMP.10:4](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp104---solution) only when decision-changing uncertainty still needs a larger reconstruction programme; retain the returned accounts, variants, evidence limits and provisional status. If the required subject contribution is unavailable, narrow or defer that part of the learning promise while the gap remains.
-
-Assume the subject basis is available. The product offers a supported individual route and a route containing selected shared episodes. HCD.2 compares those variants for this analyst using her actual preparation, later work, available time and protected contributions. A population description does not determine that personal choice. HCD.20 compares individual and group arrangements; HCD.21 establishes compatible participants only if interaction is useful. HCD.22 supplies a shared task whose individual contributions matter.
-
-Choose the interaction from the missing learning operation. HCD.23 can arrange explanation and comparison of model choices; HCD.24 can develop evaluation and revision; HCD.25 can connect project comparison to the person's own use. HCD.26 helps regulate shared learning when actual work diverges from intention, while HCD.27 connects personal preparation and recovery with shared timing. The offer need not include every group method. The supported individual route remains a serious alternative when it better supplies the required work.
-
-MKT.2 consumes the returned learning and service construction to form its promise and positioning. MKT.4 makes the choice meaningful: entry actions, later work, required participation, help, schedule, price, limitations and a possible refusal must be understandable. A paid place supplies neither personal preparation nor the employer's release of work time. If that release is missing, offer a supported later or differently scheduled route where adequate, or defer.
-
-
-
-### MKT.Application:5.3 - Keep community participation workable alongside the offer
-
-Community Management owns the useful exchanges and their conditions. CB.2 arranges the first exchange; CB.3 makes entry and changes of participation workable; CB.5 obtains and returns useful contributions. Someone who later shares a modelling example can contribute as a practitioner without being assigned recruitment work. CB.14 maintains a reusable repertoire when participants want that shared result.
-
-CB.9 supplies the provision and agreed terms for community work. Suppose a sponsor offers to fund the discussion space in exchange for identifiable sales leads. That condition changes participant expectations and permitted information use. Resource holders and those authorised to make the community decision use CB.9/13 to agree any changed terms with affected participants. A possible result is separate voluntary discussion and an explicitly chosen commercial contact route; another is different sponsorship terms or declining the funding. A marketing programme cannot accept the obligation on participants' behalf.
-
-MKT.14 applies only if the provider constructs a commercial programme for selected employers or other customer organisations. It can share justified preparation while preserving their separate opportunities and promises. It does not make the whole community one account, determine learners' personal programmes or claim every helpful exchange as commercial progress.
-
-
-
-### MKT.Application:5.4 - Let a condition of the whole change the constituent action
-
-Consider one worked provision conflict. In a particular week, a prepared facilitator has ten hours for the learning route, accepted community support and any new meeting after unrelated commitments. The promised learning route requires two hours of preparation and six hours of feedback during the period in which learners can revise. Accepted community support requires the remaining two hours. Preparing, holding and following up a proposed employer-sales meeting needs another two hours from the same person. The combined twelve hours exceed the ten supplied; all figures are constructed assumptions, not standard workload rates.
-
-MKT.11 returns this conflict to the responsible owners before promising the meeting. OCE and Operations establish which work can be rescheduled or receive another capable person. HCD.28 checks the learning consequence of delayed or reduced feedback. CB.9 obtains agreement for any change to accepted community support. The programme can add a qualified contributor, move a meeting that can still achieve its purpose, reduce a promise by agreement or decline the added work.
-
-Suppose the employer agrees to a later meeting and its preparation and follow-up, and the responsible owner supplies the required two hours from the facilitator's following week. The current week's ten hours remain allocated to the accepted learning and community work. The later meeting remains conditional on its own access and support being available.
-
-The conflict can also be temporal. Two available hours after learners' revision deadline cannot supply feedback needed before it. During a shared explanation, withholding the answer long enough for the analyst to make a model choice may be part of learning, while offering the answer immediately may be good customer support in another situation. Recover the intended contribution before substituting the action. An AI answer can help with work; when the human must acquire the judgement, the arrangement must still obtain that person's choice, explanation, any needed correction and later performance under the declared help conditions.
-
-
-
-### MKT.Application:5.5 - Judge and maintain the distinct results
-
-MKT.6 asks whether the agreed useful result and enabling help are being realised; HCD helps assess the human contribution, transfer and retention under the stated evidence conditions. Community Management considers useful exchange, participation and burden. MKT.10 investigates a marketing intervention's effect when the receiving decision or a claim that needs support depends on that effect. MKT.7 handles a commercial continuation, restoration or ending while the learning and community arrangements keep their own decisions.
-
-After the course, a useful new modelling contribution may enter the community repertoire with permission and suitable explanation. A person may instead stop participating, continue privately or need further development. The provider's publication, sale and satisfaction result do not establish the learner's capability; the learner's capability does not establish a causal effect of the course. Keep the separate evidence and use each for the decision or claim it supports.
-
-The application returns separate learning, community and commercial arrangements with the conditions each must satisfy. It can preserve useful community participation without purchase, a personal learning route without group work, and a commercial employer programme while preserving the analyst's chosen learning purpose and the community's agreed participation terms. Reopen only the affected connections when preparation, support, terms or intended work changes.
-
-## MKT.Application:End
-
-
-# Marketing Principles Framework Sources and Edition Notes
-
-## MKT.Sources:1 - Citation and reuse
-
-Cite: Anatoly Levenchuk, *Marketing Principles Framework*, First edition, with the pattern or section used and the accessed publication version. The constructed cases can be adapted after recovering their assumptions. Original framework content uses the CC BY 4.0 terms linked at the opening; retain attribution and identify adaptations. Third-party material retains its own terms.
-
-The [Architectural Reference](#marketing-principles-framework-architectural-reference) explains the connected language.
-
-## MKT.Sources:End
-
-
-# SOURCE_FILE: DPFs/Management DPF Suite/OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md
----
-# Operations Management Principles Framework
-
-**DocID:** `OPS` within **FPF Library**.
-
-
-> A domain pattern language for understanding, arranging and managing continuing production and service, and for improving the ways that obtain their results.
-
-- **Author:** Anatoly Levenchuk, with AI-assisted development and review
-- **Version:** 27 October 2026
-- **Status:** Eternal alpha: the current Methods can be used for their stated operating questions and conditions; the framework continues to develop as practice and evidence change.
-- **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content; third-party material retains its own terms.
-- **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
-
-Start with the [Readme](#operations-management-principles-framework-readme) for a working difficulty or the [Table of Contents](#table-of-contents) for a familiar question or PatternID. Open the smallest useful pattern, reuse current matching inputs and stop at its sufficient result. For references to this version, use the [Citation](#opssources2---citation).
-
-# Table of Contents
-
-Use the Readme for worked connections across several operating questions. Use this Table of Contents to find an individual method by difficulty, needed result or PatternID. Each method explains how to do the work, what its evidence supports and when the result is sufficient.
-
-`OPS.*` is this framework's PatternID namespace. Numbers are stable addresses; the Parts give reader order and do not prescribe Work order.
-
-## Public units
-
-| Unit | Reader use |
-| :--- | :--- |
-| [Operations Management Principles Framework Readme](#operations-management-principles-framework-readme) | Connect readiness, capacity, commitments, service results and changes to operating practice; follow the consequences of a changed condition. |
-| [Operations Management Principles Framework Architectural Reference](#operations-management-principles-framework-architectural-reference) | Understand how results, operating units, dependencies and resources give rise to an operating arrangement; connect knowledge, management, performance and improvement. |
-| [OPS.Reference:1](#opsreference1---start-from-a-difficulty-in-continuing-operation) | Start from a difficulty in continuing operation; recover the discipline through results, units, relations, knowledge and change |
-| [OPS.Reference:2](#opsreference2---competing-demands-on-one-operation) | Competing demands on one operation |
-| [OPS.Reference:3](#opsreference3---work-descriptions-structures-and-records-remain-distinct) | Work, descriptions, structures, and records remain distinct |
-| [OPS.Reference:4](#opsreference4---demand-commitments-subjects-and-units-remain-distinct) | Demand, commitments, subjects, and units remain distinct |
-| [OPS.Reference:5](#opsreference5---several-management-views-can-coexist-on-the-same-work) | Several management views can coexist on the same Work |
-| [OPS.Reference:6](#opsreference6---shared-attention-is-stronger-than-visibility-and-weaker-than-consensus) | Shared attention is stronger than visibility and weaker than consensus |
-| [OPS.Reference:7](#opsreference7---the-control-branch-is-conditional) | The control branch is conditional |
-| [OPS.Reference:8](#opsreference8---pattern-relations-do-not-prescribe-an-operating-lifecycle) | Pattern relations do not prescribe an operating lifecycle |
-| [OPS.Reference:9](#opsreference9---use-the-methods-together-where-their-results-meet) | Use the Methods together where their results meet |
-| [OPS.Reference:10](#opsreference10---conditions-on-a-whole-combination) | Conditions on a whole combination |
-| [OPS.Reference:10.1](#opsreference101---operational-mantra-connect-local-work-to-accepted-results) | Operational mantra: connect local work to accepted results |
-| [OPS.Reference:11](#opsreference11---check-the-combined-decision-and-its-result) | Check the combined decision and its result |
-| [OPS.Reference:12](#opsreference12---architectural-rationale) | Architectural Rationale |
-| [OPS.Reference:13](#opsreference13---apply-the-repertoire-in-production-and-service-settings) | Apply the repertoire in production and service settings |
-| [OPS.Reference:14](#opsreference14---gains-burden-and-limits-of-combined-use) | Gains, burden and limits of combined use |
-| [OPS.Reference:15](#opsreference15---what-this-publication-covers-and-leaves-outside) | What this publication covers and leaves outside |
-| [OPS.Reference:16](#opsreference16---intended-use-and-ordinary-non-use) | Intended use and ordinary non-use |
-| [OPS.Reference:17](#opsreference17---patternid-and-reader-order) | PatternID and reader order |
-| [OPS.Reference:18](#opsreference18---practical-entry-forms) | Practical entry forms |
-| [OPS.Reference:19](#opsreference19---source-use-and-shared-architectural-choices) | Source use and shared architectural choices |
-| [OPS.Reference:19.1](#opsreference191---operating-aims-and-performance-sources) | Operating aims and performance sources |
-| [OPS.Reference:19.2](#opsreference192---shared-source-choices-for-the-repertoire) | Shared source choices for the repertoire |
-| [OPS.Reference:19.3](#opsreference193---grounds-for-the-disciplinary-account) | Grounds for the disciplinary account |
-| [OPS.Reference:20](#opsreference20---fpf-dependency-and-compatibility) | FPF dependency and compatibility |
-| [OPS.Reference:21](#opsreference21---sibling-domain-returns-and-availability) | Sibling-domain returns and availability |
-| [OPS.Reference:22](#opsreference22---available-contributions) | Available contributions |
-| [OPS.Reference:23](#opsreference23---representative-case-coverage) | Representative case coverage |
-| [OPS.Reference:24](#opsreference24---edition-return) | Edition return |
-| [OPS.Reference:25](#opsreference25---publication-boundary) | Publication boundary |
-| [OPS.Sources:1](#opssources1---bibliographic-returns-for-shared-sources) | Bibliographic returns for shared sources |
-| [OPS.Sources:2](#opssources2---citation) | Citation |
-| [OPS.Application - Cross-Pattern Application](#cross-pattern-application) | Follow PumpWorks, public-hospital and AI-assisted cases through local coordination, human conditions, service commitments, operating consequences, accounts, Method improvement, quality responses, simultaneous Work and cultural continuation. |
-| [Operations Management Principles Framework Sources and Edition Notes](#operations-management-principles-framework-sources-and-edition-notes) | Find the consulted editions of shared sources and the citation for this publication. |
-
-## Part I — Bound the Operation and Select Coordination Views
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | [OPS.23 - Connect Operational Reasoning — The Operational Mantra](#ops23---connect-operational-reasoning--the-operational-mantra) | Stable | How do local work, the result the recipient needs, resources and conditions of acceptance fit together, and what does a changed answer reopen? | OPS.1; relevant OPS.3–OPS.22; FPF A.1.STM |
-| 2 | [OPS.1 - Identify the Operating System, Commitments, and Flow Units](#ops1---identify-the-operating-system-commitments-and-flow-units) |  Stable  | Which operation, commitments, subjects and units matter to this decision? | FPF A.1.SCR, A.6.REL, C.2.1, A.10 |
-| 3 | [OPS.2 - Select Work-Management Views and Coordination Methods](#ops2---select-work-management-views-and-coordination-methods) |  Stable  | Which project, process, case, queueing, control, or mixed views and coordination Methods answer the current questions? | OPS.1; FPF A.22, C.29; conditional C.30.LCA, B.2.5, C.27.TA |
-
-## Part II — Recover Operating Subjects and Maintain Current State
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 4 | [OPS.3 - Distinguish Operating Subjects, Cases, Queues, Resources, and Records](#ops3---distinguish-operating-subjects-cases-queues-resources-and-records) |  Stable  | Which subjects and relations do you need to distinguish in the cases, Work items, queues, resources, events, and records? | OPS.1, OPS.2; FPF A.6.REL, C.2.1; conditional B.2.5 |
-| 5 | [OPS.4 - Keep Current Operating State Recoverable Across Participants](#ops4---keep-current-operating-state-recoverable-across-participants) |  Stable  | Which qualified current claims let named participants decide, resume, and coordinate? | OPS.2, OPS.3; FPF C.2.1, A.10, A.15.8; conditional C.30.LCA |
-
-## Part III — Admit Demand and Continue Cases
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 6 | [OPS.5 - Admit Work and Limit Starts](#ops5---admit-work-and-limit-starts) |  Stable  | Which eligible work may the decision holder admit now, under what start conditions, and what demand remains? | OPS.2, OPS.3, OPS.4; FPF C.11, A.10 |
-| 7 | [OPS.6 - Continue Cases and Handle Exceptions](#ops6---continue-cases-and-handle-exceptions) |  Stable  | What Work may happen next in this admitted case, and what evidence supports progression? | OPS.5; FPF A.15.7, C.11, A.10 |
-
-## Part IV — Revise Priority and Existing Commitments
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 8 | [OPS.7 - Manage Aging, Urgency, and Service Commitments](#ops7---manage-aging-urgency-and-service-commitments) |  Stable  | Do timing or consequences warrant revising the present priority or an existing commitment? | OPS.6 evidence; FPF C.27.TA; conditional C.27, C.11 |
-
-## Part V — Coordinate Queues and Treat the Current Constraint
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 9 | [OPS.8 - Coordinate Queues and Buffers](#ops8---coordinate-queues-and-buffers) |  Stable  | What is ready for which service, and what should release and protection policy control? | OPS.3, OPS.4; conditional OPS.9–OPS.11; FPF C.16, A.22, E.18 |
-| 10 | [OPS.8.1 - Choose Work-Release Rules When Earlier Work Can Return](#ops81---choose-work-release-rules-when-earlier-work-can-return) | Stable | When may new work start if an earlier result can return, and what resource time must remain available? | OPS.8, OPS.5; conditional OPS.10.1 and OPS.10.2, OPS.15.1, MMP.8 and MMP.8.SD |
-| 11 | [OPS.8.2 - Use Protective Capacity While Keeping It Available](#ops82---use-protective-capacity-while-keeping-it-available) | Stable | Which auxiliary work can use idle reserve while its completion or interruption preserves the required service? | OPS.8; conditional OPS.10.1 and OPS.10.2, OPS.12, C.40.OI and C.40.DC, HCD.2, C.39.MF and A.3.1.WT |
-| 12 | [OPS.9 - Diagnose and Treat the Current Operating Constraint](#ops9---diagnose-and-treat-the-current-operating-constraint) |  Stable  | What limits the result now? Would comparing rival explanations change the proposed treatment? | OPS.3, OPS.4; conditional OPS.8, OPS.10, OPS.11; FPF C.16, C.28, C.11.CRC |
-
-## Part VI — Qualify Capacity and Coordinate Operating Structures
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 13 | [OPS.10 - Qualify Operating Capacity Under Variability](#ops10---qualify-operating-capacity-under-variability) |  Stable  | What fits usable resource windows, and what service claim does the variability basis support? | OPS.3, OPS.4; conditional OPS.8, OPS.9, OPS.11; FPF C.16, C.27.TA, C.11.CRC |
-| 14 | [OPS.10.1 - Construct and Compare Operating Capacity Models](#ops101---construct-and-compare-operating-capacity-models) | Stable | Which service model answers the capacity question, and how do variation, dependence and the completion criterion change the comparison? | OPS.10, OPS.11.1, OPS.15.1; conditional OPS.10.2, MMP.7 and MMP.13, CMP.9; FPF C.29, C.11.CRC |
-| 15 | [OPS.10.2 - Construct and Revise a Feasible Deadline Schedule](#ops102---construct-and-revise-a-feasible-deadline-schedule) | Stable | Which schedule can meet the deadline under the dependencies, resource sharing and calendar gaps? Which starts can wait, and what must change after a disruption? | OPS.10, OPS.11.1, OPS.15.1; conditional OPS.10.1, OPS.7 and OPS.8, MMP.10, CMP.4 and CMP.5; FPF C.29 |
-| 16 | [OPS.11 - Coordinate Interacting Operating Structures](#ops11---coordinate-interacting-operating-structures) |  Stable  | Which dependencies among operations can defeat a local plan, and which decisions must be coordinated? | OPS.3, OPS.4; conditional OPS.8–OPS.10; FPF A.22, E.18.NET, C.11.CRC |
-| 17 | [OPS.11.1 - Construct and Reconcile Operating Models Across Scales](#ops111---construct-and-reconcile-operating-models-across-scales) | Stable | How can an operating arrangement be constructed from the needed result, and its local routes, shared resources and receiving completion be modeled together? | OPS.11, OPS.19; conditional OPS.15.1, MMP.10 and MMP.18; FPF A.22.CGUS, E.18.3, C.29 |
-
-## Part VII — Protect Human Conditions and Establish Service Commitments
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 18 | [OPS.12 - Protect Human Conditions in Operating Decisions](#ops12---protect-human-conditions-in-operating-decisions) |  Stable  | Which feasible operating intervention protects affected people and supports the service? | OPS.3; conditional OPS.10, OPS.13–OPS.15; FPF C.16, A.10, A.11.OP |
-| 19 | [OPS.13 - Align Commitments, Resources, and Service Outcomes](#ops13---align-commitments-resources-and-service-outcomes) |  Stable  | What service can the authorized parties agree given the available resources, evidence and operating conditions? | conditional OPS.10, OPS.12, OPS.14, OPS.15, OPS.18; FPF A.10, C.16 |
-
-## Part VIII — Compare Operating Consequences and Build Useful Accounts
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 20 | [OPS.14 - Relate Throughput, Cash, and Operating Consequences](#ops14---relate-throughput-cash-and-operating-consequences) |  Stable  | What service, resource, payment and receipt differences change the operating choice? | conditional OPS.10, OPS.12, OPS.13, OPS.15; FPF C.16, A.10, A.11.OP |
-| 21 | [OPS.15 - Build a Decision-Specific Operating Account](#ops15---build-a-decision-specific-operating-account) |  Stable  | Which observations and meanings support the requested operating claim or decision? | OPS.3; conditional OPS.4, OPS.12–OPS.14, OPS.18; FPF C.16, A.10, E.13, A.11.OP |
-| 22 | [OPS.15.1 - Derive Operating Quantities from Events](#ops151---derive-operating-quantities-from-events) | Stable | How do events yield waiting, resource occupancy and completion quantities when work overlaps, returns or remains unfinished at the cutoff? | OPS.15; conditional OPS.11.1; FPF C.16, C.29; MMP.7 for an observation model |
-
-## Part IX — Improve Methods, Control Quality, Reconcile Work, and Continue Practice
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 23 | [OPS.16 - Decide Whether and How to Change an Operating Method](#ops16---decide-whether-and-how-to-change-an-operating-method) |  Stable  | What does bounded evidence support: continuing an established use, adopting, revising or branching an admitted operating Method; retaining or revising a candidate account; testing Method identity; stopping; or further observation? | OPS.15, OPS.17 and OPS.18; applicable OPS.10–OPS.13, OPS.19; conditional OPS.11.1, OCE.11; A.3.1.WT, A.3.1.CC, A.3.1.FT, C.11.MV, A.3.1.MV and A.3.1.MI; FPF A.3.1.MR, A.3.1, A.3.2, A.15.1, A.15.2, A.10, C.16 |
-| 24 | [OPS.17 - Compare and Refresh Operations Methods](#ops17---compare-and-refresh-operations-methods) |  Stable  | Which operating moves fit this Work family? How can recurring support develop usable knowledge, and what change reopens the choice? | A.3.1.MV; conditional OPS.5–OPS.15, OPS.18, OPS.22, KCAE.MEMORY, KCAE.CHANGE, KCAE.EVAL, CB.14, A.3.1.WT, A.3.1.FT, C.11.MV; FPF A.3.1, A.3.2, C.16, G.5, A.11.OP |
-| 25 | [OPS.18 - Control Operating Quality and Reliability](#ops18---control-operating-quality-and-reliability) |  Stable  | What does the evidence establish about quality or reliability? What continuation, acceptance, containment or recovery does the applicable rule or operating task require? | conditional OPS.12–OPS.15, OPS.17; FPF C.16, A.10, A.11.OP |
-| 26 | [OPS.19 - Reconcile Simultaneous Operating Work Across Cases and Scales](#ops19---reconcile-simultaneous-operating-work-across-cases-and-scales) |  Stable  | Which arrangement can deliver the required results together, when is that impossible, and what remains open? | OPS.1, OPS.3; conditional OPS.11, OPS.12, OPS.15, OPS.17; FPF C.32.MWA, C.11 |
-| 27 | [OPS.20 - Deliberately Continue and Change Operations Culture](#ops20---deliberately-continue-and-change-operations-culture) |  Stable  | What does the evidence establish about transmission, use, selection, retention or loss of this operating practice in the named population? If a decision is needed, what continuation or change does it support? | OPS.16, OPS.17, OPS.19; FPF C.36; C.36.MC |
-
-## Part X — Choose Operating Aims and Interpret Performance
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 28 | [OPS.21 - Choose Operating Aims, Targets and Comparisons](#ops21---choose-operating-aims-targets-and-comparisons) | Stable | What improvement is worthwhile, or what adequate condition should the team monitor? Which comparison fits the need? | conditional OPS.1, OPS.10, OPS.13, OPS.15, OPS.19, STR.5 and STR.8, MA.1, MA.2, MA.5 and MA.6, OCE.10 |
-| 29 | [OPS.22 - Interpret Operating Performance and Decide the Response](#ops22---interpret-operating-performance-and-decide-the-response) | Stable | What does this result mean given target difficulty, changed conditions and joint work? What response, if requested, do the findings support? | conditional OPS.13, OPS.15, OPS.19, OPS.21, MA.7 and MA.9, OCE.10; HCD.11 and CGOV.13 for distinct receiving questions |
-
-# Operations Management Principles Framework Readme
-
-## Practical entries
-
-Operations Management connects decisions about continuing service: what may start, what a case needs next, what the available resources can support, what can be promised, and what must change when results fail. These decisions use different results. A capacity calculation can constrain admission; an incident can change priorities; a service promise can remain unresolved after a feasible schedule has been found.
-
-For the broader question of what Operations Management studies and changes, read OPS.Reference:1.1–1.6. That account derives operating units and dependencies from the receiving result, distinguishes knowledge from an arrangement and its actual work, and explains how to construct or revise the means of obtaining the result. OPS.11.1 develops the operating construction when an adequate arrangement is not yet available.
-
-These selected examples show how to combine the methods around a current difficulty. Enter where adequate inputs are available and stop at the result the decision needs. The Table of Contents gives direct access to OPS.1–OPS.23 and their nested methods. The [Architectural Reference](#operations-management-principles-framework-architectural-reference), including its [conditions on a whole combination](#opsreference10---conditions-on-a-whole-combination), explains why individually useful operating moves can conflict when they use the same resources, authority or evidence.
-
-**Keep the connected operating reasoning in view.** The [operational mantra (OPS.23)](#ops23---connect-operational-reasoning--the-operational-mantra) relates the result the recipient needs, readiness, limiting conditions, feasible starts, commitments and observed consequences. It explains why these answers must fit together and which ones to revisit when conditions change. Use it to connect local work to the receiving operation; use a sufficient individual method directly for a smaller question.
-
-You can ask an assisting agent to explain a pattern or comment on your case in ordinary language, without framework jargon.
-
-The numbers in these applications are constructed. The examples stipulate their professional premises. A clinical, safety, financial or release decision needs qualified inputs for its own case.
-
-If repeated support questions consume expert time, [OPS.17:4.2.1](#ops17421---choose-how-service-work-develops-usable-knowledge) distinguishes a missing answer, poor access and a service problem. It explains when to use the KCS professional practice and how to return its results to the operating choice. The [changed support case](#ops1756---repeated-support-changes-the-knowledge-and-then-the-service) follows that choice through new conditions and agent performance.
-
-### OPS-PUMPWORKS — Find the next supported controller-service decision
-
-- **Situation:** PumpWorks must continue controller test service and incident response while incomplete inputs, rig access, operator recovery and field-release decisions interact.
-
-- **Question:** What can start and finish within the available window, and which other decision must change if the plan changes?
-
-- **First useful result or blocker:** A readiness and capacity basis for a supported operating plan, with any demand to defer and any permission, staffing or funding condition still unresolved.
-
-- **Start with:** [OPS.8 - Coordinate Queues and Buffers](#ops8---coordinate-queues-and-buffers) when the immediate difficulty is ready work and incomplete inputs. Reuse an adequate operating account; recover a missing subject or commitment only if it can change this decision.
-
-- **Stop or return:** Return changed feasibility to admission and affected commitments. A supported test-service plan does not authorize release to the field. For a field-release claim, identify the supporting evidence for that use.
-
-1. **Keep the same subjects across the needed views.** [OPS.1 - Identify the Operating System, Commitments, and Flow Units](#ops1---identify-the-operating-system-commitments-and-flow-units) bounds the continuing control-service operation. [OPS.3 - Distinguish Operating Subjects, Cases, Queues, Resources, and Records](#ops3---distinguish-operating-subjects-cases-queues-resources-and-records) separates a release candidate, incident, rig request and test attempt. [OPS.2 - Select Work-Management Views and Coordination Methods](#ops2---select-work-management-views-and-coordination-methods) can use case, recurring-process and queueing views for their different questions. [OPS.4 - Keep Current Operating State Recoverable Across Participants](#ops4---keep-current-operating-state-recoverable-across-participants) makes the relevant evidence, unresolved conditions and next decisions recoverable to the participants; they need not share one screen.
-2. **Establish readiness for the next action.** In the [PumpWorks application](#opsapplication1---app-ops-01--pumpworks-continuing-control-service-operation), twelve matters appear on boards but only four are ready test packages. OPS.8 identifies what the test can use now. The test's future output is not its own prerequisite. If laboratory permission is current and the unresolved safety question concerns only field release, the test may proceed while release remains held. A safety condition that also governs testing changes that conclusion.
-3. **Distinguish missing inputs from insufficient usable time.** Across forty rig-access hours, the example records twenty testing, four setup, four unavailable and twelve without eligible work. [OPS.9 - Diagnose and Treat the Current Operating Constraint](#ops9---diagnose-and-treat-the-current-operating-constraint) uses eligibility and service histories to distinguish late prerequisites from a resource deficit in the required window. The historical starvation does not settle the next window: [OPS.10 - Qualify Operating Capacity Under Variability](#ops10---qualify-operating-capacity-under-variability) finds six usable rig-hours and four packages needing two consecutive hours each. All four require eight hours and cannot fit.
-4. **Make the adverse case and other demands part of the plan.** Suppose one planned package requires an immediate two-hour repeat and then passes, while the other planned packages pass first time. Two completions plus that repeat use six hours; three plus the repeat need eight. [OPS.12 - Protect Human Conditions in Operating Decisions](#ops12---protect-human-conditions-in-operating-decisions) preserves the operator's required recovery and incident coverage after hour six. Extra rig access needs qualified relief as well as the resource owner's decision. The full application also compares advance funding and a later slot; an extra window alone does not make the whole extension feasible.
-5. **Use the combined result to decide starts and returns.** [OPS.19 - Reconcile Simultaneous Operating Work Across Cases and Scales](#ops19---reconcile-simultaneous-operating-work-across-cases-and-scales) retains the feasible two-package plan, defers the third to its qualified later slot and keeps a competing trial closed in the same six-hour window. [OPS.5 - Admit Work and Limit Starts](#ops5---admit-work-and-limit-starts) gives each considered item its disposition. [OPS.7 - Manage Aging, Urgency, and Service Commitments](#ops7---manage-aging-urgency-and-service-commitments) handles the affected local priority or existing promise under the appropriate authority. [OPS.11 - Coordinate Interacting Operating Structures](#ops11---coordinate-interacting-operating-structures) checks that access and evidence still concern the required interval and configuration.
-
-If an extra window, qualified relief and the other required conditions later become available, reopen the affected plan and offer. Keep the useful readiness rule and unchanged evidence. Within an already admitted incident, [OPS.6 - Continue Cases and Handle Exceptions](#ops6---continue-cases-and-handle-exceptions) can instead apply a sufficient current rule directly; report the incident state on evidence for the relevant time. To attribute the change to the intervention, establish its performance and contribution.
-
-### OPS-SERVICE-WINDOW — Offer service that rooms, people and commitments can support together
-
-- **Situation:** A recipient requests additional service. Visible space appears sufficient, but qualified staff, existing commitments, support work and recovery share the same window.
-
-- **Question:** What can the parties credibly agree given the available rooms, qualified team time and remaining obligations?
-
-- **First useful result or blocker:** A supported smaller offer, another feasible resource or timing arrangement, a refusal, or the particular professional or authority result still missing.
-
-- **Start with:** [OPS.13 - Align Commitments, Resources, and Service Outcomes](#ops13---align-commitments-resources-and-service-outcomes), distinguishing the requested target, forecast and actual undertaking.
-
-- **Stop or return:** Return the supported option when advice was commissioned. For an actual change of promise, apply the existing terms or obtain the required decision from the parties. A professional condition still open remains with the responsible practitioner.
-
-1. **Use the resource that limits this service.** In the constructed [hospital application](#opsapplication2---app-ops-02--public-hospital-emergency-flow-probe), two rooms each have four available hours, but one qualified team has four usable hours. Supplied clinical and operating assumptions require thirty minutes per routine visit, including turnover, and reserve one team-hour for the stated urgent-case scenario. The team-hour limit therefore allows at most six routine visits. Suppose the admitted routine windows allow all six visits in two groups of three and leave a protected hour that meets the urgent-response requirement, including support and recovery. Under those conditions six can actually be offered.
-2. **Subtract what is already promised.** Two visits are committed and six additional visits are requested. The supported proposal is four additional routine visits under the stated reserve. Serving all six additional requests needs another qualified arrangement or an agreed later time. Eligibility, clinical priority and protected conditions remain supplied professional decisions.
-3. **Make the schedule usable for everyone who supplies it.** OPS.12 follows the support team's other duty and recovery. Where the supplied windows permit two groups of three visits, that arrangement can preserve both service and support duties. If the reserve changes from one to two team-hours, four routine visits are the upper bound. At most two new visits remain after the existing commitments. Offer both when the revised reserve, the existing bookings, the visit windows and support duties still fit together. Return that changed resource result to OPS.13 before confirming the larger offer.
-4. **Use an account that retains unfinished obligations.** [OPS.15 - Build a Decision-Specific Operating Account](#ops15---build-a-decision-specific-operating-account) distinguishes the historical due-request cohort from completed visits. Twenty-seven timely, three late-completed and ten still-open requests give timely service of `27/40 = 67.5%`. The completed-only `27/30 = 90%` answers another question. Use the due-cohort result for overdue service, while the clinical evidence determines clinical action.
-
-[OPS.14 - Relate Throughput, Cash, and Operating Consequences](#ops14---relate-throughput-cash-and-operating-consequences) enters when paid cover, displaced service or funding changes the choice. It compares the payments and receipts that differ between the alternatives over the decision horizon. An allocated share of an unchanged room or salary cost is not an avoided payment, and a later receipt cannot fund an earlier expense without an available financing arrangement.
-
-### OPS-ACCEPTED-RESULT — Faster generation still leaves the promised result unavailable
-
-- **Situation:** An AI-assisted software operation produces more drafts at lower unit cost, but qualified review, acceptance and deployed-service conditions limit what the re
+Record material assistance and deviations. Ide

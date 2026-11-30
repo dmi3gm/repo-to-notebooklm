@@ -1,6 +1,2284 @@
-subject patterns.
+outside the evaluation.
 
-Apply `E.18.1`, `E.23`, and the exact Work, search, evaluation, or continuation pattern when repeated problematization or later action is current. Neither the card nor its acceptance or publication creates or ends an actual Problem.
+**Proposal portfolio.** A candidate improvement campaign needs alternatives before editing. The frame asks for `candidateImprovementProposalEvaluation`. The result returns bounded proposal rows. For example, a proposal to reduce latency and a proposal to reduce energy consumption remain two alternatives with their own trade-offs. Listing the first twice or swapping their display order leaves the proposal set unchanged. A separate protection set can keep both latency and energy coordinates visible. Selection or generation uses its own governing pattern.
+
+**Physical-system proposal.** A vibration evaluation of `PumpAssembly@Prototype-3` selects the vibration `CharacteristicSpace`, RMS-vibration predicate and any comparator, one evaluation ClaimScope over the declared operating-point slices, and the design decision that will consume the result.
+
+This case asserts dated test-bench evaluation Work. The bench is the evaluating System at the scale claimed here. Establish its A.13 basis for the test. A.15.1 independently identifies the Work, Method, time and containing System. If this test-bench account also needs the exact assignment under which the evaluator acted, add F.6 through the same obtaining A.13 assignment. Missing or failed F.6 alone leaves independently admitted Work and its independently grounded result route intact.
+
+An exact application of the declared vibration-evaluation operation returns the finding of excessive RMS vibration at one operating point under its result declaration. The result binding connects that application to the finding. The frame, subject-pattern reference, assignment, expected evidence basis, and result-form description remain separate.
+
+The proposal's `reviewLocationDescriptionRef` points to that evaluation row. Its `correctionTargetRef` points to `ImpellerBladeGeometryDescription@v3`, the design episteme that would change. The measurement row is the finding location. The affected coordinate is RMS vibration. The coarse proposal effect is `repairFloor` because the proposal addresses excessive vibration. `kindRestorationCheckDisposition=notTriggered`; the protected trade-offs are efficiency and manufacturability.
+
+If the proposal is selected for a repeated loop, E.23 adds a scale-qualified `ExpectedEvaluationResultChange@Context`. Manufacturing a new impeller remains dated Work under A.15.1 rather than an E.22 result.
+
+### E.22:6 - Bias annotation
+
+E.22 favors naming the intended quality question and what would answer it. Without that information, reviewers often give a plausible answer to the wrong question.
+
+The quality values, repeated improvement, publication of a selected set, decision about work and certification of a project claim each require the operation that produces them.
+
+### E.22:7 - Conformance checklist
+
+| Check | Passing condition |
+|---|---|
+| `CC-E22-1` | Name the exact object version, selected `CharacteristicSpace`, exact predicate and/or admitted comparator, one `U.ClaimScope`, and the exact work or decision that will consume the result. For an independent judgement of the whole, establish the question and the fitness of its criteria from the originating commission or governing practice (§4.0). |
+| `CC-E22-2` | State purpose, declared floor or improvement aim, protected trade-offs, qualification window, and expected result form. |
+| `CC-E22-3` | Keep the object-under-improvement evaluation as the source of values and the coordinate set to be evaluated. A description, dashboard, or frame cannot substitute for the selected space, predicate/comparator, actual evaluation, or result. |
+| `CC-E22-4` | Represent actionable returned work as typed finding or `CandidateImprovementProposalRow@Context` values with expected substantive evaluation effect, closure test, and the conditionally present `KindRestorationCheck`. An outside claim cites its subject pattern; E.22 frames the improvement question and does not restate that ontology. |
+| `CC-E22-5` | For absorption, report how the changes affected the quality of the object. Applied and not-applied dispositions alone do not establish that effect. |
+| `CC-E22-6` | State a compact declarative non-use boundary only when an independently grounded reading by a plausible intended reader would turn the result into a different claim or authority. Keep the result on the evaluation question and name only the outside claim and the pattern that defines or constrains it when one is needed. Use the named evaluation profile and `F.19` for precision-restoration or phrase-apparatus issues; they do not need a local boundary catalogue. |
+| `CC-E22-7` | State what became worse when a proposed or applied improvement raises visible values. |
+| `CC-E22-8` | Use `E.23` for repeated improvement after one framed evaluation returns findings or proposals. |
+| `CC-E22-8a` | Do not frame `5`, all-`5`, or `5-defensible` as the work target. Frame below-floor repair separately from optional exceptional-improvement proposals. An optional proposal must identify a substantive content change. Allow checked `no proposal` or `stay at current value` only when further change would be dominated by apparatus growth, proof theatre, or protected-quality loss. |
+| `CC-E22-9` | Preserve the object-under-improvement evaluation's required scope, evidence basis, complete coordinate set, rationales, and result form. For an E.21 result, include its compact `PrecisionRestorationProfile` under E.21:4.3a; checked evidence and coordinate-specific payloads retain their governing requirements. |
+| `CC-E22-10` | Keep the question frame separate from actual evaluation. An evaluator condition appears in the use declaration only when it changes the question or result admissibility. State the intended evaluator or distinct required evaluators when the work depends on them. For actual dated Work, establish each claimed contribution at its asserted scale through A.13 and admit the Work independently through A.15.1. The obtaining A.13 assignment remains part of the actual performer's admission grounds. Add separate assignment and F.6 refs when the account expressly represents precise assignment-bound attribution. Missing or failed F.6 alone does not revoke independently admitted Work. Recheck shared admission premises as specified in section 4.1. Keep the application, result relation, result episteme, pattern locator, Method, any independently admitted method description, quality model, evidence-basis and result-form descriptions, evidence use, and result-consuming work or decision distinct. |
+| `CC-E22-11` | A low value, finding, failed floor, or improvement aim does not establish an actual Problem. Any actual Problem relied on by the consuming use resolves to one current C.22.PFR occurrence with its direct participants and temporal identity. |
+
+### E.22:8 - Common anti-patterns and repairs
+
+| Anti-pattern | Repair |
+|---|---|
+| **"Review this" prompt.** The evaluator infers purpose. | In a `QualityEvaluationQuestionFrame`, name the exact object version, space, criterion, ClaimScope, consumer, purpose and boundary. |
+| **Context-labelled frame.** Project, domain, dashboard, cadence, or context label supplies identity or evaluation scope. | Identify the frame by its C.2.1 claim content and exact EntityOfConcern; bind the exact `U.ClaimScope` and other use values separately. |
+| **Floor pass sold as excellence.** Readiness is mistaken for exceptional improvement. | State `exceptionalImprovementEvaluation` if wanted. |
+| **Frame replaces result.** The question frame names a purpose but returns prose, a two-column value table, or proposal rows without the named evaluation's result form. | Complete the missing evaluation judgements and return the named evaluation's declared coordinates, evidence basis, rationales, payload fields, and typed result binding or direct result relation, reusing supported parts under E.22:4.3. If the result asserts dated Work, establish the A.13 basis of the System or Systems credited with the asserted work and apply A.15.1 independently; add F.6 only for an expressly represented precise assignment-bound attribution. When the result asserts an A.6.1 application, name the operation bindings. The frame alone establishes none of these occurrences or results. |
+| **Description performs evaluation.** A method description, characteristic-space specification, expected evidence basis, assignment occurrence, or result-form description is treated as evaluation Work or its result. | Keep each description and assignment separate. Identify the direct evaluation result; when dated Work is asserted, establish the A.13 basis of the evaluator or evaluators at the claimed scale, apply A.15.1 independently and add F.6 only when the receiving account expressly consumes precise assignment-bound attribution. Keep evidence use and result under their direct patterns. |
+| **Scope laundering.** The frame asks one use, but the result answers an easier, local-only, diagnostic, or evaluator-selected use. | Obtain the missing judgements under the requested `U.ClaimScope`, reusing any supported parts that answer it under E.22:4.3. Preserve a result for another use at its actual scope; frame that other use separately if it is now wanted. |
+| **Applied-count absorption.** Closure count replaces re-evaluation of the changed object. | Re-evaluate the changed object and classify the effect on its quality. |
+| **Goodharted improvement.** Visible values rise while protected qualities worsen, or a `5` target makes the evaluator add apparatus instead of improving content. | Frame the expected evaluation effect as a substantive content change, add trade-off protection, reject dominated changes, apply E.13 when a visible value replaces the intended value, and admit `no proposal` only when checked locations show that no worthwhile content improvement remains. |
+| **Recommendation as decision.** A follow-up hypothesis is treated as chosen work. | Open the exact decision, work, publication, parity, refresh, evidence, or assurance pattern if that claim is needed. |
+| **Finding as actual Problem.** A low coordinate, finding, or floor miss is treated as a Problem occurrence. | Keep the evaluation result epistemic; cite C.22.PFR only when its actual-condition and criterion-applicability participants make one ProblematicFor occurrence obtain. |
+| **Lexical repair request.** A finding says only "replace this word" or "avoid that wording." | State the intended content effect and apply F.19. Add the before/after `KindRestorationCheck` when the changed expression can alter FPF-governed meaning; block a change of meaning that lacks justification. |
+
+### E.22:9 - Consequences
+
+| Consequence | Benefit | Cost |
+|---|---|---|
+| Review requests become typed. | Evaluators answer the intended quality question. | A complete request names the object and evaluation. |
+| Exceptional improvement becomes explicit. | Reviews can propose non-dominated improvements rather than stopping at floor defects. | Each proposal names its protected trade-offs. |
+| Absorption becomes quality-aware. | The follow-up evaluation identifies what improved or worsened. | The evaluator must check the changed object. |
+
+### E.22:10 - Rationale
+
+A generic request leaves the evaluator to choose what counts as quality. To show which question a quality result answers, bind its object version, selected characteristic space, predicate and any comparator, one evaluation ClaimScope, consuming work or decision, evaluation pattern, any separately identified semantic Method, purpose, expected evidence basis, expected result form, and boundary.
+
+When needed, the question frame also states a question-changing evaluator condition or intended-evaluator identity. The pattern, Method, assignment, descriptions, dated evaluation Work, evidence use, result, decision and project authority each retain their own grounds.
+
+### E.22:11 - SoTA-Echoing
+
+#### E.22:11.1 - Choosing the lightest sufficient question construction
+
+**Practice question.** How should a requester obtain an evaluation question that will support the recipient's actual next use, without adding another description when direct evaluation already suffices? Retain an adequate direct question. If it is inadequate, recover its missing purpose, object, criterion, grounds or use. Express exact E.22 bindings when they are needed to preserve that question across evaluators and consuming uses.
+
+Two serious alternatives already provide purpose-first construction. [Basili et al., *Linking Software Development and Business Strategy Through Measurement* (2010)](https://arxiv.org/abs/1311.6224), especially “Background” and “GQM+Strategies”, links goals, derived measurement questions and interpretation to context and assumptions. This historical method contributes an organizational alignment model when the question requires that larger linkage.
+
+[Kidder et al., *CDC Program Evaluation Framework, 2024*](https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm), Steps 3–5, develops evaluation purpose, intended users and use, questions, design, credible evidence and supported conclusions. It expressly accommodates available resources and revision when needed evidence is infeasible. Their software-organization and program-evaluation settings supply no FPF characteristic values.
+
+When a common rubric yields consistent scores, the receiving decision can still lack an answer. In educational testing the Standards call the loss of important aspects of the intended construct *construct underrepresentation*. In internal audit the practitioner examines whether the available evaluation criteria are adequate for the objectives and scope of the engagement. Both practices give a reason to test what a rubric covers before relying on its result. A binding test of a particular characteristic retains its use. [AERA, APA and NCME, *Standards for Educational and Psychological Testing*, ch. 1](https://www.testingstandards.net/uploads/7/6/6/4/76643089/9780935302356.pdf) · [IIA, *Global Internal Audit Standards*, §§13.3–13.4](https://www.theiia.org/globalassets/site/standards/globalinternalauditstandards_2024january9.pdf).
+
+**Comparison on the same receiving question.** Keep the complete M1 edition, reader, studio use, available premises and E.21 criteria from section 5 fixed. The following is a worked adaptation of the methods to that question, not a measurement of practitioner time or error rates.
+
+| Adequate approach | Execution on this case | Sufficient result and burden |
+|---|---|---|
+| Direct E.21 evaluation of the filled request | The evaluator receives M1, the studio use, nineteen-coordinate floor, expected grounds and complete result form. Evaluation can start immediately. | It answers the stated quality question. A separate E.22 frame supplies no additional judgement and adds a description to maintain. Retain this direct execution. |
+| Goal–question–measurement construction using the GQM contribution | Starting with “review the studio method”, distinguish the goal of obtaining usable development guidance from the goal of qualifying a recording. Derive questions about that guidance and connect the chosen E.21 observations to the consuming decision. | It can construct the same sufficient question. The work is clarification, selection and interpretation. Use a full organizational goal/strategy model only when organizational alignment is also required. |
+| Purpose-and-use construction using the CDC contribution | Identify the studio practitioner as the user, the decision about using M1 as the purpose, and the complete pattern as the object. Choose an attainable examination of its guidance and premises, then require conclusions supported by those grounds. | It can also construct the same sufficient question. Use its program-design, engagement and data-collection work when the receiving evaluation requires those contributions; they are not prerequisites of this one pattern-quality question. |
+| E.22 construction and, where needed, exact declaration | Resolve the same ambiguity in section 4.0. Keep the question about M1 separate from the conditional preparation, the resulting evaluation and a later recording decision. Bind the declared criterion, scope, expected grounds and return form through sections 4.1–4.3 when those links must be exchanged precisely. | The ordinary request can be the same under all four approaches. Exact bindings make a changed object, criterion or consuming use inspectable, at the cost of constituting and maintaining those references. They do not supply another evaluation result. |
+
+**Choice and accepted trade-off.** Adopt the purpose-to-question and use-to-evidence direction shared by the alternatives; adapt it to the FPF object, criterion and result distinctions. Sections 1 and 4.0 put that construction before schemas, section 4.3 retains the direct-evaluation exit and section 5 supplies the filled request and its changed-use boundary.
+
+The local addition is an explicit account of those bindings, useful when exchanging a question otherwise risks evaluating another object or carrying a result beyond its scope. Take on the cost of describing and maintaining those bindings only when that precision is needed. When an adequate direct request or the rival's question already preserves the same distinctions, reuse it. Neither a newer explanation nor the presence of a frame establishes better detection, lower cost or a reason to replace a sufficient evaluation.
+
+The comparison selects an FPF adaptation for this question. It leaves the relative merits of GQM, CDC and FPF as whole frameworks open. Reopen when a competing construction preserves the needed question at lower total burden, when an intended reader cannot recover the first request, when a changed source or use defeats these transfers, or when exact binding introduces more maintenance than its receiving use warrants.
+
+#### E.22:11.2 - Conditions that change the evaluation question
+
+Use the following contributions when the question calls for actionable feedback, protection of trade-offs or evidence about the reliability of an automated judge. Each constrains the question under its own condition.
+
+| Practice question | Exact source and status | Selected payload and domain limit | Source-use decision, changed E.22 locus, qualification, and reopen |
+|---|---|---|---|
+| A rubric-level evaluation needs its own reliability check rather than trust in one aggregate judge verdict. | Tianjun Pan et al., *RubricEval: A Rubric-Level Meta-Evaluation Benchmark for LLM Judges in Instruction Following*, arXiv:2603.25133 (2026), and Hongli Zhou et al., *Toward Robust LLM-Based Judges: Taxonomic Bias Evaluation and Debiasing Optimization*, arXiv:2603.08091 (2026), are current preprints for automated LLM judging. | Pan et al. show that fine-grained rubric judging can remain inaccurate and variable; Zhou et al. test a taxonomy of twelve bias types across generative and discriminative judges. These works concern LLM judges and instruction-following benchmarks; they do not validate an FPF evaluation or generalize their numeric results to physical, medical, or organizational evaluation. | **Adapt — reason:** use rubric-level variability and the twelve-bias taxonomy only to require reliability evidence when an automated LLM judge is selected; neither payload supports a general judge verdict. **Changed loci:** `QualityEvaluationUseDeclaration`, `ExpectedEvaluationEvidenceBasis@Context`, and the **Floor evaluation** and **Exceptional improvement** slices. **Qualification/currentness as of 2026-08-19:** the cited 2026 preprints apply only to their automated-judge and instruction-following settings. **Reopen:** a later benchmark or replication changes either payload, or an E.22 use adds, removes, or materially changes its LLM-judge branch. |
+| Actionable formative feedback distinguishes the desired condition, current performance, and a move that can close the gap. | D. Royce Sadler, *Formative assessment and the design of instructional systems*, *Instructional Science* 18, 119-144 (1989), DOI 10.1007/BF00117714; John Hattie and Helen Timperley, *The Power of Feedback*, *Review of Educational Research* 77(1), 81-112 (2007), DOI 10.3102/003465430298487. Both are historical formative-feedback sources, used here for their standard/current-work/action distinction. | Sadler supplies the comparison between a quality standard and current work plus action by the learner; Hattie and Timperley synthesize goal, current progress, and next-step feedback questions. Their classroom evidence does not establish FPF kinds, project authority, or the quality of a proposed repair. | **Adapt — reason:** use the standard/current-gap/action and goal/progress/next-step structures to keep aim, present result, and possible repair distinct; classroom evidence does not validate FPF evaluation. **Changed loci:** floor and aim bindings in the question frame, proposal/no-proposal result boundaries, and the **Absorption** slice. **Qualification/currentness:** these historical sources support the stated feedback structure; they do not establish its superiority to a sufficient direct evaluation or validate it across domains. **Reopen:** current formative-feedback evidence overturns that structure, or E.22 stops using it to change proposal, no-proposal, or absorption action. |
+| Multi-coordinate improvement needs set-valued alternatives and explicit trade-offs rather than one scalar winner. | Xi Lin et al., *Quality-Diversity Optimization as Multi-Objective Optimization*, arXiv:2602.00478 (2026), current preprint; Haoxiang Qin et al., *A survey on Quality-Diversity optimization: Approaches, applications, and challenges*, *Swarm and Evolutionary Computation* 100:102240 (2026), DOI 10.1016/j.swevo.2025.102240, current survey. | Lin et al. reformulate QD as a large multi-objective problem and use set-based scalarization; Qin et al. survey high-performing collections over descriptor spaces. These algorithmic results do not assign FPF archive, front, publication, or selection authority. | **Adapt — reason:** use set-valued alternatives and explicit descriptor/coordinate trade-offs, not the QD algorithms or any implied authority, because one scalar winner can hide protected-quality loss. **Changed loci:** `paretoTradeoffEvaluation`, `TradeoffProtectionSet@Context`, `CandidateImprovementProposalPortfolio@Context`, and the **Proposal portfolio** and **Physical-system proposal** slices. **Qualification/currentness as of 2026-08-19:** the cited 2026 preprint and survey apply to QD/MOO optimization. **Reopen:** current QD/MOO evidence changes the case for set-valued trade-offs, or E.22 begins asserting archive, front, publication, or selection authority. |
+| Optimizing a measure can damage the intended value through several different mechanisms. | Charles Goodhart, *Problems of Monetary Management: The U.K. Experience* (1975), historical monetary-control failure evidence; Donald T. Campbell, *Assessing the Impact of Planned Social Change*, Occasional Paper 8 (1976), historical social-indicator failure evidence; David Manheim and Scott Garrabrant, *Categorizing Variants of Goodhart's Law*, arXiv:1803.04585 (2018), later taxonomy; Jongwoon Choi, Gary Hecht, and William Tayler, *Lost in Translation: The Effects of Incentive Compensation on Strategy Surrogation*, *The Accounting Review* 87(4), 1135-1164 (2012), peer-reviewed experimental evidence. | Goodhart concerns control that changes an observed regularity; Campbell concerns corruption pressure on social indicators; Manheim and Garrabrant distinguish several overoptimization mechanisms; Choi et al. show managers treating a measure as the strategic construct. None says that every metric is invalid or supplies the intended value automatically. | **Adapt — reason:** use the distinct proxy-failure mechanisms and observed strategy surrogation to ask what worsened and protect the intended value; reject the inference that every metric is invalid. **Changed loci:** `CC-E22-7`, `CC-E22-8a`, the **Goodharted improvement** repair, and the `E.13` relation. **Qualification/currentness:** the historical accounts, taxonomy and experiment support the named proxy-failure mechanisms, not a universal anti-measure rule. **Reopen:** evidence overturns a mechanism used here, or E.13's intended-value and protected-quality test changes. |
+| Automated-judge mitigation is model-dependent and can itself require a declared guarantee or evidence profile. | Sadman Kabir Soumik, *Judging the Judges: A Systematic Evaluation of Bias Mitigation Strategies in LLM-as-a-Judge Pipelines*, arXiv:2604.23178 (2026), current preprint; Benjamin Feuer, Lucas Rosenblatt, and Oussama Elachqar, *Towards Provably Unbiased LLM Judges via Bias-Bounded Evaluation*, arXiv:2603.05485 (2026), current preprint. | Soumik compares nine mitigations and reports model-dependent effects across four bias types; Feuer et al. define average bias-boundedness for specified judge settings. These results are benchmark- and model-bound and do not make any LLM judge generally unbiased. | **Adapt — reason:** use model dependence and the bounded-guarantee form to require a declared reliability evidence profile and qualification, not to call an LLM judge generally unbiased. **Changed loci:** `ExpectedEvaluationEvidenceBasis@Context`, `EvaluationQualificationWindow`, `CC-E22-9`, and the **Exceptional improvement** slice. **Qualification/currentness as of 2026-08-19:** the cited 2026 preprints remain benchmark-, model-, and judge-setting-bound. **Reopen:** later evaluation establishes materially different mitigation transfer or guarantee conditions, or E.22 changes the evidence profile required for an automated judge. |
+| OEE and NQD can use proposal-shaped quality pressure without collapsing proposal, candidate retention, and selection. | Xi Lin et al., *Quality-Diversity Optimization as Multi-Objective Optimization*, arXiv:2602.00478 (2026), current preprint; Haoxiang Qin et al., *A survey on Quality-Diversity optimization: Approaches, applications, and challenges*, *Swarm and Evolutionary Computation* 100:102240 (2026), DOI 10.1016/j.swevo.2025.102240, current survey. | The shared comparison question is how to preserve several high-performing alternatives across declared coordinates or descriptors. The sources do not say that an evaluation proposal is already a generated candidate, archive insertion, front update, or selected result. | **Adapt — reason:** use the collection-over-coordinates payload only to keep an E.22 proposal portfolio distinct from candidate generation, retention, and selection; it supplies no OEE/NQD authority. **Changed loci:** `CandidateImprovementProposalRow@Context`, E.22:4.6, the **Proposal portfolio** slice, and the `C.17`–`C.19`/`G.5` relation boundary. **Qualification/currentness as of 2026-08-19:** the same 2026 QD sources apply here only as a bounded OEE/NQD proposal-framing comparison. **Reopen:** current QD evidence changes the collection/selection distinction, or the direct C.17–C.19 or G.5 consumer boundary changes. |
+
+
+### E.22:12 - Relations
+
+| Pattern | Relation |
+|---|---|
+| `E.21` | Declares the complete pattern-quality coordinate set and evaluation whose application produces the values. |
+| `E.9.DA` | Declares the complete DRR decision-adequacy coordinate set and evaluation whose application produces the values. |
+| `E.2.DA` | Declares the evaluation used to judge FPF Pillar adequacy. |
+| `E.19` | Supplies admission or refresh review profiles and findings; a quality evaluation of a result still uses its own evaluation specification. |
+| `E.23` | Governs repeated improvement after framed evaluations return findings or proposal rows. |
+| `E.13` | Governs pragmatic utility and proxy-to-value alignment when framed values, visible measures, proposal counts, or all-`5` posture are being used as the intended improvement value. |
+| `A.19`, `A.19.ECS`, `A.19.CPM`, `A.2.6` | Govern the selected `CharacteristicSpace`, its construction description, predicate/comparator semantics and actual comparison application, and exact `U.ClaimScope`; E.22 binds their values for one question. Their defining patterns retain those definitions. |
+| `A.13`, `A.15.1`, `A.2`, `A.2.1`, `F.6`, `A.6.1`, `C.2.1` | Define or constrain the exact evaluator, independently admitted evaluation Work, optional local classification and precise assignment-bound attribution, any operation application and result binding, and any durable result episteme. Assignment and F.6 refs are included only when the record or receiving use expressly represents attribution. The evaluation pattern defines its own typed result relation. E.22 introduces no generic evaluation-result or Work-result relation. An ordinary frame may stop at an intended evaluator or planned condition without asserting actual Work. |
+| `A.2.4`, `A.10`, `G.11` | Govern actual evidence use, provenance, and currentness separately from the expected evidence-basis description. |
+| `C.22.PFR` | Governs an actual Problem occurrence when the consuming use relies on one; evaluation need, finding, or floor failure alone establishes none. |
+| `E.10`, `E.10.ROLE`, `A.6.P`, `C.2.P`, `F.18` | Repair load-bearing wording and names introduced by frames or findings. `E.10.ROLE` resolves an ambiguous source *role* before E.22 cites a local system-role kind, assignment occurrence, relation participant, or ordinary non-system meaning. |
+| `C.16`, `A.17`, `A.18`, `C.25` | Govern characteristics, scales, measurements, and quality bundles. |
+| `C.17`, `C.18`, `C.19`, `G.5`, `G.9` | Govern OEE and NQD candidate, archive and front, pool, selected-set, and parity claims; G.11 governs currentness. |
+| `C.11`, `C.24`, `A.15`, `A.20`, `A.21`, `A.10`, `B.3` | When a quality result is reused beyond evaluation, C.11 governs choice among options in an available OptionSet; C.24 governs call planning after the action or option is fixed; A.15 governs system-role–Method–Work alignment; A.20 governs internal-constraint validity for its stated transformation-flow subjects and cases; A.21 governs gate decisions; A.10 governs evidence use, provenance, and bounded reliance; B.3 governs an actual named assurance claim. A release claim needs the pattern that defines that claim. |
+
+### E.22:End
+
+## E.23 - Quality Improvement Loop Method
+
+> **Type:** Method-description pattern
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative
+
+### E.23:1 - Problem frame
+Use `E.23` when an object version will be improved through repeated passes under the evaluation declared for that object. The object can be a pattern, `DRR`, FPF corpus object, engineering quality object, naming candidate, OEE and NQD candidate, archive or front member, selected set, parity report, refresh report, or declared transformation result, if the evaluation supplies values and stop meanings for that object kind.
+
+**First useful move.** Start with the difference a recipient needs from the improvement. Locate where that difference could arise, choose the object version to change and decide how to recognize an improvement in the receiving work. Name the evaluation to use again, the protected qualities, cost and risk, and the conditions for stopping.
+
+For improvement of an operating work process whose useful next condition is clearer than the way to reach it, §4.4.1 develops the Improvement Kata branch: study current work, establish a near target condition, and use observations and bounded experiments to discover an effective change. Preparing that basis can finish with a useful next observation. An actual improvement pass needs the object, evaluation, protected qualities and continuation grounds above. Use the coached-practice application in HCD.9:4.10 when developing the learner's or coach's reasoning is also intended.
+
+Not this pattern when one direct quality evaluation is enough. Run that evaluation; use E.22 first only when its question needs clarification. Use `A.19.ECS` first if the needed evaluation characteristic space does not exist.
+
+When the intended improvement concerns **how further improvements are obtained**, name that way and the means needed to apply it as the object. Use `C.40:4.7` and `C.40:4.11` to construct alternatives and compare their subsequent development work; §5.1 shows the connection for people, organizations and AI. Changing an instruction, using the changed way in the next improvement, and obtaining better further development are different results. Keep an adequate improving method when changing it offers no worthwhile gain.
+
+When the evaluation could report improvement without the claimed change, §4.1.1 constructs that absence through the same evaluation. An already adequate comparison needs no additional control merely because another improvement pass occurs.
+
+Use `E.23.CAE` when the distinction between possible explanations is itself commissioned or would change what to improve. The apparent gap can concern the claimed range of capability, configuration, recognition of applicability, access, expression under these conditions, adaptation, enactment or an actual change in capability. That separate probe returns observations, a qualified disposition, surviving rivals, and candidate routes; it does not choose the object under improvement.
+
+Use `E.23.CDI` instead when an applicable instruction or an authorized choice calls for capability development for one admitted holder System and named Work family, and the change must be checked in representative Work. That is a separate capability-development Method; E.23 points to its description without copying its actions. Use a population assessment when the question is a distribution across member capabilities, `C.36` when generation, transmission, recognition, selection, retention, or loss across a cultural population is current, and `C.32.MWA` first only when the target-practice architecture itself must be recovered or compared.
+
+What goes wrong if missed: teams close discharge rows instead of improving quality, retry blindly, optimize visible values while damaging protected qualities, stop merely because every value is `5`, or treat a review recommendation as a decision, work, evidence, a selected-set result declaration, actual publication, parity, or refresh.
+
+What this buys in practice: each pass has a declared object version, an intended evaluation-result change, a rerunnable evaluation, protected trade-offs, and a stop or switch condition. The team can then spend its effort on improving the object’s quality instead of accumulating review records, and stop when no non-dominated change is worth its cost.
+
+Primary EntityOfConcern in plain terms: the repeated quality-improvement method for one object version under one declared evaluation.
+
+### E.23:2 - Problem
+
+FPF often improves artifacts by repeated review, repair, and re-evaluation. The loop is useful only when the changed object is evaluated again under comparable conditions, or a change of evaluation is justified for its receiving use through §4.1a. Without that discipline, repeated passes become checklist closure, agentic retry, source citation, or process state.
+
+The loop also avoids the maturity-ladder trap. Meeting the floor or receiving all `5`s supplies quality evidence within the current scope. Stopping additionally requires the practical judgement in §4.3; neither result proves that the object cannot improve.
+
+The loop also fails when an ordinal value becomes a work target. `5` is an assigned result after measurement, not an instruction to add apparatus until a `5` can be defended.
+
+Below-floor values return a repair proposal or intended-work claim; they do not establish that Work occurred.
+
+Above-floor improvement becomes a selected proposal when chosen under the applicable selection rule, but the target is a substantive content improvement: stronger positive action guidance, worked slice, case and countercase coverage, source-currentness carry-through, mature-content discharge, relation cleanup, deletion of displaced apparatus, split of overloaded content, or another named content gain. `Stay at 4` or `no proposal` is admissible only after a by-value search finds no non-dominated content improvement worth its cost under protected qualities. Selection does not perform the Work or bring about the Transformation. Each occurrence needs its own grounds.
+
+A below-floor value, finding, improvement aim, or repeated-evaluation need is not by itself an actual Problem. If one improvement use relies on an actual Problem, cite one current C.22.PFR `ProblematicForRelation` occurrence with its actual-condition and criterion-applicability participants and its maximal continuous adverse-episode identity. Evaluation Work, result epistemes, evidence, and loop records may support a claim about that occurrence; they neither create nor split it.
+
+### E.23:3 - Forces
+
+| Force | Tension |
+|---|---|
+| Improvement ambition vs cost | Exceptional improvement can be valuable while ordinary floor work stays affordable. |
+| General adaptive methods vs specialized cycles | Broad loops scale, while specialized cycles can be cheaper when the characteristic space fits. |
+| Feedback vs self-confirming retry | Feedback helps only when re-evaluation checks changed quality. |
+| Operation hardening vs bureaucracy | Verification, memory, decomposition, and supervision are admitted only when their expected improvement effect justifies cost. |
+| Visible improvement vs protected trade-offs | One coordinate can rise while use, source preservation, locality, or ecology worsens. |
+| Proposal portfolio vs selector overread | Proposals can guide improvement without becoming selected results or work plans. |
+
+### E.23:4 - Solution
+
+`E.23` guides repeated improvement of one object version under a settled evaluation question. Reuse an adequate ordinary request; use the E.22 `QualityEvaluationQuestionFrame` and `QualityEvaluationUseDeclaration` when a receiving use needs those declarations. The evaluation pattern defines the evaluation; restoration and subject patterns supply the relevant rules or guidance. A pattern body or locator does not by itself establish a semantic `U.Method` or qualify as its description. Claim Method or MethodDescription identity only after A.3.1 and A.3.2 admit it.
+
+When an evaluation or improvement pass is claimed as actual A.15.1 `U.Work`, establish the A.13 basis of the System or Systems that did the work at the scale claimed. For a claim about a particular contributor, establish the judgement or operation that contributor performed and the assistance used. Independently identify the occurrence, time, Method, and containing System through A.15.1. Add A.2.1 assignment-occurrence identity and F.6 only when the loop record or receiving use expressly represents precise assignment-bound attribution through the same obtaining A.13 assignment; missing or failed attribution alone leaves independent Work admission intact.
+
+If the same finding invalidates a premise consumed by A.13 or A.15.1, apply A.15.1's premise-recheck rule to that premise and its dependent conclusions, preserving independently grounded history and relations. A proposed pass, intended performer, planned condition, or A.15.2 WorkPlan remains modal until its predicates obtain.
+
+Keep a returned value, durable result episteme, changed object and actual Transformation separate. Connect a returned value through its A.6.1 binding or the evaluation’s direct result relation. Connect Work to a result or change only through a declared direct relation or supported local claim that obtains.
+
+Return `missing-governor` when the required predicate or governing condition is unavailable. If the governor exists, apply its criterion to the case: retain a supported positive, negative or inapplicable result, or name the missing facts and how they can be obtained.
+
+The repeated organization changes the object, re-evaluates the changed version through the same declared method and quality model, checks trade-offs and cost, and identifies the admissible continuations: stop, continue, switch methods, open a new frame, wait for sufficient information, branch, or return to a subject pattern.
+
+When the receiving use needs its structure, admit that organization under A.22.CGUS through §4.2a; use E.18 only when an independently selected transformation-flow structure is the EntityOfConcern. Neither the method, record, visible cycle, nor selected continuation is an enduring Work occurrence or context container.
+
+#### E.23:4.1 - Ordinary loop method
+
+For one quality-improvement loop:
+
+1. Choose the object from the intended improvement. If the same component could serve the user well in one arrangement and poorly in another, examine the way the components work together. A changed instruction can improve what a reader is taught to do. A claim about what a team actually delivers also depends on its working conditions and performance. Select the extent and evaluation that can distinguish the changes at issue. For a request confined to the instruction, its improved guidance can be the full result. Reuse the current `QualityEvaluationQuestionFrame` and `QualityEvaluationUseDeclaration` when they fit. Keep the evaluator, evaluation Method or pattern, characteristic space, evidence basis, result form, ClaimScope and qualification window distinct.
+2. State the content change sought, protected trade-offs, cost and risk account, and local stop condition. Do not use `5`, all-`5`, or `5-defensible` as the target; say what should become better in practice.
+3. Resolve any remaining ambiguity in purpose, scope or result-consuming work or decision through E.22. Keep an adequate question; constitute a separate E.22 frame only when its declaration is needed.
+4. Run the declared evaluation. When E.21 is the selected evaluation, retain its complete result: every coordinate, `ShortRationale`, `PrecisionRestorationProfile`, evidence basis, coordinate payload, and status. A loop note, blocker summary, or "no blockers" statement is not a substitute. If dated evaluation Work is asserted, identify it and its result binding or direct result relation; keep any durable result episteme separate.
+5. Record each returned finding or proposal separately. A grouped memory summary does not close skipped items, and a proposal remains a proposed next action rather than performed Work.
+6. Choose the change that could improve the commissioned result. If this pass calls for implementation, carry it out before evaluating the changed object. When different contributions must work together, change the relevant connection or constituent and keep the conditions of their joint use available for the next evaluation. When the account asserts dated improvement Work, identify that Work and connect it to a returned value or changed object only through an obtaining A.6.1 binding or declared Work-to-result or Work-to-change relation. If that relation is unavailable, keep proposal, Work, changed object, and Transformation separate and return the missing relation.
+
+   Repair below-floor findings first. Above the floor, prefer a substantive gain—such as clearer action, a missing case or countercase, current source support, restored predecessor content, cleaner relations, or a split of overloaded material. Do not add guards, catalogues, or quality proof merely to defend a higher score. Close with no change only after the evidence shows that no feasible non-dominated improvement remains worth its cost under the protected trade-offs.
+
+   For a precision-restoration defect, apply `F.19` and open a restoration or subject pattern for an unresolved FPF-specific meaning. Claim a Method or MethodDescription only when A.3.1 and A.3.2 admit it. Keep locator, Method, description, performer, assignment, Work, result, and responsibility separate. Run one bounded `KindRestorationCheck` when the changed expression can alter FPF-governed meaning; otherwise F.19's local revalidation completes the ordinary repair.
+7. Re-evaluate the changed object as a separate pass through the same declared evaluation with comparable evidence and conditions. If the evaluation itself needs to change, use §4.1a before comparing values across that change. Keep the later Work, application or direct result relation, evidence, returned value, and result episteme distinct from the first pass.
+8. Record what improved, what stayed at the floor, what was unchanged by value, what became worse, and which findings moved outside this evaluation. Compare the earlier and later results at the scale of the intended gain. Use a result about one component for the whole when its contribution and the conditions governing the remaining parts support that inference. When result epistemes or dated Work are asserted, preserve their separately governed identities.
+9. Decide `stop`, `continue`, `switchMethodFamily`, `openNewFrame`, or `holdUntilInformationBasisSufficient`. When later replay depends on alternatives and guards, use the conditional structure block below. Determine whether the actual decision gives authority for the next pass under the governing terms. A continuation value records a choice. To report performance, establish that the next Work occurred.
+10. Leave an account that lets the next reader recover the object versions, evaluation, proposals, performed passes, result or change bases, evidence, trade-offs, cost and risk, continuation, stop and return boundaries, and the reason for the decision. Use the structured `QualityImprovementLoopRecord` only when a named replay, handoff, audit, or machine-facing use needs that form; otherwise a short result with the same recoverable facts is enough.
+
+Stop here when this route answers the current use. Open the names, record schemas, and unfolding-structure block below only when a named receiving use depends on that added assurance detail.
+
+##### E.23:4.1.1 - When evaluation can imitate improvement
+
+Use this branch when sampling, repeated assessment, selection or the calculation of a reported result could produce the apparent gain while the claimed change is absent. The practical question is not just how variable the score is, but what this procedure would report without that change. Keep an existing comparison when it already answers that question adequately.
+
+**Name the claim and the reported quantity.** Better average performance, newly successful cases, fewer losses and faster subsequent learning are different quantities. State the object, cases, conditions and change that the comparison concerns. A control for one quantity needs a separate basis to support a claim about another: a stable average does not prevent cases from moving in both directions between success and failure.
+
+**Construct the absence of the claimed change.** Use an applicable model, a matched control, or both. For an unchanged stochastic solver, the model can describe repeated attempts under unchanged conditions. For a grading procedure, reassess the same archived answers without revealing their earlier grades. Say what remains fixed and what can vary. If a changed task population, assistance or operating condition can explain the difference, include it in the comparison or narrow the claim. Use `C.16.MR` to construct the measurement relation, `C.16.IR` to determine what it can resolve, and `C.16.RM` when the arrangement needs repair; the relevant mathematical or empirical method supplies the particular calculation or study.
+
+**Carry that absence through the whole procedure.** Apply the same inclusion rule, thresholds, selection of a best attempt or version, recording, calculation and stopping rule used for the reported gain. If only initially unsuccessful cases are counted, reproduce that conditioning too. Preserve shared cases and other dependence: all ordered pairs of a few repeated runs are not that many independent experiments. An idealized model is sufficient only where its assumptions support the intended use; an empirical control can expose effects omitted from it, such as altered batching or assessor behavior.
+
+**Use the resulting behavior to decide the stated question.** Obtain the relevant distribution or control estimate and its uncertainty, then choose a comparison rule for the intended claim and tolerated error. A mean control value is not itself a threshold, and subtracting it is not a universal correction. Check a rule tuned on control results on material not used for that tuning. Carry the uncertainty of the control into the final comparison. If the arrangement cannot distinguish a worthwhile change from these effects, obtain more informative evidence, improve the arrangement or leave the claim unresolved. Failure to detect a difference does not establish equivalence or absence of improvement. A difference beyond the control still needs any additional evidence required by a causal or wider capability claim.
+
+**Worked calculation.** Suppose an unchanged solver has probability 1/2 of success on each of 20 cases, with independent attempts and independent cases. In two evaluations, failure followed by success has probability `(1/2) × (1/2) = 1/4`; success followed by failure has the same probability. The expected counts are five new successes and five losses, while expected net change is zero.
+
+The new-success count has distribution `Binomial(20, 1/4)`: the probability of eight or more is about `0.1018`, and of nine or more about `0.04093`. For a single comparison whose rule was fixed in advance, nine would therefore meet a chosen 5% upper-tail rule under this model; eight would not.
+
+Choosing the best of several comparisons changes that calculation. Neither threshold establishes a cause, a general capability or improvement on a different task population. These are calculated properties of the constructed example, not intervention data.
+
+**Human and organizational limits.** Regrading unchanged answers tests variation in assessment, not whether their author learned. Reprocessing unchanged service records tests the reporting procedure, not whether the service improved. A person can retain practice, fatigue or changed expectations, and an organization retains its history even if a document is restored. Construct a comparison appropriate to the claimed change in their work and support; do not manufacture an unchanged person or organization by copying an instruction. If only the reporting artifact can be held fixed, preserve that useful bounded result and leave the stronger claim open.
+
+#### E.23:4.1a - When the evaluation needs to change
+
+Use this branch when a missed defect, false objection, harmful proposed repair, changed use or excessive evaluation cost gives reason to reconsider the evaluation. An ordinary object repair can keep using the existing adequate evaluation.
+
+First identify what changed. A new object version, a new requirement, a different task population, a different measuring procedure and a different evaluator implementation can require different responses. Fixing an implementation error can preserve the intended evaluation while invalidating the results affected by that error. A threshold that varies with load under a fixed rule still uses that rule; it does not by itself change the evaluation.
+
+Keep the evaluation meanings and comparison conditions stable within one comparison. To change them between cycles, use `A.19.ECS:4.5`: compare the old and proposed evaluations on independently grounded defect and admissible cases, inspect harmful repairs and full cost, and use a new independent case when known cases were used for tuning. Decide whether to adopt the change for a stated use, retain it on trial, revise it, reject it or keep the current evaluation. A stricter result or higher evaluator agreement is not the adoption criterion.
+
+After adoption, name which earlier conclusions depend on the changed rule. Re-evaluate affected preserved cases where cross-evaluation comparison is needed; otherwise retain earlier results with their original scope. Declare a bridge when it is justified, and leave unlike values incomparable when it is not. New task populations and requirements create new questions without retroactively falsifying supported old answers.
+
+**Recover how the evidence was obtained.** The old criterion may have decided which variants to generate, which cases to examine, which branches to continue and which observations to retain, as well as how to score an answer. Changing a score does not undo these earlier choices. Start from the receiving decision under the adopted evaluation and trace the evidence it uses.
+
+For each affected result, recover the object or response, case and conditions, observation or raw material, rule used for its assessment, and any old-criterion dependence in its generation, selection or retention. Use existing provenance when sufficient; add only the distinctions needed to settle the present use.
+
+Distinguish three kinds of repair. When the same intended evaluation had an implementation error and the saved observations contain the required information, correct the affected calculation and its dependents.
+
+When a changed evaluation can be applied to a preserved object, obtain the new judgement and retain the old one under its original question; evaluating an old artifact now is not rerunning its former performance.
+
+When the new question needs outcomes never observed, a different population or consequential conditions absent from the record, rescoring cannot provide them. Obtain suitable new evidence, use a justified inference under the relevant subject Method, or restrict the conclusion. A large archive can still lack precisely the needed observation.
+
+**Rebuild the basis that directs the next choice.** Follow the affected results into the summaries and estimates used to choose further work: success proportions, branch or method rankings, accumulated utility, fitted predictors, uncertainty estimates and resource priorities. Suspend their affected use until their basis has been repaired. Do not mix old- and new-criterion values in one current estimate just because their field names agree. Recompute the needed dependents from still-applicable evidence and newly obtained judgements, keeping population, denominator, conditions and uncertainty meaningful. A narrow correction requires only the dependent part; independent observations and unrelated conclusions remain usable.
+
+Keep raw artifacts, observations and earlier qualified results recoverable. Withdrawing an old contribution from a current utility estimate is not deleting the historical event or declaring it false. Where a record contains both an unaffected observation and a criterion-dependent judgement, separate their uses instead of discarding both. Conversely, retaining an artifact does not qualify an old ranking built from it. If dependency cannot be recovered, mark that basis unresolved for the affected decision rather than assuming independence.
+
+The repaired result should let the practitioner make the next warranted choice: continue with a valid comparison, test a promising alternative under the new conditions, retain a limited old answer, or return an explicit unresolved question. Include the work of obtaining new evidence and rebuilding estimates in the decision. No automatic instruction to reevaluate the whole archive follows. C.40:4.8.1 supplies a bounded history replay when its recorded responses and conditions suffice; changing the evaluator may require repairing both those responses and the selection mechanism that chose them.
+
+**Worked selection change.** An organization received ten project proposals. A low-upfront-cost criterion admitted six to pilots; four were never piloted. Complete pilot records permit a later, adopted reliability evaluation of the six: three satisfy it. Those records support the descriptive result “three of the six selected pilots meet the new criterion.” They do not support a reliability rate for all ten proposals, and the four absent outcomes are not four failures. The old cost criterion affected the population observed, not only the score assigned afterward.
+
+The organization keeps all proposals and pilot observations, preserves the earlier cost judgements under their old use, and replaces the affected reliability judgements for the six. It withdraws an old all-project promise or resource priority if that claim depended on treating the selected pilots as representative. It then rebuilds the comparison needed for the next allocation.
+
+If the four untried designs are serious alternatives, an appropriate new pilot or justified subject model supplies their missing consequences; if they are irrelevant to the present decision, it can retain a narrower answer without testing them all. If the new requirement concerns a longer service period than any pilot recorded, even the six lack the required observation. A revised score cannot extend observation time.
+
+**Human self-development.** A person formerly chose familiar exercises because the self-assessment rewarded fluent completion. A new question asks whether the acquired way works on unfamiliar problems. Saved answers can reveal previously missed reasoning defects, but awarding them new marks supplies no performance on the excluded problem classes. Preserve what those answers show, retire a transfer claim based only on the familiar exercises, and obtain suitable new cases. Update the practice-selection rule that used the old success estimate. Neither erasing the person's history nor averaging old fluency marks with new transfer results answers that question; the subsequent practice and its actual use remain separate from changing the evaluation.
+
+**Worked slice.** A review evaluation rewards concise explanations but misses an omitted dependency that makes the instruction unusable. Adding the missing dependency improves the object under its existing usefulness requirement. Changing the evaluator so it notices that defect is a different proposal. Compare that evaluator with its predecessor on the defective text and a concise, fully usable alternative; reject a repair that makes every explanation longer without need. A new independently grounded case supports adoption beyond those development cases. Previously supported readability judgements remain scoped to their text and reading conditions; only conclusions depending on the missed dependency need reopening.
+
+#### E.23:4.2 - Conditional names and kind settlement
+
+Source and practitioner phrases such as "loop engineering", "agent loop", "harness loop", "prompt loop", and "workflow hardening loop" are entry phrases. Lower them into `ObjectUnderImprovementRef`, `QualityEvaluationQuestionFrame`, `QualityEvaluationUseDeclaration`, `ImprovementAim`, `MethodFamilySelection`, `CostAndRiskAccount`, and `QualityImprovementLoopRecord`, or else name the subject pattern for the live claim and leave `E.23` closed.
+
+Quick lowering map:
+
+| Entry cue | `E.23` use | Exit when this is the live claim |
+|---|---|---|
+| "Build a loop" or "loop engineering" | Ask which object version is being improved and which evaluation will be rerun. | If no object-version improvement claim is present, choose the subject pattern named by the live claim. |
+| Agent retry, monitor, or escalation cycle | Use `E.23` only when the retry changes an object version and re-evaluation can show a changed result on declared coordinates. | Performed execution and work plans use the A.15 family; gate passage uses `A.21`; transformation-flow cycle structure uses `E.18`. |
+| Harness engineering | The harness can be the object under improvement when its next version is evaluated against declared quality, cost, and risk conditions. | Running the harness is work; comparing harness variants is `G.9`; retaining variants is `C.18` or `C.19`; selected-set result declaration is `G.5`; for publication, use `E.17` for a source-backed face and return to source and `E.24.PUB` for the occurrence, form, carrier, audience, bounded use, and availability. |
+| Fast DPF seed hardening | A local DPF seed, pattern seed, relation record, or source pack can enter `E.23` after the object version and evaluation are declared. | Recover the needed source contribution through the smallest sufficient source route in `E.4.DPF:4`, using `G.2` only when a broad, refreshable CG-Frame pack is needed. Construct a missing way through C.39 and explain the connected framework Methods through E.4.CM before pattern allocation when those contributions are needed. Carry the resulting contribution and its limits back to seed hardening. For source decay, edition change, and refresh, use `G.11`. For PFAD and PFR decisions, use `E.4.PFAD` and `E.4.PFR`. For first-entry publication, use `E.11` only when publication is current. |
+
+The next table names the local values used after this routing choice.
+
+| Local name | Kind and function |
+|---|---|
+| `QualityImprovementLoopMethod` | Repeated improvement `U.Method` for one object version under one declared evaluation use. |
+| `ObjectUnderImprovementRef` | Exact `U.Entity` version being changed, paired with its exact `U.Kind`. |
+| `QualityEvaluationQuestionFrame` | The E.22 `U.Episteme` that binds one exact object version and use declaration to the selected characteristic space, predicate or comparator, ClaimScope, exact result-consuming work or decision, evaluation purpose, qualification window, and any grounded non-use boundary required by E.22. E.23 reuses that frame; it does not move the consuming-use position into the declaration. |
+| `QualityEvaluationUseDeclaration` | The E.22 `U.Episteme` that keeps any question-changing evaluator condition or intended-evaluator identity separate from the actual evaluator, assignment and dated Work, and keeps the evaluation pattern, optional semantic Method, selected characteristic space, predicate or comparator, ClaimScope, quality-model descriptions, evidence basis, result form, and qualification window distinct. E.23 reuses it; it does not define a second evaluation ontology. |
+| `LoopEvaluationEvidenceBasis@Context` | `U.Episteme` whose EntityOfConcern is the exact object version evaluated in one loop pass. It describes the evidence values checked and missing evidence positions found for that pass and is distinct from E.22's expected evidence-basis description. |
+| `LoopEvaluationResultFormDescription` | `U.Episteme` describing the result-row form used for the current pass; normally the same form cited by the evaluation-use declaration. |
+| `ImprovementAim` | Desired evaluation-result change. It names the intended quality change, not a value established by the repair itself. |
+| `MethodFamilySelection` | Selected method family for the current object and evaluation. |
+| `OperationFamilySelectionSet` | Optional operation-family set selected because its operations can change the evaluated result enough to justify cost. |
+| `ObjectUnderImprovementEvaluationWorkRef` | Reference to one independently identified dated A.15.1 evaluation Work occurrence. The Work remains distinct from its application, returned value, result episteme, evidence, and judgment. |
+| `ObjectUnderImprovementEvaluationResultRef` | Reference to one separately constituted result episteme whose claims state the evaluation result. The episteme is not the returned value; the exact A.6.1 result binding or direct evaluation-result relation remains separately identified. |
+| `ImprovementPassWorkRef` | Reference to one independently identified dated A.15.1 Work occurrence that changes or attempts to change the object. Selection of a proposal supplies no such occurrence. |
+| `CostAndRiskAccount` | Cost and risk account used to judge another pass or operation. |
+| `ImprovementLoopDecisionValue` | Local closed value set `stop | continue | switchMethodFamily | openNewFrame | holdUntilInformationBasisSufficient`. |
+| `QualityImprovementLoopRecord` | `U.Episteme` whose EntityOfConcern is the exact starting object version for one bounded improvement-loop application. Its ClaimGraph relates that version to one admitted unfolding structure, selected next-action proposals, independently identified evaluation and improvement Work, exact result bases and result epistemes, changed versions, evidence bases, trade-offs, cost and risk, and the selected continuation and boundaries. It describes those objects and relations; it is not the method, performer, Work occurrence, changed object, or structure. |
+| `QualitySideEvaluationChangeClaim` | Controlled form for a claim within an episteme's claim content; it compares before and after evaluation results for named object versions on declared `Q` coordinates. Each result uses the evaluation-use declaration bound to its own object version; keep the evaluation criterion, scope, scale and qualification conditions comparable, or state the evaluation change adopted under E.23:4.1a and which results remain comparable. |
+| `SourceComposedResultClaim` | Controlled form for a claim within an episteme's claim content; it relates one changed-object result claim to exact accepted source-use decisions and each source contribution. It is neither the changed object nor a source-use decision. |
+| `KindRestorationCheck` | Conditionally present precision-repair check required by the selected restoration predicate and its evaluation result. |
+
+The `claimGraph` and `referenceScheme` positions in the episteme forms below carry, by value, the complete interpreted content and effective rule collection of that episteme. Their C.2.1:4.1.2 ranges are `NonemptyClaimContent` and `EpistemeInterpretationScheme`. The rules must interpret that form's version designations, predicates and qualifications, including the evaluation scale used by a prediction. Interpreted negative claims or predictions whose truth is unresolved can satisfy the content range; their evaluation and warranted use remain separate questions.
+
+```text
+LoopEvaluationEvidenceBasis@Context <: U.Episteme:
+  entityOfConcernRef: U.EntityRef, referencing the exact object version evaluated in this loop pass
+  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that object version
+  claimGraph: NonemptyClaimContent by value
+  referenceScheme: EpistemeInterpretationScheme by value
+  editionId
+  qualityEvaluationUseDeclarationRef: U.EpistemeRef, referencing one QualityEvaluationUseDeclaration about that object version
+  checkedEvidenceValueRefs[]: U.EntityRef, each referencing one evidence value checked
+  checkedEvidenceValueKindRefs[]: U.KindRef, each referencing the exact kind of the paired evidence value
+  checkedEvidenceRelationRefs[]: U.EntityRef, each referencing one governed evidence relation
+  checkedEvidenceRelationKindRefs[]: U.KindRef, each referencing the exact kind of the paired evidence relation
+  unfilledEvidencePositionDescriptionRefs[]: U.EpistemeRef, each referencing one description of an unfilled evidence position
+  qualificationWindowDescriptionRef: U.EpistemeRef, referencing one EvaluationQualificationWindow description
+
+QualityImprovementLoopRecord <: U.Episteme:
+  entityOfConcernRef: U.EntityRef, referencing the exact starting object version for this bounded loop application
+  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that starting object version
+  claimGraph: NonemptyClaimContent by value
+  referenceScheme: EpistemeInterpretationScheme by value
+  editionId
+  improvementUnfoldingStructureRef: U.EntityRef, referencing one admitted A.22 constraint-governed unfolding structure; when transformation-flow membership is current, this same selected U.Structure also satisfies E.18/E.18.3 rather than designating a second structure
+  qualityEvaluationUseDeclarationRef: U.EpistemeRef, referencing one QualityEvaluationUseDeclaration
+  selectedNextActionProposalRefs[]: U.EpistemeRef, each referencing one CandidateImprovementProposalRow@Context; selection does not establish performance
+  evaluationPassClaims[1..*]:
+    evaluationWorkRef: U.EntityRef, constrained to U.Work
+    evaluationApplicationRef?: U.EntityRef, referencing one exact A.6.1 application when that is the evaluation route
+    evaluationResultBasisRef: U.EntityRef, referencing its A.6.1 result binding or the evaluation-result relation defined by the evaluation pattern
+    evaluationResultEpistemeRef: U.EpistemeRef, referencing one separately constituted result episteme
+    loopEvaluationEvidenceBasisRef: U.EpistemeRef, referencing one LoopEvaluationEvidenceBasis@Context
+  improvementPassClaims[]:
+    selectedNextActionProposalRef: U.EpistemeRef, referencing one still-propositional E.22 row
+    improvementWorkRef?: U.EntityRef, constrained to U.Work and present only after improvement Work obtains
+    changedObjectVersionRef?: U.EntityRef, present only when that changed version exists independently of this record
+    changedObjectVersionKindRef?: U.KindRef, paired with changedObjectVersionRef
+    workResultOrChangePredicateRefs[]?: U.EntityRef, each referencing a declared Work-to-result or Work-to-change predicate, or an A.6.1 result-binding predicate used by the basis
+    workResultOrChangePatternLocators[]?: U.EntityRef, positionally paired with the predicate refs and each referencing the subject pattern that defines that predicate
+    workResultOrChangeBasisRef?: U.EntityRef, referencing either the obtaining Work-to-result or Work-to-change relation, a filled local claim that names the Work, result or change, applicable conditions and facts, or an A.6.1 result binding
+  tradeoffProtectionSet: TradeoffProtectionSet@Context by value
+  costAndRiskAccountDescriptionRef: U.EpistemeRef, referencing one cost-and-risk-account description
+  loopDecisionValue: ImprovementLoopDecisionValue
+  selectedContinuationClaimRef?: U.EpistemeRef, referencing the current branch-selection claim without turning it into Work
+  stopBoundaryRef: U.EntityRef, referencing one ImprovementLoopBoundaryCondition@Context
+  reconsiderationBoundaryRefs[]: U.EntityRef, each referencing one ImprovementLoopBoundaryCondition@Context
+  loopDecisionReasonDescriptionRef: U.EpistemeRef, referencing one loop-decision-reason description
+QualitySideEvaluationChangeClaim within result or loop episteme claim content:
+  beforeQualityEvaluationUseDeclarationRef and afterQualityEvaluationUseDeclarationRef
+  beforeObjectVersionRef and afterObjectVersionRef
+  beforeEvaluationResultRefs[] and afterEvaluationResultRefs[]
+  evaluationCoordinateRefs[]
+  qualificationWindowDescriptionRef
+
+SourceComposedResultClaim within result or loop episteme claim content:
+  changedObjectVersionRef and changedObjectVersionKindRef
+  resultClaimNodeRef?: C.2.1 ClaimAddress
+  resultClaimEpistemeRef?: U.EpistemeRef, referencing the whole result episteme
+  acceptedSourceUseDecisionRefs[1..*]
+  sourceContributionDescriptionRefs[1..*]
+```
+
+The two named forms organize claim content in a result or loop episteme. A table can publish that content. In a `SourceComposedResultClaim`, recover what content each decision accepts for the stated use and how that content supports the identified result, individually or together with other sources. The referenced decisions and descriptions may already supply those connections. Where two readings of the lists would assign different grounds to a disputed conclusion, state the missing connection or leave that attribution open. A single decision can cover several contributions, and several sources can jointly supply a premise. List position supplies a pairing only if the record defines that convention.
+
+A `SourceComposedResultClaim` uses exactly one of `resultClaimNodeRef` and `resultClaimEpistemeRef`. `resultClaimNodeRef` is the C.2.1:4.2.5 `ClaimAddress` pair: an exact episteme-edition reference and an intrinsic claim identity declared by that edition's ClaimGraph. Resolve the edition and then require exactly one claim with that identity. An unresolved edition, absent or non-unique identity, or display-only node token leaves the address unresolved.
+
+An edition change requires an explicit claim correspondence for any address migration. When no stable intrinsic claim identity exists, use `resultClaimEpistemeRef` if the receiving use can take the whole episteme's content; otherwise constitute the required result claim as its own C.2.1 episteme and reference that whole episteme. A row number or rendering label does not supply the missing claim identity.
+
+Checked evidence values stay paired with their kinds; evidence relations form a separate pair. Every actual Work reference points to an independently identified occurrence governed by the central §4 Work rule. A compact rendering may use only the omission allowed there.
+
+For an improvement pass, the changed-version reference appears only after that version exists. The `workResultOrChange...` fields keep the declared predicate, its pattern locator, and the obtaining basis distinct. That basis must be an A.6.1 result binding, a direct Work-to-result or Work-to-change relation, or a local relation claim that names its participants, conditions, and obtaining facts.
+
+If only the predicate or locator is known, keep the proposal, Work, changed object and Transformation separate. Recover the predicate’s applicable test and the facts it needs. An unavailable definition or condition is `missing-governor`; when occurrence evidence is unavailable, leave the relation unestablished and identify the missing basis. A supported negative or inapplicable result retains its own meaning. An A.15.PROD route points to its applicable local claim rather than to the pattern as a generic claim.
+
+The two record epistemes follow C.2.1 identity: claim content, exact EntityOfConcern, and effective reference scheme determine each episteme edition. The listed loop fields contribute to claim content; `editionId` designates an already distinguished edition but does not constitute it. Empirical grounding, viewpoint membership, claim scope, model-use structure, applicability, qualification, evidence currentness, and source currentness remain separate relations or values defined elsewhere. A change in one of them changes a record episteme only when its claim content, EntityOfConcern, or reference scheme is revised; carrier and support serialization alone change neither episteme.
+
+These records do not create quality values, project evidence, release state, selected-set result declaration, actual publication, parity, refresh, Work, Transformation, or proof of quality.
+
+The `@Context` suffixes on support species such as `LoopEvaluationEvidenceBasis@Context`, `CandidateImprovementProposalRow@Context`, `TradeoffProtectionSet@Context`, and `ImprovementLoopBoundaryCondition@Context` are compatibility and retrieval spellings only. No suffix or context label supplies a container, participant, ClaimScope, applicability, or identity discriminator. Use the suffixless interface names `QualityEvaluationQuestionFrame`, `QualityEvaluationUseDeclaration`, and `QualityImprovementLoopRecord`.
+
+#### E.23:4.2a - Conditional Improvement Unfolding Structure Block
+
+Use this block when a named review or replay use relies on the improvement loop's constraint-governed unfolding structure rather than only its method record. The block identifies the proposal epistemes, predicted evaluation-result changes, independently identified pass Work and results, guarded alternatives, decision value, information-basis hold, stop, and returns to neighboring work. A generic position in a structure does not identify which proposal, result or continuation occupies it.
+
+```text
+ImprovementUnfoldingStructureBlock:
+  unfoldingStructureRef: U.EntityRef, referencing one ImprovementLoopUnfoldingStructure
+  objectVersionUnderImprovementRef: U.EntityRef
+  objectVersionKindRef: U.KindRef
+  evaluationFrameRef: U.EpistemeRef, referencing one QualityEvaluationQuestionFrame or equivalent exact frame
+  qualityEvaluationUseDeclarationRef: U.EpistemeRef, referencing one QualityEvaluationUseDeclaration
+  currentEvaluationResultRefs[]: U.EpistemeRef under that evaluation pattern
+  candidateRepairProposalRefs[]: U.EpistemeRef, each referencing one CandidateImprovementProposalRow@Context under E.22
+  tradeoffProtectionSet: TradeoffProtectionSet@Context by value
+  expectedEvaluationResultChangeRefs[]: U.EpistemeRef, each referencing one ExpectedEvaluationResultChange@Context
+  evaluationPassPositionRows[]:
+    evaluationWorkRef: U.EntityRef, constrained to U.Work
+    evaluationApplicationRef?: U.EntityRef, referencing one exact A.6.1 application when used
+    evaluationResultBasisRef: U.EntityRef, referencing an A.6.1 result binding or evaluation-result relation
+    evaluationResultEpistemeRef: U.EpistemeRef, referencing one separate result episteme under C.2.1
+  improvementPassPositionRows[]:
+    selectedNextActionProposalRef: U.EpistemeRef
+    improvementWorkRef?: U.EntityRef, constrained to U.Work and present only after one dated U.Work occurrence obtains
+    changedObjectVersionRef?: U.EntityRef, present only after that version exists
+    workResultOrChangePredicateRefs[]?: U.EntityRef, each referencing a declared Work-to-result or Work-to-change predicate, or an A.6.1 result-binding predicate used by the basis
+    workResultOrChangePatternLocators[]?: U.EntityRef, positionally paired with the predicate refs and each referencing the subject pattern that defines that predicate
+    workResultOrChangeBasisRef?: U.EntityRef, referencing either the obtaining Work-to-result or Work-to-change relation, a filled local claim that names the Work, result or change, applicable conditions and facts, or an A.6.1 result binding
+  guardedContinuationRows[1..*]:
+    exactGuardOrConstraintClaimRef
+    selectedObtainingRelationOccurrenceRefs[]
+    admissibleContinuationDescription
+  loopDecisionValue: ImprovementLoopDecisionValue
+  selectedContinuationClaimRef?: U.EpistemeRef
+  unfilledInformationBasisPositionDescriptionRefs[1..*]?: U.EpistemeRef
+  informationBasisSufficiencyConditionRef?: U.EntityRef, referencing one ImprovementLoopBoundaryCondition@Context
+  evidenceRelationRefs[]?: U.EntityRef, each referencing one exact evidence relation occurrence with its subject-pattern locator
+  stopBoundaryRef: U.EntityRef, referencing one ImprovementLoopBoundaryCondition@Context
+  reconsiderationBoundaryRefs[]: U.EntityRef, each referencing one ImprovementLoopBoundaryCondition@Context
+```
+
+`ImprovementLoopUnfoldingStructure` is a local `A.22.CGUS` `U.Structure` specialization whose improvement-loop membership predicate is defined here. Its constituents are the independently identified values named above; its selected obtaining relations and guard claims keep their exact predicates, occurrence-identity rules, and defining ClaimGraphs. A position row, adjacency, or selected continuation creates none of them.
+
+When that selected structure additionally satisfies the transformation-flow membership and boundary conditions, E.18/E.18.3 recognizes the same `U.Structure`; do not manufacture a generic CGUS plus a second transformation-flow structure from reciprocal references. The organization is neither a root U-kind, enduring Work, context container, evidence, nor quality proof.
+
+E.23 governs the coordinate-qualified prediction episteme:
+
+```text
+ExpectedEvaluationResultChange@Context <: U.Episteme:
+  entityOfConcernRef: U.EntityRef, referencing the exact object version whose later evaluation result is predicted
+  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that object version
+  claimGraph: NonemptyClaimContent by value
+  referenceScheme: EpistemeInterpretationScheme by value
+  editionId
+  qualityEvaluationUseDeclarationRef: U.EpistemeRef, referencing one QualityEvaluationUseDeclaration about that object version
+  evaluationCoordinateRef: U.EpistemeRef, referencing one governed evaluation-coordinate description
+  coordinateScaleRef: U.EpistemeRef, referencing one scale description that admits results for that coordinate
+  currentEvaluationResultRef: U.EpistemeRef, referencing one current result episteme under the declared evaluation use
+  changeExpressionKind: ExpectedEvaluationChangeExpressionKindValue
+  expectedScaleValueRef?: U.EntityRef, referencing one value admitted by coordinateScaleRef
+  expectedScaleValueKindRef?: U.KindRef, referencing the exact kind of that scale value
+  expectedScaleRangeRef?: U.EpistemeRef, referencing one range description on coordinateScaleRef
+  expectedScaleDirection?: EvaluationScaleDirectionValue
+  candidateRepairProposalRefs[]: U.EpistemeRef, each referencing one CandidateImprovementProposalRow@Context
+  predictionBasisRefs[]: U.EpistemeRef, each referencing one prediction-basis episteme
+  tradeoffProtectionSet: TradeoffProtectionSet@Context by value
+```
+
+`ExpectedEvaluationChangeExpressionKindValue` is `expectedValue | expectedRange | expectedDirection`. Exactly one of value, range, or direction is present according to that kind. An expected value includes its exact kind and is admitted by `coordinateScaleRef`; an expected range belongs to that scale. `EvaluationScaleDirectionValue` is `increaseOnScale | decreaseOnScale | preserveWithinRange | enterDeclaredRange | leaveDeclaredRange`. Free direction prose does not close this episteme.
+
+The episteme predicts a later re-evaluation result. Its listed prediction fields contribute to claim content; a new claim content, EntityOfConcern, or effective reference scheme yields another C.2.1 episteme edition. A changed grounding, viewpoint, applicability, qualification, source-currentness, carrier, or rendering relation does not by itself change the prediction episteme; revise its claims when that change alters the prediction. It is not an operation, move, transition, work occurrence, or proof of improvement.
+
+`ImprovementLoopDecisionValue` is `stop | continue | switchMethodFamily | openNewFrame | holdUntilInformationBasisSufficient`. The hold value has non-empty `unfilledInformationBasisPositionDescriptionRefs[]` and an `informationBasisSufficiencyConditionRef`; other values leave both absent. Each description says which information-basis position is unfilled without referencing a nonexistent entity. The sufficiency condition says what information would make continuation admissible. To rely on permission, identify the governing terms and any decision that made the selected continuation effective. The recorded value can report that decision. Evidence of execution is needed to report that the action took place.
+
+`ImprovementLoopBoundaryCondition@Context` carries `boundaryConditionKind = stop | subjectAssertionReconsideration | informationBasisSufficiency`, a condition description, the affected object-version ref and exact kind, the unresolved assertion ref, and an optional non-semantic `candidateSubjectPatternLocator`. Source currentness, selected-set result declaration, actual publication, Work, evidence, and assurance remain distinct subject assertions under their exact predicates. A reconsideration boundary ends or redirects this E.23 use; it makes no later Work, decision, or relation obtain.
+
+A visible cycle such as "draft -> evaluate -> repair -> re-evaluate" may be useful before execution. While any constituent, obtaining relation, guard, expected result change, protected trade-off, selected continuation, decision value, stop, or return needed for the wider improvement CGUS remains unresolved, keep that presentation as a `ProvisionalUnfoldingDemonstrationDescription@Context` about the object version and proposed continuation set. It may guide slot discovery, but it is not yet a structure or a slice.
+
+Admit the wider `ImprovementLoopUnfoldingStructure` first. Only then may a separate `DemonstrativeUnfoldingSlice@Context` select one traversal through that admitted structure and name it as EntityOfConcern. Neither episteme is a `QualityImprovementLoopRecord`, performed Work, actual Transformation, or proof of improvement.
+
+#### E.23:4.2b - How the conditional detail supports the loop
+
+The names and schemas in 4.2 and the unfolding-structure block in 4.2a support the ordinary steps above; they do not define a second loop. Use them only when a receiving use must inspect exact record identity, evidence positions, independently admitted Work and result relations, guarded alternatives, or replayable structure. Otherwise keep the ordinary account and do not manufacture a record or structure merely to complete the schema.
+
+For a structured use, the complete result of the selected evaluation belongs to step 4 (including the complete E.21 result when E.21 is selected), proposal and Work separation to steps 5–7, before/after comparison to step 8, guarded continuation to step 9, and the replayable record to step 10. The central Work rule, direct result or change relation, and precision-restoration checks remain the same in both forms.
+
+#### E.23:4.3 - Stop, continue, and reopen
+
+Stop when the current object version meets the declared floor or improvement aim and no feasible non-dominated proposal remains worth its cost under the current use, comparison set, source state, and protected trade-offs. If the remaining proposal mainly makes a value easier to argue while adding apparatus or worsening use, affordability, locality, source preservation, or ecology, reject that proposal; continue searching for a substantive content improvement if the improvement aim is still open, and stop only with a by-value no-proposal disposition.
+
+Continue only when at least one predicted evaluation-result change states a scale-qualified change worth its cost and risk. Use `ExpectedEvaluationResultChange@Context` when the conditional account in §4.2a is needed.
+
+Switch method when the current method family is not changing the evaluated result, is too costly, or no longer fits the evaluation. Use `holdUntilInformationBasisSufficient` only with non-empty unfilled-position descriptions and the sufficiency condition that would make continuation admissible.
+
+A needed observation can prepare that continuation without itself changing the object under improvement. Identify the unresolved question, how the observation could change the next decision, and what information would be enough. For example, §4.4.1 can return to current-process observation before selecting an intervention. Keep that preparatory result distinct from an improvement pass and from evidence that quality improved.
+
+An all-`5`, all-exceptional, current-front-reaching, or current-front-improving result is neither necessary nor sufficient to stop. Use the practical gain, protected trade-offs and attainable cost in the preceding rule. A stopped loop can reopen when a new use, `Q` component, source anchor, `SoTA` front, comparison set, affordability boundary or worthwhile proposal changes that judgement. If the object still fails its required use and no repair is feasible, choose replacement, withdrawal or another admissible continuation; stopping work does not make that object adequate.
+
+Treat the five decision values as current continuation dispositions, not as Work states. When the admitted A.22 structure is used, a branch is usable only when its guarded continuation cites the exact current guard or constraint claim and the already-obtaining relation occurrences that make that alternative admissible. A stop or subject-assertion reconsideration is a boundary until an exact stronger predicate and current facts establish another relation. Naming A.15, E.22, G.11, G.5, or another subject pattern as a locator neither performs Work nor creates an object described there.
+
+#### E.23:4.4 - Method-family selection
+
+| Method family | Use when |
+|---|---|
+| `PDSAorPDCAFamily` | Learning quality, baseline comparison, measuring instruments, or standardize-then-repeat action matter for the improvement loop. |
+| Improvement Kata for work processes (§4.4.1) | A desired direction is meaningful, the next operating condition can be bounded, and the effective way to reach it needs to be learned from the process. Add coached practice through HCD.9:4.10 when developing the people applying this way is also a goal. |
+| `POOGIFamily` | The evaluation problem is throughput-shaped or constraint-shaped. |
+| `OODAFamily` | Orientation quality and feedback under changing conditions affect the evaluation. |
+| `RalphLikeGeneralAdaptiveFamily` | A broadly capable agent can improve the object through repeated specification, feedback, memory, and verification under `C.19.1` cost and risk discipline. |
+| `FixedPerformerObjectVersionUnderImprovementOptimizationFamily` | The performer or harness stays fixed while the object version is edited and re-evaluated. |
+| `NQDQualitySideImprovementFamily` | The evaluation supplies the `Q` side for a declared NQD and OEE comparison and loop changes seek a non-dominated change in evaluated `Q` coordinates. |
+| `SoTAReachAndMaintainFamily` | Reaching or maintaining an externally assigned front depends on composing several accepted source or practice anchors. |
+| `SpecializedObjectFamilyCycle` | A specialized method family fits a declared characteristic space and is BLP-compatible. |
+
+The selected family is justified by characteristic-space fit, the declared scale-qualified predicted evaluation-result changes, cost and risk, and protected trade-offs. Familiarity, automation, or current popularity is not enough.
+
+For `PDSAorPDCAFamily`, use the selected formulation. Deming's PDSA emphasizes study of a prediction; ASQ's PDCA also includes analysis and learning in Check. Distinguish maintaining work under an adequate standard, testing a change to it and organizing sustained use of the change. The relevant method supplies the operations needed by the improvement question.
+
+For `POOGIFamily`, distinguish selecting the system constraint, responding to a current buffer condition, changing buffer settings and organizing a transformation. The Cox–Boyd account connects Buffer Management, Five Focusing Steps and Change Question Sequence as distinct contributions. Their use does not impose a fixed number of control levels. Current buffer regulation remains a neighbouring operational method, not a compulsory step of every quality-improvement pass.
+
+Where recurring departures or changed conditions require more than current regulation, connect the selected inquiry to the change it can justify and to later performance that can test the change. A local improvement may require an agreement across organizations; tactical configuration may require reconsidering strategic assumptions; a proposed remedy may require inquiry into feedback and delayed effects. Library.Reference:6.5.3.2 explains these distinct extensions and their source conditions. Select the contribution needed by the improvement question, preserving the evaluation basis and the rights of affected participants.
+
+For `OODAFamily`, recover orientation, implicit guidance, explicit hypotheses and their tests through action. Common understanding and intent can support coordinated initiative under changing conditions. Preserve Boyd's own distinction between command/control and appreciation/leadership when relating these contributions to the general control account in C.43.
+
+If choosing the family requires clarification of the controlled subject, a changed goal, development of the performer or the organization needed for performance, use [Library.Reference:6.5](FPF-LIBRARY-REFERENCE.md#libraryreference65---compact-cycles-in-working-control-arrangements). It connects these family conditions to the subject methods and control arrangements that supply the missing contribution. An already adequate cycle can be used directly.
+
+##### E.23:4.4.1 - Improve a work process through target conditions and experiments
+
+Use this branch when a team must improve an actual process but cannot responsibly prescribe the whole path to the desired state. The working question is: **What should the process do next, what currently prevents that, and which observation or experiment can justify the next move?** Rother's Improvement Kata provides a way to answer it repeatedly. A useful local result can be a bounded target condition and an informative next step; it need not be a complete solution to the longer-term challenge.
+
+Choose an observable process and an attainable period of work. When people are learning the way, a small process with frequent, visible repetitions makes the connection between action and consequence easier to examine. Later applications can address harder or slower work. In a long-cycle process, an offline trial or simulation can provide earlier information, while the conditions that only real operation can establish remain to be checked there. Use an already adequate way directly when the receiving task needs no inquiry or practice.
+
+**Establish direction and study the current process.** State the challenge that makes this improvement worthwhile, the desired outcome and the qualities that must be protected. A direction may come from a larger organizational target, but the team still needs to understand its own process. A long-term direction is not a predetermined list of intermediate solutions.
+
+Start from an adequate observation of the actual process. Use current records where they answer the question, or obtain the missing evidence where the work happens. Follow the material, information or customer request through the relevant steps; identify how work arrives, how an output is completed and where waiting, rework or variation occurs. Compare recent outcome observations with the required performance. Then examine the operating pattern that could explain that difference. For repeated output, observations at a consistent completion point distinguish the interval between outputs from the time spent on an individual task. Retain unusual observations and the circumstances that may explain them. An average can conceal the interruption or variant that should change the next action.
+
+Use the analysis that the process requires. Where demand and available time govern output, derive the needed rate from those values. Where equipment is involved, distinguish unattended running, handling that delays the next cycle, and work that can occur in parallel. Where staffing capacity is the question, examine repeatable work content and variation before treating a simplified capacity estimate as available capacity. For office or project work, trace actual cases, their information dependencies and delays. These distinctions select a useful next question; they do not impose one manufacturing worksheet on every process. Initial observations can be sufficient to choose a step even while other facts remain unknown. Refresh them after intervening changes.
+
+**Construct the next target condition.** Combine a near achieve-by date, the outcome sought within that scope, and the operating attributes expected to produce it. For example, a target might concern how complete inputs become available, how often an output is completed, or how work passes between two operations. Keep safety, correctness and other protected qualities explicit. The target describes a desired operating state; buying software or instructing operators describes a possible means of reaching it.
+
+Derive this target from the current observations and the direction. Choose enough stretch to require useful learning, with a horizon and scope in which the team can act and see consequences. A wider ambition may first require a smaller target. Keep the operating attributes already adequate and leave genuinely unknown details unresolved rather than filling a form with invented knowledge. When a missing fact prevents even a meaningful target, obtain that fact first. The next target after this one will depend on what is learned; it need not be fixed now.
+
+**Select an obstacle and the boundary of present knowledge.** Ask what observed condition prevents this target. A current queue, an inconsistent input or an unexplained variation can be an obstacle. “We have not installed our preferred solution” has not yet identified one. Describe what that solution would change and check whether the corresponding problem is present. An acknowledged lack of knowledge can itself determine the first step.
+
+Keep a provisional list when several possible impediments would otherwise be lost, and select one relevant, manageable obstacle for the next investigation. The list is not a commitment to remove every item. Later observations can show that an item was mistaken, has disappeared or no longer matters to the target. A beginner may learn from a tractable obstacle; selecting the largest one is not a universal prerequisite.
+
+**Choose the next step from what is not yet known.** Three useful choices have different results:
+
+- **Observe the process without changing it** when the current condition or the supposed obstacle is insufficiently known. State what the observation should distinguish, where to look and what facts to bring back. An expectation about what will be seen helps expose assumptions; it need not be a fabricated numerical effect prediction.
+- **Try a bounded exploratory change** when a small, permissible perturbation can reveal how the process responds. Predict the response as far as the present knowledge permits and identify what remains uncertain. Protect the people, product and continuing work if the prediction fails.
+- **Test a particular explanation** when the proposed causal relationship is clear enough to discriminate. State the predicted effect, the observations and comparison that could support or challenge it, and the conditions needed for that inference.
+
+**Match the comparison to the claim.** To learn how a component affects performance, arrange variation that distinguishes its contribution from other changes. When components may interact, compare the relevant combinations: the effect of one change may depend on whether another is present. A qualified factorial design can support those distinctions.
+
+When the decision concerns adopting a complete new way of working, compare that way with the available alternative under comparable receiving conditions; the warranted conclusion concerns their overall difference. A comparison of whole ways does not by itself identify their components' separate effects. The subject's experimental method determines allocation, replication, measurement and analysis. Carry changes in inputs, assistance or operating conditions into that design or restrict the resulting claim.
+
+**Choose the size and timing of the next contribution.** Select the least burdensome sufficient action or coordinated set of actions for the decision, including observation, analysis or preparation where needed. One obstacle may require several factors or several experiments to be considered together. When the experimental arrangement remains unsettled, compare feasible alternatives, such as a single trial, a planned batch or an adaptive sequence, by the information they can supply, their full preparation and execution burden, delay and risk.
+
+With long feedback, a batch can examine useful combinations in one waiting period; an adaptive sequence can justify additional waiting when an earlier result can usefully change a later experiment. A planned sequence may also need preparation whose value appears only in the later comparison. C.40:4.7 supplies the related choice of how to search and compare candidate ways; the relevant domain method supplies the experiment itself.
+
+Before acting, agree the intended action or set, the expected result or learning, how it will be observed, the limits on harm and the point at which useful information should be available. A short trial is useful only if the process has had time and opportunity to produce the relevant observation. Involve participants whose knowledge, authority, consent or own practice is needed for this step. If the commission asks for a participant’s own observation or attempt, obtain it on those terms. A coach can help the learner design this contribution while leaving the learner's needed judgement observable.
+
+**Compare and decide what follows.** After the step, distinguish the observed facts from the explanation drawn from them. Compare them with the expectation stated before acting. The result may support the explanation, contradict it, partly fit it or leave the question unresolved. Use the difference to update the current condition and choose what now needs to be learned or changed. A successful prediction can also provide useful knowledge. Rother uses experimentation broadly for this learning sequence; an observation or exploratory trial does not acquire the warrant of a controlled causal test by that name.
+
+Retain a useful change only within the conditions its evidence supports. Before sustained use, check the protected qualities, the affected process as a whole and the operating conditions under which the change must continue to work. A successful trial and a stable working arrangement are different results. Return to §4.3 for the justified improvement continuation or stop; observation undertaken to fill a missing basis retains its preparatory status. Keep an adequate current arrangement when another change has no worthwhile contribution.
+
+When the target is achieved or its agreed date arrives, compare the result with the original target and review what the process and the participants have learned. A missed target remains a missed target for that interval. Decide the next target from the resulting current condition and direction. If demand, safety, scope or the larger purpose has materially changed, reconsider the target and its grounds; do not preserve an obsolete target merely to keep a routine going or rewrite the old result as success. HCD.9:4.10 supplies the separate review of the learner's reasoning and the coach's help.
+
+**Worked example — a contract-entry bottleneck.** This constructed example adapts the reasoning difficulty in the Practice Guide's sales case; its times and subsequent trials are illustrative, not measurements reported by Rother.
+
+A team wants an ordinary contract completed within 20 minutes. Older observations suggest 31–39 minutes overall, including 10–14 minutes entering data. The learner proposes automating entry. The coach asks when those observations were made and what now consumes the entry time. Because the available observations predate a change to the input form, the next useful step is to observe current contracts, separate typing from lookup and correction, and bring back the sequence and times. The team does not yet have a justified automation proposal.
+
+Current observations of the selected ordinary variant show 11–13 minutes of entry, including three to five minutes repeatedly searching for approved item codes. The team agrees a near target: by Friday, entry for this variant should take at most eight minutes, with verified inputs available when entry starts, no invalid codes and no added delay elsewhere. The 20-minute overall challenge remains open. The desired input condition does not prescribe whether its means should be software, a changed handover or another arrangement.
+
+The learner now predicts that a view of the existing approved code source, available at entry, will remove repeated lookup without adding a separate preparation task. A safe offline comparison uses matched saved contracts, keeps their content and correctness checks comparable, and alternates which procedure is tried first. This helps distinguish the changed lookup procedure from simple familiarity with a particular contract. Both code correctness and time are observed. In the constructed result, entry takes seven to eight minutes and the codes remain correct for the tested variant. That is a reason to examine a bounded supervised application and the whole-process consequences. It is not proof that every contract can now be completed within 20 minutes. Representative live work and maintained access still determine whether the change can become the ordinary arrangement.
+
+The same contract work can pose a different experimental question. Suppose the proposed route changes both the input handover and the code view. If the team needs to understand whether the changes work separately or together, it needs observations that distinguish the four combinations, with the assignment of contracts, repeated observations and analysis chosen to support that inference. If it only needs to choose between the complete new route and the current route, compare those two arrangements for correctness, completion time and total work. That second comparison can support the route choice without identifying which component caused the difference.
+
+**A condition that changes the next move.** A special contract needs a customer choice before an item code can be approved. A faster lookup cannot supply that missing decision. If this contract type is now required, the team first establishes when and by whom the choice can be obtained, and revisits the input handover or target scope. It preserves the demonstrated benefit for the ordinary variant without claiming the broader target. If the customer response time makes Friday's broader target infeasible, that fact changes the target decision; it is not a reason to keep running identical lookup experiments.
+
+The process and coaching sequence is developed from Mike Rother's *The Toyota Kata Practice Guide*, the 2018 electronic edition, Chapters 5–9 and 11–12. It supplies current-condition analysis, target-condition construction and learning at the boundary of knowledge. The experimental distinctions use the NIST/SEMATECH handbook's [interaction](https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm), [factorial-design](https://www.itl.nist.gov/div898/handbook/pri/section3/pri3331.htm) and [randomized-comparison](https://www.itl.nist.gov/div898/handbook/pri/section3/pri331.htm) explanations. Treating a complete way as the compared alternative is the application made here. [Huan, Jagalur and Marzouk, revised 2026, §§5 and 6.3](https://arxiv.org/html/2407.16212v2) distinguish batch and adaptive experimental design and its modeling and computational demands; model-based experimental-design optimisation requires a suitable model and enough expected benefit to justify its computation. The contract examples are constructed applications. Rother supplies a practice prescription and teaching cases; the experimental-design sources justify comparisons under their stated model conditions.
+
+#### E.23:4.5 - Operation-family selection
+
+An operation family is selected only when the loop account names:
+
+1. one scale-qualified predicted evaluation-result change;
+2. failure mode addressed;
+3. cost or risk reason;
+4. protected trade-offs;
+5. stop or removal condition.
+
+Typical operation families are specification articulation, task decomposition, context refresh with carry-forward evidence, failure-context retry, verification against specification, memory or distillation, external critic or co-regulation, proposal portfolio use, search breadth or variants, bounded object-change budget, held-out evaluation, rejected-change memory, optimizer-memory separation, source-anchor contribution assignment, agent-tool-interface hardening, and task-family adaptation signature. They remain selectable only for the loop that justifies them.
+
+#### E.23:4.6 - Cost and BLP discipline
+
+Use `C.19.1` when the decision relies on a scale advantage or an adopted preference for general methods. Establish the advantage for the intended tasks and resource settings, or apply the preference under its stated conditions. Compare material resources, tools and instruments, adaptation attempts, skilled attention, rework or delay, risk exposure, and avoided loss on their admitted scales. Keep the components separate. Establish which options satisfy the binding conditions for the intended result. Exclude an option on grounds of dominance only if an eligible rival dominates it under the governing comparison. Use the declared project policy to choose or hold among the remaining alternatives.
+
+Net-cost arithmetic is permitted only after every term has been converted to one declared unit through an admissible conversion whose basis, uncertainty, and scope remain visible. Until then, avoided loss is a separate project estimate rather than a quantity subtracted from concrete burden. A justified avoided loss can still make an expensive loop preferable. For a simple object, a direct edit or adjustment, small repair, lower-cost performer, specialized cycle, or one-shot evaluation can remain the better option.
+
+Choose harness improvement when a named defect in framing, tools, memory, verification or stopping causes avoidable retry and repairing it compares favourably with direct object repair or another available method. Apply `C.11.DUA` to preparation, recurring use, transition, independent judgement, maintenance and displaced useful work. Leave unavailable cost evidence unknown; a larger harness is not itself a gain.
+
+#### E.23:4.7 - Source-composed, OEE, and NQD improvement
+
+Accepted `SoTA` is the working external front only when assigned by the object-under-improvement evaluation, accepted source-use decision, or declared comparison set. `E.23` can govern a loop that reaches, maintains, or improves relative to that front; it does not self-assign `SoTA`.
+
+When an evaluation-result change depends on source use, source currentness, or a dated external front, the loop record cites the exact accepted source contribution and bounded use, including a `G.2` pack result when that route was used, or the relevant `G.11` currentness result, with the edition or date needed for replay. `E.23` carries that reference; it does not make the source-use or currentness decision.
+
+When several source anchors are used, retain what each accepted decision permits the practitioner to take from its source and how that content enters the result. If a source changes, follow those connections to the affected conclusion. A conclusion with independently sufficient grounds can stand even while a particular attribution remains unresolved. If the improvement depends on their combined use, construct the needed connection under the subject Method; for framework Methods, use C.39 and E.4.CM. Preserve independently usable contributions when no composite Method is needed. Relate the changed result claim to those decisions and contributions and re-evaluate the changed object version. Use `SourceComposedResultClaim` within a separately constituted result episteme when the receiving use needs that account.
+
+For NQD and OEE, use `E.23` to change one object version or candidate and re-evaluate it on declared `Q` coordinates. Use `C.17` for novelty, diversity, descriptors, and distances, `C.18` for archive and front insertion, `C.19` for pool policy, `G.5` for selected-set result declaration, `G.9` for parity, and `G.11` for currentness and refresh. When audience availability is current, use `E.17` for a source-backed publication face and return to source and `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability.
+
+### E.23:5 - Archetypal Grounding
+
+**Working rule.** Name the object version and evaluation, make one bounded change, and re-evaluate the changed object before claiming improvement. Identify dated improvement Work only when that occurrence is asserted. Keep proposals, performed Work, the changed object or Transformation, the later evaluation, and its returned result distinct.
+
+**Agent harness improvement from a loop-engineering request.** A user asks to improve a local DPF seed. The record names that seed version as the object under improvement, selects E.4.DPF.DA or E.21 for evaluation, and states the aim: make the seed usable for local first entry without public-Core claims.
+The loop may change only that seed or another declared evaluation or harness slice. Prompts, adversarial examples, and harness checks enter only when the record states the expected evaluation change and their removal or stop condition. Selection makes them proposals. Each actual harness run or seed edit is separate Work governed by the central §4 rule; returned values, durable results, changed versions, and Transformations stay separate and use their declared bindings or relations.
+
+Use the smallest sufficient source route in E.4.DPF:4 for the seed's needed source contribution, using G.2 only for a broad, refreshable CG-Frame pack. When the seed lacks the needed way or its usable explanation, develop that contribution through C.39 and E.4.CM before allocating pattern text. Carry the resulting contribution and limits back to the seed. Use G.11 for refresh, G.9 for parity, C.18 or C.19 for retained variants, and G.5 for selected-set results. Use E.17 and E.24.PUB for publication, and E.4.PFAD or E.4.PFR for their respective claims. A change outside the declared slice opens that neighboring work; it does not enlarge one E.23 loop without a new boundary.
+
+**Affordable floor evaluation.** E.22 resolves the evaluation question if needed; the evaluator applies E.21 to every coordinate and returns the result through the declared application binding or result relation. If that evaluation is recorded as dated Work, the central §4 rule applies. If the result is admissible and no improvement aim was requested, E.23 stays closed. Any admission, refresh, landing, or release claim still uses its own E.19 or release gate; the E.21 result is quality evidence, not the gate.
+
+**Pattern exceptional improvement.** A pattern already passes the declared floor. An additional worked case could extend its coverage, or a clearer account of dependent uses could make source refresh more replayable. Use E.22 when this further improvement aim needs framing. Selecting a proposal does not perform it. Add the useful worked case or refresh the source-bound rule, identify the repair pass as Work only if that dated occurrence is asserted, and re-evaluate the changed pattern through a later E.21 pass with its own result. Check what became worse. Stop at `4` when no worthwhile content improvement remains under the declared use; do not add apparatus merely to defend all-`5`.
+
+**Physical prototype improvement.** The object is `PumpAssembly@Prototype-3`. Its evaluation declaration states any evaluator condition that changes result admissibility and keeps the vibration evaluation pattern and Method, Q-Bundle and characteristic-space descriptions, expected calibrated evidence, and result form distinct. The question frame binds those values to the engineering decision that will consume the result.
+
+A test-bench measures Prototype-3 vibration. If this evaluation is asserted as dated Work, the central §4 rule applies. Its returned vibration value uses the evaluation's binding or result relation; any durable result claim is a separate episteme. E.22 then proposes an impeller-geometry change while protecting efficiency and manufacturability. The proposal is not performance.
+
+Machining and assembly produce Prototype-4 through separately identified Work. Link them to the changed version or Transformation only through an obtaining A.6.1 binding, Work-to-result relation, Work-to-change relation, or applicable A.15.PROD local claim. A later vibration evaluation uses the same characteristic space and evidence basis before any measured-improvement claim obtains; each asserted Work occurrence follows the central §4 rule.
+
+**Three proposals remain three evaluated alternatives.** Under the same evaluation use, quality model, and expected evidence basis, E.22 can return three `CandidateImprovementProposalRow@Context` values: change impeller geometry, change bearing-support stiffness, and add vibration isolation. The `QualityImprovementLoopRecord` cites all three separately, without treating any as performed. Each has its own `ExpectedEvaluationResultChange@Context` for the pump-assembly version and keeps protected trade-offs such as efficiency, mass, manufacturability, and service access separate. If comparable operating-point measurements are missing, the actual `LoopEvaluationEvidenceBasis@Context` names that gap and `holdUntilInformationBasisSufficient` states the comparability condition. A later pass may select only proposals still worth their cost and risk; actual improvement begins with separately identified Work and an obtaining result or change basis.
+
+**DRR improvement.** A `DRR` needs drafting adequacy for authoring across several selected pattern hosts. Use the coordinates supplied by `E.9.DA`, return row-atomic proposals, repair the decision, and re-evaluate the changed `DRR` through a separate E.9.DA pass and result. Identify each repair or evaluation as dated Work only when that occurrence is asserted, using the central §4 rule. The improved object is still a decision record, not prewritten pattern prose.
+
+**NQD quality-side improvement.** A generated candidate has declared `Q` components and a comparison set. An `E.22` application returns proposal rows. Use `E.23` to organize candidate changes and later re-evaluation of `Q`; apply the central §4 Work rule only to performed passes. Use the direct definitions and tests for archive or front insertion, selected-set result declaration, publication, parity, and refresh. None is a quality-loop decision.
+
+#### E.23:5.1 - Improve the way further improvements are obtained
+
+The following constructed cases concern a way of improving work. They show how to obtain and use a changed way; they are not evidence that a particular training intervention succeeds.
+
+**A training organization develops its preparation of facilitators.** Its participants can repeat a worked solution but keep using it after a decisive condition changes. The current preparation gives facilitators examples to explain. A proposed preparation instead teaches them to construct pairs of cases: retain the apparent task, change one condition that determines the appropriate action, and explain why the answer must change. The object being improved is this preparation method and its usable description. The facilitators, methodologist and tools are its actual means of application; stages in their reasoning are not thereby parts of a person under `A.12`.
+
+Begin with one consequential failure. A solution is acceptable only when its entire error interval lies inside a tolerance. An exercise that compares only the point estimate teaches the wrong decision. The first facilitator repairs the exercise and the rule for constructing exercises: recover the condition that makes the action appropriate, retain its basis in the explanation, and build a contrast in which losing that condition changes the answer. `C.40:4.7` supplies the comparison of obtaining ways, and `C.40:4.11` supplies their further development from retained material. Preserve the previous preparation, its useful cases and the reasons for the change; a less successful variant may still contain a useful operation without becoming the selected preparation.
+
+Try the old and proposed preparation on suitably comparable work under a declared allowance. Include case construction, tools, the methodologist's help, practice, assessment, correction and subsequent use in the cost. Judge the exercises' validity and what participants do on a fresh case, including earlier valid uses that must survive. If repeated grading itself changes which answers pass, apply §4.1.1 to the unchanged answers before attributing those transitions to learning. The comparison of human learning still needs its own basis. Use enough independent judgement for the decision; extra generated exercises do not create additional assessment capacity.
+
+A better exercise is the first result. A different result occurs when the second facilitator **uses the changed preparation to obtain the next improvement in that preparation**. For example, the second facilitator applies its condition-and-contrast construction to a new failure, discovers that it omitted how to obtain the condition's basis, and changes the preparation so the next facilitator can do that work. Preserve the received construction, the new case, the reasoning behind the change and the resulting preparation. An instruction to make such a change is only a proposal. If the original methodologist still does all the construction, the result demonstrates a supported arrangement, not the successor's claimed independent operation. Assistance can remain part of the selected arrangement when that is the useful result.
+
+**A changed condition opens a different question.** The next project depends on who has authority to make a decision, rather than on a numerical error bound. Substituting the word *authority* for a number is insufficient. Obtain the applicable basis for the decision right, determine the action permitted when that basis holds and what to do when it is absent, then construct cases that require the participant to use that distinction. Training does not create a missing right. `C.40.CD` develops this problem and the way of solving it together, retaining the original need to prepare useful facilitators.
+
+Before calling this an expansion of possibilities, identify what the earlier way could obtain. If it already supported constructing and justifying cases about any relevant condition, the new example may be ordinary adaptation. If obtaining and using a non-numerical decision basis required a previously unavailable operation, demonstrate the work that the changed way now makes feasible. Use `C.18:4.3a` for that stronger comparison. A new project, a novel exercise or a higher score alone does not establish an expanded space. Better means may enable harder work that takes longer; acceleration is not required.
+
+**Make continuation possible for the next participant.** Use `C.36.RP:4.3–4.6` to decide whether the recipient needs to execute, adapt or develop the preparation. For development, give access to the construction, its reasons and conditions, relevant cases and the means or assistance for obtaining a missing contribution. For a handover of the means, establish receipt and working access to the construction and the help agreed. To establish that the successor actually used it to improve a later preparation, follow their contribution into that work under the support then available. If a methodologist leaves, a surviving document may no longer be sufficient: recover the missing support or revise the arrangement before relying on the old success.
+
+An independent participant outside the organization can continue this work without becoming its component. If the question now concerns transmission, retention or change across a cultural population, use `C.36`; count actual receiving and developing episodes for the declared question rather than treating popularity as the result. Changing those transmission conditions is itself a proposal to test.
+
+**A person improves a way of learning.** An engineer has 90 minutes of personal practice and 15 minutes of mentor help each week. Familiar solutions are available, but changed constraints are missed. Instead of another rereading, the engineer retains a first unaided answer, compares it with the governing condition and a contrast, practices the missing operation, and tests a fresh case. To examine improvement of the learning method, follow its next use: can the engineer derive a useful learning question from a new work episode, select suitable practice and use the result for the following choice? Include help and the whole practice cycle in the allowance. One correct subject answer does not settle this question. If restored access to current data removes the difficulty without training, use the capability-access distinction in `E.23.CAE` and retain the adequate learning method. Developing a person's capability, when separately selected, uses `E.23.CDI` and the relevant human-development practice; the person cannot be reset to an earlier state for comparison.
+
+**An AI system provides the same distinction with different means.** A fixed external author may repeatedly improve an agent's code without using the resulting agent as the author of the next improvement. To test that latter claim, place the candidate in the improving function and observe the next bounded development work under comparable resources and evaluation. A copied software version can preserve a starting basis; it does not justify an analogous rollback claim about a human or organization.
+
+Return the observations to the selected question: what work improved, what changed in the way of improving, which changed means were reused, and what subsequent development became better or newly feasible at what cost. Keep each supported result within its conditions. Open a new E.23 frame when the object or evaluation question changes; use §4.1a when revising the evaluation. Stop additional method development when the available way is sufficient and a further change is not worth its burden.
+
+### E.23:6 - Bias-Annotation
+
+This pattern biases FPF toward adaptive improvement with explicit re-evaluation. The bias is useful because many objects improve only through feedback and revision.
+
+The bias is bounded. One direct evaluation can close without a loop. Repetition is justified only by a scale-qualified predicted evaluation-result change and acceptable cost and risk.
+
+**Scope: limited.** The pattern covers repeated improvement of one declared object version under one rerunnable evaluation. It is not a universal account of change, learning, capability development, cultural evolution, publication, release, or project authorization; use the subject pattern for those claims.
+
+| Lens | Declared bias and check |
+|---|---|
+| **Gov** | Favors an explicit evaluation, protected trade-offs, and a local stop or switch condition. Keep evaluation evidence separate from the decision, gate, publication, or release that may later use it. |
+| **Arch** | Favors one bounded object-under-improvement loop with named exits to specialized Methods and neighboring patterns. Do not let the loop absorb capability development, cultural evolution, DPF authoring, archive, selection, parity, or refresh architecture. |
+| **Onto-Epist** | Favors keeping a proposal, selected continuation, performed Work, changed object or Transformation, later evaluation, evidence, and result episteme distinct. Completion or a better score alone establishes none of the neighboring claims. |
+| **Prag** | Favors rerunnable evidence and non-dominated improvement under cost, risk, and protected qualities. For a cheap one-pass question, a direct evaluation is preferable to maintaining a loop. |
+| **Did** | Favors an ordinary first move and unlike worked cases before formal loop records. Loop language can invite readers to mistake a visible cycle for enduring Work or context, so the grounding and anti-patterns show the distinctions in use. |
+
+### E.23:7 - Conformance Checklist
+
+| Check | Passing condition |
+|---|---|
+| `CC-E23-1` | Name the exact object version, its evaluation and the settled evaluation question before claiming a changed evaluation result. Use `QualityEvaluationQuestionFrame` and `QualityEvaluationUseDeclaration` when the receiving use needs their declarations. |
+| `CC-E23-2` | Reuse a question only while its object version, selected characteristic space, predicate or comparator, ClaimScope, result-consuming work or decision, purpose, qualification window, and any grounded non-use boundary remain applicable. Resolve missing or changed bindings through E.22; a separate frame is conditional on its receiving use, not on repetition alone. |
+| `CC-E23-3` | Represent returned repair possibilities as row-atomic E.22 findings or proposal rows with closure tests; pair proposals selected for the next pass with scale-qualified predicted evaluation-result changes, using `ExpectedEvaluationResultChange@Context` when the conditional §4.2a account is needed. A grouped memory summary does not discharge skipped rows, and proposal selection does not establish performance. |
+| `CC-E23-4` | For each evaluation or improvement pass asserted as `U.Work`, establish the A.13 basis of the performer at the scale claimed, including the grounds for each personal contribution actually attributed, then use A.15.1 to identify the occurrence, time, Method, and containing System independently. The obtaining A.13 assignment remains part of actual-performer admission. Add separate A.2.1 assignment-occurrence and F.6 references when the account expressly represents precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work intact, subject to the premise-recheck rule in section 4. Then name the evaluation application and result binding or direct result or change relation, plus any separate result episteme. Re-evaluate the changed object before claiming coordinate, status, `Q`, or front-relation change. |
+| `CC-E23-5` | Record what became worse and protected trade-offs. |
+| `CC-E23-6` | Continue only when a scale-qualified expected evaluation-result change and the cost and risk account support another pass. |
+| `CC-E23-7` | Decide a local stop from the achieved aim, protected trade-offs and absence of a worthwhile feasible improvement under §4.3. All-`5`, exceptional or front-reaching results neither require nor suffice for that decision. |
+| `CC-E23-7a` | Do not treat `5`, all-`5`, or `5-defensible` as a repair target. Repair below-floor results first. Exceptional-improvement work proceeds through non-dominated proposal rows that name the expected substantive content change, protected trade-offs, and cost and risk. A no-proposal or stay-at-current-value disposition is admitted only when it names the checked evaluation evidence basis, using `LoopEvaluationEvidenceBasis@Context` when the conditional structured account is needed, and explains why every plausible content improvement is dominated, unavailable, or outside the declared scope. Reject changes that add guards, relation catalogues, evidence theatre, or quality proof while reducing use, affordability, locality, or ecology. |
+| `CC-E23-8` | When a neighboring claim appears during a loop, name the live claim and its subject pattern before continuing. That subject pattern still governs the claim when its object version becomes the object under improvement. E.23 organizes the improvement; it does not acquire the subject pattern's authority. |
+| `CC-E23-8a` | For a precision-restoration defect, apply F.19 as guidance and open a subject pattern only for unresolved FPF-specific meaning; claim Method or MethodDescription only after A.3.1 and A.3.2 admit it. Apply `CC-E23-4` only when actual repair Work is asserted. Consume E.21's compact `PrecisionRestorationProfile` when that evaluation is active. Require one bounded `KindRestorationCheck` when the changed expression can alter the object, kind, relation, slot or use position, claim kind, admissible use, or scope; otherwise F.19's local revalidation completes the ordinary repair. |
+| `CC-E23-9` | Apply F.19 to wording introduced or repaired by the loop; use E.10 cues and a subject pattern only for an unresolved FPF-specific name, kind, claim or use. |
+| `CC-E23-10` | Preserve the named evaluation's evidence basis, result-row shape, short-rationale rule, required result summaries, and coordinate-specific payloads in every re-evaluation. For E.21, consume the compact `PrecisionRestorationProfile` under E.21:4.3a. |
+| `CC-E23-11` | If a practitioner entry phrase such as "loop engineering", "agent loop", or "harness loop" appears, lower it to object version plus object-under-improvement evaluation before opening `E.23`, or name the direct neighboring subject pattern and stop the `E.23` overread. |
+| `CC-E23-12` | In agent or harness cases, state which slice the loop may change: the target object version, the evaluation, or the harness object. Any other slice becomes neighboring work under its own subject pattern, not implicit `E.23` scope. |
+| `CC-E23-13` | Keep the selected proposal, actual improvement Work governed by `CC-E23-4`, its result or change relation, changed object or Transformation, later evaluation pass, and result episteme distinct. When a required relation has no governor, retain those objects and the blocker; do not mint a generic Work-result relation. |
+| `CC-E23-14` | When §4.2a's receiving-use condition holds, represent current alternatives, exact guards, selected obtaining relations, selected continuation, stop, and subject-assertion reconsideration conditions in one admitted A.22 unfolding structure. When transformation-flow membership is current, E.18/E.18.3 recognizes that same selected `U.Structure`; do not mint a parallel loop object. A visible cycle, record, structure, value or branch can indicate a continuation. A decision may authorize a pass under the governing terms. Establish the effective decision for permission and the actual Work for performance. |
+| `CC-E23-15` | A low value, finding, floor miss, or improvement aim does not establish an actual Problem. Any actual Problem used by the loop resolves to one current C.22.PFR occurrence with its direct participants and temporal identity. |
+
+### E.23:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | Repair |
+|---|---|
+| **Checklist closed, quality improved.** Discharge count replaces re-evaluation. | Re-evaluate the changed object and apply `CC-E23-4` when dated Work is asserted. |
+| **Loop result without evaluation form.** The loop says the object improved but retains no evidence in the declared evaluation form. | Restore that result form and evidence basis, then apply `CC-E23-4` to any dated Work claim. |
+| **Agentic retry as method law.** Repetition continues without a scale-qualified predicted evaluation-result change. | State a scale-qualified predicted evaluation-result change, cost and risk, trade-offs, and a stop or switch condition. |
+| **Operation-family creep.** Verification, memory, supervision, or search is added everywhere. | Keep only operations that can change the evaluation result enough to justify cost. |
+| **Goodharted pass.** Visible values rise while protected qualities worsen, or a non-`5` value is treated as a defect to be fixed by more apparatus. | Use trade-off inspection; apply `E.13` when the visible value is replacing the intended value; reject, delete, split, relocate, or hold dominated changes; continue searching for substantive content improvement when the improvement aim is still open; record `stay at current value` only when the checked evaluation evidence basis shows that no non-dominated content improvement remains. |
+| **Lexical substitution closure.** A trigger word disappears, but the replacement narrows, widens, or changes the object kind; for example a graph-shaped method or workflow cue becomes a work sequence without a selected ontology decision. | Reopen the row, compare the pre-repair and post-repair meaning through F.19, using E.10, F.18 or the subject pattern for an unresolved kind or name, and leave the repair blocking if the kind cannot be preserved or explicitly changed by accepted decision. |
+| **Maturity-ceiling stop.** All-`5` is treated as an automatic stop or permanent end of development. | Apply the gain, protected-quality and cost test in §4.3; state the reason for stopping and what could reopen it. |
+| **SoTA citation as self-assignment.** Sources are cited as proof of frontier quality. | State source contributions and re-evaluate the composed result. |
+| **Loop engineering as ontology.** A fashionable source phrase is treated as a new Core kind or as proof that all repeated activity is one improvement loop. | Use the phrase only as an entry cue; recover object version and evaluation, or use its subject pattern for the live claim. Common exits are work, gates, evolutionary retention and publication, source use, refresh, transformation-flow, and DPF subject patterns. |
+| **Proposal as performance.** A selected proposal or `continue` decision is treated as if the repair happened. | Apply `CC-E23-13`: keep selection epistemic until separate Work and an obtaining result or change relation exist. |
+| **Cycle as Work or context.** A record, dashboard, retry label, or visible arrow cycle is treated as enduring Work or ambient context. | Apply `CC-E23-14`: recover the conditional structure only when needed, and identify each asserted performed pass separately. |
+| **Finding as actual Problem.** A low coordinate, floor miss, or loop-entry need is treated as a Problem occurrence. | Keep the finding epistemic; cite C.22.PFR only when one actual condition and one criterion-applicability occurrence make the temporally identified `ProblematicForRelation` obtain. |
+
+### E.23:9 - Consequences
+
+| Consequence | Benefit | Cost |
+|---|---|---|
+| Repeated improvement follows one explicit improvement method and, when §4.2a is needed, one current unfolding structure, while each performed pass retains its own dated Work identity and attribution under `CC-E23-4`. | FPF no longer relies on hidden authoring habits or one fictitious enduring loop occurrence. | A complete loop record names its object, evaluation, structure, independently identified Work and result routes, and boundaries. |
+| Row discharge is separated from evaluated quality change. | Improvement claims become replayable. | The claim remains inadmissible until a separate evaluation of the changed object supplies its result; identify dated Work only when the account asserts it. |
+| General and specialized loops are comparable. | BLP can be applied without craft folklore. | Comparison is admitted with explicit cost, risk, and characteristic-space fit. |
+| Exceptional stop remains local. | All-`5` or front-reaching closure no longer freezes future development. | The closure record includes its reopen conditions. |
+
+### E.23:10 - Rationale
+
+The shared method is to select a proposed improvement, perform it, connect any returned value or changed object through its direct relation or A.6.1 binding, then re-evaluate through a separate pass and result. `CC-E23-4` supplies the dated-Work account whenever either performed pass is asserted as Work. Check trade-offs and cost, then stop, continue, switch method, open a new frame, or hold.
+
+When §4.2a is needed, A.22 carries the guarded alternatives, selected continuation, stop, and returns; when transformation-flow membership is independently current, E.18 and E.18.3 recognize that selected structure rather than a second loop object. Classical improvement cycles, agentic loops, fixed-performer optimization, MCDA, Goodhart, and OEE and NQD lines contribute useful operations and boundaries, but they do not replace this method or turn the cycle into enduring Work or context.
+
+### E.23:11 - SoTA-Echoing
+
+`SoTA` here means the current best-known problem-solving practice for the stated question, not the newest, most official, or most familiar source. Comparisons are qualified as of 2026-08-19 unless a row states its own qualification date. Lineage, bounded current research, internal governing dependencies, and rejected transfers are named as such.
+
+| Practice question | Exact source and status | Selected payload and limit | Source-use decision, receiving locus, qualification, and reopen |
+|---|---|---|---|
+| What must a repeated improvement pass expose so that it produces learning rather than merely naming a cycle? | Gerald Langley et al., *The Improvement Guide*, 2nd ed. (2009), retained Model-for-Improvement lineage; Michael Taylor et al., *Systematic review of the application of the plan-do-study-act method to improve quality in healthcare*, *BMJ Quality & Safety* 23 (2014), DOI 10.1136/bmjqs-2013-001862; Julie Reed and Alan Card, *The problem with Plan-Do-Study-Act cycles*, *BMJ Quality & Safety* 25 (2016), DOI 10.1136/bmjqs-2015-005076; D. Royce Sadler, *Formative assessment and the design of instructional systems*, *Instructional Science* 18 (1989), DOI 10.1007/BF00117714; John Hattie and Helen Timperley, *The Power of Feedback*, *Review of Educational Research* 77(1) (2007), DOI 10.3102/003465430298487. The last two are retained formative-feedback lineage. | The sources contribute aim, explicit measures, prediction or proposal, tested change, comparison with the prior result, learning, and the connection among desired condition, current condition, and next move. Their healthcare and education evidence establishes neither a universal lifecycle nor FPF ontology or improvement. | **Adapt as lineage — reason:** the common learning structure changes the E.23 action, while the named domain methods do not dominate current cross-domain practice. **Receiving loci:** E.23:4.1 steps 1, 3, 7–10; **Affordable floor evaluation**; **Pattern exceptional improvement**. **Qualification/currentness:** retained for this structure, not as present-front authority. **Reopen:** comparative evidence overturns the learning structure, or E.23 changes its proposal, re-evaluation, or stop action. |
+| When does a specialized improvement-cycle family fit better than a general adaptive loop? | Theory of Constraints Institute, *Five Focusing Steps* (`https://www.tocinstitute.org/five-focusing-steps.html`), living institutional explanation of POOGI; John R. Boyd, *The Essence of Winning and Losing* (1996 briefing), retained OODA lineage. | POOGI contributes constraint selection, throughput-shaped improvement, and attention to inertia after a constraint shifts. OODA contributes orientation and feedback under changing external conditions. Neither source makes every quality problem a constraint or makes loop speed, cadence, or action volume a quality result. | **Adapt as lineage — reason:** each branch supplies a useful selection discriminator without supplying a universal method. **Receiving loci:** `POOGIFamily` and `OODAFamily` in E.23:4.4. **Qualification/currentness:** living explanation and historical lineage, not current SoTA for all improvement. **Reopen:** either family is used outside its stated discriminator, or current comparative practice supplies a better branch at comparable effort. |
+| Which repeated-agent and harness mechanisms warrant bounded use rather than one generic “agent loop”? | Thoughtworks Technology Radar Vol. 34, *Ralph loop* (2026-04-15, `Assess`), current external-technique signal; Ralph CLI, *Ralph loop* (`https://ralph-cli.dev/docs/core-concepts/ralph-loop/`), and Wiggum.dev, *The Loop* (`https://wiggum.dev/concepts/the-loop/`), implementation/rationale sources; Noah Shinn et al., *Reflexion* (arXiv:2303.11366), Aman Madaan et al., *Self-Refine* (arXiv:2303.17651), Shunyu Yao et al., *ReAct* (arXiv:2210.03629), Andy Zhou et al., *LATS* (arXiv:2310.04406), and John Yang et al., *SWE-agent* (arXiv:2405.15793), retained stepping stones; Boyuan Wang et al., *Harnesses for Inference-Time Alignment over Execution Trajectories* (arXiv:2605.21516), Wenze Wang et al., *A Physical Agentic Loop for Language-Guided Grasping with Execution-State Monitoring* (arXiv:2604.07395), and Roxana Geambasu et al., *Engineering Robustness into Personal Agents with the AI Workflow Store* (arXiv:2605.10907), current 2026 preprints in distinct settings. | The combined branch contributes fresh-context work against a specification, feedback memory, action–observation coupling, decomposition versus guided execution, partial-harness and over-structuring limits, bounded physical monitoring/retry/escalation, finite termination, and the flexibility–robustness trade-off of hardened workflows. It does not establish convergence by repetition, a general FPF loop kind, or that more harness is better. | **Adapt and combine — reason:** Thoughtworks supplies a current practice signal, the 2026 papers supply distinct mechanisms and failure limits, and the older papers remain mechanism lineage. **Reject as load-bearing current evidence:** Ralph CLI and Wiggum documentation remain implementation/rationale only. **Receiving loci:** `RalphLikeGeneralAdaptiveFamily`, E.23:4.5, and **Agent harness improvement**. **Qualification/currentness:** primary official and arXiv sources checked 2026-08-19; evidence remains setting- and benchmark-bound. **Reopen:** the Radar posture or cited papers materially change, or comparative evidence changes the mechanism, cost, or stop choice. |
+| When do an extra supervisor or accumulated search memory improve the loop rather than add apparatus? | Zeda Xu, Nikolas Martelaro, and Christopher McComb, *Supervising Ralph Wiggum* / CRDAL (arXiv:2603.24768v2, 2026-05-07), current engineering-design research signal; Yanlong Wang et al., *FactorMiner* (arXiv:2602.14670v1, 2026-02-16), current financial-alpha-search research signal. | CRDAL contributes metacognitive co-regulation when fixation, underexploration, or expensive design mistakes are live. FactorMiner contributes retrieve/generate/evaluate/distill, modular skills, experience memory, and reduced redundant search in a large comparable search space. Neither supports a universal supervisor, financial-alpha objectives, or automatic transfer to every object. | **Adapt as two domain-bounded branches — reason:** the operation cues are useful only when E.23 can name the corresponding risk or comparable search. **Receiving loci:** E.23:4.5 operation-family selection, E.23:4.6 cost/risk discipline, and **Agent harness improvement**. **Qualification/currentness:** current preprints for engineering design and financial alpha, not general improvement evidence. **Reopen:** either paper changes materially, a comparative source dominates its cue, or E.23 begins using the domain objective as a general quality value. |
+| When may a fixed performer improve by changing one external method-description object? | Yifan Yang et al., *SkillOpt: Executive Strategy for Self-Evolving Agent Skills* (arXiv:2605.23904v2, 2026-05-25), current preprint. | SkillOpt keeps the target model fixed while a separate optimizer makes bounded add/delete/replace edits to one external skill document, accepts only held-out improvement, and keeps rejected-edit and optimizer memory separate. Its benchmark results do not transfer automatically to arbitrary Methods, physical systems, or work-facing system-role kinds and assignments. | **Adapt — reason:** the fixed-performer, mutable-object, bounded-edit, held-out-acceptance distinction sharpens an E.23 family without importing the optimizer as FPF method law. **Receiving loci:** `FixedPerformerObjectVersionUnderImprovementOptimizationFamily`, `BoundedObjectChangeBudget`, held-out re-evaluation, and **Agent harness improvement**. **Qualification/currentness:** current preprint, limited to its models, benchmarks, skill documents, and harnesses. **Reopen:** the paper changes materially or stronger comparable evidence changes the held-out acceptance or bounded-edit rule. |
+| How should several quality coordinates and OEE/NQD alternatives be compared without turning one score or algorithm into authority? | Xi Lin et al., *Quality-Diversity Optimization as Multi-Objective Optimization* (arXiv:2602.00478, 2026), current preprint; Haoxiang Qin et al., *A survey on Quality-Diversity optimization: Approaches, applications, and challenges*, *Swarm and Evolutionary Computation* 100:102240 (2026), DOI 10.1016/j.swevo.2025.102240, current survey; Rick Kazman, Mark Klein, and Paul Clements, *ATAM* (CMU/SEI-2000-TR-004, 2000), retained software-architecture lineage. | QD/MOO contributes set-valued multi-coordinate comparison and explicit behavior or descriptor spaces. ATAM contributes scenario-based exposure of quality-attribute trade-offs. These sources do not supply one universal scalar, an FPF archive/front policy, or authority over candidate generation, retention, selection, parity, refresh, or publication. | **Adapt — reason:** set-valued and scenario-visible trade-offs support non-dominated choice while direct neighbours retain their own decisions. **Receiving loci:** E.23:4.1 steps 8–9, **Physical prototype improvement**, **Three proposals**, and **NQD quality-side improvement**; C.17–C.19/G.5/G.9/G.11 remain the exits. **Qualification/currentness:** QD sources are current for QD/MOO; ATAM is domain lineage. **Reopen:** a current QD overview dominates these payloads, or E.23 starts defining a neighbour-owned archive, front, pool, selection, parity, or refresh rule. |
+| When does optimization of a visible measure cease to improve the intended value? | Jacek Karwowski et al., *Goodhart's Law in Reinforcement Learning* (ICLR 2024), and Thomas Kwa, Drake Thomas, and Adrià Garriga-Alonso, *Catastrophic Goodhart: regularizing RLHF with KL divergence does not mitigate heavy-tailed reward misspecification* (NeurIPS 2024), current narrow proxy-risk anchors; Charles Goodhart, *Problems of Monetary Management: The U.K. Experience* (1975); Donald T. Campbell, *Assessing the Impact of Planned Social Change*, Occasional Paper 8 (1976); David Manheim and Scott Garrabrant, *Categorizing Variants of Goodhart's Law* (arXiv:1803.04585, 2018); and Jongwoon Choi, Gary Hecht, and William Tayler, *Lost in Translation: The Effects of Incentive Compensation on Strategy Surrogation*, *The Accounting Review* 87(4) (2012), retained monetary, social-indicator, taxonomy, and strategy-surrogation lineage or evidence. | The sources distinguish proxy misspecification, optimization pressure, behavior change, heavy-tailed reward error, and strategy surrogation. They do not forbid measurement, predict every failure, or make RL/RLHF results a general project-value model. | **Adapt and combine — reason:** the 2024 papers provide current domain-bounded mechanisms while the older sources preserve distinct cross-domain failure explanations. **Receiving loci:** protected trade-offs, E.23:4.3 stop, **Goodharted pass**, and the `E.13` exit. **Qualification/currentness:** the current anchors are narrow RL/RLHF results; older sources remain lineage or bounded experimental evidence. **Reopen:** stronger current proxy-risk evidence changes a used mechanism, or E.13's intended-value boundary changes. |
+| When can the evaluation change without silently moving the improvement target or retaining a dependent selection bias? | Iacob et al., [*The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators*, v3](https://arxiv.org/html/2606.26294v3), §3.2 and Appendices F.4–F.5, bounded current research; Kim et al., [*Rethinking Reward Model Evaluation Through the Lens of Reward Overoptimization*](https://arxiv.org/abs/2505.12763v1) (2025), reward-evaluation research. | RQGM separates fixed within-epoch criteria from changes between epochs; criterion dependencies identify utility records to remove from current estimates and derived selection statistics to rebuild. Preserved artifacts can be reevaluated on demand. Kim et al. shows that optimizing an evaluator proxy need not optimize downstream performance. | **Adapt:** §4.1a uses A.19.ECS:4.5 for adoption, then traces dependencies in evidence acquisition and rebuilds the affected decision basis. This does not require destroying history or globally rescoring every artifact. **Qualification:** the additional v3 mechanism was checked 2026-10-10; fixed-epoch assumptions and computational experiments do not establish unconditional guarantees for adaptive search or human and organizational improvement. **Reopen:** changed populations, missing observations, leakage, harmful repairs or full cost invalidate the current basis. |
+| How should a source-composed improvement claim expose what each source contributes? | Joanne McKenzie and Sue Brennan, *Cochrane Handbook for Systematic Reviews of Interventions*, version 6.5 (2024), Chapter 12, current evidence-synthesis reference; FPF `G.2` for a broad, refreshable SoTA pack and `G.11` for source currentness, each an internal governing dependency only when that contribution is needed. | Chapter 12 contributes disclosure of the selected synthesis method and limitations. FPF supplies the cross-domain decision and currentness rules. Cochrane's healthcare evidence hierarchy and statistical methods are not imported, and the broad synthesis of cycle, agent, trade-off, proxy, and OEE/NQD lines remains rationale rather than independent current evidence. | **Adapt** Chapter 12 for transparent contribution and limitation reporting; **retain conditionally** `G.2` for broad SoTA-pack work and `G.11` for currentness or refresh; **reject** healthcare-specific apparatus and citation-count front claims. **Receiving loci:** `SourceComposedResultClaim`, E.23:4.7, and the source-use/currentness exits. **Qualification/currentness:** current reference plus internal rules, not external cross-domain SoTA. **Reopen:** Chapter 12 materially changes the used reporting rule, `G.2`/`G.11` changes, or a composed claim no longer names its admitted sources and limits. |
+| How can an improving method be compared without confusing better downstream work with actual use of the changed improver? | [STOP: Self-Taught Optimizer](https://arxiv.org/abs/2310.02304) (2023), retained research anchor; Srikanth et al., [Recursive self-improvement of AI research agents](https://arxiv.org/html/2609.26457v1) (2026), bounded current AIDE² research. | STOP compares improvers through downstream code improvement under a budget. AIDE²'s main run keeps the outer author fixed while changing the agent being edited; its separate promotion experiment is inconclusive. | **Adapt and distinguish:** §1 and §5.1 compare subsequent work and require actual reuse for that claim. **Qualification:** primary scopes checked 2026-10-10; neither result establishes universal acceleration or effectiveness for humans and organizations. **Reopen:** the compared function, resources, evaluation or claimed reuse changes. |
+| Could the evaluation manufacture the gain being reported? | Xu et al., [Phantom Gains: Auditing Self-Improvement Against a Measured Null](https://arxiv.org/html/2608.20290v1) (2026), bounded current measurement study. | An unchanged model passed through the same pipeline can produce apparent transitions; each statistic needs its appropriate no-change comparison and uncertainty. A threshold fitted to one comparison need not survive further controls. The study concerns a particular model family and short LoRA training, not all self-development. | **Adapt:** §4.1.1 develops the improvement-specific connection to measurement construction and resolving power. Applicable analytical models remain usable; a measured control is not compulsory when an adequate basis already exists. **Qualification:** checked 2026-10-10. **Reopen:** changed recording, selection, dependence or tuning invalidates the comparison. |
+| Can improved means be used to improve the work of improving? | Douglas Engelbart, [Bootstrapping](https://dougengelbart.org/pubs/augment-132803-Bootstrapping.html), retained strategic lineage, §§3–4 and 8–10. | Apply developing means in improvement work and develop human and technical means together. The proposed strategy and pilots are not proof of a particular organizational intervention. | **Adapt as lineage:** §5.1 connects actual later application, changed preparation and available support. **Qualification:** relevant primary passages checked 2026-10-10. **Reopen:** a changed arrangement cannot support the claimed later application or places omitted costs on its recipients. |
+| How does further development relate to cultural transmission and open-endedness? | Borg et al., [arXiv:2203.13050v2](https://arxiv.org/pdf/2203.13050v2), theoretical cultural-evolution synthesis; Hughes et al., [Open-Endedness is Essential for Artificial Superhuman Intelligence](https://arxiv.org/html/2406.04268v1) (2024), formal and strategic proposal. | Borg treats conditions of transmission, retention and variation as themselves capable of change. Hughes relates novelty and learnability to an observer; this predictive-model learnability is not practical acquisition by a person. Neither supplies an empirically established recipe for indefinite development. | **Adapt with limits:** §5.1 distinguishes a next participant's development, newly feasible work and the stronger open-endedness claim, using C.36.RP, C.40.CD and C.18. **Qualification:** relevant primary passages checked 2026-10-10. **Reopen:** changed claims about the observer, receiving competence, transmission or reachable work require a different construction. |
+| Which relationships and assumptions distinguish compact cycle formulations? | [Deming Institute, PDSA](https://deming.org/explore/pdsa/), [IHI, Model for Improvement and implementation](https://www.ihi.org/library/model-for-improvement/implementing-changes), and [ASQ, PDCA](https://asq.org/quality-resources/pdca-cycle), current institutional formulations; [Cox III and Lynn H. Boyd, System Design, §3](https://pmc.ncbi.nlm.nih.gov/articles/PMC7476509/), a particular BM/5FS/CQS treatment; [John R. Boyd, original briefings in Air University's A Discourse on Winning and Losing](https://www.govinfo.gov/content/pkg/GOVPUB-D301-PURL-gpo94257/pdf/GOVPUB-D301-PURL-gpo94257.pdf), retained lineage, Organic Design pp.218–253 and the complete Essence of Winning and Losing. | Preserve the selected PDCA/PDSA formulation, testing versus sustained implementation, distinct POOGI contributions, and Boyd's orientation, implicit guidance and coordinated initiative. Boyd's command/control and appreciation/leadership retain their own meanings. These sources establish neither a fixed level count nor one universal TOC structure or comparative superiority across cycle families. | **Adapt for family selection:** E.23:4.4; Library.Reference:6.5 supplies the connected explanation. Buffer regulation remains a neighbouring operational use. **Qualification:** named passages and formulations qualified 2026-10-30; current institutional availability and retained lineage are distinct from a best-known-practice conclusion. **Reopen:** the selected formulation, operating conditions or comparative claim requires a different source basis. |
+| When does a current flow response need a change in operating conditions, coordination or reasoning? | [Cox III, PASS execution, §5](https://www.tandfonline.com/doi/abs/10.1080/20476965.2019.1646105), online 2019, issue 2021; [Cox III and Mabin, healthcare supply-chain proposal, §§4–5.3](https://www.tandfonline.com/doi/abs/10.1080/20476965.2025.2460632), 2025; [Demand Driven Institute, DDAE and linked component descriptions](https://www.demanddriveninstitute.com/demand-driven-adaptive-enterprise-m), living methodology; [Mabin and Cavana, TOC and qualitative SD](https://onlinelibrary.wiley.com/doi/full/10.1002/sdr.1768), 2024 methodological study. | Distinguish immediate response, recurring-cause inquiry, changed conditions, interorganizational coordination, bidirectional tactical/strategic adaptation and mutually revising causal/dynamic accounts. Cox–Mabin's decomposition and reconnection stages were not fully implemented. Mabin–Cavana's illustrative trajectories are hypothetical and their teaching exercise did not demonstrate implementation. | **Adapt for conditional extension:** E.23:4.4 and Library.Reference:6.5.3.2/6.5.4. **Qualification:** relevant primary passages and live DDI method texts consulted 2026-10-30; selected source contributions, not a complete TOC survey or comparative advantage claim. **Reopen:** the required implementation, transfer or comparative claim exceeds those passages or changes their conditions. |
+
+### E.23:12 - Relations
+
+| Pattern | Relation |
+|---|---|
+| `A.19.ECS` | Constructs or repairs an object-under-improvement evaluation when none exists. |
+| `C.40:4.7`, `C.40:4.11` | Construct and compare ways of obtaining results through their later work, including changing the means of further development and retaining useful material. |
+| `C.40.CD` | Develops a next problem and its solving means together when an acquired operation opens work that the earlier question did not settle. |
+| `C.36.RP`, `C.36` | Supply the next participant's acquisition, adaptation and further development, and the separately current cultural-population question. |
+| `C.16.MR`, `C.16.IR`, `C.16.RM` | Construct the measurement relation, determine what it resolves and repair the arrangement. E.23:4.1.1 connects these contributions to the reported improvement claim and its no-change comparison. |
+| `E.22` | Resolves a missing or disputed evaluation question, preserves adequate direct requests, and supplies the conditional frame and use declaration plus finding/proposal forms. |
+| `E.21` | Defines the evaluation used to obtain pattern-quality values in pattern-improvement loops. |
+| `E.9.DA` | Defines the decision-adequacy evaluation used in `DRR` loops. |
+| `E.2.DA` | Defines the FPF Pillar-adequacy evaluation used in corpus-level loops. |
+| `A.22.CGUS` | Defines constraint-governed unfolding structures. E.23 specifies their improvement-loop specialization: exact constituents, already-obtaining relations, guards, admissible alternatives, selected continuation, stop, and subject-assertion reconsideration conditions. The structure, visible cycle, record, and slice perform no Work. |
+| `A.13`, `A.15.1`, `A.2`, `A.2.1`, `F.6`, `A.6.1`, `C.2.1`, `A.3.4`, `A.15.PROD` | Define or constrain actual performers, independently admitted evaluation or improvement Work, optional local classification and precise assignment-bound attribution, application and result binding, result episteme, actual Transformation, and any separately current production branch. E.23 mints no generic Work-result or Work-to-change relation. |
+| `C.22.PFR` | Governs an actual Problem occurrence when one is used by an improvement claim; a finding, floor miss, evaluation need, or loop record does not establish its actuality or temporal identity. |
+| `E.13` | Governs pragmatic utility and proxy-to-value alignment when loop targets, quality values, metrics, or review results become substitutes for the intended value. |
+| `G.2` | Supplies a broad, refreshable CG-Frame pack when that source-synthesis contribution is needed. Carry its adopted contributions and limits into the affected improvement claim; other source routes keep their own bounded basis. For a DPF seed, select the smallest sufficient source route through `E.4.DPF:4`; any evidence claim remains under its applicable evidence rule. |
+| `F.18` | Supplies durable-name evaluation for naming loops. |
+| `C.25`, `C.16.Q` | Govern engineering quality bundles and quality-word precision repair. |
+| `C.19.1` | Governs BLP and cost and risk comparison for method-family choice. |
+| `C.22.1`, `C.24` | Govern durable task-family adaptation and tool-call planning when the loop makes those claims. |
+| `C.17`, `C.18`, `C.19`, `G.5`, `G.9`, `G.11` | Govern OEE and NQD candidate characteristics, archive, front, pool, selected set, parity, and refresh. |
+| `E.18`, `E.18.3` | When the selected A.22 improvement structure also satisfies transformation-flow membership and boundary conditions, recognize that same `U.Structure` as the current transformation-flow unfolding structure. A visible loop, method, record, or series of Work occurrences supplies neither membership nor a second TFS by shape. |
+| `E.18.1` | Carries accepted problem-side records or generated seed records toward the next FPF relation, including DPF seed-to-hardening routes before a quality-improvement loop is ready. |
+| `E.4.DPF` | Governs DPF authoring routes and publication carriers when a fast local framework seed is the object being carried toward use or admission. |
+| `E.4.PFAD`, `E.4.PFR` | Govern framework architecture decisions and framework relation records; `E.23` may improve a declared artifact version but does not decide those framework slots. |
+| `A.21` | Governs the profile application, check-result mapping, gate decision and bounded action consequence. Monitoring, retry, escalation or a green harness state does not supply that decision. E.17 and E.24.PUB govern its publication when needed. |
+| `C.32.P2S` | Uses improvement-loop results only when they reopen architecture problem-to-structure carry-through; E.23 still governs the loop record and re-evaluation. |
+| `C.11`, `A.10`, `B.3`, `A.15`, `A.20`, `A.21` | Govern decision, evidence, assurance, work, gate, and release claims when a loop result is reused beyond quality improvement. |
+| `E.10`, `E.10.ROLE`, `A.3.1`, `A.3.2`, `A.6.P`, `C.2.P`, `F.18`, `F.19` | Repair load-bearing wording and names introduced by loop records. `E.10.ROLE` resolves ambiguous source *role* before any system-role-kind, assignment, participant, or non-system use is asserted. A.3.1 supplies the Method admission test; A.3.2 supplies the membership test for a qualifying `U.MethodDescription`. Selected pattern content otherwise defines, constrains, tests, or guides without becoming the Method or its description. |
+| `E.23.CAE` | Supplies the separate observation-and-disposition probe when apparent capability loss or failed transfer leaves the object to improve ambiguous. It returns candidate routes, not an improvement-object choice or loop decision. |
+| `E.23.CDI` | Describes the separate Method for developing one admitted holder System's capability for a named Work family and checking transfer in representative Work after development is separately selected. E.23 routes to it but does not absorb its action sequence; member distributions and cultural propagation keep their own results. |
+| `C.43`, `Library.Reference:6.5` | Explain how a compact cycle connects observation, choice, action and learning, what its realization requires, and which changed relationship calls for a different method or arrangement. Use this comparison when family selection depends on those conditions; E.23 retains object-quality improvement and its evaluation discipline. |
+
+### E.23:End
+
+## E.23.CDI - Developing Capability for a Named Work Family
+
+> **Tech-name:** `WorkFamilyCapabilityDevelopmentMethod`
+> **Plain-name:** develop a System's capability for named work and check it in representative work
+> **Type:** Method-description pattern for a separate capability-development Method; coordinated with `E.23`
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative
+
+### E.23.CDI:1 - Problem frame
+
+Use this pattern when one named System must become more capable of performing a named Work family and transfer must later be checked in representative Work. The holder can be, for example, a person, team, organization or equipped arrangement. In every case, that whole must be independently admitted as the System whose capability is at stake.
+
+**First useful move.** Distinguish the current capability account from the target.
+
+`Current:` name the holder, the named Work family, operating envelope, measures and evidence for the baseline, what is known about the limit on performance, and how long that account remains current.
+
+`Target:` name the desired measures or success predicate, representative Work that will test them, intervention and any provider, and trade-offs that must remain protected. In both accounts, use only values that can change the development decision. If the holder or Work family cannot be named, stop before choosing training, tooling, or another intervention.
+
+**What goes wrong if missed.** Attendance, an exercise score, a certificate, a published description, or successful provider Work can be mistaken for changed capability. A development programme can then optimize visible activity while the holder still cannot perform the target Work under its real conditions.
+
+**What this buys in practice.** The project develops the capability that matters for named Work, directs effort at a real limitation, protects important conditions, and tests transfer where the capability will be used. It can stay small: use the compact entry.
+
+**Not this pattern when.**
+
+- Use `A.2.2` when the question concerns only the holder's identity, qualified ability, measures, support or current reliance on that ability. If the present result can be obtained from an already capable provider and no change to the named holder is needed, arrange that provision using its qualified ability and the applicable work or commitment method.
+- Use `E.23.CAE` when the commission asks for a diagnosis or when distinguishing the surviving explanations would change what to do next. Earlier performance or failed transfer can raise questions about the claimed range, configuration, applicability, access, expression, adaptation, enactment or actual capability change. The finding can trigger an existing conditional instruction or inform a choice that remains open.
+- Run the direct evaluation when that is enough; use E.22 only when its question needs framing.
+- Use base `E.23` for repeated improvement of an arbitrary object version.
+- Use `C.32.MWA` first only when the target-practice architecture must itself be recovered or compared.
+- Use a population assessment for a distribution or statistic over member capabilities, and `C.36` for cultural generation, transmission, recognition, selection, retention, or loss.
+
+### E.23.CDI:2 - Problem
+
+Capability development is often organized around available courses, tools, exercises, providers, or credentials. Those can contribute to an intervention, but none tells the project which System must become capable, which Work family matters, which contribution is limiting, or whether the change transfers.
+
+The opposite mistake is to demand one universal decomposition or balanced scorecard. Human, technical, organizational, artistic, and hybrid holders can require different capability characteristics and different development Methods. The reusable part is the problem-solving move, not one curriculum, provider architecture, or scale.
+
+### E.23.CDI:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Target-Work relevance | Exercises can be cheap and controlled, while the capability must hold in representative Work. |
+| Holder precision | A group label is convenient, while capability belongs to the admitted System whose ability is claimed. |
+| Shared Method versus domain filling | The development move recurs across domains, while Methods, measures, evidence, and constraints remain domain-specific. |
+| Provider leverage | Coaching, tooling, infrastructure, or another provider contribution may matter, while provider success is not holder capability. |
+| Focus versus protected conditions | One limiting contribution needs attention, while safety, autonomy, continuity, service, cost, or another protected condition must not be sacrificed. |
+| Evidence versus proxy | Exercises and descriptions support learning, while transfer requires evidence from representative Work. |
+
+### E.23.CDI:4 - Solution
+
+#### E.23.CDI:4.1 - Name the holder and target Work
+
+Keep the holder System, its capability, the target Work family, development intervention, provider Systems, development Work, transfer Work, and evidence separate. A familiar group name does not by itself identify the capability holder.
+
+Decide whose capability to develop from the work that will be entrusted. Follow the result to the contributors and resources needed to obtain it. When several contributions are required, could their timing or handover change the outcome even if each one succeeded? Include the relevant coordination in the account of the holder. For a claim about an individual using ordinary support, identify the contribution that individual must make and the help available at the time.
+
+| Candidate holder wording | Boundary for this use |
+| --- | --- |
+| a person or equipped person | Use the person or equipped whole only when that System is the bearer of the bounded capability claim. |
+| a team or organization | Use the team or organization only when the whole is admitted as one System for the target Work; member capabilities do not aggregate automatically. |
+| a pair or ensemble | Use the pair or ensemble when joint performance is the capability at stake; do not distribute that claim to every member. |
+| an engineering or operating arrangement | Use the whole arrangement only when its boundary and relevant conditions are recoverable; tools, people, and providers remain separately identifiable participants. |
+| a population | Treat the population as holder only when that whole independently satisfies the System boundary for this claim. Otherwise keep member capabilities separate, assess their distribution separately, and use `C.36` for cultural propagation. |
+
+#### E.23.CDI:4.2 - Apply the Method
+
+1. Start from an evidence-backed account of the domain Methods needed for the named Work and how their contributions relate.
+2. Name the operating envelope and the qualification window or currentness condition that can change whether the Work succeeds.
+3. State the current capability baseline and desired result before choosing an intervention: the decision-bearing current measures and evidence, the desired measures or success predicate, and the trade-offs that must remain protected. The desired result is a target for later evaluation, not an established current ability or an actual change.
+4. Establish what prevents the required result far enough to choose the next contribution. If several explanations call for the same useful response, explain why it fits them and keep their causes open. If the explanations lead to different choices, obtain the distinction that matters. When the issue is which organization of a particular Method the holder can use, apply A.2.2:2.1 at the grain that exposes the missing relation; use :4.2.1 below to choose how it will become usable.
+5. Choose an intervention grounded in that assessment and identify any provider on whom it depends. The intervention may use, for example, practice, coaching, adaptation, tooling, changed support, or a changed Method; the receiving domain supplies the choice.
+6. Carry the protected conditions into the chosen intervention. Keep the selected intervention or plan separate from any development Work that is later performed.
+7. Declare a transfer check that tests the stated target in representative Work under the relevant operating conditions. When that check is performed, keep the transfer Work, its evidence and result, and the resulting capability statement or currentness assessment separate. Exercise completion, attendance or provider delivery alone does not establish transfer. Reuse evidence from an exercise or another check when it tests the declared target in representative Work under the receiving conditions and satisfies its evidence requirements. If a fresh performance by the holder is itself commissioned, obtain that performance under the specified support conditions.
+
+   Build the transfer task from the choices the holder will have to make. When the next job supplies a procedure, representative work can ask the holder to carry it out. When the holder must devise a procedure, start with the problem and the resources available on that job. Identify the choices the holder made in constructing it. Where the outcome depends on several parts working together, establish what joins them under the receiving conditions. A worked solution or a heading that supplies the decisive relation narrows what the performance establishes. An earlier work product can already show the required choice under the relevant conditions.
+8. Reopen the Method account, holder boundary, baseline, target, intervention, protected conditions, or currentness claim when the transfer evidence shows that the earlier account was wrong, incomplete, or no longer current.
+
+##### E.23.CDI:4.2.1 - Choose how Method structure will become usable
+
+Use this branch when deciding how a holder will acquire or obtain a contribution of a Method, and a correct explanation or supported performance leaves that choice unresolved. Begin with the A.2.2 Method-relative profile and the actual receiving demand. For a sufficient ordinary intervention and transfer check, the preceding eight moves are enough.
+
+**Locate the missing connection.** Work backward from the required result and through an attempt. Establish what selects the right action, what the holder performs, and what a teacher, tool, provider or reference supplies. Separate a missing description from an unsettled way of doing. Obtain the missing explanation from the source or author; if the Method itself needs development, assign that problem before treating it as a learner deficit.
+
+The holder can discover an operation through its own inquiry and practice, recover it from a retained description, or learn from another agent's demonstration and feedback. These contributions can occur in the same attempt. A live demonstration is the demonstrator's Work. A recording or manual is a source the holder may use. Identify what the holder actually tried and what the source or helper supplied. A methodologist may reconstruct and critique the way from several performances, an author may describe it, and a performer may enact it. Identify the contribution at issue even when one agent does several of these jobs.
+
+**Compare attainable arrangements.** Name the desired holder contribution before choosing among these alternatives; use the receiving domain's learning or provision Methods.
+
+| Arrangement | When it can address the limitation | Cost and receiving condition |
+| --- | --- | --- |
+| Fixed learning sequence | The missing distinction or coordination and a useful sequence of examples or practice are already sufficiently understood. | Include preparation, practice, feedback and displaced work. Check the target in representative use with the support that will remain. |
+| Adaptive learning arrangement | The useful next example, practice task or intervention depends on what the learner does along the way. | Name what chooses the next action, the feedback it uses, what it can change, its resource limits and stopping conditions. Include observation and decision costs as well as learning work. A fixed sequence may obtain the same result with less effort. |
+| Provision or reconfiguration | A tool, implemented rule, specialist contribution, changed coordination or other supplied resource can give the required result. | Name the continuing dependency and its support or maintenance cost. Installing an operation can change the capability of an equipped holder. Work delivered by an external provider establishes its contribution. A claim that the receiving holder learned requires evidence of the holder's own work. Check the holder and conditions promised. |
+
+**Connect help to later work.** State what the next attempt receives and must produce, which help remains, and how its output reaches the receiving work. Keep legitimate tools or a useful division of work when independence is not part of the target. If removing help would disrupt a live service, use a protected rehearsal or retain qualified provision while developing the missing contribution.
+
+If a teacher's exercise conflicts with a manager's production demand, settle time, workload and acceptance with the role holders who can authorize the needed changes; more instruction alone will not obtain those conditions.
+
+**Use feedback for the claim it can support.** An adaptive arrangement can use a progress signal to choose another exercise or data batch. The resulting capability claim needs evidence of the selected Method relation in receiving work. When the signal improves but that work fails, retain the narrower claim, inspect whether the examples and feedback distinguish the missing relation, and revise that basis or the intervention.
+
+When learning one contribution damages another required contribution, compare the whole receiving result and revise the arrangement against the protected conditions. A control Method may already supply its own approximation; develop a separate numerical estimator only when its answer changes the decision.
+
+**Return a bounded next action.** Preserve the supported contribution and state the selected learning, provision or arrangement change, its expected effect on the gap, and the receiving check. Immediate success with help, later independent use, retention and transfer require the observations appropriate to those claims. Compare before and after under :4.3 before claiming acquisition or attributing change. The domain supplies the mechanism: a human learning model, a computational training algorithm and organizational coordination do not become interchangeable because they share this construction.
+
+#### E.23.CDI:4.3 - Return the first useful result
+
+The first useful result names the admitted holder System and target Work family. Describe the current capability baseline, operating envelope, measures and evidence that matter to the decision, qualification window or currentness condition, and the limitation established or the alternatives that still matter.
+
+State the desired measures or success predicate, selected intervention and any provider dependency, protected conditions, representative transfer check and reopen condition. If member distributions or cultural propagation are also at issue, return their separate assessment or C.36 result. A population can be the capability holder only when that whole is independently admitted as the System.
+
+The holder, its qualified `A.2.2` ability claim and the basis for relying on the current baseline must be recoverable. The practitioner-facing result can remain the short account above plus the evidence used for the baseline and transfer result. Expose record identifiers, a separate `E.22` evaluation frame, or detailed provider and service relations only when a receiving use needs them.
+
+Keep the selected intervention or plan, performed development Work, performed transfer Work, transfer evidence and result, pre- and post-intervention capability statements, a comparison claiming capability change, and any actual Transformation claim separate. A plan remains prospective.
+
+For performed Work, establish the A.13 basis of the System or Systems credited at the scale of the claimed performance and let A.15.1 independently admit the occurrence; add F.6 only when the record or receiving use expressly consumes precise assignment-bound attribution.
+
+A capability-change comparison needs commensurable measures, envelopes, windows, and current support; it does not by itself say that the development Work caused a world-side change.
+
+A causal Transformation claim additionally needs an independently identified `A.3.4` Transformation and a named obtaining Work-to-change predicate or a supported local claim under `A.6.RCD`. Completion of development or transfer Work alone establishes none of these later claims. If the direct relation is missing, retain the Work, evidence, capability statements, and comparison and state what prevents establishing that relation.
+
+### E.23.CDI:5 - Archetypal Grounding
+
+**Working rule.** Start from what the holder can do now and the desired result. An ensemble that loses coordination at a change of tempo may benefit from the same short joint rehearsal whether the cue comes late or the players respond on different beats. The rehearsal can supply a worthwhile next step under both explanations. To judge a gain in ensemble capability, examine the target performance under the intended support. Completion of an intervention or exercise alone is activity evidence; a transfer claim needs the representative performance and support specified above.
+
+The compact range table below is a recognition aid: it shows where the Method can be filled differently.
+
+| Case | Holder and intervention | Protected conditions and transfer |
+| --- | --- | --- |
+| Human capability development | One person or equipped person is the holder. Practice, coaching, tools, provider Work, or self-development may address the limiting contribution. | Protect the conditions relevant to the use, such as safety or autonomy, and check transfer in representative domain Work. Exercise evidence can serve when it tests the declared target under those conditions. |
+| Team or organization capability | One admitted team or organization is the holder. Coordination, operating Methods, tooling, redesign, or provider Work may change its capability. | Protect current operations and affected-System burdens; check transfer in current organization Work. |
+| Artistic capability | A performer, pair, or ensemble is the admitted holder. The intervention may change technique, rehearsal, partnering, tool use, or support. | Protect the performance conditions that matter to the use; check transfer in the intended social, staged, recorded, or other representative performance Work. |
+| Engineering capability | A practitioner, team, builder, or engineering arrangement is the admitted holder. Training, tools, platforms, support, or an organization change may address the limitation. | Protect applicable assurance, configuration, feedback, and delivery conditions; check transfer in representative project or continuing-engineering Work. |
+| Operating capability | An operator, operating team, or operating System is the admitted holder. A changed operating Method, tool, coaching, or provider contribution may address the limitation. | Protect service, resilience, financial, human, and downstream conditions that are current; check transfer in representative cases or operating intervals. |
+
+**Incident-response team.** An incident-response team performs drills successfully but loses coordination during real handovers. The team is independently admitted as the holder System for cross-shift handover Work. Its current baseline covers the present roster, dispatch platform, and staffed incidents: in six representative incidents, three handovers omitted the current owner or next action and median coordination recovery took eleven minutes; that evidence remains current only for the present roster and platform through the next quarterly qualification point.
+
+The target is five consecutive comparable incidents with owner, current state, and next action handed over within three minutes, without worsening response time or safety. The project changes rehearsal and handover support.
+
+The next five comparable staffed incidents each meet the three-minute handover condition. Median response time and recorded safety outcomes meet the protected criteria for that series. This completes the specified five-incident target. To qualify the team for later incidents, establish which roster, platform, duties and operating conditions the series represents, and for how long the conclusion remains current. Attribution of change to the intervention requires its own Work-to-change grounds.
+
+**Robotic inspection cell.** One calibrated robotic vision cell is the holder System for inspecting machined impellers under the declared lighting, temperature, part-finish, and software-configuration envelope. On 200 representative parts, the current configuration detects 89 percent of the seeded reportable cracks, raises 9 percent false alerts, and takes 40 seconds per part; the account remains current through the named calibration window.
+
+The target is at least 97 percent detection, at most 5 percent false alerts, and at most 45 seconds per part while traceability and safety interlocks remain unchanged. The intervention changes optical calibration and the inspection Method with support from the sensor provider.
+
+The follow-up covers 300 identified parts over three shifts. Independent reference labels give 160 parts with one reportable crack each and 140 crack-free parts. The cell detects 157 cracks (98.125%) and wrongly flags six distinct parts among the 140 crack-free parts (about 4.29%). A 43-second mean is compatible with half the inspections taking 41 seconds and half 45, or with half taking 40 and half 46. Only the first timing record meets the 45-second limit on every part. With the first record, complete part coverage and qualified traceability and interlock operation, the records establish conformity of this finite series to the stated criteria. An engineer empowered to accept it can act on that finding. To report acceptance, establish how the governing terms give effect to the finding or to an authorized act.
+
+Did the cell improve? Suppose that in the original 200 parts there were 78 easy and 22 difficult cracks. Detecting all easy cracks and half the difficult ones gives 89 of 100. In the later series, 154 easy and six difficult cracks give 157 of 160 at exactly the same sensitivity within each grade. Compare the cell for a common part mix and operating envelope before claiming a change in capability. To attribute a change to optical calibration, the Method or provider Work, distinguish their effects from other changes that could explain the result.
+
+A time guarantee for later parts can have a different basis. Suppose the entire interval from entry to result delivery consists of two serial stages taking at most 18 and 25 seconds, plus at most two seconds for everything else, including transfer and waiting. If these bounds hold for every admitted part, each inspection finishes within 45 seconds. Check these bounds for the installed configuration. A shared controller with an unbounded wait would leave the guarantee open. Detection and false alerts retain their respective qualification conditions.
+
+**Acquisition choice — a rhythmic controller.** This constructed design case extends the A.2.2:6.5 contrast. The controller receives every pulse, including silent pulses, plus an onset indication, and must emit the hand assigned by pulse-wise alternation at each onset. With onsets 0,3,6, one correct first cycle leaves attack-wise and pulse-wise rules indistinguishable. A second cycle or a phase change supplies the missing distinction.
+
+If the requirement is a controller for this fully specified rule and installing an implementation is allowed, choose direct implementation and check its outputs at the required phase and cycle transitions. This obtains a capable configuration without a learning experiment. Its evidence supports the configured controller, not a human performer's coordination.
+
+Now change the requirement: the System must learn changing rule families from examples. Installing the one known rule no longer supplies that capability. A fixed sequence of examples that distinguish the relevant rules is a candidate when the distinction set is known. Adaptive selection becomes a candidate when successive observations can change which examples are useful.
+
+For adaptive selection, the choice Method must define the observations and how they change later choices. Select it only when the additional effort is justified against the fixed sequence under the same resource boundary.
+
+Suppose a trial learner's training signal improves while it still produces the attack-wise answer at the second cycle. The next action is to check whether the supplied examples and feedback ever distinguish the silent-pulse transition, then add or change that contrast as needed. Keep separate receiving cases for the phase/cycle behavior the claim promises. A successful training update does not settle those cases; a passing case supports only its stated scope. If the holder must retain another rule as well, check that contribution rather than trading it away unnoticed. This comparison specifies a proposed learning use and a response to a stipulated failure; it reports no completed training result.
+
+### E.23.CDI:6 - Bias-Annotation
+
+**Scope: limited.** This pattern offers one cross-domain capability-development Method for a named holder and Work family. It does not supply a universal curriculum, capability scale, intervention catalogue, provider architecture, population model, or cultural-evolution account. The receiving domain or DPF supplies the Methods, measures, evidence, intervention, and representative Work.
+
+| Lens | Declared bias and counter-check |
+| --- | --- |
+| **Gov** | Favors a declared baseline, target, protected conditions, and reopen rule before money or authority is committed to an intervention. Counter-risk: the result becomes an approval form. Keep only values that can change the development decision; use the separate decision or authorization pattern when that claim is current. |
+| **Arch** | Favors identifying the boundary of the holder System and keeps provider Systems, development Work, transfer Work, population assessment, and cultural propagation separate. Counter-risk: one domain architecture is projected onto every holder. Rebuild the domain filling while retaining only the common Method. |
+| **Onto-Epist** | Favors separation of the holder's actual ability, desired result, plan, performed Work, evidence, capability statements, comparison, and any actual Transformation. Counter-risk: technical names replace ordinary explanation. Keep the compact entry and expose identifiers only when a receiving claim uses them. |
+| **Prag** | Favors objective, representative transfer evidence and protected trade-offs over attendance, provider delivery, or self-report alone. Counter-risk: a small development need inherits an expensive programme. Use the smallest representative check that can decide the stated target. |
+| **Did** | Favors a human-team case and an unlike technical-system case so that training language is not mistaken for the universal Method. Counter-risk: readers copy the examples as an intervention menu. Return to the limiting contribution and domain Method account before choosing an intervention. |
+
+### E.23.CDI:7 - Conformance Checklist
+
+| Check | Passing condition |
+| --- | --- |
+| `CC-E23CDI-1` | One admitted holder System and one named Work family are explicit. |
+| `CC-E23CDI-2` | The grounds for selecting the intervention include the operating envelope, the decision-bearing measures and evidence, their currentness, and what is known about the limitation. If rival explanations remain, the chosen response has adequate grounds across them or the intervention is a warranted way to distinguish them. |
+| `CC-E23CDI-3` | Before intervention selection, the desired measures or success predicate and protected conditions are explicit; the desired result is not presented as an established current ability or actual change. |
+| `CC-E23CDI-4` | The intervention addresses the limitation; any provider System and provider contribution remain distinct from the holder's capability, and a selected plan remains distinct from performed development Work. |
+| `CC-E23CDI-5` | Transfer tests the declared target in representative Work under the relevant envelope and window, with the contributions and choices that will belong to the holder there; attendance, exercise completion, description, publication, or provider delivery is not substituted. |
+| `CC-E23CDI-6` | The plan, performed development Work, performed transfer Work, evidence and result, pre- and post-intervention capability statements, capability-change comparison, and any actual Transformation claim remain separate. The comparison uses commensurable measures, envelopes, windows, and current support. A causal Transformation claim cites an independently identified Transformation and an obtaining direct Work-to-change predicate or supported local claim; otherwise retain the actual unresolved basis. Reserve `missing-governor` for an unavailable predicate or governing condition; missing case facts leave the relation unestablished, and a supported negative or inapplicable result remains distinct. |
+| `CC-E23CDI-7` | A population is not treated as capable by aggregation. A capability claim about the population as a whole requires its independent admission as the holder System. Member distributions and cultural propagation have separate results. |
+| `CC-E23CDI-8` | The result states what evidence, expired qualification window, changed operating condition, or failed transfer result reopens the baseline, target, Method account, holder boundary, intervention, protected conditions, or currentness claim. |
+| `CC-E23CDI-9` | When acquisition adapts to feedback, its action choice and costs are stated; the receiving check can distinguish improved control feedback from usable Method structure and can change the intervention when they disagree. |
+
+### E.23.CDI:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | Repair |
+| --- | --- |
+| Training completed, capability changed | Keep the training or exercise result, then check the admitted holder's capability and transfer in representative Work. |
+| Group label as holder | Identify the System whose capability is claimed; keep member capabilities separate unless the whole is admitted for that claim. |
+| Provider success as holder success | Record the provider contribution separately and test whether the holder can perform the named Work. |
+| Exercise as transfer | Assess what the exercise evidence supports under the receiving conditions. Reuse a sufficient representative-Work check; obtain the missing performance evidence when the exercise does not supply it. |
+| Balanced means equal scores | Name the limiting contribution and protected conditions; do not invent a universal scale or equal target. |
+| Cultural spread as capability | Use `C.36` for distributed cultural change and keep capability with the admitted holder System. |
+| Human training as the universal intervention. Practice, coaching, or credential language is copied into a technical, organizational, AI, collective, equipped, or hybrid case without identifying which contribution limits the holder’s performance of the target Work. | Recover the holder-specific limitation and domain Methods, choose the intervention that addresses it, and test the declared target in representative Work. |
+
+### E.23.CDI:9 - Consequences
+
+The same Method can guide human, organizational, artistic, engineering, operating, technical, or hybrid capability development without copying one domain's curriculum or measures into FPF. Receiving DPFs supply the domain Methods, characteristics, interventions, providers, evidence, protected conditions, representative Work, and transfer limits.
+
+The added cost is that a project must identify the holder and target Work before buying or designing an intervention, and it must test transfer rather than closing on activity. That cost prevents training, tooling, publication, or provider delivery from becoming a proxy for capability.
+
+### E.23.CDI:10 - Rationale
+
+The reusable cross-domain contribution is a problem-solving Method: start from named Work, find the capability limitation, change it through an appropriate intervention and provider arrangement, protect what must not be sacrificed, and test transfer. The domain content varies; the action and stop boundary remain recognizable. Keeping the holder, provider, development Work, target Work, and cultural continuation separate prevents a useful common Method from becoming a universal curriculum or a second capability ontology.
+
+### E.23.CDI:11 - SoTA-Echoing
+
+The comparison below asks which current practice changes the capability-development action at comparable effort. Standards and competency catalogues are treated as current practice references, not as ontology authority or proof that a holder is capable. Domain-bounded reviews remain qualified to their studied populations and interventions.
+
+| Practice line and current source | Contribution, effort, and failure boundary | Decision and receiving loci |
+| --- | --- | --- |
+| Results-led performance improvement | ISPI, *Performance Standards* (current official page checked 2026-08-22), requires focus on results, a systemic view, need and cause analysis, solution design and implementation, and evaluation of impact: `https://www.ispi.international/performance-standards`. This helps prevent training or tooling from being selected before the performance gap and cause are known. Its consulting and organizational framing adds stakeholder-analysis effort and is not a capability ontology for every human, robotic, AI, collective, equipped, or hybrid holder. | **Adapt.** Steps 1–6 and `CC-E23CDI-2` through `CC-E23CDI-4` adopt result-before-intervention, limiting-contribution, systemic-effect, and protected-condition moves. **Reject** a universal consulting workflow or certification form. |
+| Maintained competence management and people development | ISO 10015:2019, confirmed current in 2025, connects organizational competence management and people development to product/service conformity and stakeholder needs: `https://www.iso.org/standard/69459.html`. It gives a useful maintained organizational branch, but its people-development scope neither covers technical holders nor proves transfer in named Work. Maintaining its full management system can dominate a bounded one-holder use. | **Adapt for human and organizational cases.** Steps 2–3 and 8 keep current measures, qualification/currentness, desired result, and refresh. **Reject as the universal CDI Method** and do not require a management system for the compact entry. |
+| Workplace training transfer | *Transfer of workplace e-learning: A systematic literature review* (2025), DOI `10.1016/j.ssaho.2025.101407`, finds no common mature transfer framework in its 31-study corpus, frequent reliance on self-report, and few objective measures; it also distinguishes transfer across task and context dimensions. The evidence is specific to workplace e-learning and does not establish a technical-system or organization-wide capability Method. | **Adapt the measurement warning.** Step 7, both worked cases, and `CC-E23CDI-5` require the declared target in representative Work and do not accept attendance, course completion, or self-report alone. **Reject** the assumption that one training setting transfers automatically to another envelope or window. |
+| Deliberate practice | Nurse et al., *The influence of deliberate practice on skill performance in therapeutic practice: A systematic review of early studies* (2024), DOI `10.1080/10503307.2024.2308159`, reports preliminary support for focused objectives, guidance, feedback, and repeated refinement but limited evidence and little basis for a settled best delivery form. The studies concern discrete therapeutic skills, not every capability holder or Work family. | **Adapt only when the limiting contribution is a refinable skill** and representative feedback is available; this is one possible intervention in step 5. **Reject** deliberate practice, repetition, coaching, or expert guidance as the default CDI architecture. |
+| Organizational dynamic-capability research | *Making sense of dynamic capabilities in international firms: Review, analysis, integration, and extension* (2024), DOI `10.1016/j.ibusrev.2024.102260`, exposes both useful reconfiguration questions and continuing terminology ambiguity across a 98-article international-business corpus. Its strategic constructs can guide an organization-level inquiry, but they do not identify one holder's qualified `A.2.2` ability, measure set, transfer result, or causal relation. The abstraction cost is high for a local development decision. | **Adapt only the changing-environment and reconfiguration cue.** Step 8 reopens the baseline, target, or intervention when the operating environment changes. **Reject** a dynamic-capability label as the holder capability, transfer evidence, or substitute for the direct relations in `CC-E23CDI-6`. |
+| Systems-engineering competency development | INCOSE, *Systems Engineering Competency Framework*, 2nd ed. (2025), supplies 37 tailorable competencies for individual or organizational assessment and development and explicitly expects domain tailoring: `https://www.incose.org/resources-publications/publish-with-incose/competency-framework/`. A competency catalogue can help a systems-engineering domain name candidate contributions and desired levels, but a catalogue level, role label, or assessment row is not the holder's bounded capability or representative Work result. Tailoring and assessment also take effort. | **Adapt as domain filling.** Step 1 may use the tailored framework to identify relevant SE Methods and contributions; steps 2–3 must establish the holder-specific envelope, measures, evidence, and target. **Reject** catalogue membership or proficiency labels as transfer proof. |
+| Engineered-system lifecycle practice | ISO/IEC/IEEE 15288:2023 supplies a current common framework for life-cycle process descriptions, iterative and concurrent use, stakeholder involvement, and organizational process improvement, while expressly not prescribing one life-cycle model, development methodology, Method, modeling approach, or technique: `https://www.iso.org/standard/81702.html`. This is a current-standard reference, not evidence that process completion changes one holder's capability. Applying its full process set would be disproportionate for a narrow CDI case. | **Adapt the non-prescription and system-boundary discipline** for technical and hybrid holders and the reopen rule in step 8. **Reject** lifecycle-process conformance, document completion, or a passed stage as capability or transfer evidence; the robotic-cell case uses its target measures in representative Work. |
+| Computational acquisition control | [Su et al. (2026), §§3–5 and Appendices E/G](https://arxiv.org/html/2608.11746v1) implement EpiSelect and EpiGen: data selection and generator training use epiplexity proxies. Results depend on initialization, resources and receiving task; proxy maximization has no guarantee for true epiplexity. | **Adapt the separation of adaptive action choice, its signal and receiving evidence** in :4.2.1. These algorithms remain computational alternatives, with a fixed sequence or direct provision as applicable comparators. Their results establish neither a human learning mechanism nor an acquired Method-relative profile. |
+
+**Currentness and reopen.** Recheck only the affected row when an official edition changes, a newer systematic review overturns a used transfer or intervention conclusion, the receiving domain supplies a better method at comparable effort, or this pattern changes the baseline, target, transfer, or direct-relation rule carried by that row.
+
+### E.23.CDI:12 - Relations
+
+| Pattern | Relation |
+| --- | --- |
+| `A.1`, `A.2.2` | Admit the holder System and govern qualified ability claims, their work conditions and attained bounds, support, qualification and fit. A.2.2:2.1 supplies the Method-relative profile when a missing operation or join changes development. |
+| `C.2.8` | Supplies recovery of selected structure from an expressed account. That result can help locate a missing explanation while capability, acquisition and transfer keep their own evidence. |
+| `A.3.1`, `A.3.2` | Govern the domain Methods and their descriptions used by the development account. |
+| `A.13`, `A.15.1`, `A.2.1`, `F.6` | Govern the attribution of contributions at the scale claimed and independent admission of performed development and transfer Work. The obtaining A.13 assignment remains part of actual-performer admission; expose separate assignment and F.6 references when precise assignment-bound attribution is consumed. Completion of either Work occurrence does not establish a post-intervention capability or actual capability change. |
+| `A.3.4`, `A.6.RCD` | Govern an independently identified actual Transformation and the obtaining direct Work-to-change predicate or supported local claim needed when development Work is said to have caused that change. Keep Work and Transformation separate until that relation is supported. Return the missing predicate or governing condition, missing case evidence, or supported negative/inapplicable result according to which requirement failed. |
+| `A.19`, `C.2.1`, `A.10`, `B.3` | Govern comparison of declared measures, capability statements, and the evidence, ordinary reliance, or assurance relations that support their use. These epistemes and relations are not the holder's actual ability, an actual Transformation, or a causal Work-to-change claim. |
+| `E.22` | Frames the capability or transfer evaluation when that question needs an explicit evaluation use. |
+| `E.23` | Supplies the general improvement boundary and routes here when capability development for named Work is the live question. |
+| `E.23.CAE` | Supplies an observation-qualified differential and candidate routes when apparent loss or failed transfer remains ambiguous. Use the finding here when an applicable instruction already selects capability development for that condition or a participant with authority now chooses it. The finding establishes the observed condition. |
+| `C.32.MWA` | Supplies a practice-architecture result only when the target-practice Method architecture must first be recovered or compared. |
+| `C.36` | Governs distributed cultural generation, transmission, recognition, selection, retention, and loss; use `A.2.2` for a capability claim about an independently admitted population holder System. |
+| `E.13` | Tests proxy-to-value alignment when attendance, scores, credentials, or another visible measure begins to replace the intended capability and transfer result. |
+
+### E.23.CDI:End
+
+## E.23.CAE - Capability Access and Expression Differential Probe
+
+> **Tech-name:** `CapabilityAccessAndExpressionDifferentialProbeMethod`
+> **Plain-name:** test whether a capability is unavailable, unrecognized, unexpressed, unadapted, unenacted, or changed
+> **Type:** Method-description pattern for an observation-first differential probe; coordinated with `E.23` and `E.23.CDI`
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative
+
+### E.23.CAE:1 - Problem frame
+
+**Use this when** one identified holder previously produced a result, passed a qualified reference test, or has a current capability claim for a named Work family, but performance now fails, transfers poorly, or changes with conditions. Use it only when the next question depends on distinguishing at least two of these possibilities:
+
+- the demand lies outside the claimed capability envelope;
+- a performer, tool, record, interface, authority, state, or other support is unavailable;
+- an available response is not selected as applicable;
+- a response cannot be accessed or activated;
+- context or interference changes expression;
+- an available response cannot be adapted to the changed demand;
+- the response cannot be enacted in the current performer arrangement; or
+- the holder's capability has actually changed.
+
+**First useful move.** State the case in ordinary language:
+
+> This holder has a qualified capability claim or prior result for this Work family under these conditions. The present demand is not met. Before choosing more development, compare available observations under a qualified reference condition and under the present demand. Reuse them when the holder, relevant conditions, update state and evidence requirements match the receiving question. A separately commissioned fresh attempt or independent observation is due on its own terms. For the diagnostic conclusion, obtain the missing safe contrast, without further development, and identify what it distinguishes. Report which failure came first when the observations establish an order. If that reference cannot be obtained, return the missing basis or an unresolved disposition.
+
+**First useful result.** Return the controlled observations, one or more qualified differential dispositions, the strongest surviving rival (if any), the limits of the result, and candidate routes to the patterns or domain Methods that could receive it. The disposition can inform a later choice. It does not choose or authorize the next Work or establish that the Work was performed. The probe result alone does not establish hidden memory or a causal mechanism. Either claim needs further grounds specific to this holder.
+
+**What changes in practice.** One failed performance alone does not show that the capability or memory disappeared. Ask whether the claimed demand, configuration, cue or routing, applicability selection, response access, adaptation, and enactment can be separated by a safe contrast. If an existing instruction selects development or redesign when the observed condition obtains, apply it within its terms. Where the choice remains open, obtain the authorized steering decision. Establish separately what was carried out.
+
+**What this buys.** The probe can recover a still-available response, avoid unnecessary redevelopment, locate an observed failure in a contribution or in its coordination with others, and return a smaller next question to the applicable pattern or domain Method. It works across unlike holders because the common part is the contrast and disposition, not one theory of memory, organization, learning, or model internals.
+
+**Not this pattern when.**
+
+- Use `A.2.2` when only the holder, Work family, envelope, measures, evidence, or currentness of a qualified holder-ability claim must be stated.
+- Use `A.15.8` when one Work or WorkPlan configuration and its recovery relation already bound the whole question.
+- Use `E.23.CDI` when capability development has already been selected and the live question is the intervention and representative transfer check.
+- Use `A.15.7` when ongoing Work merely needs one next action; use `C.11` only when a current chooser and `OptionSet` already exist and comparison can change the choice.
+- Use the direct domain Method when a human memory mechanism, organization routine, continual-learning algorithm, robotic controller, medical condition, safety rule, threshold, or intervention is the live subject.
+- Infer capability only within the scope and conditions warranted by the occurrence and its supporting evidence. Use replay, simulation, staged testing or another protected evidence route when a live probe would be unsafe.
+
+### E.23.CAE:2 - Problem
+
+Apparent capability loss compresses different failures into one sentence: “they knew it yesterday,” “the organization forgot the routine,” “the model catastrophically forgot,” or “the robot cannot do it anymore.” Each sentence can trigger expensive or harmful Work before anyone checks whether the old response still appears under a qualified condition.
+
+The opposite error is to explain every recovery with one theory.
+
+Human sensorimotor memories can be expressed according to contextual inference; conceptual knowledge can remain inert until relational retrieval. Organizational performance can depend on roles, rules, records, artefacts, and authority; an AI function can remain represented while its activation is biased; a robot can retain a policy while sensing, state estimation, actuation, or configuration prevents enactment. These structures are not one memory system.
+
+The reusable problem-solving move is narrower: bind one capability claim, control further change long enough to compare conditions, recover a reference response where possible, separate observable positions, retain rivals, and return an evidence-bounded disposition. The method must admit both genuine capability change and an unresolved result.
+
+### E.23.CAE:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Exact claim versus familiar story | “Forgot” is recognizable, while the probe needs one holder, Work family, envelope, prior basis, current demand, and window. |
+| Recovery versus transfer | Reappearance under an old condition can reject simple global loss, while it does not establish capability in the changed condition. |
+| Controlled contrast versus ecological realism | One changed factor helps discriminate rivals, while actual contexts can be coupled, sequential, and partly hidden. |
+| Observation versus mechanism | A shared contrast can guide unlike holders, while human memory, organizational routine, AI routing, and robotic control need different explanations. |
+| Probe versus intervention | A clean contrast should avoid new learning or updating, while repeated trials can themselves train, prime, fatigue, adapt, or reorganize the holder. |
+| Useful disposition versus premature choice | The result should change the next question, while it must not become a `ChoiceResult`, authorization, or selected Work. |
+| Information versus safety and cost | Another contrast can reduce uncertainty, while live probing can be unsafe, disruptive, slow, or too expensive. |
+
+### E.23.CAE:4 - Solution
+
+#### E.23.CAE:4.1 - Bind the claim before probing
+
+Name only the values that can change the probe or its later use:
+
+1. the holder System;
+2. the named Work family or current demand;
+3. the capability envelope, measures, evidence, and qualification window currently relied upon;
+4. the prior qualified result or reference condition;
+5. the present failure or unstable expression;
+6. the relevant performer and support configuration;
+7. any development, rehearsal, procedure change, parameter update, model update, calibration, or other change that must be held fixed where safe;
+8. protected conditions and probe limits; and
+9. the receiving question that a differential observation could change.
+
+If the holder or Work family is unclear, return to `A.2.2`. If the current demand is outside the claimed envelope, return `outsideClaimedEnvelope` and stop the loss diagnosis. If a known configuration failure fully explains the case, use `A.15.8` and stop here.
+
+Use this compact record only when another use needs it:
+
+```text
+CapabilityAccessExpressionProbe@Use:
+  holderRef:
+  workFamilyOrDemand:
+  claimedEnvelopeAndWindow:
+  priorReferenceCondition:
+  presentObservation:
+  controlledChangeCondition:
+  protectedConditions:
+  disposition:
+  strongestSurvivingRival: <or none retained within the tested alternatives and conditions>
+  unsupportedUse?: <only a materially unsupported use at issue>
+  candidateRoutes:
+```
+
+This optional form records the probe result; it introduces no new FPF kind.
+
+#### E.23.CAE:4.2 - Run the differential probe
+
+1. **Check the demand against the claim.** Confirm that the current task belongs to the Work family and capability envelope being relied upon. Compare measures and qualification windows before calling a difference loss or transfer failure.
+2. **Recover the relevant configuration.** Name actual or intended performers, roles, tools, records, interfaces, authority, environmental conditions, state, and other supports only where their direct rules apply. Use `A.15.8` when the question concerns one Work or WorkPlan configuration.
+
+   Select the scale of the observation from the demand that failed. If it concerns one performer's action, a record of that action may suffice. If it concerns a joint result, ask whether all the observed actions could succeed separately while their timing, handover or use defeats the result. Compare the arrangements that differ in the relevant relation. Keep the conditions in which each observation was made.
+3. **Hold development and updating fixed.** During the contrast, avoid new teaching, rehearsal, procedure rewrite, fine-tuning, parameter update, recalibration, or other development where safe and feasible. If the probe necessarily changes the holder, mark the affected distinction unresolved or narrow the claim.
+4. **Return to a qualified reference condition.** Use matching observations for the diagnosis. For a fresh attempt or independent observation specified in the commission, establish who carried it out and under what conditions. When the diagnostic comparison is still open, recreate a previously successful or separately qualified condition without further development. Prefer an `A → B → A` or equivalent return when order, recency, or transition history can matter. Reappearance rejects simple global loss under those tested conditions; it does not establish general transfer.
+5. **Vary a decision-bearing condition.** For a remaining unresolved contrast, change the smallest condition that can distinguish live rivals: an overt cue, cue reliability, preceding decision state or uncertainty, role, record, authority, tool, task or context identifier, state feedback, blocked versus interleaved order, transition frequency, or another domain-relevant condition. A label or visible setting is not assumed to be the effective context.
+6. **Observe applicability separately.** Ask whether the relevant Method, response, routine, policy, or prior case is selected as applicable before judging execution. For a person this may involve recognition or choice; for an organization it may involve routing, role, record, or authorization; for AI or robotics it may involve task/context identification, policy routing, or function activation. These are different mechanisms occupying one observational position.
+
+   In particular, observe what was chosen before a cue. If the cue supplies the missing operation, a later success demonstrates its use with that help. If it merely makes an already available relation recognizable, the contrast can support a difficulty in recognizing applicability under the original conditions. A prior observation that distinguishes these explanations may suffice. When both explanations still fit and would lead to different interventions, vary what the cue supplies.
+7. **Separate availability, adaptation, enactment, and result.** Where the case permits, observe whether the response can be accessed or activated, whether it can be transformed for the changed demand, whether the actual performer arrangement can enact it, and whether the required result obtains. A later failure does not by itself establish an earlier one.
+8. **Compare live rivals.** Retain every explanation still compatible with the observations. Ordinary cue effects, interference, envelope mismatch, configuration loss, applicability failure, access or activation failure, adaptation failure, enactment failure, and actual holder change are not synonyms.
+9. **Return a disposition and candidate routes.** State what the contrast distinguishes and under which conditions. Identify the earliest established failure when the evidence gives an order. When failure depends on how several contributions fit together, describe the relation the observations support. Give the evidence, the strongest surviving rival (if any), any materially unsupported use at issue, and patterns or domain Methods that could receive the result. If no rival remains among those tested, state that bounded result. Do not choose a route on the strength of the disposition alone.
+
+These steps organize observations, not a universal cognitive pipeline. A holder may implement them through simultaneous, recurrent, distributed, or structurally different processes.
+
+#### E.23.CAE:4.3 - Qualify the disposition
+
+| Differential disposition | Minimum useful observation | Candidate route | What the observation does not establish |
+| --- | --- | --- | --- |
+| `outsideClaimedEnvelope` | The current demand differs on an envelope coordinate excluded from or unsupported by the current capability claim. | Reframe the claim through `A.2.2`. For development outside the old envelope, apply a governing instruction that covers the new demand or obtain a decision on the proposed change. | Loss or forgetting inside the old envelope. |
+| `configurationOrSupportUnavailable` | Performance changes with a controlled performer, role, record, tool, interface, authority, state, or environment contrast. | `A.15.8` and the direct owner of the failed relation. | Changed holder capability or a human-like memory in a collective. |
+| `responseAvailableUnderReferenceCondition` | The prior response or result reappears in a qualified reference condition without new development or update. | Investigate the applicability, transfer, adaptation or enactment that the receiving question depends on. Follow the applicable instruction when it settles the next action. Use steering or choice for a decision still open. | Whole-envelope capability, a particular retrieval mechanism, or sufficient transfer. |
+| `applicabilitySelectionFailureSupported` | The target demand fell within the envelope. Evidence distinguishes a response already available for that demand from an operation first supplied by a prompt, and shows that applicability was missed in the original condition. | Holder-specific HCD, organization, AI/robotics, or domain inquiry; `A.15.7` or `C.11` only under their own entry conditions. | A shared recognition mechanism, unassisted use after a cue that supplied the answer, or the intervention to choose. |
+| `accessOrActivationFailureSupported` | Applicability is established, yet access or activation changes under a controlled cue, task/context, or routing contrast before adaptation and enactment. | Holder-specific access, retrieval, activation, or routing inquiry. | Erased content, a universal latent context, or a sufficient repair. |
+| `contextDependentExpressionOrInterferenceSupported` | Expression changes systematically with a qualified context, cue-reliability, or transition-statistics contrast and can reappear without development. | Holder-specific explanation and development Method when separately selected. | The hidden context representation or memory architecture that caused the observation. |
+| `adaptationFailureSupported` | The response is selected and available, but cannot be transformed to the changed demand while enactment supports are adequate. | Direct adaptation or domain Method inquiry. | Loss of the original response or the correct adaptation Method. |
+| `enactmentFailureSupported` | The response or adapted Method is selected and available, but performer assignment, coordination, authority, body, actuator, interface, tool, or another condition prevents actual Work or its result. | `A.15.8`, performer/authority owners, and the direct domain Method. | Capability change when the necessary performer arrangement did not obtain. |
+| `capabilityClaimRevisionWarranted` | Qualified reference and target probes fail across relevant conditions, envelope and configuration rivals have been addressed, and holder-specific evidence supports changed ability in the stated window. | Reassess the `A.2.2` capability claim. For development, apply a governing instruction that covers this finding or obtain a decision where the choice remains open. | A specific human, organizational, model, or controller memory mechanism. |
+| `unresolvedDifferential` | Safety, missing reference evidence, concurrent updating, coupled changes, insufficient measures, or surviving rivals prevent a safe, adequately supported distinction among the remaining explanations. | Obtain the missing evidence, use a protected test, narrow the claim, or stop. | Permission to choose the most familiar explanation. |
+
+One case may support several dispositions, ordered where the observations support that order. Keep each observation and its limits visible. No disposition is a `ChoiceResult`, authorization, selected next Work, or performed Work.
+
+#### E.23.CAE:4.4 - Keep recognition and assurance separate
+
+**Recognition.** A quick return probe is warranted when the practitioner hears “it worked before,” “the model forgot,” “the team knows the routine,” “the dancer can do it only in class,” or another apparent-loss phrase and at least two live explanations would lead to different next Work.
+
+**Assurance.** Stronger reliance needs proportionate evidence:
+
+- a qualified reference basis rather than a nostalgic recollection or one cherry-picked success;
+- commensurable measures, envelopes, configurations, and windows;
+- protection against probe-induced learning, fatigue, priming, adaptation, or update;
+- enough order, cue-reliability, and transition variation to address the live rival;
+- replay, simulation, staged testing, or specialist assurance when live probing would be unsafe; and
+- holder-specific evidence before claiming a memory mechanism, causal explanation, or actual capability change.
+
+A cheap reversible probe can support a narrow disposition. A high-stakes capability-loss, safety, medical, employment, deployment, or public-performance decision may require a direct domain evaluation and assurance account before anyone relies on the result.
+
+#### E.23.CAE:4.5 - Route without choosing
+
+Keep the first result compact; one useful shape is:
+
+> **Claim tested:** [holder, Work family, envelope, window].
+>
+> **Controlled contrast:** [reference, changed condition, and what was held fixed].
+>
+> **Observation:** [what changed under which conditions, including any order or interaction the observations establish].
+>
+> **Disposition:** [qualified differential result].
+>
+> **Surviving rival and limit:** [what remains plausible and what is not established].
+>
+> **Candidate routes:** [patterns or domain Methods that could receive the result].
+
+During ongoing Work, `A.15.7` can use the disposition as current information while recovering a next action. Use `C.11` only when a current chooser and `OptionSet` already exist and comparison or another probe can change the choice. `E.23.CAE` supplies neither pattern's result. Use `E.23.CDI` when a governing instruction already selects development for this finding or the empowered participant now chooses it.
+
+### E.23.CAE:5 - Archetypal Grounding
+
+#### E.23.CAE:5.1 - Human knowledge that remains inert
+
+**Situation.** A practitioner can explain a structural decision principle when it is named but does not use it in a differently worded workplace case. The failure may concern retrieval, recognition of applicability, adaptation, enactment, or an envelope limit; “they forgot” decides none of these.
+
+**Probe.** First confirm that the workplace case lies inside the claimed capability envelope. Without reteaching, present a qualified reference case that the practitioner previously solved, then the workplace case, then the reference again. Ask separately whether the principle is relevant before asking for a solution.
+
+If a structural comparison makes the principle recognizable and the practitioner can then adapt it, the observations show reference availability and successful prompted use. They support applicability-selection failure under the uncued condition only if the comparison made an already available relation recognizable without supplying missing guidance. If new guidance remains a possible explanation, retain that rival and leave the stronger distinction unresolved. Neither observation proves one universal retrieval mechanism or complete workplace capability.
+
+When an existing instruction selects the follow-up, use the result under the conditions of that instruction. If a consequential choice between changed support, further learning and another response remains open, take it to the person or body entitled to decide.
+
+The case keeps the first probe small while retaining the distinction between prompted use and the stronger applicability diagnosis.
+
+#### E.23.CAE:5.2 - Organizational handover
+
+**Situation.** An incident-handover arrangement previously obtained an accepted result, then fails after a shift, tool, role, record, or authority change. Calling this “organizational forgetting” hides the relation that changed.
+
+**Probe.** Name the admitted organizational holder or performer arrangement and the handover Work. Compare the earlier roster, record, dispatch tool, authority, and interface configuration with the current one. Run a protected `A → B → A` replay or simulation: established configuration, changed configuration, then restored configuration. Observe which routine or Method is selected, whether it can be adapted to the new shift, whether authorized performers enact it, and whether the handover result obtains.
+
+If the result returns when record access and authority are restored, `configurationOrSupportUnavailable` is supported. Restoring both together leaves open whether restoring either alone would also suffice. A request to identify which change the shift needs calls for evidence that distinguishes those alternatives. The combined result already answers whether the earlier configuration can recover the handover under the replay conditions. Routine theory, organization design, staffing, governance, and collective learning remain OCE or organizational questions; no human-like organization memory has been established.
+
+#### E.23.CAE:5.3 - AI or robotic apparent forgetting
+
+**Situation.** A continually updated model or robot previously expressed a task function or policy and later appears to forget it. A benchmark drop can reflect parameter change, task/context routing, function activation, interface state, sensing, actuation, support configuration, or a demand outside the tested envelope.
+
+**Probe.** Hold parameters fixed during the probe where feasible. Compare no task/context cue with a qualified task cue or routing intervention; vary cue reliability, state feedback, blocked versus interleaved order, and relevant transition statistics; then return to the earlier condition without further update. For a robot, keep sensing, controller state, actuation, calibration, tool, and environment conditions explicit.
+
+If the earlier function or policy reappears under a qualified activation condition, availability under that condition is supported and simple global loss is weakened. Function vectors, context inference, routing, controller state, continual-learning algorithms, and parameter overwrite remain model-specific explanations.
+
+If no response reappears and direct model or controller evidence supports change, `capabilityClaimRevisionWarranted` may be returned without claiming a universal memory mechanism.
+
+### E.23.CAE:6 - Bias-Annotation
+
+**Scope: limited.** This pattern supplies a conservative cross-holder probe and disposition. It supplies no universal memory substrate, latent context, capability pipeline, organization-learning theory, continual-learning algorithm, intervention catalogue, or choice rule.
+
+| Lens | Declared bias and counter-check |
+| --- | --- |
+| **Gov** | Favors delaying redevelopment until a cheaper differential observation is available. Counter-risk: delay causes harm. Use the protected or specialist route and stop when the next probe is not safe or decision-relevant. |
+| **Arch** | Favors one identified holder and explicit configuration. Counter-risk: an organization, team, equipped person, AI service, or robot is admitted as one whole merely because the label is convenient. Reapply the System and capability boundaries. |
+| **Onto-Epist** | Favors separating capability, response, observation, disposition, mechanism claim, choice, Work, and causal claim. Counter-risk: local field names appear to create new kinds. Keep the compact ordinary result and expose the card only for a named receiving use. |
+| **Prag** | Favors an `A → B → A` or similarly discriminating contrast. Counter-risk: repeated probing changes the holder or exceeds its value. Record contamination, narrow the claim, or return `unresolvedDifferential`. |
+| **Did** | Favors human, organizational, and AI/robot cases to block a human-only analogy. Counter-risk: readers copy case-specific interventions. Reuse only the common observation positions and return mechanisms and interventions to their owners. |
+
+### E.23.CAE:7 - Conformance Checklist
+
+| Check | Passing condition |
+| --- | --- |
+| `CC-E23CAE-1` | One holder, Work family or demand, claimed envelope, evidence basis, and qualification window are explicit. |
+| `CC-E23CAE-2` | Use a prior qualified result or reference condition when the conclusion requires it. If it is unavailable, return the missing basis or an unresolved disposition. An anecdote or familiar label cannot replace it. |
+| `CC-E23CAE-3` | The current demand is checked against the claimed envelope before loss, forgetting, or transfer failure is asserted. |
+| `CC-E23CAE-4` | Relevant performer and support configuration is stated, with `A.15.8` used when the question concerns that configuration. |
+| `CC-E23CAE-5` | Development, rehearsal, procedure change, parameter update, calibration, or another holder-changing operation is controlled where safe; contamination narrows or blocks the disposition. |
+| `CC-E23CAE-6` | For a supported differential distinction, compare a qualified reference and at least one decision-bearing condition, using matching existing observations when sufficient for that question. A separately commissioned performance or observation has its own conditions. Include cue reliability, order, and transition history when they can change the observation. Leave surviving alternatives unresolved. |
+| `CC-E23CAE-7` | Applicability selection, response access or activation, adaptation, enactment, and obtained result are not inferred from one undifferentiated success or failure. |
+| `CC-E23CAE-8` | The disposition names its observation, conditions, claim limit, the strongest surviving rival (if any) and any materially unsupported use at issue. If none of the tested rivals remains, state that bounded result rather than inventing another explanation. |
+| `CC-E23CAE-9` | Human, organizational, AI, robotic, collective, or hybrid explanations and interventions remain with their direct owners; no common hidden mechanism is asserted. |
+| `CC-E23CAE-10` | The result remains a premise and candidate-route set, not a `ChoiceResult`, authorization, selected next Work, or performed Work. |
+| `CC-E23CAE-11` | Unsafe, overly costly, coupled, or change-inducing probes return a protected alternative, narrower claim, or `unresolvedDifferential`. |
+| `CC-E23CAE-12` | Reopen conditions include changed holder, Work family, envelope, configuration, source, cue structure, update state, measure, evidence, window, or direct-consumer contradiction. |
+
+### E.23.CAE:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | What fails | Repair |
+| --- | --- | --- |
+| “It failed, so the capability is gone.” | Envelope, support, applicability, access, adaptation, and enactment remain untested. | Bind the claim and compare sufficient matching observations; obtain the smallest safe differential contrast still needed. |
+| “It returned, so nothing changed.” | Reference recovery is mistaken for transfer or whole-envelope capability. | State the tested condition and continue only with the distinction the receiving decision needs. |
+| “The organization remembered.” | Roles, records, rules, tools, authority, and actual performance collapse into a human-memory metaphor. | Name the organizational relations and actual Work; retain organization-specific explanation. |
+| “The model catastrophically forgot.” | Benchmark failure is treated as parameter overwrite without routing or activation probes. | Hold update fixed and test qualified task/context activation before making a model-specific change claim. |
+| Cue theater | A visible label is varied while the decision-bearing state, uncertainty, order, or transition statistics remain unchanged. | Vary the condition that distinguishes the live rivals and state what was held fixed. |
+| Probe that teaches | Repeated trials, prompts, correction, or fine-tuning alter the holder while being called measurement. | Record the intervention, narrow the claim, redesign the contrast, or return unresolved. |
+| Disposition as decision | A candidate route is written as selected development, authorization, or performed Work. | Pass the result to `A.15.7`, `C.11`, or the direct owner under its own entry conditions. |
+| Universal stage pipeline | The observation order becomes a cognitive or organizational architecture. | Keep the order methodological; allow simultaneous, recurrent, distributed, and holder-specific implementations. |
+
+### E.23.CAE:9 - Consequences
+
+The pattern reduces premature retraining, redesign, procedure rewrite, and parameter updating by making still-available responses observable before a capability claim is revised. It also returns smaller questions: configuration recovery, applicability selection, access or activation, adaptation, enactment, development, claim revision, or the uncertainty the available evidence leaves unresolved.
+
+The cost is a qualified reference basis, controlled contrast, explicit claim boundary, and possible protected replay or simulation. Context dimensions can be coupled, reference evidence can be stale, and the probe can change the holder. A narrow unresolved result is therefore a successful outcome when the available evidence cannot support a stronger distinction.
+
+The practitioner asks which observable contrast could change the conclusion before moving from failed expression to capability loss or development Work.
+
+
+
+#### E.23.CAE:9.1 - Reopen condition
+
+
+Revisit this pattern when a current FPF neighbor supplies the whole differential with less burden; actual human, organizational, and AI or robotic uses cannot share the observation-only action; a direct source correction removes a load-bearing contrast; a new direct consumer requires a different disposition; or repeated uses show that one observation position is an independent Method with its own result and boundary.
+
+### E.23.CAE:10 - Rationale
+
+A capability claim is bounded by holder, Work family, envelope, measures, evidence, and currentness. One failed occurrence does not rewrite that claim automatically. A controlled return to a qualified condition can cheaply distinguish global change from availability under at least one condition, while separate applicability, access, adaptation, and enactment observations prevent a later-stage failure from being projected backward.
+
+The method stays transdisciplinary only by refusing a common hidden mechanism. The minimum result these different cases share is an account of the observations, the disposition, any surviving rival, the limits, and candidate routes.
+
+### E.23.CAE:11 - SoTA-Echoing
+
+**Practice question.** When prior performance, failed transfer, or unstable expression leaves several live explanations, what is the smallest current defensible move that distinguishes an envelope or configuration failure, applicability or access failure, context-dependent expression, adaptation or enactment failure, and actual capability change without yet choosing development or repair Work?
+
+**Selected best-known line and serious alternatives.** **Adopt** an observation-first differential: bind the capability claim, hold development or updating fixed where safe, return to a qualified reference condition, vary the smallest decision-bearing condition, separate the observable failure positions, and retain genuine-change and unresolved exits. Two alternatives are to infer capability loss and begin development immediately, or to treat a latent-context or COIN-style account as the common explanation.
+
+At comparable first-decision effort, the selected line can be as small as one safe reference return and one discriminating contrast. It supplies a discriminating observation that the immediate-loss default omits, while retaining genuine-change and unresolved outcomes. Its affordability depends on the qualified contrast and the alternative work it can avoid. The extra contrast needs a qualified basis, may contaminate or endanger the case, and may return `unresolvedDifferential`.
+
+**What the comparison changes.** Immediate loss/development projects one failed expression backward into capability change; a universal latent-context account projects one useful human explanation across non-isomorphic holders. This comparison explains the separate observations in `E.23.CAE:4.2` steps 4–8 and the evidence required for each disposition in `4.3`. It also informs the three holder cases in `5`, the assurance stop in `4.4`, the anti-patterns in `8`, and the source-sensitive reopen condition in `9`. It leaves mechanisms and interventions with their direct owners.
+
+| Comparison role and source | Material move and receiving locus | Retained limit |
+| --- | --- | --- |
+| Best-known human contextual-expression line: Heald, Lengyel, and Wolpert, [*Contextual inference underlies the learning of sensorimotor repertoires*](https://doi.org/10.1038/s41586-021-04129-3), 2021, and [*Contextual inference in learning and memory*](https://doi.org/10.1016/j.tics.2022.10.004), 2023; Ogasa et al., [*Decision uncertainty as a context for motor memory*](https://doi.org/10.1038/s41562-024-01911-x), 2024; Kumar et al., [*Contextual cues and transition statistics drive expression of competing motor memories*](https://doi.org/10.1016/j.isci.2026.116281), 2026. | **Adapt** recovery without relearning, preceding decision uncertainty, cue reliability, order, recency, and transition statistics into `4.2` steps 4–5, the human and AI/robot contrasts, and the assurance check. **Reject** latent-context inference as a required FPF object or universal explanation. | Human sensorimotor experiments and synthesis do not establish an organization, AI, or robotic memory mechanism, one mandatory schedule, or sufficient transfer. |
+| Human recognition-and-application line: Gentner, Loewenstein, Thompson, and Forbus, [*Reviving inert knowledge: Analogical abstraction supports relational retrieval of past events*](https://doi.org/10.1111/j.1551-6709.2009.01070.x), 2009; Corral and Carpenter, [*Effects of retrieval practice on retention and application of complex educational concepts*](https://doi.org/10.1016/j.learninstruc.2025.102219), 2025. | **Adapt** the separation of stored or available knowledge, recognition of applicability, and later application into `4.2` steps 6–7 and the minimally viable human case in `5.1`. **Reject** analogical training or retrieval-practice dose and timing as the generic probe. | These human learning results do not define other holders' applicability mechanisms or select an instructional intervention. |
+| Organizational-routine counterline: D'Adderio, [*The performativity of routines: Theorising the influence of artefacts and distributed agencies on routines dynamics*](https://doi.org/10.1016/j.respol.2007.12.012), 2008. | **Adapt** the separation of formal routine, actual performance, artefacts, roles, records, and distributed agency into the configuration and enactment observations in `4.2`, `4.3`, and `5.2`. **Reject** human-like organizational memory as the common explanation. | One longitudinal automotive case does not supply universal organization theory, staffing or governance Methods, or a capability-change decision. |
+| AI activation counterline: Jiang et al., [*Unlocking the Power of Function Vectors for Characterizing and Mitigating Catastrophic Forgetting in Continual Instruction Tuning*](https://proceedings.iclr.cc/paper_files/paper/2025/hash/74fc5575632191d96881d8015f79dde3-Abstract-Conference.html), ICLR 2025. | **Adapt** the test of task/context routing or activation under fixed parameters before an overwrite claim into `4.2`, `4.3`, and `5.3`. **Reject** benchmark decline as sufficient proof of parameter loss and reject function vectors as the common cross-holder mechanism. | Function vectors, tested models, benchmarks, activation account, and mitigation remain model-specific; robotics also retains sensing, controller, actuation, calibration, and safety questions. |
+
+Reopen this comparison when a direct-source correction removes a load-bearing contrast; a stronger current line supplies an equally safe, cheaper, or more discriminating first move; actual human, organizational, and AI or robotic uses cannot share the observation-only action without importing one holder's mechanism; or a direct consumer requires a different disposition or assurance boundary.
+
+### E.23.CAE:12 - Relations
+
+| Pattern or practice | Relation |
+| --- | --- |
+| `A.2.2` | Supplies the holder and its qualified ability claim, work conditions, attained bounds, evidence, qualification and fit. The differential probe does not create or update that capability claim automatically. |
+| `A.13`, `A.15.1`, `A.2.1`, `F.6` | Govern actual performer recovery, dated Work admission, assignment, and precise assignment-bound attribution independently when those claims are current. A probe result establishes none of them by itself. |
+| `A.15.8` | Governs the performance configuration of a Work or WorkPlan and its recovery. Its observation may support a configuration disposition here; this pattern does not absorb its relation tests. |
+| `E.23.CDI` | Receives the result when a governing instruction or an authorized choice selects capability development under the observed conditions. It retains limiting-contribution diagnosis, intervention, protected conditions, and representative transfer. |
+| `E.23` | Uses this pattern first only when the proposed object under improvement remains ambiguous because a capability may be available but inaccessible, unexpressed, unadapted, or unenacted. It retains the repeated object-improvement loop. |
+| `A.15.7` | May use the disposition as current information for a light next action during ongoing Work. It retains chooser, performer, authority, action, and feedback. |
+| `C.11` | May use the disposition as a premise when a current chooser and `OptionSet` exist and comparison or another probe can change the choice. It alone emits the `ChoiceResult`. |
+| `E.22`, `A.10`, `B.3` | Govern an explicit evaluation frame, evidence reliance, and assurance when a receiving use needs them. The probe record is not evidence or assurance by form. |
+| `E.10.LRN` | Repairs ambiguous learning wording; it supplies no substantive differential probe or holder-specific learning Method. |
+| `C.36` | Governs cultural generation, transmission, reconstruction, recognition, selection, retention, and loss across a population. Cultural continuation is not one holder's capability or response availability. |
+| HCD, OCE, AI and robotics, MDPE, health, and exact domain practices | Retain holder-specific mechanisms, development Methods, interventions, thresholds, safety rules, and evidence. They consume only the observation and disposition their use requires. |
+
+### E.23.CAE:End
+
+## E.24 - U.Ontic and Ontic Introduction Discipline
+
+> **Type:** Part E FPF authoring discipline pattern
+> **Status:** Stable
+> **Normativity:** Normative unless a section is marked informative
+
+### E.24:0 - Use This When
+
+Use this pattern when FPF work appears to need a durable ontic: a connected action-facing ontology unit whose stable identity and admissible uses depend on keeping several direct relation kinds, their participant identities and meanings, any required kind conditions, reusable declarations, and neighboring subject patterns coherent.
+
+Start with a question the ontology must let someone answer. Identify the distinction on which their explanation, decision or way of working depends. Then characterize the candidate and test the available rule content, identity, relations, dependent uses and possible duplication. The **ontology disposition** can be a new durable ontic, a bounded local episteme connecting existing claims, direct use of existing assertions and their `ClaimGraph` sources, or an unresolved result.
+
+A current source-use record states quote-only, reduced use, or a selected stronger source use with its exact provenance; omit it when source use is not current. Source use can accompany any resolved ontology disposition as a separate provenance decision. Use source-only as a stop only when no exact payload assertion has been selected.
+
+A durable ontic is a reusable ontology unit whose exact defining or constraining `ClaimGraph` states its identity rule and minimal relation set for dependent FPF use.
+
+A bounded local episteme is a claim-bearing `U.Episteme` that coordinates already identified entities, exact relations, and subject assertions for one named use. Direct rule-content use relies on those existing assertions and `ClaimGraph` sources without adding another ontology unit. An unresolved stop retains the inquiry without selecting one of those three payload dispositions.
+
+Typical examples include:
+
+- a bounded local episteme starts being cited as though it were a new ontology unit;
+- a source expression or project-side expression keeps pointing to several FPF values at once;
+- a draft ToC row names a calculus or object family, but no current defining or constraining `ClaimGraph` states its meaning;
+- one pattern description begins to repeat local slot-relation doctrine that other uses also need;
+- a proposed subject needs one stable identity, constitution, or recognition rule plus the smallest set of governed relations that dependent use must keep coherent.
+
+**Primary EntityOfConcern.** The pattern defines or constrains `U.Ontic`, the durable action-facing ontology unit. Each ontic-introduction decision episteme has one independently identified EntityOfConcern before judgment: a candidate entity, proposal episteme, or source-construct entity that carries the inquiry before any disposition is known. That object remains the EntityOfConcern for direct, bounded, durable, and unresolved results.
+
+The selected direct-use object, bounded local episteme, durable ontic, or unresolved reason is the branch payload recorded in the result, not a replacement for the decision's subject. Source-use status does not change the subject.
+
+If a revised result changes the ClaimGraph, C.2.1 identifies another decision episteme; any edition continuity is stated separately rather than hidden by swapping the EntityOfConcern. An unresolved phrase or topic list is not itself an EntityOfConcern unless the exact source expression or source construct has been independently identified.
+
+**Primary working reader.** The first reader is an FPF pattern author or reviewer deciding whether several nearby pattern descriptions concern one ontic, several already identified values, or only a compressed source expression. The downstream reader is the practitioner who needs the resulting subject assertions and practical guidance to decide what can be done, claimed, relied on, repaired, compared, or stopped.
+
+If a separate `U.MethodDescription` claim matters, apply A.3.1 and A.3.2 to identify its Method and show that the episteme substantively describes how that Method is done; the E.24 locator alone establishes neither.
+
+**Working concern and viewpoint.** From the FPF-authoring viewpoint, preserve the subject's exact relations, assertions, and defining or constraining `ClaimGraph` sources without duplicating kinds or promoting a claim-bearing episteme for one named use into durable ontology.
+
+**First useful move.** Recover the receiving question from the work that prompted it. Which subjects have to be distinguished or related for someone to answer it? For the introduction decision, identify one candidate entity, proposal episteme or source construct before judging it. State its identity rule and keep it as that decision episteme’s EntityOfConcern. Record source provenance when the decision relies on a source.
+
+Then run Checks 1–4: reuse existing exact predicates and `ClaimGraph` sources, test exact identity, recover the needed direct relations or constitution, and test dependent reuse without duplicate ontology. Use a supported existing distinction or assessment when it already answers the receiving question. Derive the typed disposition from the tests that apply. To establish authorship, independent judgement or formal admission, identify who supplied the distinction, who evaluated it and which act or rule made the decision effective, as each claim requires. One System may have made several contributions. The disposition’s direct, bounded, durable, or unresolved payload never replaces the decision subject. If no exact candidate or source construct can be identified, keep inquiry material and do not fabricate a decision episteme.
+
+**What goes wrong if missed.** FPF grows shadow ontology. The same project concern becomes a method in one place, a mechanism in another, a record in a third, and a local checklist in a fourth. Later uses then repair visible symptoms instead of settling the underlying kind, slot, and subject-pattern question.
+
+**What this buys.** A durable ontic has a stated identity and named direct relation kinds, participant meanings, obtaining conditions, and occurrence-identity rules. RelationSignature and SlotSpec declarations are added only where dependent uses need reusable participant typing.
+
+When those rules already close the receiving use, apply them directly. Add a bounded local episteme only when that use needs several already governed claims read together; its `ClaimGraph` cites their subject assertions and rule-content locators.
+
+**Not this pattern when.**
+
+- If one existing defining or constraining `ClaimGraph` already states the claim kind, write the exact subject assertion and use the pattern id only as its locator.
+- If the issue is only wording, use `F.19`; open `E.10` or `E.10.ARCH` only for FPF meaning that remains unresolved.
+- If the issue is only a new or revised mechanism meaning, use `E.20`.
+- If the issue is only durable naming, use `F.18`.
+- If the issue is only a pattern publication-form or section-order matter, use `E.8`.
+
+### E.24:1 - Problem Frame
+
+Some FPF objects are small enough to define through one direct relation `ClaimGraph`. Others become candidates for a durable ontic when several direct relations and rule-content loci need persistent coordination across dependent use. `U.Episteme` is the central example: correct reuse depends on keeping its identity, components, direct relations, dependent same-individual episteme kinds, descriptions, and publication-side relations coherent without treating a card field, RelationSignature, or C.29 representation as the episteme itself.
+
+The same failure recurs elsewhere. A project label such as algorithm, process, model, architecture, service, quality, time, rhythm, change, or source can point to several FPF objects. Choosing a better word does not recover those objects. Introducing one umbrella kind fuses entities and relations that already have defining or constraining `ClaimGraph` sources. The decision method described here tests whether a durable ontology unit is needed and which direct relations make it useful.
+
+### E.24:2 - Problem
+
+Without this discipline:
+
+1. **Local epistemes become pseudo-ontics.** A repeated claim-bearing episteme or reusable publication form starts to be cited as a new ontology unit even though its claims or layout only refer to existing governed values.
+2. **Draft ToC rows become false authorities.** A planned ToC row is cited as if it already supplied current governing text.
+3. **Pattern placement is mistaken for ontology.** A numbering or placement label becomes the proposed ontic even though no primary governed subject kind, exact identity or constitution rule, minimal governed relation set, or subject pattern is named.
+4. **Reusable SlotSpecs are copied without a direct relation.** Several patterns list similar SlotSpecs, but no direct pattern states the relation kind, participant meanings, obtaining condition, or occurrence identity.
+5. **Existing typed values are duplicated.** A new head repeats `U.Method`, `U.Mechanism`, `U.WorkPlan`, `U.Work`, evidence, gate, source, or result relations under a new name.
+
+### E.24:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Ontic stability vs bounded local explanation | A durable FPF ontic needs stable identity plus named direct relation kinds and their exact defining or constraining `ClaimGraph` sources; a bounded local episteme keeps its C.2.1 identity and needs only the claims and references required for one use family. |
+| Reuse vs overgrowth | Dependent patterns may need one stable direct relation and a reusable declaration; premature `U.*` growth creates another ontology. |
+| Ontology rule content vs pattern placement | The primary subject kind, exact identity or constitution rule, minimal relation set, exact subject assertions, and their defining or constraining `ClaimGraph` sources determine the ontic-introduction decision; a pattern nest is only publication and specialization placement under E.8. |
+| Draft citeability vs current rule content | Draft ToC rows can guide investigation, and an accepted DRR can carry the authoring decision, but current exact rule content for FPF use resides in the defining or constraining `ClaimGraph`; a pattern id only locates it. |
+| Naming vs ontology | F.18 can improve a name, but naming cannot decide identity, direct relations, declarations, species, or the reliance basis of dependent patterns. |
+
+### E.24:4 - Solution
+
+The `ClaimGraph` at E.24 defines `U.Ontic` as the FPF kind for a connected action-facing ontology unit.
+
+For a dependent use requiring an adopted unit, establish the decision or applicable rule that made its introduction effective. The introduction decision states its primary subject kind, exact identity, constitution, or recognition rule, the smallest exact relation set needed by dependent use, any identity-bearing direct relation selected by an exact identity assertion, any reusable RelationSignature declarations, rule-content locators, named dependent-use reliance, and non-use boundary.
+
+`Connected` is an admission condition. The decision names the smallest set of independently defined relations that makes the subject usable across the named dependent uses and states why each relation belongs. When an exact identity assertion selects one identity-bearing direct relation, say so; otherwise do not invent a head relation.
+
+`Action-facing` means that the connection among rules matters to what a practitioner can understand or do. To choose the relation set, work back from that use. Which wholes and constituents enter the question for each relevant kind of holon? What must the model distinguish at those scales? Consider what the individual rules already establish. If they allow situations with different answers, identify the dependency or condition that accounts for the difference. Show how the proposed rules together, with the facts of a particular use, warrant the needed inference. One existing rule can supply it in full. A question about organizing several practices may require only one new distinction, or may be solvable entirely with existing ones.
+
+A kind's independently justified membership rule also supplies no additional ontology unit by itself. When direct rules already close the named uses, record that no additional durable ontic is needed and select direct subject-pattern use, or bounded coordination when several claims must be read together. An empty relation set is not positive evidence of connected coordination, and adding a nearby relation merely to fill the set does not establish a contribution.
+
+Keep two layers explicit:
+
+1. **Instance layer.** For each included direct relation kind, state how its actual participants are identified under their subject rules, how they contribute to the obtaining predicate, and which kind conditions that predicate requires. The defining `ClaimGraph` supplies those conditions and the occurrence-identity rule. An obtaining occurrence relates the actual participants satisfying that predicate. Kinds or declaration epistemes can themselves participate when the direct rule admits them; citing them in the decision establishes no such occurrence.
+2. **Ontology and declaration layer.** The ontic-introduction decision episteme states which subject kind, identity rule, relation kinds, declaration epistemes, rule-content locators, and dependent-use reliance claims belong in this ontology unit. These are typed claims in the decision episteme. A corresponding world-side declaration-dependency, inclusion, or reliance relation obtains only when its participants satisfy an independently defined predicate. Coordinating the objects in the ontology unit does not establish that occurrence.
+
+The ontology unit is connected when every included relation kind has its instance-layer participants, exact predicate, and defining `ClaimGraph`, every included declaration is tied to the relation use it declares, and every dependent use names the exact identity rule, direct relation rule, or declaration it relies on. The decision marks any identity-bearing edge explicitly. This account of identities, relations, and dependencies establishes ontology-level coordination; it fabricates no relation occurrence among kinds, declarations, pattern descriptions, or the ontic.
+
+Precise coordination does not require a new public kind for every participant. It does require a rule that recovers which object participates, what counts as the same or a different participant, and how it contributes to the relation.
+
+Apply an existing kind criterion wherever the predicate depends on that classification. When a receiver additionally needs typed membership or substitution, A.6.5 requires independently established ValueKinds and complete SlotSpecs; an exact-value example cannot establish the whole range.
+
+A missing identity or obtaining basis blocks the affected relation claim. A missing required range blocks its typed use while leaving separately warranted exact-value uses available. An ontic supplies neither missing basis by being declared.
+
+Named dependent-use reliance states each dependent use, its pattern-description locator when useful, and the identified ontic identity, direct relation rule, or `RelationSignature` declaration on which it relies. A pattern name without that reliance basis is insufficient.
+
+Reidentify one `U.Ontic` by its primary subject kind, the exact identity, constitution, or recognition rule supplied by its defining `ClaimGraph`, and the minimal relation set selected for dependent use. Include an identity-bearing direct relation only when an exact identity assertion selects one.
+
+Only a change to the subject kind, identity rule, or relation set used by a named dependent use can reopen ontic identity; a change in how the subject is described, published, viewed, represented, or named does not. Use the typed object map in `E.24:4.3a` for those neighboring objects.
+
+Compare the included relation kinds by their participant meanings, obtaining predicates and occurrence-identity rules. Unchanged printed names do not preserve a relation whose governing meaning changed. Publishing an existing rule in another expression differs from changing that rule.
+
+Keep the subject under decision separate from every means of stating, presenting, or inspecting it. Open a neighboring row in `E.24:4.3a` only when that object's identity or direct relation changes the current choice or receiving use. A decision or description remains a C.2.1 episteme; availability, viewpoint conformance, and mathematical correspondence do not alter the subject's identity.
+
+Keep direct verbs with their exact subjects and predicates: a designator designates, a reference resolves, an episteme contains claim content, a publication occurrence makes one edition available, a particular expression conveys its required claims for that use, a reusable form constrains that expression, and a carrier bears the expression. The typed map supplies the exact assertion, defining or constraining `ClaimGraph`, pattern locator, and stop for each current object; visible co-occurrence on a card supplies none of them.
+
+When a durable ontic is selected, its branch of the ontic-introduction decision states at least:
+
+- the primary governed subject kind and the named receiving use—such as comparison, preservation, teaching, publication, reference, work, or decision use—for which coherent identity and relation rules matter;
+- the exact identity, constitution, or recognition rule supplied by the defining `ClaimGraph`;
+- the smallest set of independently defined direct relations needed by named dependent use, with the practical use each relation enables;
+- one identity-bearing direct relation only when an exact identity assertion selects it and its defining `ClaimGraph` states participants, predicate, and occurrence identity;
+- any `RelationSignature` epistemes used to declare reusable SlotSpecs for relation-participant meanings reused;
+- the current FPF patterns that define or constrain the subject kind, identity rule, and selected direct relations;
+- the pattern that defines or constrains the durable ontic;
+- the named dependent-pattern reliance: each dependent pattern and the identified ontic identity, direct relation rule, or `RelationSignature` declaration on which it relies without copying that rule or declaration.
+
+A project entity does not fill an ontic. It keeps its own kind and may participate in the ontic's direct relation or in a neighboring direct relation. A SlotSpec belongs to a `RelationSignature` declaration. An assertion or description episteme may designate the world-side participants by value or reference and claim that the direct predicate obtains. The participant, SlotSpec, designation, assertion, and relation occurrence remain different objects.
+
+FPF ontology is therefore not one flat class list and not a collection of filled records. A durable ontic is one connected ontology unit over a small group of direct kinds and relations, linked at the ontology layer by the typed claims in its decision episteme. At the instance layer, only actual participants enter obtaining direct-relation occurrences. The same project entity may participate in relations governed by several ontics without changing its kind or becoming part of a second ontology.
+
+The cost is kernel growth and metamodel risk. Repetition, a reusable layout, or ontology-shaped wording does not make any object a `U.Ontic`. Admit one only when the decision supplies stable identity, the minimal relation set reused across dependent uses, existing-rule-content checks, and a non-use boundary.
+
+Use `E.24.UK` for U-kind admission. Both patterns use the `E24FamilySettlementDecision` schema in `E.24:4.0a`:
+
+- a durable ontic is a connected action-facing ontology unit;
+- durable `U.*` kindhood is admitted only through an accepted `UKindAdmissionResult` under that shared schema;
+- an ontic may coordinate already admitted kinds; a new kind may reuse an already accepted ontic settlement or be admitted without an additional durable ontic when direct rules suffice for its named uses;
+- when the same case needs both a new ontic and a new public U-kind, one atomic co-decision returns a separate `OnticSettlementResult` and `UKindAdmissionResult`; neither is evidence for the other inside that decision;
+- every non-ontic object keeps the kind, relation, exact subject assertion, and defining or constraining `ClaimGraph` selected by the typed object map.
+
+Use `E.24.UK` only when a candidate claims durable U-kind force. E.24 consumes its exact accepted result when that result changes the ontic settlement; naming or placement alone supplies neither output.
+
+#### E.24:4.0 - Constructive Foundation And Math-Lens Boundary
+
+If a reader asks where an FPF ontic gets constructive grounding, follow its exact identity or grounding assertion and defining or constraining `ClaimGraph`. E.24 records a locator for that rule and only the relations needed by dependent use; it does not turn declarations, descriptions, publication objects, views, or representations into grounding participants. Their exact predicates, assertions, and rule-content locators remain in `E.24:4.3a`.
+
+For structural identity, recover the subject’s direct identity rule and the construction or whole-forming facts it requires.
+
+Use C.13 when the receiving use needs an inspectable construction account. When B.3.5 coverage is elected or a named requirement calls for that profile, apply the E.14/B.3.5 Working-Model requirements with the branch-specific `validationMode` and `tv:groundedBy` support, including the appropriate reconstructible `Γ_m.sum`, `Γ_m.set` or `Γ_m.slice` trace where that branch requires it.
+
+Each constructor retains its own subject and conditions. A graph, tuple or other mathematical expression of that trace is a separate C.29 representation. The account, profile and representation do not replace the direct identity or construction facts.
+
+For a non-structural ontic, use the exact identity, grounding, or recognition assertion and defining `ClaimGraph` located by its direct subject-pattern reference. Open `E.24.UK` only for U-kind admission, C.2.1 only for an episteme's identity, `E.24.PUB` only for current availability, and the other rows of `E.24:4.3a` only when their selection question is true.
+
+`A.14`, `B.2`, and `A.15.1` carry BORO- and CCO-compatible identity and occurrence discipline. They support the constructive foundation; they do not create a separate durable-kind ontology.
+
+Before a dependent pattern relies on the ontic, classify each current object with `E.24:4.3a`. The selection question—not a shared label or visual container—decides whether the object is a world-side participant, relation occurrence, reusable declaration, claim-bearing episteme, publication object, view or representation, source expression, or durable ontology unit.
+
+An encountered card illustrates the rule. Its claims, reusable layout, diagram elements, and carrier are separately governed only when their own identity and direct relation are established; the word `card` identifies none of them and does not make the collection an ontic.
+
+When several current pattern descriptions already contain rule content for the same project concern, select an ontic only if one exact identity rule and minimal relation set must be reused across their dependent uses. Keep every otherwise current object in its `E.24:4.3a` row; shared topic or proximity cannot fuse their kinds. At the ontology layer, state reliance on exact relation rules without inventing an occurrence whose participants are the kind, pattern, or ontic.
+
+Gather the evidence in this order. Select the disposition after the first four steps:
+
+1. **Current case and stable decision subject.** Start from what the recipient must understand, decide or do. Identify the working expression or source claim and the independently identifiable candidate entity, proposal episteme or source construct on which this decision bears. State its direct identity rule and keep it as the decision episteme's EntityOfConcern. Record source-use status and provenance when the decision relies on the source.
+2. **Existing-governor reuse and non-duplication.** Name the current direct patterns checked by value. State which current claim they already close, or the exact coordination they fail to supply. Reject a new umbrella when it would merely rename those governed objects or copy their rules.
+3. **Identity, constitution, or recognition.** State the exact rule supplied by the subject pattern and what would reidentify the subject across the receiving use. Do not replace several required facts with an invented universal relation.
+4. **Identity, relations, and dependent use.** Use `E.24:4.3a` to classify only the objects that the dependent use consumes. Name each needed direct relation, its exact predicate and definition source, any relation that the subject’s identity rule selects as identity-bearing, the rule for identifying an occurrence of that relation, each declaration reused, and each dependent assertion's exact reliance basis. Omit every neighboring map row whose selection question is false.
+5. **Disposition, branch result, and boundary—fill last.** Keep the decision EntityOfConcern from step 1. From steps 1–4, record exactly one branch payload: the closing assertions and direct patterns; the bounded episteme, its declared use, and stop; the selected ontology-unit individual and subject pattern; or the unresolved reason and missing evidence. Add an explanatory overread only when it passes F.19:4's full independent-ground, plausible-reader, contribution, and smallest-clear-correction test.
+
+A relation-participant meaning belongs in one selected direct relation only when its predicate depends on an actual participant making that contribution. The defining `ClaimGraph` must state how the participant is identified independently of a declaration field and state any classification condition the predicate uses. When typed reuse is needed, a compatible `RelationSignature` additionally declares an independently governed participant kind as the SlotSpec's `ValueKind`. Another entity remains under its own direct relation when that relation already expresses the needed use. Reuse pressure can justify a `RelationSignature`; it cannot turn a neighboring relation, record field, or mathematical operand into a participant or SlotKind of another relation.
+
+Optional-in-use status belongs to a declaration or description. It does not mean that a world-side relation occurrence has an unfilled participant. A missing designation leaves the assertion incomplete or the participant unknown to the current user. It does not show that the participant is absent, and it does not make the direct predicate obtain or cease.
+
+Not every ontic needs every map row. Open one only when its selection question changes the named receiving use; otherwise omit it and keep the object under its subject pattern.
+
+Keep annotation proportional. E.24 calls for recovery only where wording can change ontic identity, a direct relation, participant meaning, a reusable SlotSpec declaration, a description claim, admissible use, or the reliance basis of a dependent pattern. If readable domain prose already preserves those objects, do not replace it with declaration syntax merely to show that an ontic exists.
+
+FPF patterns may define or constrain a kind or predicate, state an admission test, frame a judgement, or give practical guidance. That does not make every pattern episteme a `U.MethodDescription` or every subject a `U.Method`. An engineer-manager uses the applicable claims and guidance to decide what can be done, claimed, relied on, repaired, compared, or stopped.
+
+If the current claim says that an E.24 episteme describes an ontic-introduction Method, apply A.3.1 and A.3.2 to identify that Method and show that the episteme substantively describes how it is done. The accepted ontic-introduction decision supplies the object discipline for those practical choices.
+
+Precision restoration uses the same discipline without turning it into lexical style. First recover the source-side entities, direct relations, assertions, descriptions, and defining or constraining `ClaimGraph` sources compressed by the wording. Then repair toward a current FPF ontic only when one accepted ontic-introduction decision states how those objects are coordinated. If no such ontic exists, state the exact subject assertions, cite their pattern-description locators, keep only the needed claims in a bounded local episteme under C.2.1, or open an E.24 ontic-introduction decision.
+
+When a source expression opens the ontic-introduction question, preserve its source-to-use path independently of the ontology disposition. Name the exact expression and its source episteme; name the source publication occurrence when availability through that occurrence matters; recover the entities, relations, and claims actually carried forward; and set the source-use status to quote-only, reduced use, or one selected stronger use with the smallest condition that licenses it.
+
+Keep that trace beside a durable-ontic, bounded-episteme, or direct-use disposition whenever both are current. If no governed payload has been selected, mark the ontology disposition unresolved and retain source-only inquiry material rather than treating provenance as an ontology answer.
+
+When a stronger-use condition occurs, reopen the source expression through `C.2.P` or the direct source-use pattern instead of treating the repaired noun as a substitute for the source relation.
+
+When an `E.10.ARCH` wording-use restoration row opened the case, retain its four coordinates inside that source-to-use trace: `semanticAreaBaseConcept` is the source cue, `semanticArea` is the selected Part-F row or bounded row-set, `semanticAreaSenseFamily` prevents theme-level overgeneralization, and `ontologicalNeighborhood` is the applicability neighborhood used to recover the subject kind, relations, and subject patterns. These are coordinates of the wording repair under E.8 and E.10.ARCH. They are not components or identity criteria of `U.Ontic`; a subject discovered directly through engineering work does not need them.
+
+The defining `ClaimGraph` located at E.24 states the admission conditions for `U.Ontic`, and E.24 gives practical guidance for the decision. The ontology unit, its identity rule, selected direct relations, declarations, claim-bearing epistemes, publication occurrences and forms, carriers, views, and representations remain distinct. Self-use does not establish a `U.MethodDescription`; apply A.3.1 and A.3.2 only when a separate Method and MethodDescription claim matters.
+
+#### E.24:4.0a - Shared E.24-Family Settlement and Atomic Co-decision
+
+E.24 and E.24.UK use one settlement schema without changing its requirements. `MinimalGovernedRelationSet` means the smallest independently defined direct-relation rules needed by named dependent use. It does not require one universal head relation. `IdentityBearingDirectRelationIfSelected` is filled only when an exact identity assertion under its defining `ClaimGraph` selects such a relation; otherwise it is explicitly `none`.
+
+```text
+E24FamilySettlementDecision:
+  DecisionEpistemeIdentity:
+    ClaimGraph:
+    EntityOfConcern: one independently identified pre-judgment candidate entity, proposal episteme, or source-construct entity; unchanged by the disposition.
+    EntityOfConcernIdentityGovernor:
+    EffectiveReferenceScheme:
+  CandidateInputs:
+    ReceivingUseAndVisibleResult:
+    PrimaryGovernedSubjectKind:
+    SubjectIdentityConstitutionOrRecognitionRule:
+    CandidatePublicSpellingIfAny?: naming pressure only; it establishes neither the governed object nor admission.
+    ProposedDurableUKindIfAny:
+      GovernedIndividuals:
+      DurableMembershipRuleAndReferenceScheme:
+      IntendedExtentAndNonMemberBoundary:
+      RootInclusionImplicationIfSameIndividualDependent?:
+      ExactDependenceRelationAndDiscriminatorsIfIdentityDependent?:
+    ExistingGovernorAndNonDuplicationResult:
+    MinimalGovernedRelationSet:
+      DirectRelationKind:
+      ParticipantMeaningsAndIdentificationRules:
+      KindConditionsRequiredByPredicate:
+      ObtainingAndOccurrenceIdentityRule:
+      DirectGovernor:
+      DependentUseEnabled:
+    IdentityBearingDirectRelationIfSelected: exact direct relation entry | none.
+    ReusableDeclarationsActuallyConsumed:
+    NamedDependentPatternReliance:
+    NonUseBoundary:
+    ReopenCondition:
+  Outputs:
+    OntologyDispositionResult?:
+      Disposition: subject-pattern-use | bounded-local-episteme | durable-ontic | unresolved-stop.
+      DirectUseResult?:
+        ExactClosingAssertionRefs:
+        DirectPatternLocators:
+      BoundedEpistemeResult?:
+        BoundedEpistemeRef:
+        DeclaredUseAndStop:
+      DurableOnticResult?:
+        OnticSettlementResultRef:
+        SelectedOnticRef:
+        OnticSubjectPatternLocator:
+      UnresolvedResult?:
+        UnresolvedReason:
+        MissingEvidenceOrRuleRefs:
+    OnticSettlementResult?: # only for a selected durable ontic, or the explicit bootstrap case
+      OnticSettlementResultRef:
+      SelectedOnticRefOrBootstrapSchemaRef:
+      PrimaryGovernedSubjectKind:
+      SubjectIdentityRule:
+      MinimalGovernedRelationSet:
+      NamedDependentPatternReliance:
+      NonUseAndReopenBoundary:
+    UKindAdmissionResult?:
+      UKindAdmissionResultRef:
+      AdmissionDisposition: root | same-individual-dependent | identity-dependent | reuse | local-kind | reject.
+      SubjectPatternLocator:
+      DurableMembershipAndExtentResultIfPositive?:
+      BranchSpecificResultRef: exact membership/inclusion/dependence result required by the admission branch; an ontic result only when consumed.
+      NonUseAndReopenBoundary:
+  DecisionMode: ontic-only | U-kind-only | atomic ontic-plus-U-kind.
+```
+
+When the E.24 ontology-disposition question is current, fill exactly one branch field inside `OntologyDispositionResult`; the decision EntityOfConcern remains fixed and the selected payload stays in that field. A changed result changes the decision's ClaimGraph and therefore identifies another decision episteme under C.2.1; state any edition continuity explicitly.
+
+In `ontic-only`, cite the already accepted U-kind result consumed by the ontology-disposition decision and omit a new `UKindAdmissionResult`. A direct-use or bounded-coordination conclusion returns no new `OnticSettlementResult`.
+
+In `U-kind-only`, either cite an accepted ontic settlement needed by the use, or explicitly conclude that no additional durable ontic is needed and record the sufficient direct-use or bounded-local-episteme disposition. The positive admission still requires every E.24.UK membership, extent, witness, need, non-duplication and branch-specific condition. Its result does not require creating a sibling ontic.
+
+Use `atomic ontic-plus-U-kind` only when both new outputs are independently needed. Evaluate them from common candidate inputs; neither is prior evidence for the other, and they remain provisional together while either required branch is unresolved.
+
+If one branch fails, preserve independently valid existing objects and return the exact gap. If the tests instead establish that no additional ontic is needed, select the explicit `U-kind-only` branch with its direct-use or bounded-coordination grounds; do not call an empty ontology unit connected or drop a required dependency.
+
+The bootstrap co-decision is `E24-CO-UONTIC-BOOT-01`. Its EntityOfConcern is the exact source-construct entity defined by E.24:4 for the kind `U.Ontic`; it does not presuppose an admitted `U.Ontic` or a pre-existing ontic instance.
+
+From that common input it returns two distinct accepted outputs: `E24-OS-UONTIC-BOOT-01`, which accepts this shared settlement schema as the direct rule for identifying future ontology-unit individuals, and `E24UK-AR-UONTIC-BOOT-01`, which admits the root kind `U.Ontic`.
+
+The schema, pattern, decision episteme, and kind are not thereby instances of `U.Ontic`; each concrete ontology-unit individual still needs an ordinary `OnticSettlementResult`. No relation-about-relation or relation from the kind to itself is invented for the bootstrap.
+
+E.24 is compatible with modular ontology and ontology-design-pattern practice: modular ontology libraries and ontology design patterns show why reusable small ontology structures matter, and recent process-modeling work reports loss of reuse when process patterns remain implicit. E.24 is narrower and more FPF-specific: it governs the decision whether FPF should introduce a durable action-facing ontic, rather than importing an external microtheory or treating every reusable repair table as ontology.
+
+If the three resolved ontology dispositions need reusable comparison, use `A.19.ECS` to construct the evaluation `CharacteristicSpace`: retain the current subject assertions and relations, add one bounded local episteme for a declared use, or add a durable ontic with its own rule content.
+
+The `A.19.ECS` locator establishes neither a Method nor a MethodDescription; apply A.3.1 and A.3.2 only if those identities matter. E.24 supplies the candidate dispositions and their ontic constraints, while characteristic selection and evaluation remain separate A.19.ECS assertions.
+
+Source-use status remains an independent provenance choice, not a fourth candidate, and a comparison result does not establish ontic identity.
+
+Within this split, the rule content located at E.24 states the distinction among the ontic, the claim-bearing decision episteme, reusable declarations, and publication-side objects, plus the ontic-introduction decision needed before dependent uses rely on a durable ontic. Publication-section rules, adequacy scales, wording-use restoration rules, and evaluation of the resulting FPF pattern-set structures remain separate exact assertions whose `ClaimGraph` sources are located through the neighboring patterns named above.
+
+Use the current split this way:
+
+- use `E.24` for `U.Ontic` identity, the primary governed subject kind, exact identity or constitution rule, minimal governed relation set, subject patterns, named dependent-pattern reliance, and non-use boundary;
+- use `E.24.CD` when the current problem is detecting and characterizing an apparent subject before deciding whether it should enter an E.24 ontic-introduction decision at all; `E.24.CD` supplies detection and characterization only and selects no E.24 disposition. `Local use frame` is not an E.24 disposition: recover whether the payload needs direct subject-assertion use, a bounded local episteme under C.2.1, a durable ontic, or an unresolved stop; record any source-use status separately.
+- use `E.24.PUB` when the current problem requires distinguishing the ontic, an ontic-description episteme, exact E/A/U/X/C publication, reusable form conformance or independently identified carrier; use `E.17.0` for `U.View` membership, A.6.3 for source-to-receiving construction, A.6.3.RT/A.6.3.RT.OE for expression construction and C.29 for a mathematical lens;
+- use `A.19.ECS` only when the contested question is how to construct an evaluation `CharacteristicSpace` for comparing the resulting FPF pattern-set structures after retaining the subject-pattern relations, adding one bounded local episteme whose claims cite them for a declared use, or adding a durable ontic and its subject pattern.
+
+Questions about candidate detection, publication discipline, and contested evaluation remain separate exact subject assertions under their own defining or constraining `ClaimGraph` sources. E.24 governs the ontic-introduction decision.
+
+
+Introduce or rely on a durable FPF ontic only after the ontic-introduction decision satisfies four checks.
+
+#### E.24:4.1 - Check 1: Existing Rule-Content Check
+
+Name the current claim under decision and ask whether an existing exact defining or constraining `ClaimGraph` already states its rule content.
+
+Use existing rule content first. If the case is method semantics, resolve the defining `ClaimGraph` located at `A.3.1`; if it is method description, use `A.3.2`; if it is mechanism meaning, use `A.6.1` and `E.20`; if it is work planning or dated work, use `A.15.2` or `A.15.1`.
+
+For evidence, gate, source, assurance, decision, release, publication, or another case, name the exact current subject assertion and its defining or constraining `ClaimGraph`, with the pattern id only as locator, before selecting direct rule-content use. If no current rule content can be recovered by value, that disposition is unavailable; use the other E.24 dispositions rather than treating the topic word as authority.
+
+Do not introduce a durable ontic only because several patterns are near each other or because one source word appears often.
+
+For a candidate relation kind, recover the exact participants and test the current direct relations against their exact predicates, assertions, and defining `ClaimGraph` sources. If one direct relation closes the named dependent-use claim, use that settlement and stop.
+
+If none closes it, `A.6.RCD` may derive the needed claim and return a local-claim, predicate-definition, derived-kind-candidate, or primitive-kind-candidate disposition. A local compound claim or reusable predicate-definition episteme is not a relation kind.
+
+A derived-kind candidate proceeds only with a proposed direct subject settlement of its base dependencies, obtaining, applicability, and occurrence identity; a primitive candidate proceeds only with a candidate standalone defining `ClaimGraph` that supplies its own obtaining and occurrence identity. E.24 uses the direct settlement or A.6.RCD result and does not repeat the derivation method.
+
+#### E.24:4.2 - Check 2: Stable Identity Test
+
+A candidate qualifies as a durable ontic only when it has stable identity beyond one local wording issue, source expression, or bounded local episteme used for first explanation.
+
+Ask:
+
+1. What exact candidate entity, proposal episteme, or source-construct entity is independently identifiable before judgment, and what direct rule identifies it as the fixed EntityOfConcern of the decision episteme?
+2. Which exact result payload follows from each available disposition without replacing that fixed EntityOfConcern: closing assertions, a bounded episteme, a selected ontology-unit individual, or an unresolved reason?
+3. What changes the identity of that ontic?
+4. What does not change ontic identity, even if an ontic-description episteme, publication form, notation, view, or presentation carrier changes?
+5. Which direct world-side relations and grounding conditions are required for identity?
+6. Which dependent patterns may rely on that identity?
+
+If durable identity is not established, use an existing assertion or a bounded local episteme under C.2.1 when it meets its threshold in §4.3. Otherwise return the unresolved question about the identified decision subject. If no decision subject can be identified, retain the inquiry material.
+
+Test the invariant against the subject before filling a relation field:
+
+| Governed subject | Identity, constitution, or recognition rule | Relation-set consequence |
+| --- | --- | --- |
+| Holon or System | A.1's exact candidate, constituents, constructive part relations and assembly, reidentification, whole-level characteristic, larger-assembly compatibility, and any kind-specific condition | keep those facts under their subject patterns; A.1 explicitly forbids compressing them into one universal relation signature |
+| Method | A.3.1's semantic way-of-doing identity and any independently governed method-holarchy facts | name only the direct relations needed by dependent method use; no head relation is presumed |
+| Work | A.15.1's dated occurrence identity and continuity rule | performer, enacted method, affected referent, resources, and results stay under their exact direct relations or A.6.1 bindings |
+| Transformation | A.3.4's independently identified actual bounded change at the selected resolution | work, flow, production, representation, and receiving-use relations remain separate; no core relation is invented |
+| Episteme | C.2.1's constitution rule | `EpistemeConstitutionRelation` is identity-bearing because C.2.1 explicitly selects it; empirical grounding, edition, conformance, and publication remain neighboring relations |
+| Relation | A.6.REL plus each direct relation pattern's obtaining and occurrence-identity rule | the ontology unit coordinates common occurrence discipline with those direct rules; no relation-to-relation head occurrence is required |
+
+#### E.24:4.3 - Check 3: Direct Relation and Declaration Test
+
+An ontic-introduction decision identifies each direct relation needed by the selected use before it introduces reusable SlotSpecs in a separate `RelationSignature` episteme. It singles out one identity-bearing relation only when the subject pattern does.
+
+
+
+Choose the branch with three observable thresholds before opening the ontology object map:
+
+- **Direct use closes the case** when one readable claim under current subject patterns gives the named receiving use what it needs. Point to that claim and stop; do not add a coordination episteme or ontic.
+- **A bounded local episteme is needed** when the named use requires several independently governed claims about one identified subject to be read together. Reuse an adequate account or identify the bounded episteme under C.2.1. Check the dependencies that could change this choice. Each claim retains its direct governor.
+- **A durable ontic is needed** when multiple current patterns require the same independently identified ontology unit and would otherwise duplicate or disagree about its identity, constitution or necessary relations. Check existing settlements first. Repeated citations or shared words alone give no such reason.
+
+A crew choosing a pump instruction may need the equipment identity, the revision in force and the crew’s permission together. Those claims can settle the crew’s decision. If a known consumer may require their package as a reusable ontology unit, identify the dependence and resolve the durable question to the extent the evidence permits. An unknown unrelated use leaves the crew’s established result intact. When a missing fact could change the disposition, state that fact and the scope left open. Source provenance has its own status under §4.0 on every branch.
+
+Use this short card to keep the effort of first use low. State the recognizable situation, the use that must close, and the exact subject; run the three thresholds; then fill `ontologyDispositionResult` last. Work and decision are examples of receiving use, alongside comparison, preservation, teaching, publication, and reference use.
+
+Treat a filled card as the decision episteme only when its claim content, fixed pre-judgment `decisionEntityOfConcern`, and effective ReferenceScheme are recoverable under C.2.1. The branch payload is a result about that candidate, not the candidate's replacement. If the result later changes, identify the changed ClaimGraph as another decision episteme and state any edition continuity separately.
+
+A working phrase, topic cluster, draft heading, or list is not that subject. If no candidate entity, proposal episteme, or source construct is independently recoverable, the card remains an inquiry prompt.
+
+```text
+OnticIntroductionFirstUse:
+  currentSituation: one recognizable sentence naming the current claim or source expression.
+  receivingUse: the exact comparison, preservation, teaching, publication, reference, work, decision, or other use that must close.
+  decisionEntityOfConcern: one independently identified pre-judgment candidate entity, proposal episteme, or source-construct entity; it stays fixed across the branch result.
+  decisionEntityOfConcernGovernor: the direct rule that identifies that candidate before judgment.
+  branchThresholdResult:
+    directUseCloses: state yes, no or unresolved and identify the one readable assertion and its governor, when that assertion settles the use.
+    boundedCoordinationNeeded: state yes, no or unresolved. Identify the claims to read together, the subject and receiving use they cover, and any known dependence that could change this disposition.
+    durableReuseNeeded: state yes, no or unresolved. Identify the patterns requiring the same unit, the recurring disagreement or duplication its settlement would prevent, and any existing adequate settlement.
+  ontologyDispositionResult:
+    disposition: fill last from those thresholds: subject-pattern-use | bounded-local-episteme | durable-ontic | unresolved-stop.
+    directUseResult?: exact closing assertion and direct pattern locators.
+    boundedEpistemeResult?: exact bounded episteme, its declared use, and stop.
+    durableOnticResult?: exact ontic-settlement result, selected ontic, and subject-pattern locator.
+    unresolvedResult?: exact unresolved reason and the missing evidence or rule.
+  sourceUseStatusIfCurrent?: quote-only | reduced use | selected stronger source use; omit when no source-use claim is current and keep exact provenance when it is.
+  blockedLocalOverread?: only an independently grounded plausible overread whose correction changes the receiving use, under F.19:4.
+```
+
+Every candidate receives one truthful branch result. Ordinary direct, bounded, and unresolved cases stop at this card: direct use needs only its current closing assertion, and bounded use adds only the C.2.1 coordination required by that use. Omit source, publication, view, representation, Work, U-kind, and other neighboring-object fields when no such claim is current; absence is enough and needs no blank or `not current` value.
+
+##### E.24:4.3a - Authoritative Typed Object Map
+
+Open only the rows whose selection question is true for the chosen branch. Later sections refer back to this map.
+
+| Object class | Selection question | Record by value and subject pattern |
+| --- | --- | --- |
+| World-side participant | Does an obtaining predicate require this actual object in one participant meaning? | actual object and its independent identity rule, participant meaning, any kind condition required by the predicate, and the direct relation pattern; a SlotSpec or designation is not the participant |
+| Relation occurrence | Is the current claim that one direct predicate obtains among actual participants? | relation kind, participants, obtaining condition, occurrence identity, and direct governor; use this row for the one readable claim that closes direct use |
+| Reusable declaration | Does another use need the same participant typing without asserting an occurrence? | `RelationSignature` episteme and only the reused `SlotSpec = <SlotKind, ValueKind, refMode>` declarations under A.6.5 |
+| Claim-bearing episteme | Does the receiving use need an assertion, description, decision, or several governed claims read together? | C.2.1 identity, exact EntityOfConcern, ClaimGraph, effective ReferenceScheme, declared use, and stop; a bounded episteme governs no new ontology |
+| Durable ontology unit | Must multiple current patterns reuse one independently identified unit or otherwise duplicate or disagree about identity, constitution, or the minimal relation set? | ontology-unit individual, primary subject kind, identity or constitution rule, minimal relation set and governors, governing ontic pattern, E.24.UK result when current, and dependent reliance |
+| Publication object | Is availability of one selected episteme to an audience current? | under E.24.PUB/E.17, distinguish E, audience and use declarations, exact expression X, carrier C and the obtaining publication occurrence; reusable form F and its conformance apply when selected; keep broader availability at its actual quantified granularity |
+| View | Does one identified episteme conform to an exact viewpoint for the receiving use? | E.17.0 conformance for the same episteme as `U.View`; A.6.3 construction only when that history is current; viewpoint use does not change episteme identity |
+| Representation | Does a modeling or reasoning use need a correspondence? | recover the representation, its elements, operative conventions and correspondence to the independently identified subject; A.6.3.RT and A.6.3.RT.OE govern expression construction, with C.29 additionally governing a mathematical lens and inference |
+| Source expression | Does source wording or provenance change what use is authorized? | exact expression, source episteme, current source publication occurrence when relevant, carried content, source-use status, admissible use, and smallest stronger-use condition |
+| Dependent-pattern reliance | Does another current pattern consume this accepted result? | that pattern and the exact ontic identity, direct relation rule, or reusable declaration it relies on; do not copy the rule |
+
+Before opening the full `OnticIntroductionDecision` form, run two checks.
+
+First, state the subject's identity, constitution, or recognition rule and the smallest relation set the named dependent use needs. For every included direct relation, write one readable sentence naming its participants and predicate; mark it identity-bearing only when its subject pattern does. Only then declare `SlotKind`, `ValueKind`, and `refMode` under A.6.5 for a relation whose typed reuse is current; when `refMode` is a `RefKind`, name that declared `RefKind`.
+
+Second, treat bare *role* as an E.10.ROLE trigger and ask only whether the current ontic decision has confused a world-side participant, a local system-role kind and its A.2/C.3.2 classification, an exact A.2.1 assignment occurrence, or a declaration-local participant meaning in an A.6.5 reusable declaration. Keep the participant under its direct subject pattern and use F.6 only when Work attribution is current. E.24 does not reconstruct any assignment signature or occurrence rule, and bare *role* supplies no common head for these objects.
+
+When an encountered card, table, schema, diagram, or record is current, apply the selection question in `E.24:4.3a` to each proposed use. Visible shape and field co-occurrence identify no episteme, publication object, representation, relation kind, or obtaining occurrence. Only an identified `U.System` performs description, rendering, or publication work.
+
+Introducing an ontic organizes kinds, direct relation rules, declarations, and named dependent-pattern reliance in FPF. It does not create or individuate any project-side relation occurrence. For each such occurrence, apply the direct predicate and domain identity rule under A.6.REL. A designator may designate the already reidentified occurrence; a governed reference may resolve to it; an assertion or description episteme may carry a claim and designation about it. A publication occurrence makes one selected episteme edition available. Under terms that make authorized publication the act of putting a rule or appointment into effect, establish those terms and the qualifying act. For a report about a separately arising occurrence, establish that occurrence on its own grounds.
+
+Worked durable-branch replay:
+
+Use this replay only after the first-use thresholds select a durable ontic. Its pre-judgment subject is `EpistemeOnticProposal_v1`, identified under C.2.1 by `EpistemeOnticProposalClaims_v1` about source construct `E24-Episteme-Ontic-Candidate-v1` under `FPF-Ontic-Proposal-Scheme-2026`; it exists before and is not identical to the selected `EpistemeOntic`.
+
+The replay applies the object map to a pump-maintenance specification. C.2.1 selects an identity-bearing constitution relation for the Episteme ontic; the named project triple is one witness. Other ontics use their own identity rule and need not imitate this relation shape.
+
+```text
+OnticIntroductionDecisionReplay:
+  primaryGovernedSubjectKind: `U.Episteme`.
+  receivingUse: FPF authors compare and maintain dependent episteme patterns against one shared identity and relation set; maintenance engineers then apply those rules to the PumpStation37 specification while its grounding, views, evidence, editions, and publications change.
+  decisionEpistemeIdentity:
+    claimGraph: `PumpMaintenanceOnticDecisionClaims_v1`.
+    entityOfConcern: `EpistemeOnticProposal_v1`; this fixed proposal episteme is not the selected ontic.
+    effectiveReferenceScheme: `FPF-Ontic-Decision-Scheme-2026`.
+  ontologyDispositionResult:
+    disposition: durable-ontic.
+    durableOnticResult: `E24-OS-EPISTEME-ONTIC-02`, selecting `EpistemeOntic` under E.24.
+  e24FamilySettlement:
+    decisionMode: ontic-only.
+    existingUKindAdmissionResultRef: `E24UK-AR-UEPISTEME-RG-01`.
+    onticSettlementResultRef: `E24-OS-EPISTEME-ONTIC-02`.
+    atomicCoDecisionRef: none; no new public U-kind is proposed in this replay.
+  onticRootIfSelected: `EpistemeOntic`, one designated ontology-unit individual of kind `U.Ontic`. Its identity includes the primary subject kind `U.Episteme`, the exact C.2.1 constitution rule and the minimal relation set below, including each relation's participant meanings, obtaining predicate and occurrence-identity rule. `EpistemeConstitutionRelation` is the selected identity-bearing direct relation. The ontology unit, the kind and each PumpStation37 episteme have their respective identities.
+  identityBearingDirectRelationIfSelected: `EpistemeConstitutionRelation`, governed by C.2.1. Its participants are the complete semantic claim content, one independently identified EntityOfConcern, and the effective designation and interpretation rules. C.2.1:4.1.1 recovers and compares the two epistemic constituents; the subject pattern identifies the entity. The relation obtains when the scheme makes that content interpretable and evaluable as claims about the entity and the three participants form one claim-bearing whole; their triple identifies the occurrence. The PumpStation37 witness uses the exact content `MaintenanceClaims_v7`, entity `PumpStation37`, and effective rules `StationMaintenanceReferenceScheme_2026`. Those labels require the corresponding content, entity identity, and rules; they are not a classification test for all claim contents or schemes. That project occurrence neither is nor identifies `EpistemeOntic`.
+  reusableDeclarationsIfNeeded: C.2.1:4.2.1 supplies the constitution declaration for reusable EntityOfConcern designation with `EntityOfConcernSlot`, `U.Entity` and `U.EntityRef`; :4.3 and :4.5 supply grounding and edition declarations. For typed replacement of constituents, :4.1.2 supplies `NonemptyClaimContent` and `EpistemeInterpretationScheme`, with complete A.6.5 SlotSpecs supplied by the receiving declaration. Those bounded ranges establish neither general `U.ClaimGraph` nor `U.ReferenceScheme` admission. E.24.PUB supplies exact publication and supporting declarations when that typed interface is needed.
+  minimalGovernedRelationSet:
+    instanceLayer: `EpistemeConstitutionRelation` relates actual claim content G, EntityOfConcern T and effective interpretation R and is identity-bearing; `EpistemeEmpiricalGroundingRelation` connects designated empirical claims with mappings involving the grounding holon; `EpistemeEditionRelation` supplies source-based continuity between distinct epistemes; `EpistemeViewpointConformanceRelation` supplies exact E/P conformance; `EpistemePublicationRelation` supplies exact E/A/U/X/C availability through expression and bearing. C.2.1, E.17.0 and E.24.PUB govern those predicates and identities. E.24.PUB also supplies conditional form conformance, form-mediated claims and broader availability. A.6.3 construction and A.10 evidence use join under their own current governors.
+    ontologyDeclarationLayer: this decision episteme says that `EpistemeOntic` coordinates the `U.Episteme` identity rule and those exact relation rules and declarations for the named dependent patterns. It asserts no world-side relation whose participants are `EpistemeOntic`, `U.Episteme`, a relation kind, a signature, or a pattern.
+  claimBearingEpistemesIfNeeded: the independently identified `EpistemeOnticProposal_v1` remains the decision's EntityOfConcern. The PumpStation37 episteme and its constitution occurrence are separate consuming witnesses; a separate assertion about that occurrence is added only when that claim is current.
+  viewIfNeeded: exact maintenance episteme E is the same individual as a `U.View` only when E.17.0 conformance to exact maintenance viewpoint P obtains; any source episteme and A.6.3 construction remain separate.
+  representationIfNeeded: a wiring diagram has identified elements, interpretation and correspondence to independently recovered objects; use A.6.3.RT/A.6.3.RT.OE for expression construction and C.29 when mathematical inference or transfer is required.
+  publicationOccurrenceIfNeeded: if the specification is available to the maintenance team for scheduled repair work, identify E, audience declaration A, bounded-use declaration U, particular expression X and carrier C under E.24.PUB. The five participants and maximal continuous interval identify the exact publication; a broader availability claim retains its permitted alternative expressions and carriers.
+  publicationFormIfNeeded: name reusable form F and establish `PublicationFormConformanceRelation(X,F)` when the use depends on its rules. For form-mediated availability, the same X must express the required E content, conform to F and be recoverable from C.
+  presentationCarrierIfNeeded: independently identify the actual physical or digital entity C as a `U.Entity`, state its file-object, snapshot-value or copy-token identity as appropriate, and establish `PublicationExpressionBearingRelation(C,X)` through its relevant state or realization.
+  dependentPatterns: C.2.1 grounding and edition uses rely on the shared episteme identity and their own exact relations; `E.17.0` relies on that identity for E/P conformance; `E.24.PUB` relies on it to identify E, A and U while expression and carrier continuity follow their own predicates. `A.6.3` relies on independently identified source and receiving epistemes when viewing construction is current. Each use returns to its direct rule.
+  blockedLocalOverread: grounding holon, viewpoint, view, evidence, edition work, publication occurrence, form, carrier, and representation are not extra participants of `EpistemeConstitutionRelation`.
+```
+
+Record a branch result for each candidate, but ordinary direct, bounded, and unresolved cases stop at the one-screen card. Open the full form only when dependent patterns will rely on a proposed durable ontic, the current claim changes admissible use, or a receiving use needs a replayable reason why bounded C.2.1 coordination was insufficient. The durable branch meets the first condition: multiple current patterns must rely on it.
+
+You can use the following form to publish one claim-bearing ontic-introduction decision episteme. When a guard above opens it, include only rows activated by the selected branch and receiving use. Omit every inactive neighboring-object or assurance row; the labels are prompts, not fields that must be filled, and they are not world-side participants, SlotSpecs, or components of the selected ontic.
+
+```text
+OnticIntroductionDecision:
+  OntologyDispositionResult:
+    Disposition: fill last from the existing-governor, identity, connectivity-or-constitution, dependent-use, and non-duplication evidence; durable-ontic | bounded-local-episteme | subject-pattern-use | unresolved-stop.
+    DirectUseResultIfSelected: exact closing assertion and direct pattern locators; detailed governed object below.
+    BoundedEpistemeResultIfSelected: exact bounded-episteme reference, declared use, and stop; identity details below.
+    DurableOnticResultIfSelected: exact OnticSettlementResult, selected ontic, and ontic subject-pattern locator; settlement details below.
+    UnresolvedResultIfSelected: exact unresolved reason and missing evidence or rule.
+
+  SourceUseStatusIfCurrent: quote-only | reduced use | selected stronger source use; omit when source use is not current.
+  WorkingSubjectExpressionIfCurrent: wording that opened a source-driven inquiry; never used as an EntityOfConcern without independent identification.
+  SourceExpressionUseIfCurrent:
+    ExactSourceExpression:
+    SourceEpistemeIfRecoverable:
+    SourcePublicationOccurrenceIfCurrent:
+    RecoveredEntitiesRelationsAndClaims:
+    CurrentAdmissibleUse:
+    StrongerUseCondition:
+    WordingUseRestorationCoordinatesIfE10ARCHOpenedTheCase:
+      SemanticAreaBaseConcept:
+      SemanticArea:
+      SemanticAreaSenseFamily:
+      OntologicalNeighborhood:
+  DecisionEpistemeIdentity:
+    ClaimGraph:
+    EntityOfConcern: one independently identified pre-judgment candidate entity, proposal episteme, or source-construct entity; never a result selected by the branch.
+    EntityOfConcernIdentityGovernor:
+    EffectiveReferenceScheme:
+  DirectGovernedObjectIfSelected:
+  BoundedLocalEpistemeIfSelected:
+    EpistemeIdentity:
+    EntityOfConcern:
+    ClaimGraph:
+    EffectiveReferenceScheme:
+    DeclaredBoundedUseAndStop:
+  SelectedOnticNameIfAny:
+  PrimaryGovernedSubjectKind:
+  ReceivingUse: exact comparison, preservation, teaching, publication, reference, work, decision, or other use and how absent coordination changes it.
+  SelectedOnticIfDurableDisposition:
+  StableIdentityCriterion:
+  IdentityOrConstitutionRule:
+    DirectGoverningPattern:
+  E24FamilySettlement:
+    DecisionMode: ontic-only | U-kind-only | atomic ontic-plus-U-kind.
+    SharedCandidateInputsRef: exact CandidateInputs block governed by E.24:4.0a.
+    ExistingAcceptedOnticOrUKindResultRefsIfReused:
+    AtomicCoDecisionRefIfBothNew?:
+    OnticSettlementResultRefIfAny?:
+    UKindAdmissionResultRefIfAny?:
+  UKindOutputIfCurrent:
+    SharedDecisionRef: exact `E24FamilySettlementDecision` governed only by E.24:4.0a; do not fill another E.24.UK decision form.
+    DecisionMode: U-kind-only | atomic ontic-plus-U-kind.
+    ExistingAcceptedOnticSettlementRefIfReused?: cite only an accepted ontic settlement actually consumed by the shared decision. For U-kind-only with no additional durable ontic needed, retain the shared direct-use or bounded-local-episteme result in OntologyDispositionResult above and omit this reference; no new OnticSettlementResult is required.
+    UKindAdmissionResultRef: exact `UKindAdmissionResult` output.
+    AdmissionDisposition: exactly one value from E.24.UK's closed set: root | same-individual-dependent | identity-dependent | reuse | local-kind | reject.
+    BranchSpecificResultRefIfRequired: the exact membership, dependence, reused-kind, local-declaration, or recovered-object result required by that disposition.
+    LocalGainCostAndDuplicateOntologyRisk: the decision-changing rationale; not another disposition or decision form.
+  MinimalGovernedRelationSet:
+    InstanceLayer: for every included direct relation, its actual participants and independent identity rules, participant meanings, required kind conditions, predicate, occurrence identity, direct governor, and named receiving use.
+    OntologyDeclarationLayer: the exact decision claims that include each kind, relation rule, declaration, or pattern and state each dependent reliance; an actual declaration-side relation is named only when independently governed.
+  IdentityBearingDirectRelationIfSelected:
+    DirectRelationKind:
+    DirectGoverningPattern:
+    ParticipantMeanings:
+    ParticipantIdentificationRules:
+    KindConditionsRequiredByPredicate:
+    ObtainingCondition:
+    OccurrenceIdentityRule:
+    RelationSignatureIfNeeded:
+      SlotSpecs:
+  DependentKindsIfAny:
+  NeighboringGovernedEntitiesOutsideSelectedRelationSet:
+  ClaimBearingEpistemesIfNeeded:
+  ViewsIfNeeded:
+  RepresentationsIfNeeded:
+  PublicationUsesIfNeeded:
+    PublicationOccurrence:
+    SelectedEpistemeEdition:
+    DeclaredAudienceAndBoundedUse:
+    PublicationForm:
+    PresentationCarrier:
+  GoverningPatterns:
+    OnticGoverningPatternIfSelected:
+    SubjectKindIdentityAndRelationPatterns:
+    NeighboringDirectRelationPatterns:
+    DirectUsePatternsBeforeNewOntic:
+  ExistingGoverningPatternsReused:
+  DependentPatternReliance: for each named dependent pattern, the exact ontic identity, direct relation rule, or RelationSignature declaration relied on.
+  RelationLabelsThatAreNotNewKinds:
+  NonUseBoundary:
+```
+
+An ontic-settlement result does not by itself admit a public `U.*` kind; that requires the shared decision's separate `UKindAdmissionResult`. Record a one-screen branch result for every candidate; complete the full form only when one of its three guards is true, and then only by the rows that guard, branch, and receiving use activate.
+
+When typed reuse needs a declaration of one selected direct relation, its `RelationSignature` uses A.6.5 and the E.24 decision defines no second slot discipline; the direct relation retains its exact predicate and defining `ClaimGraph`. A SlotKind names one participant meaning only inside the selected `RelationSignature`, and its ValueKind constrains the admitted kind of the actual participant corresponding to that SlotSpec. Neither the SlotKind label nor its wording decides that kind; an exact participant-kind assertion does.
+
+#### E.24:4.4 - Check 4: Exact Rule-Content and Dependent-Use Test
+
+State:
+
+- the pattern governing the selected durable ontic;
+- the exact defining `ClaimGraph` for each relation in the minimal set, and which relation is identity-bearing when an exact subject assertion selects one;
+- each dependent pattern and the identified ontic identity, direct relation rule, or `RelationSignature` declaration on which it relies;
+- each draft ToC row, planned pattern label, or absent subject-pattern section that remains non-governing.
+
+Naming, publication placement, and evaluation remain neighboring authoring work under `F.18`, `E.8`, `E.9.DA`, and `E.21`. The ontic-introduction decision may point to those next moves, but none establishes ontic identity or replaces the subject pattern.
+
+If the decision selects a durable ontic, write the pattern that defines or constrains it before dependent patterns rely on it. If the decision selects only a bounded local episteme, identify that episteme under C.2.1 and state its non-governing bounded use and claims by value. If no pattern governing the proposed durable ontic is written, do not cite that candidate as governing current FPF use.
+
+#### E.24:4.4a - Recover broad rule-content, provision, and support wording before admission
+
+Do not admit a generic governance, provision, support, or rule-locus ontic merely because several patterns use those words.
+
+First freeze the exact source occurrence and recover what it says by value: an exact subject assertion, defining or constraining ClaimGraph, direct relation, Work occurrence, Method or MethodDescription, promise or commitment content, source use, publication, evidence, assurance, authority, access, or ordinary-language claim.
+
+The recovered C.2.1 assertion is the preservation object for that occurrence; a shared dispatch table, field name, or word family is not.
+
+A broad candidate fails the durable-ontic test when its proposed members have no common identity or membership rule and no non-duplicative receiving use. In that case E.24 supplies no umbrella object. Keep each narrow recovered meaning under its existing pattern and use E.24.UK for the associated U-kind question with an occurrence-local `reject`. The rejection's `RejectedCandidateRecoveryRef` must resolve the exact preserved assertion. If the occurrence has not yet been recovered, leave its material wording unchanged rather than deleting content under a lexical rule.
+
+This rule blocks generic `U.Provision`, `U.Support`, `SupportRelation`, governance relation kinds or occurrences, and rule-locus description kinds unless a later, independently accepted case supplies exact individuals, identity, membership, non-members, and a receiver that cannot use existing assertions and relations. It does not block genuine service-provision Work, operational support Work, evidence support, source use, publication support, human or institutional authority, or another exact relation whose own predicate obtains.
+
+#### E.24:4.5 - Bounded Local Episteme Decision
+
+Use a bounded local episteme when one application family needs a readable coordination of entities and direct relations that are already governed elsewhere, but no new durable ontology unit is justified.
+
+A bounded local episteme is a `U.Episteme` identified under C.2.1, not a new U-kind.
+
+Select one independently identified EntityOfConcern before writing claims. It may be a world-side entity or individuated occurrence under an exact subject assertion, an admitted collection-as-whole or selected `U.Structure`, or an identified source, expression, or pattern-set architecture object. The selection test is the same: every claim must concern that one object.
+
+When claims concern separately identified subjects, keep the corresponding epistemes distinct unless one admitted whole or selected structure gives them a common subject. A recipient can still reason from several epistemes together. Establish how their claims refer to the relevant participants and conditions, and what follows for the original question. A list of subjects settles a request for that list. An account of their interaction needs the relation on which the conclusion depends.
+
+For that bounded use:
+
+- name the application concern, exact EntityOfConcern, and direct pattern that identifies it;
+- state why every carried claim concerns that one object;
+- identify each other governed entity and direct relation designated by those claims;
+- cite the pattern governing each direct relation rather than restating its participant or identity rules;
+- state an ontic overread only when its correction passes the F.19:4 test in E.24:4.0;
+- reopen the durable test if a dependent pattern requires the identity, constitution or relations of the package itself.
+
+**Positive example.** `Pump37MaintenanceCoordination_v1` has Pump #37 as its EntityOfConcern. Its ClaimGraph may designate the current maintenance plan, dated work, enacted method, and direct relations because every claim explains how this pump is maintained for the named scheduling decision. Pump #37's A.1 identity is independent of the coordinating episteme.
+
+**Blocked example.** The expression `workflow` points variously to a method, work plan, dated work, and transformation-flow structure, but no one identified entity, admitted collection-as-whole, or selected structure yet unifies those claims. Do not make the word or the four-item list an EntityOfConcern. Keep the source inquiry material and split any already valid direct claims until one exact subject is recovered.
+
+Precision restoration may use a bounded episteme when one receiving use needs several mapped claims read together. The episteme coordinates those claims for that use; every referenced object and relation still uses the subject pattern named in `E.24:4.3a`.
+
+### E.24:5 - Archetypal Grounding
+
+These examples illustrate different ontic-introduction decisions. Their order does not prescribe a progression. Each slice shows the exact governed payload, its ontology disposition, any independent source-use status, and the tempting overread that is blocked.
+
+#### E.24:5.1 - Episteme Ontology Unit as Durable Ontic
+
+The ontology-unit individual `EpistemeOntic` coordinates the shared episteme constitution and the minimal relation rules used across current patterns. E.24.UK retains `U.Episteme` as the primary kind; C.2.1 identifies each episteme. The ontology unit is identified under :4 by that kind, the exact constitution rule and the included relation meanings. The PumpStation37 specification is one consuming example. Changing the example's publication or view leaves the ontology unit unchanged; changing a governing relation in its minimal set reopens the ontology unit's identity.
+
+The coordination is needed because these uses must agree on which episteme they concern. Empirical grounding selects claims of that episteme; edition continuity compares distinct episteme identities; viewpoint conformance tests an identified episteme against an identified viewpoint; publication makes a selected edition available. C.2.1's constitution rule provides their common subject identity, while each direct pattern retains its own predicate. A content or interpretation change therefore reopens the dependent conclusions that use it, whereas a carrier change alone leaves that identity fixed. Without this shared rule, those patterns could silently evaluate, continue, or publish different knowledge objects under one name.
+
+The coordination uses independently recoverable content and interpretation rules. C.2.1:4.1.2 supplies bounded ranges for their typed substitution; :4.2.1 and A.6.5 govern the receiving declaration. The ontology unit contributes the shared connection among these uses. It grants no missing participant identity, range membership or obtaining relation. A proposed general public U-kind still needs E.24.UK.
+
+
+#### E.24:5.2 - Multi-Pattern Subject Matter as an Ontic-Candidate Archetype
+
+A project phrase such as "algorithm", "process", "solver", "workflow", "system", "quality", "time", "source", or "architecture" can point to one recognizable subject that is spread across several FPF values and patterns. A shared phrase does not establish one kind for all these subjects. The E.24 decision settles the status of the cross-pattern subject before patterns rely on it.
+
+In this archetype, "process" and "workflow" begin as source expressions. Recover the one current object through `E.24:4.3a`, select the ontology disposition from that object's receiving use, and retain source-use status independently. The boundary fixture below supplies the concrete direct, bounded, durable-threshold, and unresolved cases; the label never becomes their common kind.
+
+A source-driven use closes only after the exact expression remains linked to what was carried forward. For example, `workflow` may remain `quote-only` while one receiving question is answered directly by a claim about a recovered `U.MethodDescription` under `A.3.2`, and another by a claim about a selected `TransformationFlowStructure` under `E.18`. If one use needs both assertions read together, apply the bounded-episteme threshold. The source expression neither becomes their common kind nor disappears from the provenance of that use. If a later claim needs the source's stronger ordering, execution, or evidence meaning, reopen the named source episteme and state the exact stronger assertion under its defining or constraining `ClaimGraph`.
+
+#### E.24:5.2a - One Workflow Expression Across the Boundary
+
+Use one fixture to see what changes the answer. The exact expression `Line 7 pump-service workflow` comes from source episteme `Line7MaintenanceManual_v4`; when availability matters, `Line7ManualRelease_2026-04` is its source publication occurrence.
+
+Keep its source-use status `quote-only` in every case below. The fixed EntityOfConcern of each decision card is `Line7WorkflowInquiry_v1`, an independently identified source-construct entity for this inquiry; it asserts neither a workflow ontic nor any branch payload.
+
+The recovered objects are already governed: `Pump37ServiceMethodDescription_v2` under A.3.2, `Pump37WeeklyMaintenancePlan_2026Q3` under A.15.2, dated Work occurrence `Pump37ServiceWork_2026-07-18` under A.15.1, and selected `Pump37MaintenanceFlowStructure` under E.18. The expression and provenance do not choose the ontology disposition; the receiving use and recovered evidence do.
+
+1. **Direct-use result.** A manual editor needs to check the one claim that `Pump37ServiceMethodDescription_v2` describes the service method used in the manual. A.3.2 closes that readable claim. The decision's EntityOfConcern remains `Line7WorkflowInquiry_v1`; its `DirectUseResult` points to the exact assertion, the identified method-description episteme, and A.3.2. Do not add a coordination episteme or a workflow ontic.
+2. **Bounded-episteme result.** A weekly scheduling review needs the method description, current work plan, dated Work occurrence, and selected flow structure read together because each claim explains how Pump #37 will be serviced that week. The decision's EntityOfConcern remains `Line7WorkflowInquiry_v1`; its `BoundedEpistemeResult` points to `Pump37WorkflowScheduling_v1`, a bounded episteme under C.2.1 whose EntityOfConcern is Pump #37. A.1 identifies the pump. For this scheduling decision the equipment, plan and work claims each retain their own governor. The known dependent uses give no reason to settle their package as a durable unit. Leave every designated object under its exact predicate, subject assertion, and defining or constraining `ClaimGraph`.
+3. **Durable-ontic threshold—not met by the current fixture.** The decision's EntityOfConcern remains `Line7WorkflowInquiry_v1`. A positive `DurableOnticResult` would have to point to an independently identified ontology-unit individual such as `MaintenanceWorkflowOntic_v1`, its stable identity or constitution rule, and the exact reliance of multiple A.3.2, A.15.2, A.15.1, and E.18 consumers on that one unit. Those facts are absent, so this fixture has no durable result; when this stronger use is the active question, its `UnresolvedResult` names the missing identity and reliance evidence. The source expression and recurring four-object list do not identify a durable ontic.
+4. **Unresolved stop.** The same manual may ask only to “align the workflow” while leaving open whether the concern is the method description, plan, dated Work, flow structure, Pump #37, or an admitted whole or selected structure. The decision's EntityOfConcern remains `Line7WorkflowInquiry_v1`; its `UnresolvedResult` records that no exact governed payload has been recovered and names the missing identity evidence. Keep the quote and provenance, and split any direct claims that are already valid; do not turn the phrase or list into a subject.
+
+The fact that changes the result is one closing claim, several claims for one use, shared cross-pattern ontology reliance with stable identity, or no exact governed subject.
+
+The E.24 move is:
+1. name the working expression and identify the pre-judgment candidate entity, proposal episteme, or source-construct entity under its direct rule; keep that fixed object as the decision episteme's EntityOfConcern. If none is identifiable, retain inquiry material; a missing governed payload instead permits an unresolved result about the identified decision subject;
+2. list the direct entities and relations that currently carry the subject; for every reused declaration, separately list its RelationSignature and SlotSpecs;
+3. run the existing-rule-content, exact-identity, relation-or-constitution, dependent-use, and non-duplication tests, then select one ontology disposition for the recovered payload—direct subject-assertion use, bounded local episteme under C.2.1, durable ontic, or unresolved stop—and record source-use status separately;
+4. if a durable ontic is selected, write or cite its exact defining or constraining `ClaimGraph` before dependent uses rely on it.
+
+The workflow fixture needs its method description, plan, Work, and structure because each changes the scheduling use. Select the objects needed by another case through `E.24:4.3a`; their co-occurrence alone supplies no durable-ontic result.
+
+For another broad head such as `system`, `relation`, or `architecture`, recover its exact subject assertion and defining or constraining `ClaimGraph` first and apply the same thresholds; the head alone admits no ontic.
+
+Dependent pattern descriptions may keep a thin cue: when one recognizable concern spans several direct entities and relations, name the exact relation assertion and cite the pattern locator for its defining or constraining `ClaimGraph`. That cue does not license treating a local set of references as a durable ontic before the E.24 decision, assigning one entity to two kinds without direct admission, or treating a SlotKind label as alternate ontology.
+
+#### E.24:5.3 - Draft ToC Row or Planned Pattern Label as False Authority
+
+A draft ToC row or older source label may name a calculus, family, or object before current FPF has an exact defining or constraining `ClaimGraph` for it. Such a label can guide investigation, but it cannot establish current FPF use.
+
+Example: older source wording may name a method calculus before current pattern text contains exact rule content for it. If no current defining or constraining `ClaimGraph` states it, the label is not current FPF rule content. Use the exact `ClaimGraph` sources located at `A.3.1` for method semantics, `A.3.2` for method description, `A.15.2` for work planning, `A.15.1` for dated work, and `B.1.5` for method composition when ordering is current. A separate method calculus can constrain other subject assertions only after it has its own E.24-style ontic decision, stable identity, named direct relation kinds with obtaining and occurrence-identity rules, and dependent-use declaration.
+
+The same test applies to any draft ToC row or planned pattern label. If no current defining or constraining `ClaimGraph` states the label's meaning, do not cite it as ontology. Either cite current exact subject assertions and their pattern-description locators, keep the label as investigation context, or open an E.24 ontic-introduction decision.
+
+#### E.24:5.4 - Broad Terms That Hide Several Governed Objects
+
+A broad head such as `system`, `architecture`, or `change` is a working expression, not current ontology. Recover one exact subject assertion and its defining or constraining `ClaimGraph`, run the three branch thresholds, and classify only current neighboring objects through `E.24:4.3a`. If the subject or dependent use is still missing, retain the inquiry and name that missing value before ontic admission.
+
+### E.24:5.6 - Bias-Annotation
+
+
+Scope: the authoring decision about one candidate ontology unit. It selects durable `U.Ontic`, direct subject-assertion use, bounded local `U.Episteme`, or unresolved stop as the ontology disposition; when source wording is current, it separately records quote-only, reduced use, or selected stronger source use. The scope does not include the subject matter defined or constrained by the resulting `ClaimGraph`.
+
+This pattern favors explicit identity, direct relation rules, reusable declarations where needed, and subject-pattern reuse. It resists five recurring distortions:
+
+- **shadow-kind bias:** repeated use of one bounded local episteme is mistaken for evidence that a new durable ontic exists;
+- **placement bias:** a pattern nest or draft ToC row is mistaken for the governed subject kind or governing text;
+- **name bias:** a cleaner term hides unresolved kinds, slots, and relations;
+- **semio-bias:** discussion of description epistemes, publication occurrences, forms, carriers, or review evidence displaces the ontic or subject matter being introduced;
+- **process-bias:** development-state, publication-state, evaluation-state, or process evidence status is copied into ontic or subject-matter content.
+
+The mitigation is the same in each case: recover the primary governed subject kind, exact identity or constitution rule, minimal governed relation set, any identity-bearing direct relation selected, any required RelationSignature, and subject-pattern reuse before naming, placement, dependent-pattern reliance, or publication form starts governing the decision.
+
+### E.24:6 - Conformance Checklist
+
+Activation rule: every candidate uses the cheap-card checks `CC-E24-1`, `CC-E24-1b`, `CC-E24-1c`, and `CC-E24-2`. `CC-E24-1a` activates only when a direct-relation or declaration-layer claim is recorded; `CC-E24-3` through `CC-E24-5` activate for a durable result; `CC-E24-7` activates for bounded coordination. The remaining rows activate only when their named object or claim is current.
+
+A direct result closes from its current assertion and direct pattern. An inactive row is omitted, not filled with blanks or `not current`.
+
+| Check | Observable conformance condition |
+| --- | --- |
+| `CC-E24-1` | The cheap card names the recognizable situation, one exact receiving use, one ontology disposition, any current source use, and one independently identified pre-judgment EntityOfConcern with its identity governor. That subject stays fixed; exactly one typed result points to the closing assertions, bounded episteme, durable ontic, or unresolved reason. Ordinary direct, bounded, and unresolved cases close here unless a stated full-form guard is true. Work and decision are examples of receiving use, not universal prerequisites. A working phrase, topic cluster, heading, or list is never accepted as the EntityOfConcern merely because it opened the inquiry. |
+| `CC-E24-1a` | The decision keeps two layers explicit. At the instance layer, every included direct relation names actual participant identities and meanings, any kind conditions required by its predicate, and its direct governor. At the ontology/declaration layer, typed decision claims state why each kind, relation rule, declaration, pattern, and dependent reliance belongs; no world-side occurrence among those declaration-level objects is implied. Any identity-bearing relation is marked explicitly. |
+| `CC-E24-1b` | The disposition follows a characterization of the case and adequate results of the existing-governor reuse, exact-identity, relation-or-constitution, dependent-use and non-duplication tests. An existing result can supply a needed premise. A claim about who constructed the distinction, independently assessed it or admitted it has grounds for that contribution. Its summary placement near the top of a card is not evidence that it was selected first. |
+| `CC-E24-1c` | Use one governed assertion when it settles the named use. Coordinate several governed claims when the use needs them together. Check known dependencies that could change the disposition. A durable ontic needs multiple current patterns to reuse the same independently identified unit to avoid duplicating or disagreeing about its identity, constitution or necessary relations. Keep any established local result when a broader dependence remains unresolved. |
+| `CC-E24-2` | Existing exact rule content is checked by value before a new ontic is selected. For a relation-kind candidate, the decision cites the exact direct relation pattern passage, which states participant meanings, obtaining, applicability, and occurrence identity, or an `A.6.RCD` result that returns a derived or primitive candidate with that proposed direct subject settlement. Local claim and predicate-definition results are not admitted as relation kinds. |
+| `CC-E24-3` | When the durable branch is selected, the decision states the proposed ontic's stable identity criteria and says what does and does not change that identity. |
+| `CC-E24-4` | A durable ontic names the subject's exact identity, constitution, or recognition rule and its minimal governed relation set. For every included relation it names the direct governor; when one is identity-bearing, it also names participant meanings, independent participant-identification rules, required kind conditions, obtaining condition, and occurrence identity. A typed use additionally requires independently governed participant ranges and complete A.6.5 SlotSpecs; ontic settlement supplies no missing kind admission. |
+| `CC-E24-4a` | A constructive-grounding claim names its direct rule and required subject facts. C.13 supplies an inspectable construction account when needed. For elected or independently required profile coverage, follow the E.14/B.3.5 branch-specific Working-Model, validation-mode and `tv:groundedBy` conditions, including a `Γ_m` trace where that branch requires it. Non-structural ontics retain their direct identity, grounding or recognition rule. |
+| `CC-E24-4b` | Ontic introduction creates no project-side relation occurrence. A designator designates and a governed reference resolves only after the direct predicate and identity rule reidentify the occurrence; an assertion or description episteme carries the claim and designation. Publication makes the selected edition available. For a constitutive effect, establish the governing terms and the authorized publication that satisfies them. The occurrence described by an ordinary report has its own identity and grounds. |
+| `CC-E24-4c` | E.24 and E.24.UK use one `E24FamilySettlementDecision`. Independent positive kind admission may return the explicit direct-use or bounded-coordination conclusion that no additional durable ontic is needed, with no `OnticSettlementResult`. When both new outputs are independently needed, one atomic decision returns separate result references from common inputs; neither is prior evidence for the other and both remain provisional while a required branch is unresolved. An empty relation set or a nearby relation added for form supplies no coordination contribution. |
+| `CC-E24-5` | When the durable branch is selected, the decision states the primary governed subject kind, stable identity criterion, exact identity or constitution rule, minimal governed relation set and direct governors, the reliance basis of each named dependent pattern, existing-pattern reuse, and non-use boundary by value. E.10.ARCH wording-restoration coordinates are included only when that restoration opened the case, and the E.8 pattern nest remains publication placement; neither becomes a component or identity criterion of the ontic. |
+| `CC-E24-5a` | Every current object is classified by the selection question and subject pattern in `E.24:4.3a`. Ontology/declaration-layer inclusion and reliance claims remain typed decision claims unless a separate direct relation is independently governed; none is silently promoted to a world-side occurrence. |
+| `CC-E24-5b` | An encountered card, table, schema, diagram, file, or record is classified through `E.24:4.3a`; visible shape and field co-occurrence decide no governed use. Only an identified `U.System` performs description, rendering, or publication work. |
+| `CC-E24-5c` | Mathematical operands, tuple components, nodes, and edges remain C.29 representation elements. A correspondence to a relation object neither identifies the two nor contributes to world-side occurrence identity. |
+| `CC-E24-6` | Draft ToC rows and planned pattern labels remain non-semantic locators. Until an exact defining or constraining `ClaimGraph` is written, a bounded local episteme contains only its stated claims for its declared use; for every exact entity and direct relation, those claims identify the current `ClaimGraph` and pattern-description locator. |
+| `CC-E24-7` | A bounded local episteme remains a `U.Episteme` under C.2.1, not a newly minted U-kind or durable ontic. It has one independently identified EntityOfConcern that every carried claim concerns; if no one subject survives, the claims are split or the inquiry remains unresolved. Other entities and relations stay under their subject patterns. |
+| `CC-E24-8` | The selected name passes `F.18`; the name does not hide a second ontology or one umbrella for several kinds. |
+| `CC-E24-8a` | Durable `U.*` names, reusable SlotKind heads, dependent-kind names, publication-form names, public ids, Core-facing heads, and cross-context labels use `F.18`; `F.17 UTS` and Name Card material is opened only when that name becomes public, Core-facing, or cross-context, and never replaces `A.6.5` SlotSpec discipline. |
+| `CC-E24-8b` | A `U.*` spelling, type or kind wording, structural heading, title, filename, or ToC row that claims U-kind force is governed by `E.24.UK` before naming patterns are asked to choose or keep a public term. |
+| `CC-E24-9` | Pattern-quality and DRR-adequacy checks stay in `E.21` and `E.9.DA`; they are not copied as user-facing ontic or subject-matter content. |
+| `CC-E24-10` | Each named dependent pattern is paired with the identified ontic identity, direct relation rule, or `RelationSignature` declaration on which it relies, and does not duplicate that rule or declaration. |
+| `CC-E24-11` | Bare *role* is routed through E.10.ROLE. The decision distinguishes a world-side participant under its direct subject pattern, a local system-role kind and its A.2/C.3.2 classification judgment, an exact A.2.1 assignment occurrence, and a declaration-local participant meaning in an A.6.5 reusable declaration. F.6 is opened only for current Work attribution. E.24 copies none of those patterns' construction or occurrence rules and admits no false common head. |
+| `CC-E24-12` | For every selected direct relation, prose names the relation kind, participant meanings, obtaining rule, and direct governor; reusable declaration prose uses `RelationSignature`, `SlotSpec`, `SlotKind`, `ValueKind`, `refMode`, and `RefKind`. `onticSlotRelation` is not a universal field, and `interface` is used only when a governing boundary, module, signature, mechanism, or architecture pattern makes interface meaning current. |
+| `CC-E24-13` | Source-ontology annotation is proportional: decision-changing kind, slot, relation, admissible-use, and subject-pattern differences are recovered, while stable domain prose is not expanded into type labels. When a source expression affects the decision, the exact expression, source episteme, any current source publication occurrence, content carried forward, source-use status, current admissible use, and smallest stronger-use condition remain recoverable beside—not instead of—the ontology disposition. |
+| `CC-E24-14` | When candidate detection, publication-side object distinction, or contested evaluation is current, apply `E.24.CD`, `E.24.PUB`, or `A.19.ECS` respectively; E.24 itself stays centered on the primary governed subject kind, `U.Ontic` identity, exact identity or constitution rule, minimal governed relation set, subject patterns, named dependent-pattern reliance, and non-use boundary. |
+
+### E.24:7 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | Symptom | Repair |
+| --- | --- | --- |
+| Shadow-kind by repetition | The same claim-bearing episteme or reusable publication form appears in several patterns and starts being cited as an ontology object. | Apply the E.24 thresholds to the receiving use. A sufficient existing claim needs no new coordination. Introduce a bounded episteme or a durable ontic only when its threshold is met, and retain the inquiry if the evidence is insufficient. |
+| Draft ToC row as authority | A ToC row is cited as if it supplied current governing text. | Treat it as an investigation cue only; use current subject patterns until the pattern exists. |
+| Slot list without identity | A pattern lists record fields as if they were SlotSpecs but never states what identifies the proposed ontic. | For a durable proposal, identify its identity or constitution rule and the smallest direct-relation set required by named dependent use. If that basis is missing, use an existing claim or bounded C.2.1 episteme when its threshold is met. Otherwise identify what is unresolved. |
+| Pattern nest as ontology | A numbering or placement group is treated as the governed subject. | Name the primary governed subject kind, exact identity or constitution rule, minimal governed relation set, and their subject patterns; keep the pattern nest as publication and specialization placement under E.8. |
+| New name as solution | The repair invents a smoother term while the typed values remain mixed. | Recover the primary governed subject kind, exact identity or constitution rule, minimal governed relation set, and direct governors first; name only after the ontology is settled. |
+| SlotKind label becomes participant kind | A declaration-local SlotKind is reused as the world-side participant's kind. | Keep the participant under its subject pattern and keep the SlotSpec inside the separate RelationSignature declaration. |
+| Interface metaphor for slots | A relation-participant meaning, SlotSpec, assertion-side participant designation, or participant-kind constraint is called an interface without a governing interface pattern. | Use the named direct-relation or declaration term unless a boundary, module, signature, mechanism, or architecture pattern makes interface meaning current. |
+| Typed paraphrase overload | A readable subject sentence is rewritten as a full chain of kinds, slots, and source-ontology labels without changing the claim. | Keep the subject sentence and annotate only the decision-changing slot or value under decision. |
+
+### E.24:9 - Consequences
+
+- FPF can introduce rich ontology units without treating every bounded local episteme as a new durable ontic.
+- Draft ToC rows and planned pattern labels stop acting like current subject patterns.
+- Dependent patterns can rely on the ontic-subject pattern and its named direct-relation patterns instead of reconstructing those rules locally.
+- Selecting a durable ontic has an ongoing maintenance consequence: a change to the primary governed subject kind, identity rule, or any relation needed by named dependent use reopens the ontic-introduction decision and may affect those patterns. The bounded-local-episteme and direct-use dispositions avoid that cost when no durable coordination is needed; retaining a source expression for quotation or reduced use changes provenance handling, not that ontology cost.
+
+### E.24:5.7 - Rationale
+
+FPF needs a pattern for ontic introduction because many important ontology units require one exact identity rule and several direct relation patterns to remain coherent. One record-shaped episteme or universal head relation cannot stand in for every nearby object. Give the ontic stable identity, state the smallest independently governed relation set needed by dependent use, single out an identity-bearing relation only when the subject pattern does, and add RelationSignature declarations only where dependent uses need them.
+
+`U.Episteme` is the main stress case. C.2.1 identifies one episteme through claim content, exact EntityOfConcern, and effective reference scheme, while separate direct relations govern grounding and edition continuity. A `RelationSignature` declares reusable participant typing only when another use needs it. If a card is current, classify its actual use through `E.24:4.3a`; neither its layout nor its publication makes the episteme's claims true.
+
+A bare *role* cue is a second stress case because it can hide four different objects: a world-side participant, a local system-role kind and its classification judgment, an assignment occurrence, or a reusable declaration's local participant meaning. E.10.ROLE recovers the intended use; the participant stays under its direct subject pattern, A.2 and C.3.2 govern the local kind and classification, A.2.1 governs the exact assignment species and occurrence, A.6.5 governs the declaration, and F.6 governs any current Work attribution.
+
+E.24 asks only whether the ontic decision has confused those objects or invented a common head. Their participants, predicates, obtaining and occurrence identity remain with the cited patterns.
+
+Without E.24, FPF ontology development oscillates between two bad moves. One move invents a new umbrella name and leaves the mixed ontology intact. The other refuses the new name but still leaves several patterns carrying duplicated local slot doctrine. E.24 gives a bounded ontology decision: use an existing subject pattern, introduce a durable ontic, state only the needed claims in a bounded local episteme under C.2.1, or stop unresolved. A separate source-use status preserves or strengthens the source relation without replacing that ontology decision.
+
+E.24's rule content and practical guidance concern the introduction decision. They do not define every ontic or become a registry of systems, epistemes, methods, mechanisms, architectures, sources, qualities, times, dynamics, or changes.
+
+If an E.24 episteme qualifies as a `U.MethodDescription`, A.3.1 and A.3.2 must identify the Method it describes and show substantive guidance for doing it; that gives no other pattern episteme the same membership.
+
+Each accepted subject still needs its own defining or constraining `ClaimGraph`; a bounded local episteme may contain claims for one declared use but does not define the ontology.
+
+### E.24:5.8 - SoTA-Echoing
+
+E.24 does not claim to replace ontology engineering, OWL-style formal ontology, or UFO-style foundational ontology. Its governing reason is the current FPF need for action-facing ontology compactness, plus a narrow SoTA echo:
+
+| Source family | Current lesson for E.24 | FPF decision |
+| --- | --- | --- |
+| Competency questions in ontology engineering. [Keet and Khan, JOWO 2025](https://ceur-ws.org/Vol-4176/caos-9.pdf) distinguish questions used to determine scope, validate content and examine relationships or other ontological properties. [Alharbi et al., comparative study](https://arxiv.org/abs/2507.02989) compare questions elicited from the same cultural-heritage requirements using three approaches. | A question framed from a candidate vocabulary can be clear and answerable while omitting a requirement of the receiving practice. Compare what answering it would establish with the need from which it was elicited. | Use the receiving question to choose which identities and relations belong in the candidate. Then use the stated rules and needed facts to work back to the answer. A design choice also requires grounds for choosing among admissible arrangements. |
+| W3C [SKOS Reference](https://www.w3.org/TR/skos-reference/), 2009, and W3C [OWL 2 Primer](https://www.w3.org/TR/owl2-primer/), 2012. | Reference-baseline use, not a current-best SoTA claim: SKOS remains useful for controlled vocabularies, labels, broader and narrower relations, and concept schemes; OWL remains useful for classes, properties, individuals, axioms, and declarative semantics. | Adopt as baseline and adapt: do not present FPF ontology as one taxonomy tree. Use taxonomy relations where they fit, but introduce an ontic only when one exact identity rule and a minimal set of governed relations are needed across dependent use; add reusable declarations only for relations whose typed reuse is current. Current competitive guidance comes from the 2024-2026 modular ontology, interoperability, process-representation, and foundational-ontology rows below. |
+| Modular ontology design patterns, MODL/MOMo, and commonsense ontology micropatterns, including [Shimizu and Hitzler 2024](https://arxiv.org/abs/2411.09601) and [Eells, Dave, Hitzler, and Shimizu 2024](https://arxiv.org/abs/2402.18715). | Current ontology-engineering work emphasizes reusable small ontology structures and pattern libraries, including LLM-assisted ontology engineering where modularity becomes more important, not less. | E.24 adapts the modular-pattern lesson: a durable ontic is a reusable FPF ontology unit with a pattern governing its direct relation set and with each dependent pattern paired to its exact reliance basis, not a local checklist copied across patterns. |
+| [Qiang 2025, revised 16 June 2026 (v12)](https://arxiv.org/abs/2507.12311v12). | Overlapping and conflicting concepts block interoperability; the proposed framework combines design patterns, matching and versioning, and validation across the ontology lifecycle. | E.24 prevents shadow ontology and type explosion before matching and versioning becomes a rescue operation. It asks whether a proposed ontology unit becomes a durable ontic, is already governed by existing patterns, stays only as claims in a bounded local episteme, or is not admitted for use. |
+| [Norouzi, Hertling, Waitelonis, and Sack 2025 process-representation ODP work](https://arxiv.org/abs/2509.23776). | Process ontologies and workflow ontologies often contain implicit design patterns; reuse suffers when those patterns are not explicit and accessible to domain experts. | Adopt as a caution for any process-like or temporal subject: a bounded local episteme carries only the claims and references needed for one use; reusable process, method, work, or temporal ontology stays explicit. If such material needs a durable ontic, state its direct relation kinds, participant meanings, obtaining and occurrence-identity rules, and subject patterns. |
+| [Almeida, Guizzardi, Sales, and Fonseca 2026 gUFO](https://arxiv.org/abs/2603.20948); UFO and OntoUML role, relator, situation, and high-order type practice. | Current foundational-ontology work uses type typology, reification of intrinsic and relational aspects, situations, and high-order types to avoid naive taxonomic flattening. | Use as a stress comparator without importing its taxonomy or assignment architecture: route bare *role* through E.10.ROLE, recover which object is current, and follow A.2/C.3.2, A.2.1, A.6.5, or F.6 for that object's own rule content. |
+
+The SKOS and OWL baseline bounds taxonomy-only use in `E.24:4.1` and `E.24:5.4`; modular ontology patterns support the reusable ontic and subject-pattern move in `E.24:4.3` and `E.24:4.4`; interoperability work supports the stable-identity and currentness tests; process-representation work disciplines the workflow case in `E.24:5.2`; and gUFO supplies a stress comparator for recovering the exact object behind *role* without importing or repeating its ontology.
+
+These approaches offer different ways to represent knowledge. A taxonomy can answer a question about inclusion. Where a recipient needs to relate identities, participation or dependencies, compare the direct rules and the additional coordination a reusable unit would supply. Judge the cost and gain for the uses that will rely on it. An external pattern can contribute a distinction or a construction. E.24’s own admission test determines whether FPF needs a durable ontic for that work.
+
+Use external sources when one ontic or subject matter itself depends on a source tradition. Put that source decision in the DRR and in the pattern description containing the exact rule content for that subject matter. Do not make E.24 contain a borrowed external theory of every durable ontic.
+
+#### E.24:5.9 - Currentness and Lowering Logic
+
+Treat E.24 as current for ontic-introduction decisions while the subject patterns for relation-occurrence identity, reusable relation declarations, episteme identity, U-kind admission, wording-use restoration, and durable naming preserve the boundaries used here. Reopen one subject's ontic-introduction decision when one of these changes governs that subject:
+
+- a new accepted FPF pattern changes direct relation identity, SlotSpec discipline, `EntityOfConcern` discipline, U-kind admission, or durable-name discipline;
+- a bounded local episteme begins to be cited as if it governed a durable ontic;
+- a planned pattern label acquires current subject pattern text and changes the ontic-introduction decision;
+- dependent patterns start copying direct-relation rules or `RelationSignature` declarations instead of relying on their subject patterns;
+- external source work governs the introduction method itself rather than one selected ontic or subject matter.
+
+Do not let an unresolved ontology disposition constrain dependent use. Use `E.24:4.1` until the payload is selected for direct subject-assertion use, a bounded local episteme, or a durable ontic, or is explicitly stopped unresolved. Record source-use status independently: quote-only, reduced use, or stronger source use does not settle the payload's kind, identity, relation set, dependent-use reliance, or non-use boundary.
+
+### E.24:8 - Relations
+
+- **Builds on:** `A.6.REL` for direct relation occurrence identity, each direct relation pattern for relation-participant meanings, obtaining, applicability, and occurrence identity, and `A.6.RCD` for a residual needed claim or a derived-or-primitive candidate with its proposed direct subject settlement; `A.6.0` and `A.6.5` govern reusable `RelationSignature` and `SlotSpec` declarations, and `C.2.1` governs decision, assertion, predicate-definition, and description epistemes.
+- **Coordinates with:** `E.8` for pattern publication placement, `E.10` and `E.10.ARCH` for wording-use restoration, and `F.18` for durable naming after ontology is settled.
+- **Coordinates with:** `E.24.CD` for candidate detection before the ontic-introduction decision, `E.24.UK` for the `UKindAdmissionResult` output of the one shared `E24FamilySettlementDecision`, and `E.24.PUB` for ontic-description and publication distinctions. When both a new ontic and a new public U-kind are needed, E.24 and E.24.UK consume the same atomic decision inputs and neither treats the other's output as prior evidence.
+- **Coordinates with:** `E.17.0` for `U.View` membership, A.6.3 for optional viewing construction, `C.29` for mathematical representation, C.13 for a needed inspectable construction account, and E.14/B.3.5 for elected or independently required construction-assurance coverage. Each ontic-introduction decision names any additional subject-specific subject patterns instead of treating this relation list as a registry.
+- **Coordinates with:** `A.19.ECS` for contested comparison of candidate dispositions, `E.9` and `E.9.DA` for recording and evaluating the authoring decision, and `E.21` for evaluating the resulting pattern. Those evaluation results do not become part of the selected ontic.
+- **Used by:** FPF authors when repeated relation and declaration material may need one durable ontic rather than subject pattern use or claims coordinated only inside a bounded local episteme.
+
+### E.24:End
+
+## E.24.CD - Ontic Candidate Detection and First-Use Disposition
+
+> **Type:** Part E FPF authoring discipline pattern
+> **Status:** Stable
+> **Normativity:** Normative unless a section is marked informative
+
+### E.24.CD:0 - Use This When
+
+Use this pattern when a recurring expression or visible form, such as a card or schema, appears to name a new FPF subject and the author must decide what to do next.
+
+Typical moments:
+
+- one word such as "process", "source", "quality", "architecture", "problem", "view", the unqualified word "role", "function", "mechanism", or "method" points to several FPF objects or claims at once;
+- several patterns repeat a similar declaration, participant list, or relation rule;
+- a project data structure looks concept-shaped, although it may be only a claim-bearing episteme, publication form, representation, or local record;
+- a draft ToC row names a family that no current pattern yet governs;
+- a proposed `U.*` kind feels useful, but it may duplicate a current kind or direct relation.
+
+**Primary EntityOfConcern.** When the author records this choice in a C.2.1 episteme, its EntityOfConcern is the subject already identified under a direct pattern. If that subject cannot yet be identified, an independently identified source episteme or expression entity can carry the open inquiry. Without an identifiable subject, keep the question attached to the blocked work or source material. The visible form and the note recording the disposition are not substitutes.
+
+**First useful move.** State what the intended recipient must establish, explain, design or do. Identify which claim behind the expression would help them do it. Use §4.1 to settle that claim. For a question about several contributions, carry its answer into the decision that needs them together.
+
+**What goes wrong if missed.** FPF grows shadow ontology. A table becomes a kind; a field label is mistaken for a relation-participant meaning; a filled field is treated as an actual relation participant merely because it occupies a column; a card becomes the subject; or a convenient word creates a second ontology over values and relations that already have subject patterns.
+
+**What this buys.** The author identifies an applicable pattern or the fact still needed to choose one without filling a candidate record or maintaining a registry. A proposal for a durable ontic must pass E.24's full identity and relation test; simpler cases stop with their subject pattern, local classification, description or publication handling, wording repair, or a precise unresolved question.
+
+**Not this pattern when.**
+
+- If one existing subject pattern already states the needed claim, use it directly.
+- If a local kind, criterion, candidate judgment, or extension is already the question, use `C.3`, `C.3.1`, and `C.3.2`.
+- If the question concerns a description episteme, use `C.2.1` for its identity and the subject-specific description pattern. Use `E.17.0` for view membership and `E.24.PUB` for publication form, occurrence and carrier. Representation correspondence stays with its applicable subject or representation rule; use `A.6.3.RT` for a representation transition and `C.29` for an unresolved mathematical representation, transfer or reliance question.
+- If the subject and governing claim are clear and only the wording hides them, use `F.19` for wording repair and `E.10` for any unresolved meaning.
+- If a durable ontic has already been selected, use `E.24`; if a durable public `U.*` kind is separately at issue, use `E.24.UK`.
+- If the work is comparing architecture alternatives, construct the evaluation through `A.19.ECS`.
+
+### E.24.CD:1 - Problem Frame
+
+An apparent ontology candidate usually arrives inside something visible: a label, form, record, diagram, source passage, or repeated field list. That visible thing may point to a real durable subject, but it may instead carry claims about several already governed objects, publish or represent them, classify them for one context, or merely use an imprecise word.
+
+E.24.CD governs this first-use choice before E.24 opens. It neither admits a durable ontic nor creates a candidate object of its own.
+
+### E.24.CD:2 - Problem
+
+Without an explicit first-use disposition:
+
+1. **Publication forms become false subjects.** A card, table, or schema receives ontology authority because it is visible.
+2. **Local classification hardens into public ontology.** A criterion useful in one context is treated as a durable FPF kind.
+3. **Subject patterns are bypassed.** Existing methods, work, relations, epistemes, structures, sources, and results are duplicated under a new head.
+4. **Wording repair becomes ontology creation.** A broad word is replaced with a new broad word while the actual subject and predicate remain hidden.
+5. **Candidate work becomes a registry ritual.** Authors fill fields or scores for possible ontics instead of deciding the current case.
+
+### E.24.CD:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Early recognition vs premature ontology | A recurring concern should be noticed, but recurrence alone must not mint a durable subject or `U.*` kind. |
+| Visible form vs governed subject | A form can reveal the problem while remaining an episteme, publication form, representation, carrier, or local record. |
+| Direct reuse vs shared coordination | Existing patterns carry their own claims; concrete duplication or disagreement across named consumers can require E.24 to decide whether shared ontology is needed. |
+| First-use affordability vs adequate discrimination | The author needs a quick choice, but the choice must separate direct use, local classification, publication, wording, and durable admission. |
+| Traceability vs registry growth | A disputed choice may need one explanatory sentence; it does not need a standing candidate catalogue. |
+
+### E.24.CD:4 - Solution
+
+Start from the work that is blocked, not from the shape of the source material.
+
+Ask these four questions in order:
+
+1. **What must the recipient establish, decide or do?** Name the comparison, classification, publication, repair, decision, or other practical use.
+2. **What is that use about?** Name the subject, claim, or source expression without treating its card, row, filename, diagram, or field bundle as the answer.
+3. **Which current pattern already governs the needed claim?** Name the predicate or judgment that would let the work proceed.
+4. **What follows for the original work?** If the claim supplies the answer, give it. If it supplies one premise, establish what connects it to the other premises the recipient needs. A remaining gap can concern how the parts interact, which cases a model must distinguish, or an ordinary matter of fact. Select the disposition in §4.1 for the claim that is open.
+
+#### E.24.CD:4.1 - Apply the first disposition that fits the case
+
+Choose the first disposition that settles the claim you are considering. Several rows may supply different premises about the same undertaking. When the question depends on those premises together, establish how they fit and whether they suffice. The terms `situation`, `incident`, `current configuration`, `operating <system>`, and `emergency` are recognition cues, not kind names. Recover only the subjects, claims, and relations that the receiving work needs.
+
+| Current need | Next use | Stop that follows |
+| --- | --- | --- |
+| The receiving use needs a governed claim or action. An existing pattern states it, or the remaining gap is a relation-bearing claim no current direct predicate closes. | Apply the existing subject pattern when it suffices. For the unresolved relation-bearing claim, apply `A.6.RCD` before proposing a relation kind. | Do not create an ontic, kind, candidate note, or disposition record. A local compound claim or predicate-definition episteme is neither a relation kind nor an occurrence; only a separately justified kind candidate proceeds through `E.24` and `E.24.UK`. |
+| One exact ClaimGraph forms one claim-bearing whole about one exact EntityOfConcern under one effective ReferenceScheme. | Use `C.2.1` to identify that episteme. Other independently governed objects may be designated inside its claims without becoming extra EntityOfConcern fields or ontic slots. | If one EntityOfConcern for the whole ClaimGraph or one identity-bearing ClaimGraph cannot be recovered, keep the epistemes separate. State a collection, publication, representation, or other use relation only when its own predicate obtains; common use or co-publication does not identify one episteme. |
+| Wording such as `situation`, `incident`, `current configuration`, `operating <system>`, or `emergency` groups several cues. | Recover the exact systems or holons, characteristic or state claims, actual part relations, and only the temporal or causal relations needed by the current use. Add actual `U.Transformation` or `U.Work` only when independently grounded under `A.3.4` or `A.15.1`. Use a possible-state episteme when possibility is the subject, and a separate C.2.1 description episteme only when claim-bearing orientation is current. | Their conjunction is neither `U.Situation` nor `U.IncidentSituation`. An episteme's EntityOfConcern and any grounding holon in a separately current `EpistemeEmpiricalGroundingRelation` neither identify the world-side subject nor become mandatory fields. Stop decomposition once the action-facing distinction needed by the receiving use is recovered. |
+| A proposed subject exists only as an arbitrary fusion, co-presence, connected set, or chosen boundary. | Reject the bundle without forcing it through a construction record. If a constructed object survives as the current subject, apply `B.1`, `A.14`, and `C.13`, and apply `B.2` only when whole reidentification is current; recover its exact construction inputs, whole-forming relations, and identity rule. | Fusion, co-presence, connectedness, and a selected boundary alone form no durable whole. The no-mint result does not block an irreducible subject later shown to have its own identity and obtaining laws. |
+| Repeated typed reasoning needs a local criterion, candidate judgment, or true-candidate set for one context slice. | Use `C.3`, `C.3.1`, and `C.3.2`. | The local kind, `KindSignature`, judgment, and optional extension stay distinct; neither a public `U.*` kind nor a classification-relation occurrence follows. |
+| A card, record, table, diagram, file, or schema carries claims, is used as a description, conforms to a viewpoint, expresses an edition, represents something, or bears a form. | Use `C.2.1` to identify an episteme only when its constitution test passes. If it describes a method, structure, relation occurrence, or another subject, apply that subject's description pattern. Use `E.17.0` for actual view membership, `E.24.PUB` for publication, the subject-description pattern for its representation correspondence, `A.6.3.RT` for a representation transition, and `C.29` for an unresolved mathematical representation, transfer or reliance question. Several patterns can apply because they govern different objects or relations. | Visible shape does not identify the described subject or make any neighboring relation obtain. |
+| A path, table, dashboard, schema, or other declarative form seems to authorize, dispatch, prove, prescribe, or perform something by its shape. | Use `C.2.P.DR` to name the visible expression, recover the direct object or relation, state its representation or correspondence use—or `none`—and block the unsupported action claim. | For a claim about effective authorization or dispatch, establish the act and the terms that confer that effect. A filled form might record an earlier act or contain the operative authorized entry. |
+| Words such as `relation`, `slot`, `field`, `interface`, bare *role*, `function`, or `endpoint` still leave the object or claim unclear. | Use E.10.ROLE first for bare *role*; continue to A.6.RSIR when it denotes relation participation, a declaration place, an interface place, or a representation position. Use A.6.F for function wording and A.6.P or the pattern for the recovered relation. Then stop at that pattern. | An engineering word creates no subject kind, relation kind, participant, declaration, system-role kind, or assignment. |
+| The subject and governing claim are already clear, but a word or phrase compresses them. | Repair the bounded wording through `F.19`; use `E.10` for any unresolved meaning. | A clearer name does not create a new subject, relation, or kind. |
+| An already governed value needs a stable reusable name rather than a repaired sentence. | Use `F.18` after recovering the value, its kind and subject pattern, its effective reference scheme, and the local sense to be named. For relation-facing wording, settle any missing direct relation through `A.6.RCD` first. | A label or `NameCard` neither admits the value or a public kind nor makes a relation obtain. |
+| One blocked use concerns an independently recoverable candidate, proposal, or source construct; named consumers show concrete cross-pattern duplication or disagreement pressure; and one obvious direct route does not close it. | Open `E.24` and transfer only those detection facts. Let E.24 test identity, the minimal relation set, dependent reliance, non-duplication, declared use, and applicability limits. | E.24.CD neither requires those settlement results nor admits or rejects the ontic. A still-missing identity or relation rule can reach E.24's unresolved branch. |
+| The subject, needed claim, or subject pattern cannot yet be recovered. | Keep the inquiry attached to the source expression or blocked work and name what is missing. | Do not hide non-settlement inside a candidate record, score, provisional `U.*` name, or “future ontology” list. |
+
+When a durable public `U.*` kind is also proposed, `E.24.UK` returns its separate admission result. If the ontic and kind are both new, use the atomic co-decision already defined by E.24 and E.24.UK; neither result proves the other.
+
+#### E.24.CD:4.2 - Recover objects hidden by a visible form
+
+For a project card, row, schema, or diagram, inspect only what the current work consumes:
+
+1. Which filled statements are claims, and what is each claim about?
+2. Which entities or non-entity values are independently identified under their direct patterns?
+3. Which direct predicates are asserted, what are their actual participants, and which independently established facts satisfy their obtaining conditions?
+4. Is the visible arrangement a publication form, a representation under an identified interpretation, a carrier or merely a local layout? Apply the relevant subject-description rule; use C.29 when a mathematical representation, transfer or reliance question remains unresolved.
+5. Does the work need local classification of a candidate, or only a claim about an already governed feature?
+6. For a suspected overread of the visible form, use `F.19`'s grounded-contribution test and state the correction that changes the needed claim or next action.
+
+A field label is not a `SlotSpec`. `A.6.5` governs the declaration: a reusable `SlotSpec` appears only inside a `RelationSignature` for an already recovered direct relation and only when a named later use needs that declaration. A row value is not an actual relation participant merely because it occupies a column.
+
+#### E.24.CD:4.3 - Open E.24 when cross-pattern pressure is concrete
+
+Open E.24 when these detection facts are recoverable:
+
+- one blocked use or decision;
+- one independently recoverable candidate entity, proposal episteme, or source-construct entity that carries the inquiry without presupposing a durable ontic;
+- concrete duplication or disagreement pressure in more than one current pattern description;
+- the named consumers that make shared coordination plausible; and
+- why one obvious direct-pattern route does not already close the blocked use.
+
+Transfer those facts to E.24. E.24 tests the complete identity or constitution rule, minimal direct-relation set, dependent reliance, non-duplication, practical gain, declared use, and its applicability limits.
+
+A missing settlement condition may lead to E.24's unresolved result; a missing detection fact instead leaves the E.24.CD inquiry open. Detection therefore does not require the author to settle the candidate before opening the settlement pattern.
+
+When the subject pattern clearly closes the case, stop there. Repeated words, several source forms, copied fields, or a useful schema can prompt inspection, but without a blocked use, an independently recoverable inquiry subject, concrete cross-pattern pressure, named consumers, and failure of an obvious direct route, they do not open E.24.
+
+#### E.24.CD:4.4 - State one result and stop
+
+A disposition for one claim can be reported in one sentence. If the person asked only which pattern governs it, naming the pattern and the decisive fact is sufficient. For a question about a practice, return what applying that pattern establishes for the practice, including a connection still to be made when the local result supplies one premise.
+
+> For `<work or decision>`, apply `<subject pattern>` to `<exact subject or claim>` because `<decisive fact>`; next, `<action or stop>`.
+
+When the available facts do not yet justify applying a pattern, say:
+
+> For `<work or decision>`, leave `<exact subject or claim question>` unresolved because `<missing subject, predicate, or subject pattern>`; return when `<missing fact becomes recoverable>`.
+
+Any denied reading must pass `F.19`'s grounded-contribution test. Use a longer explanation only when another author must understand a disputed disposition.
+
+Do not create an `OnticCandidateCluster`, candidate registry, scorecard, or mandatory disposition form. Continue at the applicable pattern or unresolved return; return to E.24.CD when the subject or practical use changes, or when a missing detection fact becomes available for the same inquiry.
+
+### E.24.CD:5 - Archetypal Grounding
+
+#### E.24.CD:5.1 - A candidate that opens E.24
+
+Consider a library under development in which “description”, “view”, “claim set”, and “publication” repeatedly point to a claim-bearing object used across many patterns. The named consumers need stable claim identity across description, evaluation, reference, and publication work, but their current rules leave conflicting identity claims. No obvious direct-pattern route closes that gap.
+
+Those facts open E.24 to test the proposed shared identity and relation set.
+
+FPF's episteme ontology illustrates the resulting division of responsibility: C.2.1 governs `U.Episteme`; E.17.0, E.24.PUB, F.18, and the applicable subject-description or representation pattern keep viewpoint conformance, publication, naming and representation separate. In current FPF, use those established rules directly when they close the case. Cards and files do not become the episteme.
+
+#### E.24.CD:5.2 - Local cooling-pump classification
+
+A maintenance team repeatedly asks whether Pump #14 counts as a cooling pump in plant slice S-14. Pump #14 and its flow, heat-transfer, and operating-state features already have direct governors. The needed outputs are a reusable local criterion and a candidate judgment, not a durable ontology unit.
+
+Apply C.3.2. A `KindSignature` may declare the criterion for repeated use; the judgment can be `true`, `false`, or `unknown`; a current extension is materialized only for a named set-consuming use. A measurement supports a claim about Pump #14's features but does not create its membership.
+
+#### E.24.CD:5.3 - Problem card
+
+A `ProblemCard@Context` under `C.22.2` is a problem-side episteme. It may carry a signal, hypothesis, forecast, scenario, anticipated-condition claim, affected-entity reference, evidence cue, constraint, proposed direction, assignment cue, source reference, or gate cue without creating an actual Problem.
+
+An actual Problem is one obtaining `ProblematicForRelation` under `C.22.PFR`. A card may assert that predicate, but it may designate a current Problem occurrence only after C.22.PFR independently establishes the actual-condition relation, criterion-applicability relation, adverse truth, and occurrence identity.
+
+Signals, hypotheses, forecasts, scenarios, anticipated conditions, and reviewable formulations remain under `C.22.2` or their exact forecast, scenario, temporal, or causal governor.
+
+For a repair decision, keep the affected entity, evidence-use relation, any current local system-role kind and classification judgment, any exact obtaining system-role assignment, any separately governed responsibility relation, source-use relation, and gate or decision claim under their subject patterns.
+
+Apply `E.18.1`, `E.23`, and the exact Work, search, evaluation, or continuation pattern when repeated problematization or later action is current. Establish the criterion and the state that makes the problem obtain or cease. Publishing a report about a physical defect leaves that defect to be checked separately. If the outstanding duty was to notify the customer by an authorized entry in an accessible register, that publication may satisfy the duty and end this particular deficiency.
 
 Open `E.24` only if a different reusable subject-identity or relation gap remains after these direct claims are recovered; do not rediscover the actual Problem as a new ontic.
 
@@ -51,7 +2329,7 @@ A separate C.2.1 description episteme may provide claim-bearing orientation. Its
 
 Pump #14 is operating while a sensor, valve, and controller are connected. `Operating` first cues a governed state claim; it does not establish `U.Work` or `U.Transformation`. Connectedness does not establish parthood. Identify the pump and connected entities, state the exact connection relations, and use `A.14` only for part relations whose predicates obtain.
 
-Add dated maintenance or control `U.Work` only after every precise performer has an A.13 core and A.15.1 independently identifies the Work's performance history, Method, time, containing System, and performers. Add F.6 only when the recovered situation account also needs precise assignment-bound attribution. A local system-role kind and its classification remain separate. A short situation-recovery sentence may omit identifiers its receiving use does not need.
+Add dated maintenance or control `U.Work` when it matters to the claim. Establish under A.13 the performer or performers credited at the claimed scale and under A.15.1 the Work’s history, Method, time and containing System. Add F.6 only when the recovered situation account also needs precise assignment-bound attribution. A local system-role kind and its classification remain separate. A short situation-recovery sentence may omit identifiers its receiving use does not need.
 
 If maintenance or control is merely intended, keep it as an A.15.2 WorkPlan or other modal claim; it creates neither Work nor assignment. Add an actual bounded change under `A.3.4` only when its changed referent, boundary, conditions, and change facts obtain. No bundle of system, state, connection, work, and change becomes a situation entity.
 
@@ -59,7 +2337,7 @@ If maintenance or control is merely intended, keep it as an A.15.2 WorkPlan or o
 
 An emergency report mentions a leaking vessel, an overheated subsystem, a suppression system, and response teams. Start from the question the report must answer. Recover the participating Systems and actual changes it depends on. If the question concerns their interaction, identify what the change in one permits or prevents in another.
 
-For every dated response claimed as `U.Work`, recover each precise performer's A.13 core and independently admit the occurrence under A.15.1 as stated in `E.24.CD:5.6`; add F.6 only when the current account also needs exact assignment-bound attribution. Keep any local system-role classification separate.
+For every dated response claimed as `U.Work`, establish the A.13 basis of the System or Systems credited at the scale of the response and admit the occurrence under A.15.1 on grounds that establish it took place (`E.24.CD:5.6`). For a claim about one contributor, identify what that contributor did. Use F.6 when the account needs exact assignment-bound attribution. Keep any local system-role classification separate.
 
 Keep an intended response as a plan or other modal content until it occurs. State temporal relations through their temporal patterns and a causal relation through `C.28` only when that claim is current and supported.
 
@@ -124,8 +2402,8 @@ Name the work, the subject and claim you can identify, and the applicable patter
 | `CC-E24CD-11` | The result names the pattern applied and the subject or claim it governs, or a precise unresolved stop, and gives the next action or return condition. Any denied reading passes `F.19`'s grounded-contribution test. |
 | `CC-E24CD-12` | A record-shaped false candidate keeps holder, status bearer and value, method, mechanism, plan, work, evidence item and use, result and relation, target and subject relation, and source and source-use relation distinct; absent fields and row shape establish none of them. |
 | `CC-E24CD-13` | Bare *role* uses E.10.ROLE and then the recovered branch; ambiguous relation, slot, interface, function, and endpoint wording uses its matching precision-restoration pattern. None becomes ontology by wording alone. |
-| `CC-E24CD-14` | Declarative-form agency is blocked through C.2.P.DR, and reusable naming starts in F.18 only after the governed value and any needed relation settlement are available. |
-| `CC-E24CD-15` | Wording such as `situation`, `incident`, `current configuration`, `operating <system>`, or `emergency` recovers only the Systems, claims, Work, change, and temporal or causal relations needed by the current use; their conjunction creates neither `U.Situation` nor `U.IncidentSituation`. Every asserted actual Work first recovers each precise performer's A.13 core and is independently admitted under A.15.1 from its performance history, Method, time, and containing System. F.6 is added only when precise assignment-bound attribution is also current; local system-role-kind classification remains separate. Intended action stays plan or other modal content until its predicates obtain. |
+| `CC-E24CD-14` | For an operative entry, establish the authority, act and conditions giving it effect. Use C.2.P.DR when the claim relies on the appearance of a form alone, and reusable naming starts in F.18 only after the governed value and any needed relation settlement are available. |
+| `CC-E24CD-15` | Wording such as `situation`, `incident`, `current configuration`, `operating <system>`, or `emergency` recovers only the Systems, claims, Work, change, and temporal or causal relations needed by the current use; their conjunction creates neither `U.Situation` nor `U.IncidentSituation`. Every asserted actual Work has an A.13 basis for each System to which the work is attributed at the stated scale and is independently admitted under A.15.1 from its performance history, Method, time, and containing System. F.6 is added only when precise assignment-bound attribution is also current; local system-role-kind classification remains separate. Intended action stays plan or other modal content until its predicates obtain. |
 | `CC-E24CD-16` | An arbitrary fusion, co-presence, connectedness, or a chosen boundary is insufficient on its own to establish a whole. Only a surviving constructed-object candidate is tested for exact inputs, whole-forming relations, and identity under B.1, A.14, C.13, and B.2 when reidentification is current. |
 | `CC-E24CD-17` | Mathematical inconsistency names exact claims or epistemes, the declared formal substrate, and the direct inconsistency or consequence relation; it establishes no world event, causation, Work, Transformation, Problem, or situation. |
 | `CC-E24CD-18` | A ProblemCard, signal, forecast, scenario, formulation, actual Problem, and later problematization or work remain under C.22.2, C.22.PFR, and their exact continuation governors rather than one card-derived ontic. |
@@ -336,7 +2614,7 @@ Missing or stale evidence leaves current obtaining unresolved; it does not prove
 
 Rendering, printing, uploading, indexing, or granting access are activities separate from the publication occurrence.
 
-When a precise performed-Work claim is independently current, recover each actual performer through A.13 and let A.15.1 independently admit the dated Work; add F.6 only when that claim or its receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment. F.6 identifies neither assignment nor performer, and missing or failed F.6 alone leaves independently admitted Work intact.
+When a precise performed-Work claim is independently current, establish under A.13 the System or Systems to which the work is attributed at the stated scale and let A.15.1 independently admit the dated Work; add F.6 only when that claim or its receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment. F.6 identifies neither assignment nor performer, and missing or failed F.6 alone leaves independently admitted Work intact.
 
 Follow A.6.1 for an operation binding, C.11 for a `ChoiceResult`, or the exact access, reliance, or use relation without reproducing its test here. The activity and any result remain separate from the publication-relation participants.
 
@@ -447,7 +2725,7 @@ The answers can be jointly positive because they concern different objects or re
 - a representation stands in an identified correspondence to its subject; C.29 governs the mathematical-lens branch;
 - a carrier bears an expression through its actual state or realization;
 - a publication occurrence makes one selected episteme edition available;
-- a system may perform publication activity and may later access or rely on the published episteme, but those are separate claims under their direct patterns; publication availability establishes none of them;
+- availability can fulfil a commission to provide access. Where the terms make authorized publication an operative notification or the act of putting a decision into effect, establish those terms and the qualifying publication. An individual’s actual access, agreement, later use and subsequent Work need grounds appropriate to those claims;
 
 A designator designates and a governed reference resolves to a referent. Neither operation publishes, bears, represents, or makes the subject-side predicate obtain.
 
@@ -497,9 +2775,9 @@ An E.24 pattern host contains an expression X of an ontic-description episteme a
 
 One instruction edition is available to a training group for studying a method. That `EpistemePublicationRelation` occurrence establishes availability to the declared audience for that bounded use; it establishes neither that anyone read the instruction nor that adjustment, inspection, acceptance, or release work occurred. The same availability alone does not support an acceptance commission's choice about releasing one named lot.
 
-If a commission later makes a release choice and that stronger claim is current, recover each actual choice-work performer through A.13 and let A.15.1 independently admit any dated choice Work.
+If a commission decides on a release, establish the body’s authority and action under its applicable rule. A record of the joint decision can suffice even if individual votes are unknown. To claim personal assent, unanimity, independent judgements or a particular member’s choice, establish the corresponding contributions. For dated choice Work use A.13 and A.15.1 at the scale claimed.
 
-For that choice Work, add F.6 only when the choice account or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 identifies neither assignment nor performer, and missing or failed F.6 alone leaves independently admitted choice Work intact.
+For that choice Work, add F.6 only when the choice account or receiving use expressly consumes precise assignment-bound attribution through the obtaining A.13 assignment for the particular performer and Work; F.6 identifies neither assignment nor performer, and missing or failed F.6 alone leaves independently admitted choice Work intact.
 
 Identify the resulting `ChoiceResult` separately under C.11. Keep both Work and result separate from the publication occurrence; the publication statement need not carry their identity, staffing, or omission rules.
 
@@ -520,14 +2798,14 @@ When the later claim says that the published instruction was actually used, stat
 
 | Check | Observable conformance condition |
 | --- | --- |
-| `CC-E24PUB-1` | The bounded-use declaration names the intended receiving use. A separate plan, decision question, or `U.WorkPlan` is cited only when it independently exists and changes the publication claim. The publication statement names the selected edition, audience, bounded use, expression and carrier; it establishes no actual access, reliance, use, Work, or result. Any independently current stronger claim is routed to its direct pattern without reproducing that pattern's test here. |
+| `CC-E24PUB-1` | The bounded-use declaration names the intended receiving use. A separate plan, decision question, or `U.WorkPlan` is cited only when it independently exists and changes the publication claim. The publication statement names the selected edition, audience, bounded use, expression and carrier; establishing availability can complete a commission for that result. For any claimed constitutive effect, establish the authorized act and applicable rule. Ground actual access, reliance or subsequent Work separately. Any independently current stronger claim is routed to its direct pattern without reproducing that pattern's test here. |
 | `CC-E24PUB-2` | The selected episteme edition, audience declaration, bounded-use declaration, particular expression and carrier are independently identified; an optional reusable form has its own rules and conformance predicate. |
 | `CC-E24PUB-3` | `EpistemePublicationRelation` has the five exact participant meanings, the availability predicate, and the maximal-continuous-occurrence identity rule stated in section 4.1. |
 | `CC-E24PUB-4` | Exact expression and bearing predicates are recoverable when the receiving use depends on them. A selected form has its conformance predicate. Form-mediated availability uses the same X as witness for expression, bearing and conformance; for a broader claim, the permitted routes cover the promised readers, times and work under §4.2.1. |
 | `CC-E24PUB-5` | Plain `published episteme` states publication participation. A receiving classification use has its C.3.2 basis; public-kind admission follows E.24.UK. The availability-only use retains the rejection `E24UK-NAR-EPUB-01`. |
 | `CC-E24PUB-6` | A `U.View` remains a same-individual dependent specialization of `U.Episteme` under an obtaining E.17.0 conformance relation; graphical appearance and A.6.3 construction alone supply no membership. |
 | `CC-E24PUB-7` | Representation correspondence is stated for the applicable operation; C.29 is used for its mathematical branch. Expression elements, reusable-form rules and subject-side objects retain their own identities. |
-| `CC-E24PUB-8` | Publication activity, actual access, reliance, evidence, decision, performed Work, operation binding, and result remain under their direct patterns. E.24.PUB checks only that publication availability is not used as proof of those stronger claims. |
+| `CC-E24PUB-8` | Publication activity, actual access, reliance, evidence, decision, performed Work, operation binding, and result remain under their direct patterns. An authorized publication can perform the notification or put a decision into effect when the governing terms so provide. For stronger claims about personal assent, actual access, reliance or execution, establish the additional grounds they require. |
 | `CC-E24PUB-9` | A changed episteme, expression, form, carrier, audience, or bounded use leads to the smallest affected object or relation rather than a whole-stack rewrite. |
 | `CC-E24PUB-10` | The account answers the publication question at the scope asked. One supported statement can suffice. A design for a wider use gives the grounds for the reader's access to and recovery of the needed content under those conditions. |
 
@@ -682,7 +2960,7 @@ Without this pattern:
 
 Durable U-kind admission is a claim-bearing decision about one identified entity. The decision is neither a relation between a public name and a settlement nor a bundle of future members, rules, boundaries and uses. Select the decision's EntityOfConcern by the entry rule above; keep the proposed kind criterion, extent, spelling, and use-enabling claims in its ClaimGraph.
 
-Record the decision in a DRR or another claim-bearing episteme under `E.9`; the decision creates no project-side `U.Relation` occurrence.
+Record the decision in a DRR or another claim-bearing episteme under `E.9`. For formal admission, establish what made it effective under `E.24:4`. A separate project-side relation occurrence is identified under its own rule.
 
 Use the one `E24FamilySettlementDecision` in `E.24:4.0a`. The table locates its U-kind fields. They belong to that decision and follow all its requirements.
 
@@ -752,7 +3030,7 @@ When the contrast is kind versus instance, say **kind**, **individual**, **insta
 
 Durable U-kind membership and C.3 classification remain distinct; C.3 relies on an admitted meta-kind. `E24UK-AR-UKIND-R5-01` admits `U.Kind`; its individuals are reusable intensional classification distinctions recovered through candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule. A `KindSignature`, source or practice label, scheme, extension, assertion, or publication is not that kind individual.
 
-For an independently identified candidate `x`, membership in an admitted durable subject kind `K` follows the direct predicate `M_K` under the accepted settlement. A C.3 `U.Kind` individual may declare or reuse that predicate for typed reasoning without admitting another public `U.*` kind. A row, spelling, record, or unresolved evaluation changes neither the direct predicate nor the world-side extent.
+For an independently identified candidate `x`, membership in an admitted durable subject kind `K` follows the direct predicate `M_K` under the accepted settlement. A C.3 `U.Kind` individual may declare or reuse that predicate for typed reasoning without admitting another public `U.*` kind. Use that predicate to determine membership. A row can report that a candidate already met the criterion. If membership begins with an authorized registration, establish that act under the rule to decide whether the candidate is now a member.
 
 `E24UK-AR-USUBKINDOF-R5-01` separately admits `U.SubkindOf` as a same-individual dependent kind under `U.Relation`. Its individuals are the same relation occurrences already admitted under `U.Relation` whose exact ordered kind participants satisfy C.3.1's criterion-entailment branch or exhaustive deliberately closed-domain branch within declared applicability.
 
@@ -904,7 +3182,7 @@ The decision and its two outputs are three distinct C.2.1 epistemes. Each output
 
 #### E.24.UK:4.3 - Practitioner-first Admission Tree
 
-1. **Recover the candidates and criterion.** Begin with the decision the classification is to support. Identify the decision subject, who will classify which individuals and what inference the membership judgement must license. If several classifications are used together, establish the relationship required by that inference. When the use needs classification, identify the candidate individuals, stable membership or identity rule, intended extent and nearest non-member. For a relation kind, use the rule that defines its participant meanings, obtaining, applicability, and occurrence identity, and cite the PatternID that locates that rule; an `A.6.RCD` application may record a derived or primitive candidate only with a proposed direct subject settlement. If the decision subject cannot be identified, keep the inquiry open. If classification is needed but its criterion is missing, the inquiry also stays open. A positively identified use that needs no classification can instead support `reject` under step 6.
+1. **Recover the candidates and criterion.** Begin with the decision the classification is to support. Identify the decision subject, the individuals to classify and the inference that depends on membership. An accepted criterion and suitable evidence can settle the classification before a future classifier is named. Establish who originated the criterion, who applied it or who admitted it when that contribution is at issue. If several classifications are used together, establish the relationship required by that inference. When the use needs classification, identify the candidate individuals, stable membership or identity rule, intended extent and nearest non-member. For a relation kind, use the rule that defines its participant meanings, obtaining, applicability, and occurrence identity, and cite the PatternID that locates that rule; an `A.6.RCD` application may record a derived or primitive candidate only with a proposed direct subject settlement. If the decision subject cannot be identified, keep the inquiry open. If classification is needed but its criterion is missing, the inquiry also stays open. A positively identified use that needs no classification can instead support `reject` under step 6.
 2. **Try an admitted durable kind.** If one accepted result already preserves those individuals, the criterion, extent, boundary, and use, record `reuse` through that result and stop.
 3. **Try bounded classification.** If bounded classification supplies the required judgement or quantification, identify or make the C.3.2 declaration that supplies its criterion and record `local-kind` for that use. When another practice needs to rely on it, establish whether that criterion applies there, or which correspondence permits the intended inference. Several practices can share a local criterion. Different criteria can also serve them when the relationship between the resulting judgements is sufficient.
 4. **Test the need for a new durable kind.** Proceed to positive admission only when repeated cross-pattern use needs one stable membership law that existing durable kinds and direct relations cannot preserve. Run the eight tests and name each downstream question, its defining or testing rule, and the PatternID that locates that rule.
@@ -913,7 +3191,7 @@ The decision and its two outputs are three distinct C.2.1 epistemes. Each output
    Fill the shared E.24-family decision and separately test the need for additional durable coordination. Direct-rule sufficiency permits positive kind admission with an explicit no-additional-ontic conclusion; use atomic co-decision only when both new outputs are needed.
 
    Apply A.11 and A.8 when kernel status is claimed. A fresh kernel proposal supplies A.8 with the independent candidate inputs of the shared decision; its projection finding contributes to that decision before step 6. An already admitted kind uses its applicable accepted result when its kernel placement is reconsidered.
-6. **Close or leave unresolved, then name.** Record the positive admission when the selected form passes every condition. A missing branch law or fact leaves admission unresolved. Use `reject` only when no classification result is needed for the receiving use, and recover the non-kind object under the rule that defines or tests it. Only after one disposition and governed object are stable may F.8, F.5, F.18, or F.17 expose a public name.
+6. **Close or leave unresolved, then name.** When the selected form passes every condition, record the supported disposition. For a claim of effective admission, use the decision and authority required under `E.24:4`. A missing branch law or fact leaves admission unresolved. Use `reject` only when no classification result is needed for the receiving use, and recover the non-kind object under the rule that defines or tests it. Only after one disposition and governed object are stable may F.8, F.5, F.18, or F.17 expose a public name.
 
 The PatternID locates the applicable rule content. C.3 states the membership and continuity rules for kinds. A.6.REL states the common relation-occurrence discipline. Each direct relation pattern states participant meanings, obtaining, applicability, and occurrence identity. A.6.0/A.6.5 define reusable declarations. E.24 defines ontic-settlement predicates. F.8/F.5/F.18/F.17 constrain names after ontology is settled.
 
@@ -1018,9 +3296,9 @@ In each closed replay, the `E24UK-*` reference identifies the admission-result e
 
 **Rejected near-miss — a separate `U.Capability` individual.**
 
-1. **Subject and use.** The source construct proposes `Pump37MaintenanceCapability_2026` as an individual distinct from holder `Pump37`. Recover what planning, promise, work-fit and development uses need: what the pump can do under stated conditions and bounds, with the warrant required for the receiving use.
+1. **Subject and use.** The source construct proposes a separate individual named `Pump37MaintenanceCapability_2026`. Start from the capability the user needs. To plan throughput, establish what `Pump37` can pump under the operating conditions. To plan servicing, identify the workshop, contractor or other System expected to carry out the required maintenance, and what it can do with the available support. For a claim of self-maintenance, establish which operation the pump itself can perform.
 2. **Coverage.** The holder retains `U.System` identity. An identified ability assertion uses C.2.1 `U.Episteme` identity. The proposition, its assertion, support and demand-fit result need no second capability individual; no additional local classification is needed for those uses.
-3. **Discriminating cases.** New evidence can change support without performance change. A stricter throughput demand can change fit. Calibration can change actual ability with unchanged paperwork. Loss and recovery change the qualified predicate at the stated times; replacing the holder changes the assertion's subject. None requires reidentifying a second individual.
+3. **Discriminating cases.** New evidence can change support without performance change. A stricter throughput demand can change fit for the pumping question. A different maintenance operation or loss of access to the necessary equipment can change the workshop’s ability to carry out the service. Calibration can change actual performance with the paperwork unchanged. Loss and recovery change the qualified predicate at the stated times; replacing the holder changes the assertion's subject. None requires reidentifying a second individual.
 4. **Tests and result.** No additional classificatory distinction survives recovery, so `E24UK-NAR-U-CAPABILITY-01` records `reject`. This rejects the new kind commitment, not the reality of the holder's ability. A holder-indexed tuple cannot substitute for an independently needed subject and identity rule.
 5. **Reopening condition.** Reopen only when a concrete receiving use depends on continuity of a separate object and the available evidence supplies its required identity facts, including any obtaining dependence relation and its identity effect. A new record, evidence window, ability label or local-kind declaration alone does not supply that need.
 
@@ -1197,7 +3475,7 @@ Requiring a full source survey, durable cell, provenance record, reliance dispos
 1. **Name the question.** What does the reader need to understand or do, and what would reading this expression differently change? The question may concern the wording itself or something the passage describes.
 2. **Identify the source.** Give the exact source and edition. A discipline or shelf label is not enough.
 3. **Locate the passage.** Point to the claim, definition, example, rule, or other passage used.
-4. **State the meaning plainly.** Say what the expression denotes or claims in that passage. Keep designed descriptions and performed occurrences distinct when the source does.
+4. **State the meaning plainly.** Say what the expression denotes or claims in that passage. A supported reading supplied by another participant can answer the question. For a commissioned independent interpretation, establish what the reader inferred from the passage and what was already supplied in glosses, translation or other help. Preserve the source's distinction between a description and an occurrence.
 5. **Return the meaning to the question.** If the reader asked what the expression means here, give the source-backed reading. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, compare the applicable requirements with evidence of that work (F.11).
 
 The source, edition, expression, passage, and plain meaning are the ordinary minimum. A brief scoped heading may keep an already established source in view; repeated source tags are unnecessary when the reading remains unambiguous.
@@ -1271,7 +3549,7 @@ Continue only for the next result you need:
 
 #### F.0.1:5.2 - Compact worked results and recognition cues
 
-A **worked result** below names the exact source, edition, passage, and meaning used. A **recognition cue** only marks a likely false friend; it establishes no local meaning until the practitioner supplies those four values. This distinction lets readers use examples from several fields while seeing which readings still need source work.
+A **worked result** below names the exact source, edition, passage, and meaning used. A **recognition cue** only marks a likely false friend; it establishes no local meaning until those four values and their connection are established. An archivist's reading of the cited clause may supply them. Reporting that reading and independently interpreting the clause are different contributions. This distinction lets readers use examples from several fields while seeing which readings still need source work.
 
 ##### F.0.1:5.2.1 - *process* and *activity*
 
@@ -1329,7 +3607,7 @@ Recover the RBAC *role* meaning from its source before relating it to the ODRL *
 
 ### F.0.1:6 - Bias-Annotation
 
-- **Gov:** Source authorship, popularity, or standard status does not decide the receiving claim.
+- **Gov.** For a question about the definition a body adopted, establish the body’s authority, the operative edition and the meaning it sets there. For a question about a reported event, establish the event on its own grounds. Authorship or popularity alone establishes neither.
 - **Arch:** The pattern favors recoverable local meanings and explicit relations over one global vocabulary or universal container.
 - **Onto/Epist:** A word, a local-sense claim, its subject, its source, a basis relation, and a receiving claim remain different.
 - **Prag:** Ordinary use is one sentence and one citation; stronger objects and assurance are conditional.
@@ -1454,12 +3732,12 @@ Semantic synthesis must preserve source-local meanings while returning a positiv
 
 #### F.0.2:4.1 - Bounded synthesis method
 
-1. **Start from the difference the recipient needs explained or decided.** Identify what could have the property, make the choice or undergo the change in question. What must a satisfactory account let this recipient distinguish, and what choices are theirs? A comparison of terms can finish with their meanings. A question about how several parties accomplish a job calls for an account of their contributions to that job. When the question leaves the choice of wholes, parts or model distinctions to you, use :4.1.1 to choose the reach of the comparison.
+1. **Start from the difference the recipient needs explained or decided.** Identify what could have the property, make the choice or undergo the change in question. What must a satisfactory account let this recipient distinguish, and what choices are theirs? If an earlier synthesis already answers that question under the applicable conditions, use it directly. A commission to construct a new account still calls for that work. A comparison of terms can finish with their meanings. A question about how several parties accomplish a job calls for an account of their contributions to that job. When the question leaves the choice of wholes, parts or model distinctions to you, use :4.1.1 to choose the reach of the comparison.
 2. **Locate material for that question.** Reuse known passages that address it. If a source, rival explanation or connecting premise is missing, use F.1 to locate material you can inspect. A source may matter because it connects two other contributions whose meanings are clear.
 3. **Recover and select the claims that matter.** Identify what each source asserts, about which subject and under which interpretation and conditions. Keep the edition and its role in the argument recoverable. Use F.0.1 for a disputed local meaning, and F.9 if the argument needs a specific relation between local senses. Select sufficient grounds for the receiving question, including a consequential rival or limit. Reopen source selection if the comparison reveals a gap.
 4. **Construct and test the account.** For each source, ask which part of the recipient’s question it can answer in its own terms. What grounds allow a conclusion from one account to enter the other? When each source answers a different part, follow its contribution to the point where the recipient needs them together. Try leaving their separate claims true while changing how the described things are connected. If the answer changes, construct a candidate connection. Identify the participants each source distinguishes and propose what would have to hold between them in the same case. Derive its consequence for the recipient. Check the connection against the source conditions and any case that could distinguish it from a competing account. Keep a conditional explanation when the grounds support only that much. If the accounts rival one another, use a difference in their consequences to decide between them where it matters (B.5.TC). Keep the conclusion they share when that already answers the question.
 5. **Give the resulting account.** A provisional synthesis states what the source contributions warrant together and why. A contrast explains a consequential difference that survives the comparison. When a source gap prevents either conclusion, identify the unresolved inquiry and carry forward whatever the available material already establishes.
-6. **Return the result to its intended use.** Show which conclusion the recipient can now draw or qualify and on what grounds. When the work informs construction of a method, identify the operation or condition it changes. For a framework contribution, name the content or placement decision it informs. Keep the source edition recoverable and give the result a stable locator when it will be cited or replayed. C.2.1 governs an explicitly identified claim episteme.
+6. **Return the result to its intended use.** Show which conclusion the recipient can now draw or qualify and on what grounds. If the commission asks who did the synthesis, recover the material each contributor received. Which distinction was already in a source? Who added one or connected claims across sources, and how did that change the inference? A specialist may supply a premise and another reader a connection, or a team may construct the connection together. Attribute only what the work supports at the requested scale. When the work informs construction of a method, identify the operation or condition it changes. For a framework contribution, name the content or placement decision it informs. Keep the source edition recoverable and give the result a stable locator when it will be cited or replayed. C.2.1 governs an explicitly identified claim episteme.
 7. **Decide what to do with the result.** Use the options for its branch in §4.3. When the receiving use requires a record, state the decision and cite the exact result and source edition. A result awaiting the decision remains a proposal; silence or citation alone is not acceptance.
 8. **Keep the source use revisable.** Identify the source claims and editions relied on, why each matters to this result, what was deliberately left local or rejected, and which change reopens the comparison.
 
@@ -1700,7 +3978,7 @@ Reconcile meanings before assigning destinations. Preserve every difference that
 #### F.0.2.MA:4.1 - Work one allocation
 
 1. **Name the receiving use and contribution.** Identify the description, Method question or pattern-language use being changed. Take the recovered source claim together with its difficulty or opportunity, proposed action, result, conditions and source location.
-2. **Keep the input roles distinct.** A documentary claim remains what that source asserts. A returned MR account keeps its candidate, rival and evidence limits. A current FPF/DPF result keeps its declared scope. A source's report that work occurred is not independent occurrence evidence.
+2. **Keep the input roles distinct.** A documentary claim remains what that source asserts. A returned MR account keeps its candidate, rival and evidence limits. A current FPF/DPF result keeps its declared scope. For a claim about an occurrence, ask what the reporter observed and where their information came from. An eyewitness account can supply evidence of the action witnessed. Two documents repeating one participant’s account give one underlying basis for that action. A second observer’s own observation can add a distinct basis for the part they witnessed.
 3. **Resolve only the meaning difference that matters.** Use F.0.1 when a source expression is ambiguous, F.1 when the source cut is insufficient, and F.0.2 when cross-source synthesis is needed. Use F.0.2’s provisional synthesis, contrast or unresolved-inquiry result, with its source edition, grounds and any disposition already made. Preserve a locator when later citation needs it; a similarity score does not replace the comparison.
 4. **Subtract the current answer by value.** Open the current FPF or DPF supplier that appears to cover the contribution. Compare the practitioner question, action, first result, applicability and stop. Use the supplier directly if it answers those positions. When a source adds a warranted Method-specific condition or move, retain that remainder and explain its receiving use.
 5. **Decide whether the contributions can share an account.** Compare reusable action, participant meanings, preconditions, result, variation and stop. Merge supported common content while retaining different conditions. Split incompatible actions or statuses. Keep an unresolved alternative when the evidence cannot distinguish them. If the reader must use several contributions together, explain where the outcome of each is used and which conditions must hold jointly. Independently produced contributions may have to refer to the same item or fit the same version. An account of the encompassing work can carry that explanation while each source retains its own method. Use A.3.1.QM and B.1.5.CM for an actual claim of Method identity or composition.
@@ -1742,7 +4020,7 @@ In this constructed case, a Method engineer is preparing guidance for reusing an
 - Paper L, edition 1, §2, says that reuse also depends on the same reviewed claims, question and qualification window.
 - Returned account W, version 2, reports a team that reused a review after shortening a warning. It retains two rival explanations: the warning was redundant, or the team missed an important condition.
 
-The documentary dossier preserves H and L separately. W remains candidate evidence. Current A.3.1.CC already supplies the coherence check and owner-specific correction; A.3.1.MV distinguishes a description change from changed reusable Method semantics.
+The documentary dossier preserves H and L separately. If W records a witness who saw the team reuse the review, that testimony bears on reuse. A later paraphrase of the same testimony adds no independent witness. Whether shortening the warning preserved the required grounds remains a separate question under either account. Current A.3.1.CC already supplies the coherence check and owner-specific correction; A.3.1.MV distinguishes a description change from changed reusable Method semantics.
 
 The engineer's allocation is:
 
@@ -2017,7 +4295,7 @@ These examples justify the useful form of the result, not a general claim of fas
 
 **Use this when.** A current question needs source material, but you do not yet know where to find it, which words its sources use, or whether the available access reaches the needed passage. Use :4.4 to obtain inspectable candidate material with its consequential search and access limits. A catalogue reference, familiar phrase or ranked fragment may be a useful lead while still omitting the condition that changes the answer.
 
-When candidate sources are already inspectable and more than one may change the answer, use :4.2 to justify the smallest sufficient source cut. Ask how each exact source and edition can change the answer or its limits, and retain the distinct contributions that matter. Finding and source selection can be used separately: a sufficient known source can answer directly, and a justified cut can start without a new search.
+When candidate sources are already inspectable and more than one may change the answer, use :4.2 to justify the smallest sufficient source cut. Ask how each exact source and edition can change the answer or its limits, and retain the distinct contributions that matter. Finding and source selection can be used separately: a sufficient known source can answer directly, and an applicable, justified cut can be used without a new search. A separately commissioned new search or independent selection still requires that work.
 
 The source-selection branch returns one `SourceCutNote : U.Episteme`. Before treating the note as that episteme, identify the receiving question as one exact project entity. That question is the note's `EntityOfConcern`; the intended use remains in the ClaimGraph rather than becoming a second subject.
 
@@ -2049,7 +4327,7 @@ The following problems can arise when people search without a guiding question o
 | Relevance vs finiteness | The cut must expose answer-changing rivals and limits while remaining small enough to inspect together. |
 | Local fidelity vs cross-source use | Each source keeps its own claims and meanings while later work may compare them. |
 | Recency vs continuity | New editions matter, but only changed relied premises should reopen the result. |
-| Efficient search vs human judgment | Search aids may prioritize candidates but cannot decide their role in the answer. |
+| Efficient search and justified selection | A ranking can point to material worth opening. A person, service or team with access to the passages and the ability to interpret them can also select a source and justify its contribution. |
 | Compact memory vs source analysis | A short result should keep the decision recoverable without becoming a second literature review. |
 | Wider discovery vs question fidelity | Query variants may omit a word to reach more material, while the original conditions still govern what can answer the question. |
 | Available access vs coverage | A cheap route may reach enough material; a consequential blind spot may justify another route or an explicit access gap. |
@@ -2081,7 +4359,7 @@ Say who needs the answer and what it will let them conclude or do. Where the que
 Use identified sources whose relevant claims can be inspected. A discipline or domain-family label may help discovery but is not a source.
 
 **Step 3 — Inspect the answer-changing role of each candidate.**
-Ask what claim or limit from that edition can change the answer. Use F.0.1's ordinary branch only when that role depends on a disputed expression. Pause selection just long enough to name the exact source, edition, and passage, and say in plain language what the expression means there. Then return to source selection. Look deliberately for intended-use contributions, rival explanations, action-changing counterexamples, transfer limits, and material non-fit. One source may serve several roles.
+Ask what claim or limit from that edition can change the answer. A qualified contributor may already have inspected the passage and justified its selection. If the commission entrusts the selection to a particular participant, distinguish the candidate list, excerpts or recommended choices supplied from the judgement that participant actually made. Use F.0.1's ordinary branch only when that role depends on a disputed expression. Pause selection just long enough to name the exact source, edition, and passage, and say in plain language what the expression means there. Then return to source selection. Look deliberately for intended-use contributions, rival explanations, action-changing counterexamples, transfer limits, and material non-fit. One source may serve several roles.
 
 **Step 4 — Take the smallest sufficient cut.**
 Retain the sources that together cover the needed grounds. Two passages may be useful only together, for instance when one identifies an item and another states a condition that applies to that item. Check what links their claims. Exclude a candidate when its inspected content adds nothing the receiving use needs. Do not optimize for a fixed count, diversity score, canonical status, or exhaustive appearance.
@@ -2149,7 +4427,7 @@ Choose a route that could reach the needed material at acceptable effort. Use a 
 | Words likely to occur in accessible text | Search the bodies for the object, action, result or distinguishing condition. A single phrase may miss another language, earlier name or differently worded explanation. |
 | Unfamiliar terminology but a recognizable concern | Browse a relevant contents area or example, then use the source's wording for further lookup. A published classification can place the contribution in another area. |
 | A relevant inspected source | Follow a reference or neighbouring passage that could supply the missing contribution, rival or limit. Its references can favour its own lineage. |
-| A search, assistant or summarized view | Use returned candidates to choose what to inspect. Its declared fields or representation can omit body conditions; a score cannot establish their absence. |
+| A ranking, assistant or summarized view | Use a ranking to select passages for inspection. When a contributor also inspected the underlying claims, use its reasoned source choice within its stated coverage. A missing condition in a limited excerpt may still affect the answer. |
 
 These are alternative starting points. Choose an additional route only when a consequential gap remains and that route could recover material the first route could not reach. For example, a body search can bypass a title-only index; an older term can bypass a current-name catalogue; a referenced original can expose a condition missing from an excerpt. Repeating the same limited representation with another tool does not repair that limit.
 
@@ -2297,7 +4575,7 @@ The resulting `SourceCutNote` is identified by that ClaimGraph, the stated recei
 - **Exclude:** “No inspected claim from this source changes the stated use; record the exclusion and what would reopen it.”
 - **Return a gap:** “This unavailable or uninspectable source may be load-bearing; the cut remains limited here.”
 - **Keep meanings local:** “Selection puts both sources in view; it does not say their terms are identical or related.”
-- **Use search assistance:** “The ranking tells us what to inspect next; we decide whether to retain the source from the claim we inspect.”
+- **Use search assistance.** “The ranking led us to the drawing. The archive service retained it because it checked the relevant clause and its exception against our question.”
 - **Reopen:** “This question, use, relied claim, rival, counterexample, or transfer boundary changed, so select again.”
 
 
@@ -2351,7 +4629,7 @@ The catalogue points to a note about equipment labels. Reading it reveals that a
 
 The equipment register explains how current identifiers distinguish the pumps. Further guides found through different terms give more identification examples, but leave the preparation-state question unanswered. A reference in the register gives a route to H-2. The next search opens its completion condition in section 5, with the definition of the reported state and interval. The new contribution is that condition, not merely a new document.
 
-The reader now returns R-4:2 for the equipment-identification basis and H-2:5 for the condition on reporting completed preparation. These supply the current requirement question. Stop searching and use them to examine the proposed handover. Choosing a course still requires judging the learning need. Identifying the handover requirements did not settle that question. If the available operations do not explain how to produce the required handover, use C.39 to develop the missing connection, with those passages as inputs.
+The reader now returns R-4:2 for the equipment-identification basis and H-2:5 for the condition on reporting completed preparation. These supply the current requirement question. Use those passages to examine the proposed handover. If the receiver has no way to distinguish the two pumps on shift, repeating the same label in a course will leave that problem open. A guide that maps an observable difference or a fixed location to the correct pump can itself supply the missing information. Distinct identifiers at the pumps or working access to a register that resolves the difference can also help. If the identifiers are available and the task is for staff to learn to use them, R-4 and H-2 show what the training material must let them distinguish. Complete any search for suitable material that the reader separately commissioned. If the available operations do not explain how to produce the required handover, use C.39 to develop the missing connection, with those passages as inputs.
 
 If the procedure is inaccessible, return the inspected identification passage and the missing preparation-condition source. More identification guides do not close that gap. If both passages were already known and sufficient, open them directly. No additional route or SourceCutNote is needed for that use.
 
@@ -2380,7 +4658,7 @@ Checks that refer to a cut or `SourceCutNote` apply when the work calls for sour
 - **SCR-F1-S07 (Temporal honesty).** Designed and performed source claims remain distinct when the difference affects the answer.
 - **SCR-F1-S08 (Family neutrality).** No meaning, relation, or membership decision relies on a domain-family label.
 - **SCR-F1-S09 (Named search policy).** Any material search aid has a recoverable policy, corpus, method or model edition, and interpretation.
-- **SCR-F1-S10 (No algorithmic gate).** A search reading changes the cut only after inspection of source claims.
+- **SCR-F1-S10 (Grounds for selection).** A source choice rests on inspected claims and their contribution. If the use credits a particular party with independent selection, the material supplied and that party's actual choices are distinguishable.
 - **SCR-F1-S11 (Reopen conditions).** The result says which question, use, edition, rival, counterexample, or transfer-boundary change reopens it.
 - **SCR-F1-S12 (Domain-method boundary).** A required systematic or appraisal-bearing review remains with its domain method.
 - **SCR-F1-S13 (SoTA source roles).** A cut used for a SoTA claim assigns every retained source one of the comparison roles defined in `E.8:11`, records it in plain wording, and says which retained contributions can change the answer. F.1 does not restate or supersede the E.8 definition.
@@ -2426,7 +4704,7 @@ An unfamiliar name or incomplete search view need no longer end finding silently
 
 The source cut becomes small enough to inspect, while a decisive rival, counterexample, or transfer limit cannot be discarded merely to satisfy a count. Later work can recover why each source was present, which edition was used, what the cut deliberately omitted, and what change reopens it.
 
-The cost is explicit judgment. The author must say what each source can change and disclose a load-bearing gap instead of treating absence as evidence against a claim. Unknown rivals can still be missed, so citation chasing, expert leads, search aids, or a domain review method may remain necessary. Their outputs are candidates until source claims are inspected.
+Selection needs an explicit judgement about what each source can change and which gaps could matter. The judgement may come from a capable search service, an author or a team with access to the relevant passages. Unknown rivals can still be missed, so citation chasing, expert leads, search aids, or a domain review method may remain necessary. A lead supplies a candidate. A reasoned cut from such a contributor can already meet the request when it identifies the inspected claims and why they matter.
 
 The cut is not evidence that its sources are true, sufficient, representative, mutually compatible, or safe to rely on. Those conclusions belong to the receiving synthesis, domain evidence method, F.9 relation, A.10 reliance account, or B.3 assurance claim.
 
@@ -3433,7 +5711,7 @@ For a coupled system-role–Method phrase, recover the local kind and Method sep
 
 `RoboticsEngineerSystemRole` may designate one admitted local kind; `RobotEngineeringMethod` names a Method or Method family. Ordinary *engineer-roboticist* may remain the Plain expression when nearby project wording makes the intended kind clear and the C.3 candidate domain, membership distinction, boundary probes, and continuity remain recoverable. The wording helps the reader; it does not identify the kind. It replaces neither a qualifying MethodDescription nor any description of planned or performed Work.
 
-If a later naming use needs the identity of a dated Work occurrence, the Work must be constituted before naming begins. Recover every exact actual performer through A.13, and let A.15.1 independently admit the Work from its semantic Method, time, containing System, and other required direct facts.
+If a later naming use needs the identity of a dated Work occurrence, the Work must be constituted before naming begins. Establish the A.13 performer at the scale the name denotes and independently admit the Work under A.15.1 from its enacted Method, time, containing System and other required direct facts. Naming a service's completed audit does not require identifying who checked each row. For a name that attributes a row check to one employee, establish that employee's part.
 
 Add the assignment occurrence, holder equality, and F.6 relation only when the naming record or receiving use expressly represents precise assignment-bound attribution; missing or failed F.6 alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by its A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2. When the naming use does not consume a dated Work identity, keep the activity in ordinary wording.
 
@@ -3529,7 +5807,7 @@ The repair is object recovery first, designation second.
 | `CC-F5-8` | Status, evidence, requirement, source, publication, assurance, gate, decision, responsibility, and relation-position names remain at their direct objects before durable naming. |
 | `CC-F5-9` | A source term, symbol, predecessor term, or translation is marked as lineage or alias, not another selected Tech designation. |
 | `CC-F5-10` | For durable or public reuse, use F.18 and F.17 as needed; actual cross-local use names the exact C.3.3 kind relation or F.9 local-sense relation and the proportionate receiving-use, A.10, or B.3 claims required by rule 9. None substitutes for the receiving Work, result, provenance, assurance, or publication occurrence. |
-| `CC-F5-11` | A worked case does not mint a dated Work identity merely to support naming. When it consumes an already admitted Work, each exact actual performer has its A.13 basis and A.15.1 independently supplies the Method, time, containing System, and Work identity. A covering assignment and F.6 relation are recoverable only when the naming record or receiving use expressly represents that precise attribution. Result epistemes, provenance values, and their relations remain separate; no label, description, suffix, card, row, or citation substitutes for them. |
+| `CC-F5-11` | A worked case does not mint a dated Work identity merely to support naming. When it consumes an already admitted Work, the System credited at the stated scale has its A.13 basis. A.15.1 independently establishes the Method, time, containing System and Work identity. A claim about a constituent's work identifies its own contribution. A covering assignment and F.6 relation are recoverable only when the naming record or receiving use expressly represents that precise attribution. Result epistemes, provenance values, and their relations remain separate; no label, description, suffix, card, row, or citation substitutes for them. |
 
 ### F.5:8 - Common Anti-Patterns and Repairs
 
@@ -3780,7 +6058,7 @@ The assignment, system-role kind, capability, Method, and MethodDescription do n
 | Does the holder count under its system-role kind? | `A.2`, C.3.2 | Classification is not supplied by attribution. |
 | Does the assignment satisfy a state predicate? | `A.2.5` | State has its own predicate, relation, window, assertion, and evidence. |
 | Can the holder perform the Work? | `A.2.2` capability and fit | Ability is not actual performance. |
-| Which Systems actually performed a top-level or child Work occurrence? | Recover each exact performer through `A.13`, then let `A.15.1` independently admit that Work occurrence; add one F.6 check per exact performer–assignment pair only when the receiving question also asks under which assignment the Work was performed. | A team lead, coordinator, member relation, or covering assignment cannot substitute for the full actual-performer set. Every child Work keeps its own A.13 performer basis, A.15.1 admission, and Work-part relation; assignment and F.6 are added only for an expressly consumed attribution. Missing or failed attribution alone leaves independently admitted child Work intact; a finding that invalidates a consumed admission premise requires the separate recheck in section 4.2. |
+| Which Systems actually performed a top-level or child Work occurrence? | Use `A.13` for the Systems whose contributions the question asks you to identify, at the scale of the claimed Work. Use `A.15.1` for the actual occurrence and F.6 for each precise attribution to a performer's obtaining assignment. | A commission can ask about the team's Work as a whole or about each member's part. A lead's signature alone cannot establish which members supplied the findings. Every child Work keeps its own A.13 performer basis, A.15.1 admission, and Work-part relation; assignment and F.6 are added only for an expressly consumed attribution. Missing or failed attribution alone leaves independently admitted child Work intact; a finding that invalidates a consumed admission premise requires the separate recheck in section 4.2. |
 | Did a passive test article participate in Work? | the domain rule that defines passive participation; if no such rule is current, `A.6.RCD` returns `missing-governor` | Holding a test-subject assignment does not make the article a performer or establish passive participation. |
 | Which Method did the Work enact? | `A.15.1`, `A.3.1`, and A.3.2 only for a separate description-membership question | Method, description, and assignment do not become performers. |
 | What supports the attribution assertion? | `A.10` or the direct evidence relation | Support concerns knowledge or use, not relation obtaining. |
@@ -3807,7 +6085,7 @@ Expose declarations and occurrence keys only when a dependent use must distingui
 
 Another pattern may require a **complete A.13/A.15.1/F.6 basis** when its receiving use needs both admitted Work and precise assignment-bound performer attribution, and may point here instead of repeating this declaration and check sequence.
 
-The combined basis has a fixed order: A.13 first supplies every performer's exact System, local agential kind and criterion, classification, obtaining assignment, needed scope, working situation, window, and adequate core evidence; A.15.1 independently admits the dated Work from its performance history, at least one obtaining `enactsMethod` relation, extent, and at least one obtaining locally declared Work-to-System containment relation; only then does F.6 test every required exact Work-assignment pair through the same obtaining A.13 assignment.
+For a combined claim, first establish under A.13 the actual System to which each relevant contribution is attributed at the scale claimed. Identify its agential kind and criterion, classification, obtaining assignment, applicable scope, situation, window and core evidence. A.15.1 independently admits the dated Work from its performance history, at least one obtaining `enactsMethod` relation, its extent and at least one obtaining locally declared Work-to-System containment relation. F.6 then tests each required Work–assignment pair against the obtaining assignment of the performer whose contribution is at issue. An established team performance can answer for the team while authorship of an individual finding remains open.
 
 The combined basis is not an A.15.1 membership test. A missing F.6 relation alone preserves independently admitted `W : U.Work` and leaves the precise attribution unresolved; section 4.2 governs a finding that also invalidates an admission premise. A characteristic profile remains conditional, and another enactment or containing-system relation is named only when the receiving use relies on it.
 
@@ -3906,7 +6184,7 @@ If `AliceFindingCheckWork-9` is separately admitted as child Work after its own 
 
 ### F.6:9 - Conformance Checklist
 
-1. `WorkOccurrenceSlot` names one dated `U.Work` occurrence already admitted by A.15.1 without relying on F.6; its actual performers already have the A.13 core for the exact action and any scope, working situation and window needed by the attribution use, and any characteristic profile is required only by its own Grade, autonomy, criterion-dependent, profile, or assurance use.
+1. `WorkOccurrenceSlot` names one dated `U.Work` independently admitted under A.15.1. The System whose contribution is attributed has the A.13 core for that action at its stated scale, within the scope, situation and window needed for the claim. A characteristic profile is required only by its own Grade, autonomy, criterion-dependent, profile or assurance use.
 2. `SystemRoleAssignmentSlot` names one assignment occurrence of a declared species under `U.SystemRoleAssignment` through `U.RelationRef`.
 3. The assignment's declared species, all identity-bearing participants, rule, applicability, and uninterrupted occurrence identity remain recoverable. Each species keeps its SlotSpec `ValueKind` domains distinct from the participant values supplied by the occurrence; `AssignedSystemRoleKindSlot` takes one kind value from its declared local system-role-kind domain.
 4. The case establishes that W was performed under RA; the assignment's existence, matching holder, and temporal overlap do not establish that link.
@@ -3932,7 +6210,7 @@ If `AliceFindingCheckWork-9` is separately admitted as child Work after its own 
 | Assignment proves Work | Holding is confused with dated performance. | Name the Work and assignment, then establish from the case that the Work was performed under that assignment. |
 | Holder plus interval constructs attribution | Any covering assignment held by the performer is treated as the assignment under which W occurred. | Treat the matching holder and interval coverage as necessary checks; establish from the case which assignment the Work was performed under. |
 | Overlap attributes to every commission | Two assignments with a common holder and interval both receive the same Work. | Recover all participants; establish only the Work–assignment link supported by the case, or leave it unresolved. |
-| Lead or team assignment covers everyone | One assignment substitutes for the actual performer set. | Recover every exact actual performer of top-level or child Work through A.13 and let A.15.1 independently admit each Work occurrence. When precise assignment-bound attribution is current, give each performer its own same A.13 assignment and later F.6 link to the already admitted Work; missing attribution alone leaves independently admitted Work intact, subject to section 4.2's premise recheck. |
+| Lead or team assignment covers everyone | A single assignment is treated as evidence about every contributor. | If the commission asks who carried out the review as a whole, establish the reviewing System under A.13 at that scale and the actual review under A.15.1. To credit a member, identify that member's own contribution. For each contribution the receiving question attributes to a particular assignment, test the F.6 link from the admitted Work to that performer’s covering A.13 assignment. Missing assignment-bound attribution leaves independently admitted Work intact unless it also invalidates an admission premise under section 4.2. |
 | Passive article becomes performer | A test-subject assignment and overlap are read as Work attribution or passive participation. | Attribute Work only to actual performers; use the rule that defines passive participation or return the A.6.RCD `missing-governor` result. |
 | Work attributed by a system-role label | The holder and assignment occurrence are unavailable. | Recover the declared assignment occurrence, all its participants, and its holder. |
 | F.6 creates a generic assignment | A stronger appointment is flattened or duplicated. | Keep RA's declared species and let `SystemRoleAssignmentSlot` consume the family. |
@@ -4266,7 +6544,7 @@ Typical triggers include:
 
 - For one-off wording repair, use F.19; use E.10, E.10.ARCH, A.6.P, or the subject pattern when a meaning still needs recovery.
 - If the governed subject or relation is not yet known, recover it first. For an unsettled U-kind proposal, use E.24.CD when the object is unclear and E.24.UK for admission.
-- To constitute a `SystemRoleKindDescription`, use F.4. To assign a system, use A.2.1. For precise performed Work, recover each exact actual performer through A.13 and let A.15.1 independently admit the dated occurrence; add F.6 only when the naming case or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment.
+- To constitute a `SystemRoleKindDescription`, use F.4. To assign a system, use A.2.1. A name for performed Work refers to the dated occurrence admitted under A.15.1. Establish the A.13 performer at the scale claimed. For precise attribution to an assignment, apply F.6 to the particular performer's contribution and its obtaining assignment.
 - For an obtaining relation between different local-sense projections, use F.9. Use F.17 when a public, Core-facing, durable, or cross-local row is needed.
 - For a status, evidence use, policy, Method, Work, publication, or any other governed subject, use its subject pattern before naming it.
 - After F.8 has selected a name family, use F.5 for its naming discipline and F.18 only for a durable naming settlement.
@@ -4355,7 +6633,7 @@ Use the following questions to recover an adequate disposition without hiding a 
 4. **Apply F.14 when the needed naming treatment is unsettled.** If ordinary local wording supports the use, choose `localPhraseOnly` and stop; use an already justified stronger treatment when the receiving use needs it.
 5. **Try an existing designation.** Reuse it only when the value, kind, scope, occurrence identity, local sense, and proposed use match.
 6. **Try an alias.** Use `aliasOnly` when the governed meaning is unchanged and lineage can expose the wording variation. An alias may not change kind, scope, occurrence identity, use, or authority.
-7. **Try the subject's existing name.** Use the name supplied for the governed subject. A.2 and C.3 govern a local system-role kind and F.5 governs its designation; use F.18 only for a durable settlement and F.4 only for a separately needed `SystemRoleKindDescription`. A.2.1 continues to govern any assignment. For precise performed Work, A.13 first recovers each exact actual performer and A.15.1 independently admits the occurrence; F.6 follows only when the naming case or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment.
+7. **Try the subject's existing name.** Use the name supplied for the governed subject. A.2 and C.3 govern a local system-role kind and F.5 governs its designation; use F.18 only for a durable settlement and F.4 only for a separately needed `SystemRoleKindDescription`. A.2.1 continues to govern any assignment. The name of a completed joint review may designate the commission's Work as a whole even if the author of one observation is unknown. Establish the A.13 performer at the scale claimed and the actual review under A.15.1. For a member's particular contribution under an assignment, check that link under F.6.
 8. **Try one admitted F.17 row.** Reuse only the row's declared `AdmissibleUse`. Local-sense reuse does not imply cross-local sameness; a row and equal spelling create no F.9 Bridge.
 9. **Create the next naming object only when its use justifies the cost.** A stable local address may justify a cell; an enduring naming settlement may justify a NameCard; a public/Core/durable/cross-local need may justify an F.17 row. None implies the next object.
 10. **Introduce a policy identifier only for a recovered policy specification.** A local identifier can stop with that specification and its scope. If the mint history is cited, replayed, normative, cross-local, or accountable, recover its decision or choice occurrence through the subject pattern. If the occurrence cannot be established, give the applicable §4.5 outcome for the history claim. Keep any C.11 result, decision-making Work, result episteme, and record separate.
@@ -4508,7 +6786,7 @@ Use the table to check the decision. No particular notation or record is require
 | A local phrase or existing designation is sufficient. | Stay local or reuse it; create no cell, NameCard, row, or identifier. |
 | An alias is proposed. | Preserve the governed kind, scope, occurrence identity, admitted use, and lineage to the selected designation. |
 | The same spelling appears under another ReferenceScheme or local-sense claim. | Infer neither sameness nor an F.9 Bridge. Use a Bridge only when its predicate obtains between the relevant F.17 cells. |
-| `L` is proposed for a local system-role kind `K`. | A.2 and C.3 govern `K`; F.5 governs `L`; F.18 opens only for a durable settlement. F.4 is used only for a separately needed description `D`, while A.2.1 governs any assignment `A`. For precise performed Work, A.13 first recovers the exact actual performer and A.15.1 independently admits the Work; F.6 is added only when this naming case or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment. |
+| `L` is proposed for a local system-role kind `K`. | A.2 and C.3 govern `K`; F.5 governs `L`; F.18 opens only for a durable settlement. F.4 is used only for a separately needed description `D`, while A.2.1 governs any assignment `A`. For Work claimed of that holder, apply A.13 to the holder and A.15.1 to the occurrence. Use F.6 if the name is meant to indicate performance under a particular assignment. |
 | The claim using a role-like expression concerns another governed subject or use—for example, evidence, status, policy, source, publication, or a relation position. | Recover that subject through its pattern before selecting a durable designation. |
 | An F.17 row is proposed for reuse. | Reuse it only for its `AdmissibleUse`; the row supplies neither equivalence nor a wider use. |
 | A receiving claim needs the decision occurrence itself. | Use §4.5. Recover the decision or choice pattern, predicate, participants, applicability, and identity basis. If no such governor is available, return `missing-governor`; keep any C.11 result and decision-making Work separate. |
@@ -4563,7 +6841,7 @@ The `ReviewerRole` case closes with one readable result. The recovered kind is a
 
 This naming result needs no decision occurrence or result episteme. If a later claim must cite, replay, or assign accountability to the decision, use §4.5. No naming-decision governor is available in this case, so that branch returns `missing-governor` rather than inventing `ReviewerSystemRoleNamingDecision-2026-07-31`.
 
-C.11 applies only to a genuine local choice among available options. For any precise decision-making Work, A.13 first recovers the exact actual performer and A.15.1 independently admits the dated Work; F.6 follows only when the later claim expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment.
+C.11 applies only to a genuine local choice among available options. To identify who made a naming decision, establish the deciding System or the participants who jointly made it at the scale of the claim. Use A.13 for the performers, A.15.1 for the dated decision Work and F.6 for any precise attribution of a contribution to its performer's assignment.
 
 `EvidenceRole` stops earlier and does not enter F.8. The known subject is `ReviewReport-82 : U.Episteme`, proposed for evidence use concerning an adequacy claim. Still missing are the target claim and polarity, the evidence-use relation and relation kind, the provenance and any assurance or reliance use, including a validity window when that use depends on it, and one subject pattern that defines the relation. Apply that pattern and keep the wording local until those facts are recovered.
 
@@ -4585,7 +6863,7 @@ F.8 counters two shortcuts: a familiar word is treated as proof that a stronger 
 | `CC-F8-04` | The selected naming treatment is sufficient for the proposed use; a stronger object has a receiving need that adequate ordinary wording or an existing designation does not meet. |
 | `CC-F8-05` | Reuse preserves kind, scope, occurrence identity, local-sense claim, admitted use, authority, and lineage. |
 | `CC-F8-06` | A system-role-kind designation follows A.2 and C.3 recovery of the kind and does not require an F.4 description. If the description is separately needed, its label remains distinct from the kind designation. |
-| `CC-F8-07` | Classification and assignment remain under C.3 and A.2.1. Any precise performed Work begins with the exact actual performer recovered through A.13 and independent A.15.1 admission; F.6 appears only for an expressly consumed precise assignment-bound attribution through the same obtaining A.13 assignment. None is inferred from a name. |
+| `CC-F8-07` | Classification and assignment remain under C.3 and A.2.1. For a name referring to performed Work, establish the A.13 performer basis at the claimed scale and the A.15.1 occurrence. An assignment-specific attribution needs its own F.6 grounds. A name alone supplies none of these. |
 | `CC-F8-08` | Any other governed subject—for example, a status, evidence use, access value, policy, publication use, or relation position—returns to its subject pattern before naming. |
 | `CC-F8-09` | F.17 row reuse stays within `AdmissibleUse`; spelling or local-sense reuse implies neither an F.9 Bridge nor equivalence. |
 | `CC-F8-10` | Ordinary naming needs no separate decision-object identity. The accountable branch identifies the decision or choice occurrence under its rule or gives the applicable §4.5 outcome. Any C.11 result, Work, result episteme, record and naming object stay separate. |
@@ -4662,7 +6940,7 @@ The accountable branch follows the same rule. A decision occurrence, C.2.1 resul
 **Internal FPF basis.**
 
 - F.14, F.5, F.17, and F.18 supply the local-phrase, designation, alias, row-use, and durable-naming ladder.
-- A.2, C.3, and F.4 keep designation `L`, local system-role kind `K`, and optional description `D` distinct; A.2.1 governs assignment `A`. For precise performed Work, A.13 recovers each exact actual performer and A.15.1 independently admits the dated occurrence; F.6 is a later separate relation only when precise assignment-bound attribution is expressly consumed.
+- A.2, C.3, and F.4 keep designation `L`, local system-role kind `K`, and optional description `D` distinct; A.2.1 governs assignment `A`. For a performed-work designation, A.13 identifies the performer at the scale claimed and A.15.1 admits the dated Work. F.6 supplies the further link when the use depends on which assignment that contribution fulfilled.
 - E.24.CD, E.24.UK, A.8, and A.11 recover an unclear object and decide kind admission before F.8 names the result.
 - A.6.RCD, C.11, C.2.1, and E.9 govern any accountable decision occurrence, separate result, result episteme, and policy-history record.
 - F.1–F.3 and F.9 govern local-sense discovery and an obtaining Bridge; A.1.1 and A.22 govern any selected bounded-model-use Structure. F.8 cites those objects only when the naming use needs them.
@@ -4702,7 +6980,7 @@ Name the subject and use before judging the word. Use the lightest treatment jus
 **Normativity:** Normative.
 **Builds on:** F.17 for exact scheme-based `SchemeSenseCell` identity and `SenseCellAddressRef`; F.18 for designation selection; C.2.1 for assertion and description-episteme identity; F.0.1 for recovering each source-local meaning before proposing a relation between the two; F.7 and F.8 for downstream naming and reuse decisions.
 
-**Coordinates with:** A.6.REL for demand-driven occurrence individuation; C.2.1 for assertion, occurrence-description, and Card identity; E.24.PUB for publication occurrence, form, and carrier; A.10 for descriptive evidence-provenance paths citing independently established direct relations and for local reliance dispositions; B.3 for actual named assurance claims and their bounded `AssuranceResult` values; E.10.ROLE for claim-bearing source wording with *role*; A.2, C.3, F.4, F.5, and A.2.1 for local system-role kinds and assignments; A.13 and A.15.1 for exact actual performers and independently admitted Work; F.6 only for a Bridge use that explicitly relies on precise assignment-bound attribution; A.6.5 for relation-slot discipline; C.29 for mathematical-lens use; A.6.3.CSC for controlled coarsening; C.26.1 and C.26.2 for quantum-like export boundaries.
+**Coordinates with:** A.6.REL for demand-driven occurrence individuation; C.2.1 for assertion, occurrence-description, and Card identity; E.24.PUB for publication occurrence, form, and carrier; A.10 for descriptive evidence-provenance paths citing independently established direct relations and for local reliance dispositions; B.3 for actual named assurance claims and their bounded `AssuranceResult` values; E.10.ROLE for claim-bearing source wording with *role*; A.2, C.3, F.4, F.5, and A.2.1 for local system-role kinds and assignments; A.13 and A.15.1 for the performers credited at the claimed scale and the independently admitted Work; F.6 only for a Bridge use that explicitly relies on precise assignment-bound attribution; A.6.5 for relation-slot discipline; C.29 for mathematical-lens use; A.6.3.CSC for controlled coarsening; C.26.1 and C.26.2 for quantum-like export boundaries.
 
 **Plain entry cues (informative).** Context-to-context translator; sense bridge.
 
@@ -5014,9 +7292,9 @@ A work-facing classification requires an admitted System, one exact local system
 
 An assignment claim separately identifies an occurrence of a directly declared species under `U.SystemRoleAssignment` through A.2.1.
 
-If performed Work is also claimed, recover every exact actual performer through A.13 and use A.15.1 to identify the dated Work, exact Method, time, and containing System independently.
+If the use of a Bridge also depends on a claim about performed Work, identify the System or Systems whose performance the claim needs under A.13. Independently recover the dated Work, enacted Method, time and containing System under A.15.1. For an audit by a municipal service, the service's Work may suffice to interpret its protocol even when the author of a particular entry is unknown. A claim about that entry's author needs grounds for the member's own contribution.
 
-Use F.6 only when the Bridge account or receiving use explicitly represents precise assignment-bound attribution through the same obtaining assignment already established by A.13, and the direct case fact links that exact Work-assignment pair. Missing or failed F.6 alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2. The Bridge, bounded-use claim, and reliance result establish none of these facts.
+Use F.6 only when the Bridge account or receiving use explicitly represents precise assignment-bound attribution of a particular contribution to its performer's obtaining A.13 assignment. Establish the case fact that links that Work–assignment pair. Missing or failed F.6 alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2. The Bridge, bounded-use claim, and reliance result establish none of these facts.
 
 #### F.9:12.3 - Subtype notions in one structural row
 
@@ -5150,7 +7428,7 @@ The card concerns the admitted direct Bridge relation kind and places proposed e
 
 * **A.10.** Use it for the descriptive evidence-provenance path, the independently established direct relations it cites, and local `RelianceDisposition` for ordinary bounded evidence use.
 * **B.3.** Use B.3 only after an actual named assurance claim is current; it states the bounded `AssuranceResult` or non-positive disposition and does not create the claim, authorization, or use.
-* **E.10.ROLE, A.2, C.3, F.4, F.5, A.13, A.15.1, A.2.1, and F.6.** When source wording leaves *role* ambiguous, use E.10.ROLE first. Use A.2 and C.3 for the local system-role kind and any separate System-classification judgment. Use F.4 only when a description of that kind is current, and F.5 only when its durable naming is current. Recover each exact actual performer through A.13 and admit dated Work independently through A.15.1. A.2.1 governs the assignment species and obtaining occurrence already required by the A.13 core. Add F.6 only when the receiving Bridge use explicitly relies on precise assignment-bound attribution through that same assignment. A Bridge establishes none of these facts.
+* **E.10.ROLE, A.2, C.3, F.4, F.5, A.13, A.15.1, A.2.1, and F.6.** When source wording leaves *role* ambiguous, use E.10.ROLE first. Use A.2 and C.3 for the local system-role kind and any separate System-classification judgment. Use F.4 only when a description of that kind is current, and F.5 only when its durable naming is current. Use A.13 for the Systems credited at the scale of the Work and A.15.1 to admit the dated occurrence independently. A.2.1 governs the assignment species and obtaining occurrence already required by the A.13 core. Add F.6 only when the receiving Bridge use explicitly relies on precise assignment-bound attribution through that same assignment. A Bridge establishes none of these facts.
 * **F.8.** A mint-or-reuse decision may consume an obtaining Bridge plus a separately warranted bounded-use claim; it does not strengthen either.
 * **A.2.6.** Scope translation may use an obtaining Bridge only together with an affirmative claim naming the exact direction, scope-correspondence rule, and loss tolerance. Use A.2.6 for the translated scope and membership.
 * **A.6.1.** Use it to identify any actual operation application. The `u` designation in a Bridge claim names a proposed use and is not an application binding.
@@ -5687,8 +7965,8 @@ These are relation positions, not system-role-kind qualifier slots, a record sch
 
 1. `Observed` — seen or recorded once under declared observation conditions.
 2. `Measured` — supported by a declared measurement method, model, calibration basis, value, and uncertainty.
-3. `Corroborated` — supported by more than one independent source, procedure, or observation line.
-4. `Replicated` — repeated by independent work or under varied declared conditions.
+3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Two experts can independently interpret one temperature record. That gives two judgements about one observation.
+4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence. Two modes of one instrument may vary the conditions while retaining the same observer.
 5. `Refuted` — counter-evidence defeats positive evidential standing inside the same scope and window.
 6. `Inconclusive` — available input results and evidence-use relations are insufficient or mixed for the target claim.
 
@@ -5702,7 +7980,7 @@ These values classify evidential standing; they do not replace the observation, 
 4. `Deprecated` — discouraged, conditionally allowed, or being phased out.
 5. `Superseded` — replaced by another named edition, profile, or governing source.
 
-`Approved` alone does not establish an approval act. That claim requires separate recovery of its direct speech-act/decision relation. The status grants no permission and proves no runtime satisfaction.
+To report that someone approved the edition, identify the act and its authority under the applicable rule. Another rule may permit use of every edition that holds `Approved` in its scope. The established status and that rule can settle permission while actual enactment and runtime satisfaction have their own grounds.
 
 **RequirementStatus** local values:
 
@@ -5765,7 +8043,7 @@ For a different July clause, suppose the service is available whenever either of
 
 #### F.10:5.2 - Approved method description
 
-One exact safety-controller MethodDescription is `StandardStatus=Approved` only under the named standard/profile edition, source relation, scheme, scope, window, and selection use. That status neither creates the MethodDescription nor proves an approval speech act, permission, method enactment, or response-time satisfaction.
+One exact safety-controller MethodDescription has `StandardStatus=Approved` under the named standard/profile edition, source relation, scheme, scope, window and selection use. If the effective policy permits use of approved editions, check that this one qualifies. A requirement for a particular approver's act, a controller run or response-time satisfaction needs grounds for that further claim. Status presupposes the identified MethodDescription.
 
 For a controller run independently admitted as `U.Work` under A.15.1, keep that occurrence separate from its response-time measurement result. That result and its evidence-use relation can enter direct clause evaluation. A separate requirement status may follow from the evaluation; it does not inherit `Approved` by label or family edge.
 
@@ -5801,7 +8079,7 @@ None of those use facts establishes System admission, a local system-role classi
 | `CC-F10-02` Local value | Does the status expression resolve to an exact F.17 SchemeSenseCell under an effective ReferenceScheme and to one family/direct status pattern? |
 | `CC-F10-03` Use occurrence | Are bearer, target, value, scheme, scope, window, intended use, and direct obtaining basis explicit? |
 | `CC-F10-04` Source | Are source assertion/register, edition/order rule, provenance path, and G.11 currentness result recovered when they decide use? |
-| `CC-F10-05` Assessment | Are each consumed rule application and evaluation-result claim separate, and is any claimed dated evaluation Work independently admitted with its actual enacted Method? |
+| `CC-F10-05` Assessment | Are the required evaluation results and rule applications identified? For independent judgements, distinct observations or a new run, do the actual Works and their conditions establish the particular claim? |
 | `CC-F10-06` Assertion/display | Is the C.2.1 status-assertion episteme distinct from publication occurrence, form, rendering, carrier, row, and dashboard cell? |
 | `CC-F10-07` Modality | Are evidence status, standard approval, requirement status, and every direct result kept distinct? |
 | `CC-F10-08` Bridge | When the use needs semantic correspondence between different local-sense projections, are the exact F.9 occurrence, separate bounded-use claim and required reliance recoverable, while Card/description remains separate? |
@@ -5824,7 +8102,7 @@ None of those use facts establishes System admission, a local system-role classi
 | Clause-less compliance | *Compliant* is asserted without an exact clause, target, rule, scope, conditions, and window. | Recover the clause and direct evaluation result. |
 | Bridge-free roll-up | A dashboard aggregates local labels as global synonyms. | Establish the rule by which the component results support the displayed conclusion and check its conditions. Use F.9 when a separate correspondence between local meanings is needed. |
 | Bridge/family edge as explanation | A Bridge or `EvidenceStatus -> RequirementStatus` arrow is treated as direct reason. | Name the `StatusInterpretationRelation`, exact rule, evaluation application, and result. |
-| Evidence escalation without independence | One repeated lab result is called replicated. | Keep the supported status; assert `Corroborated` only after its independent-support rule passes, or `Replicated` after independent work or varied declared conditions and their results satisfy its rule. |
+| Evidence escalation without independence | Two independent readings of the same temperature record are counted as two temperature observations. | Apply the rule for the proposition being corroborated. Identify the separate judgements or observation occurrences and their conditions. If a new observation is commissioned, the earlier readings can supply inputs while that performance remains due. |
 | Status role for episteme | A report, standard, or requirement is said to ‘hold a role’. | Use the A.2.4 and F.10 use relations. They establish neither System admission, local system-role classification, nor an assignment. If the receiving claim needs an assignment, name the admitted System, declared assignment species and occurrence, and that System as its holder. |
 | Tool-state explosion | Every local tool state becomes a durable status kind. | Keep tool labels local; create a durable cell/family mapping only for a receiving use that needs it. |
 
@@ -6053,7 +8331,7 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 4. **State enactment only when supported.** Name the Work, Method, and basis for the enactment claim.
 5. **State description use separately.** Say whether and how the Work or performing System used, followed, deviated from, or conformed to the versioned description, and cite the rule that defines or tests that claim; otherwise return the bounded missing-governor result.
 6. **Locate outputs.** Relate a signal or changed value to the Work through its direct pattern.
-7. **Bind agency exactly.** Recover the A.13 core for each performer before independent A.15.1 Work admission; add F.6 only for precise assignment-bound attribution through the same obtaining assignment.
+7. **Bind agency at the scale claimed.** Use A.13 for the performer of the job or the contributors whose work is in question and A.15.1 for the actual Work. To credit a participant with choosing the Method, determine which options or advice were supplied and what that participant chose. Use F.6 for a precise attribution of a contribution under its performer's obtaining assignment.
 8. **Use evidence of the outcome in question.** An authenticated command or approval can establish that the authorized act took place. Follow it to a changed state, completed work or usable result only where the records or governing relation support that further conclusion.
 9. **Preserve history.** A new description does not alter past Work or its evidence.
 10. **Recover words locally.** Use F.9 only when a relation between local meanings is part of the question.
@@ -6103,7 +8381,7 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 
 ### F.11:16 - Didactic distillation
 
-> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`—plainly, describes it? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Recover each performer's A.13 core before independent Work admission; add F.6 only for precise assignment-bound attribution. Use observations for outcome claims, and use F.9 only for a real relation between source-local meanings.”
+> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`—plainly, describes it? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. Use observations for outcome claims, and use F.9 only for a real relation between source-local meanings.”
 
 ### F.11:End
 
@@ -6202,7 +8480,7 @@ Use E.13 only when the indicator is optimized or used as a target, incentive, ga
 **R4 — Perform the evaluation.**
 Select the delivery facts, affected-state references and measured values required by the acceptance rule. Apply its comparison or aggregation with the specified population, exclusions, uncertainty treatment and result scale, then state the supported result. For example, an incident rule can bind observed start and restoration times and compare their difference with the allowed duration. If an input is missing, establish that at least one history fits the evidence. If all such histories give the same result under the rule, use it. Incompatible premises may need correction, or independent sufficient grounds may settle the verdict directly. An established bound may settle a threshold. One failure can defeat a promise made to every member. When different results remain possible, state what is unresolved. A separately required observation or procedure keeps its own fulfilment condition.
 
-When the claim or receiving use consumes a dated evaluation occurrence, recover each evaluator's A.13 core and let A.15.1 independently admit that Work before asserting that it enacts the evaluation Method, as A.2.3:4.3 requires. Add F.6 only for precise assignment-bound attribution.
+When the claim or receiving use consumes a dated evaluation occurrence, establish the A.13 evaluator at the scale claimed and the Work that enacted the evaluation Method under A.15.1 and A.2.3:4.3. The committee's joint evaluation can answer for the committee. If the terms call for two separate expert judgements, establish both on those terms. Add F.6 only for precise assignment-bound attribution.
 
 Recover an exact A.6.1 application and its argument/result binding when claimed or required by the rule. Cite a particular MethodDescription edition when its content changes the evaluation or replay.
 
@@ -6436,7 +8714,7 @@ Readers lose the connection between earlier and later claims when names or sense
 ### F.13:4 - Core idea (didactic)
 
 **Keep the named value, its meaning and its expression distinct.**
-Recover the old and proposed expression, effective ReferenceScheme, local-sense claim, intended use and any independently governed value being named. When only wording changes, record the rename or alias and retain a path for interpreting the old text.
+Recover the old and proposed expression, effective ReferenceScheme, local-sense claim, intended use and any independently governed value being named. Unchanged meaning can support a proposed rename or alias. To report which designation now governs, establish the decision or standing rule that makes it effective for this vocabulary and date. An author with that authority may change their own terminology. A historical inquiry can end with the reading supported by the old edition.
 
 An F.17 SchemeSenseCell is the exact coordinate `<ReferenceScheme by value, LocalExpression, LocalSenseClaim>`. Changing `LocalExpression` creates another cell even when the `<ReferenceScheme, LocalSenseClaim>` projection stays the same. Retain both coordinates in the naming lineage as distinct cells.
 
@@ -6511,9 +8789,9 @@ A needed relation between different semantic projections is a separate F.9 quest
 #### F.13:9.1 - Pure rename inside a local service vocabulary
 
 *Constructed case:* Under the fixed `ServiceVocabulary-1` reference scheme, the local-sense claim is “a service indicator threshold together with its assessment window”. The old expression is **“SLO”**, the proposed expression is **“service-level objective”**, and both serve the same use of reading a service objective. No change to the objective or assessment rule is proposed.
-**Relation:** `renames("SLO" → "service-level objective")`.
+**Proposed relation.** The editor recommends `renames("SLO" → "service-level objective")` for this vocabulary.
 **Why.** The scheme, sense and use are unchanged. Spelling out the name lets readers see what the abbreviation stands for. A claim about improved recognition by this audience needs evidence of their reading.
-**Effect:** Retain the two exact cells `<ServiceVocabulary-1, "SLO", claim>` and `<ServiceVocabulary-1, "service-level objective", claim>` in the naming lineage. Old text retains its earlier expression and meaning; new writing uses the expansion. No Bridge is needed for these identical semantic projections.
+**Effect.** If the vocabulary's authorized maintainer adopts the expansion from 1 July, use it as the preferred designation from that date. Keep both exact cells `<ServiceVocabulary-1, "SLO", claim>` and `<ServiceVocabulary-1, "service-level objective", claim>` for historical reading. A recommendation alone leaves the current preference open. No Bridge is needed for the identical semantic projections.
 
 #### F.13:9.2 - Alias for a common legacy synonym (Sys‑CAL)
 
@@ -6574,7 +8852,7 @@ Temptation: “Let’s rename *process* to *activity*.”
 * **Temptation:** Rename **“task execution”** to **“actuation”** “to sound control‑ish”.
 * **Diagnosis:** Different Contexts; different SenseCells (program run vs control output).
 * **Move:** **No rename.** Keep the labels. Establish any actual Work-to-signal production or output relation under the pattern for that relation, following F.11. Add F.9 only when a separate semantic correspondence between the particular local senses is needed. Then keep the bounded-use claim and reliance separate.
-* **Pay‑off:** Plant narratives stop calling programs “actuators”; runtime vs control semantics stay crisp.
+* **Pay-off.** The reader can distinguish a running program from its control output. To claim that plant writers have changed their usage, compare what their earlier and later texts actually say.
 
 #### F.13:11.3 - Kind-CAL × method/work stack — false merge avoided
 
@@ -6589,7 +8867,7 @@ Temptation: “Let’s rename *process* to *activity*.”
 * **Context:** *BPMN 2.0 (design)*.
 * **Legacy:** Team jargon **“heartbeat”** used for a **timer event**. Newcomers confuse it with **sensor heartbeats** (KD‑CAL).
 * **Move:** `renames("heartbeat" → "timer event")` for the team’s unchanged BPMN timer-event meaning. Keep a local historical read-path; the sensor-liveness use remains a different local meaning.
-* **Pay‑off:** Two different ecosystems stop colliding on the same catchy word.
+* **Pay-off.** In the revised vocabulary the reader can tell a timer event from a sensor-liveness report. Whether teams have adopted the designation is a question about their actual usage.
 
 #### F.13:11.5 - Concept‑Set row refactor after duplicate comparison is established
 
@@ -6680,7 +8958,7 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 
 #### F.13:15.1 - Static conformance (SCR)
 
-* **SCR-F13-S01 (local continuity).** Every `renames/aliases` preserves the exact semantic projection, intended use and any independently governed value. An external row or description label resolves its target under the applicable rule.
+* **SCR-F13-S01 (local continuity).** Every `renames/aliases` preserves the exact semantic projection, intended use and any independently governed value. For a claim about the current preference, the effective naming decision or rule covers that use. An external row or description label resolves its target under the applicable rule.
 * **SCR-F13-S02 (Truthfulness).** Each rename retains its exact old and new expressions. A changed LocalExpression has a distinct F.17 cell even when meaning is unchanged. Any claim of governed-value or episteme continuity satisfies that subject's rule.
 * **SCR‑F13‑S03 (Alias purpose).** Every retained legacy alias serves an actual reading or retrieval need and resolves to its historical meaning; it is distinguished from the preferred current designation.
 * **SCR‑F13‑S04 (Non‑retroactivity).** No requirement or suggestion to rewrite past texts is present; continuity is expressed as **read‑paths**.
@@ -6737,7 +9015,7 @@ F.8 receives only an unresolved naming disposition for an already recovered valu
 
 **Not this pattern when.** Use F.8 to make the final naming disposition for one candidate expression only after its governed value or relation, exact kind, direct pattern, and proposed use have been recovered; F.14 supplies the preceding anti-explosion stop rather than a second decision record.
 
-Assignment claims go to A.2.1. For precise performed Work, A.13 first recovers each exact actual performer and A.15.1 independently admits the dated occurrence; F.6 is added only when the naming case or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment. Status, evidence, authorization, publication, and other relation claims require exact predicates in their direct patterns.
+Assignment claims go to A.2.1. For a claim about performed Work, identify its A.13 performer at the claimed scale and its dated occurrence under A.15.1. A specific contribution under an assignment requires an F.6 link for that contributor's Work and obtaining assignment. Status, evidence, authorization, publication, and other relation claims require exact predicates in their direct patterns.
 
 Add a reader-facing F.17 row only after kind recovery, the F.14 stop, any needed F.8 or F.18 naming decision, and satisfaction of the public-row threshold; treat publication availability as a separate E.24.PUB question.
 
@@ -6777,7 +9055,7 @@ Use this sequence before minting a durable name or any supporting naming object:
 4. **Create only the next object that pays for itself.** A local `SchemeSenseCell` is useful only when the exact local sense needs a stable address. A NameCard is useful only when the naming settlement itself must endure. Create an F.17 row only for public, Core-facing, durable, or cross-local reuse. Use E.24.PUB only when the selected row edition must actually be made available. None implies the next.
 5. **Use exact relations instead of fused names.** Bundles and incompatibilities among system-role kinds remain A.2.7 relations; assignment claims remain A.2.1.
 
-   For precise performed Work, A.13 first recovers each exact actual performer and A.15.1 independently admits the dated occurrence; F.6 follows only when the naming case or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment.
+   A review panel may have performed the review even when the author of an individual observation is unknown. Use A.13 and A.15.1 for the performance being named. If a naming use attributes that observation to a particular member under an assignment, establish the member's contribution and the F.6 link.
 
    Status families and windows remain F.10; qualifiers remain with their direct patterns.
 6. **Treat cross-local wording as a relation question only when one is current.** Resolve the exact local senses first. Same spelling proves nothing; different local-sense projections only open F.9. Cite a Bridge only when its predicate obtains, then state the proposed use and reliance separately. A Bridge does not merge governed values or require a public row.
@@ -7017,7 +9295,7 @@ Reopen only the affected naming use when candidate expressions grow faster than 
 
 * **A.2, A.2.1, A.2.5, and A.2.7** define or constrain system-role kinds, assignments, assignment-state predicates and direct state relations, and relations among system-role kinds.
 
-  For precise performed Work, **A.13** first recovers each exact actual performer and **A.15.1** independently admits the dated occurrence; **F.6** defines only the later assignment-bound attribution when that relation is expressly consumed. F.14 only blocks names that hide these distinctions.
+  For a dated performance, **A.13** identifies the performer at the scale claimed and **A.15.1** admits the actual occurrence. **F.6** supplies the link to an assignment when that attribution matters. A fused name establishes none of these facts.
 * Use **F.8** to make one candidate's smallest mint-or-reuse disposition after the F.14 stop test.
 * **F.9** defines only an actual relation between exact local senses. Shared spelling and cell presence establish none.
 * **F.17** defines the public term-row form and its entry threshold; **F.18** defines the durable naming-settlement NameCard form; neither defines the governed value.
@@ -7052,7 +9330,7 @@ When names multiply, recover the exact values and the proposed use. Keep adequat
 **Normativity:** Normative.
 **Builds on:** F.17 for exact `SchemeSenseCell`, local-sense basis, and row epistemes; F.18 for naming-settlement `NameCard` epistemes and selected designation expressions; F.14 and F.8 for anti-explosion and mint-or-reuse decisions; F.13 for lineage; F.9 for actual cross-local Bridge occurrences and separate bounded-use claims; F.4 for system-role-kind-description epistemes; F.10 or the current pattern that defines the status values and windows; C.2.1 for exact claim and record epistemes; A.2.6 for ClaimScope; A.1.1 and A.22 only when a selected bounded-model-use Structure changes the checked use; and E.24.PUB for publication.
 
-**Coordinates with:** A.6.1 for exact check-application bindings; A.13 for every precise performer's local core, A.15.1 for independent dated assessment-Work admission, and F.6 only for a current precise assignment-bound attribution; A.10 and B.3 for evidence reliance and assurance; G.11 for currentness; A.2, A.2.1, A.2.5, and A.2.7 for system-role kinds, assignments, assignment-state predicates and direct state relations, and relations among system-role kinds; E.17 and E.10.D2 for view, description, and source-use claims; A.6.5 for relation declaration; and the pattern that defines each non-naming object included in the selected slice.
+**Coordinates with:** A.6.1 for exact check-application bindings; A.13 for the local core of each System credited at the scale claimed, A.15.1 for independent dated assessment-Work admission, and F.6 only for a current precise assignment-bound attribution; A.10 and B.3 for evidence reliance and assurance; G.11 for currentness; A.2, A.2.1, A.2.5, and A.2.7 for system-role kinds, assignments, assignment-state predicates and direct state relations, and relations among system-role kinds; E.17 and E.10.D2 for view, description, and source-use claims; A.6.5 for relation declaration; and the pattern that defines each non-naming object included in the selected slice.
 
 **Plain entry cues (informative).** Static or regression check over a finite naming slice; selected-name regression; exact before/after naming continuity check.
 
@@ -7127,7 +9405,7 @@ The harness has two rule families:
 
 Both families are F.15-local check declarations over already defined objects. A practitioner may apply their questions and obtain a local result without naming the checking activity as Tech `U.Work`. An exact rule application, when its identity is needed, uses A.6.1.
 
-If a replayable result or example asserts dated assessment `U.Work`, recover each actual performer's A.13 core and independently admit the Work under A.15.1. Add F.6 afterward only when the result also needs precise assignment-bound attribution.
+If the result or example reports dated assessment `U.Work`, establish the A.13 basis of the System credited for that assessment at the stated scale and independently admit the Work under A.15.1. If the terms require several independent examinations, establish each one's actual performer and conditions. Add F.6 only when the result requires precise attribution of a contribution under its performer's obtaining assignment.
 
 A short record may omit an assignment identifier unused by its receiving claim only when every relation it consumes remains recoverable. Name the A.6.1 application and bindings when that application is also asserted.
 
@@ -7139,7 +9417,7 @@ C.2.1 separately constitutes the result claims and optional conformance-record e
 * **Static Conformance Rule (SCR)** - an F.15-local declared predicate over exact current inputs.
 * **Regression and Stability Conformance Rule (RSCR)** - an F.15-local declared predicate over exact earlier/later inputs plus the continuity or change claim and receiving use.
 * **Check application** - an actual A.6.1 operation application with exact rule and object bindings, when current.
-* **Dated assessment Work** - a specific `U.Work` occurrence used only for a replayable performance claim. Each performer must already have the A.13 core and the Work must already be independently admitted under A.15.1. F.6 is additionally required only when the receiving claim needs precise assignment-bound attribution.
+* **Dated assessment Work** - a specific `U.Work` occurrence relevant to a performance claim. A service can perform the assessment as a whole. For a claim about one examiner, identify that examiner's own work. Both use A.13 at the claimed scale and A.15.1 for the actual Work. F.6 supplies a further assignment-specific attribution when the use needs it.
 * **Result claim** - one C.2.1 episteme asserting `pass`, `fail`, or `undetermined` for one exact rule application, scope version, and use; not a general status value.
 * **Witness** - an exact example, counterexample, invariant, trace, or edition note cited by the result claim; its presence is not the result or an evidence-use relation.
 * **Conformance record** - an optional C.2.1 episteme that packages refs to the scope, applications/work, result claims, witnesses/evidence paths, non-admitted uses, and reopen conditions; it performs no check.
@@ -7368,7 +9646,7 @@ changedMemberResult(priorRef, laterRef, rscrRef, continuityOrChangeClaim, losses
 
 `changedSliceOK(...)` may summarize only exact current changed-member results that pass for the named receiving use; `fail` or `undetermined` leaves the affected use unadmitted.
 
-Reuse prior results for unchanged members after a direct contradiction check. One changed member does not trigger a full-slice rerun unless its dependencies invalidate the other results.
+Use applicable prior results for unchanged members after a direct contradiction check. Reopen a changed member and the findings that depend on it. If the commission also calls for a fresh run or an independent examination, carry it out on the specified scope and conditions. Identify which earlier inputs were supplied when attributing that examiner's work.
 
 ```text
 failedRule(ruleRef, subjectClaimRef)
@@ -7465,7 +9743,7 @@ F.15 counters unification bias by comparing definitions, local senses and contin
 | `CC-F15-5` | Cite an F.9 Bridge occurrence only after its exact predicate obtains; keep description/Card, bounded-use claim, reliance, and receiving occurrence separate. |
 | `CC-F15-6` | Apply the defining or testing rule for each failed subject claim before the receiving use; a record update is not subject repair. |
 | `CC-F15-7` | For regression, name exact prior/later refs, the continuity or change claim, admitted losses, evidence, and receiving use; spelling and editions prove neither sameness nor difference. |
-| `CC-F15-8` | Reuse unaffected result claims only after a direct contradiction check; rerun dependents, not the whole package by habit. |
+| `CC-F15-8` | Reuse an unaffected result for the claim it covers after a direct contradiction check. Recheck the affected dependencies. Any separately commissioned fresh run or independent examination is established on its own terms. |
 | `CC-F15-9` | Scope membership is not evidence, witnesses are not results, and a description/card/row/table/id establishes no governed relation or authority. |
 | `CC-F15-10` | Closure is limited to the exact slice versions, rule results, evidence/reliance, currentness, and receiving use checked. |
 
@@ -7483,7 +9761,7 @@ F.15 counters unification bias by comparing definitions, local senses and contin
 | H8 | `CL` or witness optimism | Evidence shorthand silently strengthens relation or use authority | Confuses evidence, relation truth, and bounded use | RSCR-F15-E9/E10 re-test the exact occurrence and separate use claim |
 | H9 | Plain label drift | Plain expression suggests another kind or claim | Reader imports a wrong prototype | SCR-F15-T1-T4 require the current F.18 settlement |
 | H10 | Scope membership as evidence | A member is considered supported because it is listed | Selection has no evidential force | CC-F15-3/9 require exact result and evidence refs |
-| H11 | Record performs check | Filling `StaticRuleResults` is treated as an application or Work | Erases occurrence and result identity | For ordinary checking, apply the questions directly. If dated assessment Work is asserted, cite each performer's A.13 core and the independent A.15.1 Work facts stated in the Solution; add F.6 only when precise assignment-bound attribution is also current. Keep any A.6.1 application and the separate C.2.1 result distinct. |
+| H11 | Record performs check | Filling `StaticRuleResults` is treated as an application or Work | Erases occurrence and result identity | For ordinary checking, apply the questions directly. If dated assessment Work is asserted, establish the A.13 performer basis at the claimed scale and the independent A.15.1 Work facts stated in the Solution. Add F.6 for precise attribution of a particular contribution under its assignment. Keep any A.6.1 application and the separate C.2.1 result distinct. |
 | H12 | Witness is result | A trace, example, or report is labelled `pass` | Carrier presence establishes no claim | Cite the result episteme and A.10 path separately |
 | H13 | Description replaces occurrence | Bridge, Structure, status, or row description is checked as the subject itself | Confuses description truth with world-side or governed object | Resolve the exact occurrence/value and keep its description as a neighbor |
 
@@ -7500,7 +9778,7 @@ A finite slice is locally admissible for its named receiving use only when:
 7. a non-admitted use is explicit when its rejected reading has an independent local ground and the boundary changes the intended reader's interpretation or action under F.19; and
 8. the closure statement identifies the exact slice versions, rule set, currentness basis and receiving use. For a conclusion that the checked items work together, show how the established relations support that conclusion within its required range.
 
-Closure is local. A later change reopens only the affected rule results and their dependents after contradiction checks. It does not authorize a full rerun by habit or a global claim that all names, rows, relations, evidence, and publications conform.
+Closure is local. A later change reopens only the affected rule results and their dependents after contradiction checks. Existing results can answer the conformance question for their scope. An order to repeat the whole examination remains a separate obligation. A global conformance claim requires grounds for its full extent.
 
 ### F.15:15.1 - Consequences
 
@@ -7534,7 +9812,7 @@ Currentness rule: when the defining or testing rule for a value—or F.17/F.18, 
 * **F.9, C.2.1, A.10, and B.3.** Govern actual Bridge occurrences, separate bounded-use claims, evidence reliance, and assurance. Descriptions, Cards, `CL`, and witnesses are not relation truth or use authority.
 * **F.10 or the applicable status pattern.** Use it for status family, value, target, scope, window, source, and use claims.
 * **A.1.1 and A.22.** Supply an optional independently selected bounded-model-use Structure only when its organization changes the checked use; description and membership remain separate.
-* **A.13, A.15.1, F.6, and A.6.1.** A.13 recovers each exact actual performer and A.15.1 independently admits dated Work; F.6 adds only an expressly consumed precise assignment-bound attribution through the same obtaining A.13 assignment, and A.6.1 governs exact rule application.
+* **A.13, A.15.1, F.6, and A.6.1.** A.13 identifies the System or Systems credited at the scale of the assessment and A.15.1 admits the dated Work. F.6 links a claimed contribution to its performer's obtaining assignment where necessary. A.6.1 governs the exact rule application.
 
   Ordinary checking need not be admitted as `U.Work`, and missing or failed F.6 alone leaves independently admitted Work intact. Recheck any admission premise invalidated by the same finding, with its dependent conclusions, under F.6:4.2.
 * **E.24.PUB and G.11.** Govern publication occurrence/form/carrier and currentness separately from the checked record.
@@ -7634,7 +9912,7 @@ A useful worked example is a compact case with nine visible parts:
 
 8. **Optional comparison surface.** If two or more local meanings or source claims are hard to compare in prose, add one compact F.7 table. State the receiving-use conclusion separately. Omit the table when it adds ceremony but no clarity.
 
-9. **Micro-narrative and checks.** Walk from the working situation through the relations to the result. For a transferable method, show which of its decisions the example illustrates. When the page teaches a choice of scope or model, show how the commission leads the explainer to choose the relevant wholes, parts and distinctions in the model (C.39.SA). If the reader is to make such a choice, give them the problem with that choice still available. Distinguish what they justified from what the task, diagram or helper supplied (E.8:4.2.1.3). A prior independent performance may suffice. End with the subject checks that let the reader replay the claim. Add a non-use boundary when F.19 justifies it, and F.15 when a finite naming slice needs its checks.
+9. **Micro-narrative and checks.** Walk from the working situation through the relations to the result. For a transferable method, show which of its decisions the example illustrates. When the page teaches a choice of scope or model, show how the commission leads the explainer to choose the relevant wholes, parts and distinctions in the model (C.39.SA). If the reader is to make such a choice, give them the problem with that choice still available. Distinguish what they justified from what the task, diagram or helper supplied (E.8:4.2.1.3). A prior independent performance under applicable conditions may already establish what the reader can do. An expressly assigned fresh attempt still needs its own performance. End with the subject checks that let the reader replay the claim. Add a non-use boundary when F.19 justifies it, and F.15 when a finite naming slice needs its checks.
 
 **When a case needs several pages.** Keep the decision the reader came to make. A request about one case can finish with its supported answer. If one method is meant to work across a range, identify the conditions and the operation that remain valid as case values change. A derivation for arbitrary admissible inputs may fit on one page. If several pages establish results about different parts, kinds of holons or model abstraction levels, show where those results enter the same decision and why they hold together. Check shared inputs, handovers or other dependencies that can change it. A claim about each member, a claim about a relation between members and a claim about the whole can require different grounds (C.39.QR and C.37.MM). If the working example has displaced the argument for the range, use C.39.GA to recover and repair that argument.
 
@@ -7814,7 +10092,7 @@ Cite the MethodDescription edition only if it changes the result or replay, and 
 3. **Replace cell subjects.** Name actual kinds, Systems, Work, claims, observations, values, and evidence; leave cells as optional wording addresses.
 4. **Split generic Bridges.** Restore MethodDescription membership, description use, enactment, performed-Work, measurement, evidence, reliance, fulfilment, kind, assignment, publication, or transformation claims as applicable. Add an indicator relation only when a defining or testing pattern supplies it; otherwise retain the blocker.
 5. **Repair trigger words.** Recover what *role*, *function*, *process*, *service*, or *context* denotes in each sentence before rewriting it.
-6. **Keep the gain.** After every ontological repair, reread the page as a cold practitioner and simplify any wording that became harder without gaining precision.
+6. **Keep the gain.** Reread the repaired passage for the intended practitioner. Simplify wording that became harder without adding precision. When the conclusion depends on what an unbriefed reader recognizes, use an applicable reading by someone who did not receive the intended answer, or obtain one under those conditions.
 
 ### F.16:16 - Teaching variants
 
@@ -8152,7 +10430,7 @@ A team proposes `BlockedReviewer` as a public label. In its local UI the label c
 
 A DPF or dashboard proposes one public `Learning` row, perhaps with `LearningProgress` as its value. Apply `E.10.LRN` first. Teaching or practice Work, a holder's capability, a fitted model edition, an inference result, acquired information, a representation relation, cultural change, and a course or other product are independently governed values and claims. Performance, capability evidence, information gain, model fit, prediction error, compression, and representation change are likewise different progress coordinates; shared spelling does not make them one governed value, one `SchemeSenseCell`, or an F.9 Bridge.
 
-F.17 therefore creates no umbrella `Learning` or `LearningProgress` row. If one recovered value later needs a durable public designation, apply F.14 and F.18 to that exact value and create at most one row for its admitted use; another recovered value receives another row only under its own gate. When the direct claim is already readable or durable reuse is absent, stop with no UTS row. For a question about what a participant can now do, recover the participant’s work and the assistance available for the action in question. To attribute a change in that ability to teaching, establish what would otherwise have happened. Naming practice Work and capability on separate rows supplies neither comparison.
+F.17 therefore creates no umbrella `Learning` or `LearningProgress` row. If one recovered value later needs a durable public designation, apply F.14 and F.18 to that exact value and create at most one row for its admitted use; another recovered value receives another row only under its own gate. When the direct claim is already readable or durable reuse is absent, stop with no UTS row. For a question about what a participant can now do, recover the participant’s work and the assistance available for the action in question. To establish a change, compare what the same holder could actually do earlier and later on comparable tasks, with the relevant assistance available and used on each occasion. The cause of the change may remain open. To attribute it to teaching, establish the contribution of that teaching against what would otherwise have happened. Naming practice Work and capability on separate rows supplies no such evidence.
 
 #### F.17:12.3 - Relation and slot names become reusable
 
@@ -8162,7 +10440,7 @@ An architecture pattern needs names for `interfaceSlot`, `providedPort` and `req
 
 A sheet has a row labelled `Evidence role`. Recover the governed object before choosing a name. For an episteme's evidence use, establish the direct relation under A.2.4 or its other subject rule; A.10 describes the evidence-provenance path and classifies the bounded reliance, and B.3 enters only for an actual named assurance claim.
 
-For dated evidence-producing Work, recover each precise performer's A.13 core, including the same obtaining assignment, and independently admit the Work under A.15.1. Add F.6 only when the row or receiving use needs precise assignment-bound attribution. A separately needed local-kind claim uses A.2 with C.3.
+For dated evidence-producing Work, identify the System or Systems credited with the contribution at the scale claimed under A.13, and independently admit the Work under A.15.1. To attribute a particular contribution under an assignment, apply F.6 using that performer's obtaining assignment. Use A.2 with C.3 for a separately needed local-kind claim.
 
 The UTS may expose selected names for these distinct values; it does not admit a generic evidence-role row that fuses them.
 
@@ -8178,7 +10456,7 @@ If either selected row edition must be made available, apply E.24.PUB separately
 
 A clinical publication proposes one row for `discharge` and `discharge-ready`. First separate the governed values. A patient-state classification uses A.19.SPR plus the clinical DPF pattern for its bearer, state frame, evidence, qualification window, and use. An accountable discharge decision remains a decision relation under the pattern that defines or tests that decision. A completed discharge is dated Work under A.15.1.
 
-If the naming use needs a row for a patient state, discharge decision or completed discharge, record that value separately. Connect rows only through relations established for the clinical use. A later publication operation uses E.24.PUB for each row edition that must be made available. One familiar label does not make state, decision, and Work interchangeable.
+If the naming use needs a row for a patient state, discharge decision or completed discharge, record that value separately. Connect rows only through relations established for the clinical use. For an audience that needs access, establish how it can obtain the selected row edition under E.24.PUB. An authorized entry in the audience’s register may supply that access upon admission. One familiar label does not make state, decision, and Work interchangeable.
 
 #### F.17:12.4c - Demonstrative walkthrough and bounded mantra
 
@@ -8186,7 +10464,7 @@ A.22.CGUS:4.4 permits a separate C.2.1 episteme that shows one traversal through
 
 Use *demonstrative walkthrough* as ordinary readable wording for a shown traversal when the sentence makes the exact slice clear. Keep *mantra* as bounded seminar or pattern-local recall wording when repetition and attention are the point. Neither expression creates a kind, episteme, scheme, cell, Bridge, row, or publication occurrence. `mantra move` remains E.10.MOVE Plain wording for an E.11.PUA practice-continuation description when such a description is shown; ordinary long and local mantras receive no F.17 row.
 
-If a later use needs a durable public name, first recover one exact slice episteme under C.2.1 from its claim content, the qualified CGUS it concerns, and its effective scheme. F.18 may then record one naming settlement and F.17 may record one row after the ordinary gate. A second cell and F.9 Bridge are justified only when another exact scheme-and-sense projection and a named current correspondence use both exist. Availability of any selected row edition still requires a separate exact E.24.PUB publication package.
+If a later use needs a durable public name, first recover one exact slice episteme under C.2.1 from its claim content, the qualified CGUS it concerns, and its effective scheme. F.18 may then record one naming settlement and F.17 may record one row after the ordinary gate. A second cell and F.9 Bridge are justified only when another exact scheme-and-sense projection and a named current correspondence use both exist. For a claim of availability, identify the E.24.PUB expression, carrier and audience access for the selected row edition. Admission through an authorized public register may already supply them. Follow any further issue requirements of the actual publication arrangement.
 
 #### F.17:12.4d - Bounded model-use structure public row
 
@@ -8584,11 +10862,11 @@ LocalSenseBasisRelationDescription.EpistemeViewpointConformanceRelation.FPFCore.
 
 Each row retains its C.2.1 episteme identity and refers separately to the governed value, naming decision and local sense. The displayed fields preserve the distinct designators, references and relation occurrences. When readers need access to a selected row edition, recover the E.24.PUB expression, bearing and publication occurrences outside the row; displaying this block alone does not establish them.
 
-#### F.17:12.4g - Make a settled row available only through a separate publication operation
+#### F.17:12.4g - Make a settled row available only through a separate publication operation?
 
-Do not perform an E.24.PUB publication operation on a placeholder. First require the governed value, its lexical classification, the reference scheme's selected name and permitted scope, and the intended reader use to pass F.18 and the ordinary F.17 row gate. If any input is unresolved, keep it as naming work rather than representing it as a current row.
+In a shared register, one authorized entry may both admit a term row under the naming rule and make it available to the group. If the register is private or a separate release is required, establish the additional access or issuance the audience needs.
 
-When availability is current, state how the selected row edition is available to its audience for the bounded use through an expression and carrier. E.24.PUB governs that claim at its required granularity; name reusable-form conformance only when it matters.
+For the settled row, establish the governed value, its lexical classification, the reference scheme's selected name and permitted scope, and the intended use under F.18 and the F.17 row gate. An unresolved input leaves naming work to do. For availability, establish under E.24.PUB how the selected edition reaches its audience through an expression and carrier. Identify conformance to a reusable form when the use relies on it.
 
 A NameCard, scheme-sense cell, basis relation, row reference, or E.24.PUB occurrence substitutes for none of those decisions. Keep predicate definition, actual use, basis analysis, naming settlement, row admission, and downstream availability separate.
 
@@ -8981,7 +11259,7 @@ For a reader who needs the settled naming decision and its source together, use 
 
 When morphology, translation, or machine lexicon exchange is the actual use, the core model and only its needed extensions may be the better carrier. No measured speed advantage, blanket cost superiority, or replacement of OntoLex is claimed.
 
-**Exact effect and countercases.** Steps 1–5 of section `4`, together with sections `6` and `14`, stop at ordinary wording, a local card, or a cell when no row is needed; steps 7–8 of section `4`, together with sections `5.1` and `7`, make the row's returns explicit and keep later publication separate.
+**Exact effect and countercases.** Steps 1–5 of section `4`, together with sections `6` and `14`, stop at ordinary wording, a local card, or a cell when no row is needed; steps 7–8 of section `4`, together with sections `5.1` and `7`, make the row's returns explicit and distinguish its admission from its availability to an audience. One authorized operation can establish both when the publication arrangement gives readers access on admission.
 
 The countercase in `12.2` prevents a state label from becoming a system-role kind, `12.4c` leaves ordinary mantra wording without rows, `12.4h` distinguishes a reusable structure kind from one selected instance, and `12.4i` returns the Reference name to its product-form rule without creating a product or lookup Work.
 
@@ -9504,7 +11782,7 @@ The full title, filename, declared publication-unit key and stable `SectionRef` 
 
 #### F.18:4.3 - Candidate Selection
 
-Find a sentence in which this reader will have to use the name. Form a candidate from the distinction that matters in that sentence. Change a participant, a condition or the organization of the parts within the allowed use. Does the word still pick out the intended value where it should, and does it distinguish a neighbouring value where the reader needs to tell them apart? Try another head term or qualifier where that answer changes. Build the smallest set that covers the resulting alternatives. A cited external standard may fix the label under §4.1. One supported candidate is enough when examination leaves no live alternative that could change the choice. Stop when the relevant comparison is sufficient. If a deadline forces closure while a plausible alternative remains untested, record that exception in `CandidateCoverage` and make it part of `RefreshCondition`.
+Find a sentence in which this reader will have to use the name. Start with the candidates the commission or applicable standard supplies. Where developing candidates is part of the job, form a candidate from the distinction that matters in that sentence. Change a participant, a condition or the organization of the parts within the allowed use. Does the word still pick out the intended value where it should, and does it distinguish a neighbouring value where the reader needs to tell them apart? Try another head term or qualifier where that answer changes. When the set is yours to develop, keep enough alternatives to cover the distinctions that change the choice. A cited external standard may fix the label under §4.1. If the commission credits someone with choosing, establish who selected the designation and what the standard, another participant or a tool had already fixed or supplied. Choosing from a supplied pair can be an independent decision. A participant may instead develop a pair of candidates and entrust the choice to a committee. One supported candidate is enough when examination leaves no live alternative that could change the choice. Stop when the relevant comparison is sufficient. If a deadline forces closure while a plausible alternative remains untested, record that exception in `CandidateCoverage` and make it part of `RefreshCondition`.
 
 Judge candidates on:
 
@@ -9723,9 +12001,9 @@ Recovered values:
 - `ShipbuildingMethod` or a method family under A.3.1; if a separately identified `ShipbuildingMethodDescription : U.MethodDescription` episteme is current, name it separately under A.3.2 only when its exact `EntityOfConcern` is that Method;
 - `HullAssemblyWork` under the Work patterns.
 
-Here `HullAssemblyWork` is a work-family label or a label in a plan or assignment episteme. A designator such as `HullAssemblyWork-42@2026-07-15T09:10–11:35` names performed Work only when each exact actual performer has its A.13 core and A.15.1 independently admits the occurrence from the Method actually used, temporal extent, containing System, affected hull referent, material bindings, resource-use facts, and any current continuity policy.
+Here `HullAssemblyWork` is a work-family label or a label in a plan or assignment episteme. A designator such as `HullAssemblyWork-42@2026-07-15T09:10–11:35` names performed Work when the System credited with assembly at the stated scale has its A.13 core and A.15.1 independently admits the occurrence from the Method actually used, temporal extent, containing System, affected hull referent, material bindings, resource-use facts, and any current continuity policy. The established assembly Work of a crew may be named even when authorship of one weld remains open.
 
-If the naming record also expressly represents which assignment covered that Work, it cites that same obtaining A.13 assignment and adds the F.6 attribution relation; missing or failed attribution alone leaves independently admitted Work and its name intact, subject to the premise recheck in section 5.3.
+If the naming record also expressly represents which assignment covered that Work, identify the relevant performer's contribution and its obtaining A.13 assignment, and add that F.6 link. Missing or failed attribution alone leaves independently admitted Work and its name intact, subject to the premise recheck in section 5.3.
 
 A changed hull state, measurement result, evaluation verdict, delivery occurrence, or acceptance verdict remains a separately defined and separately named value.
 
@@ -9922,8 +12200,8 @@ Use these checks before a durable name is reused in a pattern. If an F.17 row is
 | Bridge and bounded use | Apply the F.9 predicate only to exact local senses whose `<ReferenceScheme, LocalSenseClaim>` projections differ. Same projection plus another expression is designation; same scheme plus another claim can open the F.9 question; scheme difference opens only the question; no current correspondence use creates no Bridge or use claim. A separate C.2.1 claim says whether an obtaining Bridge suits the named naming use, and A.10 or B.3 supplies the reliance rule. None authorizes or proves that reuse occurred. |
 | Local-plain non-use | A one-off claim about whether an exact Bridge suits a named use stays in ordinary wording. No `NameCard`, public claim kind, or durable CamelCase name is created unless an independent later reuse need reopens F.18. |
 | Lineage and reopen | Rename, alias, split, merge, and retirement history is recorded under `F.13`, and the card names the change or repeated reader error that reopens this settlement. |
-| Reader use | In the text where the designation will be used, a practitioner can identify its referent, apply the relevant limits and reach the subject method when a decision about the referent is required. If a task calls for an independently chosen name, the evidence shows which alternatives or distinctions the practitioner supplied. |
-| Work-name boundary | An action nominal remains a morphology cue: a hidden claim-bearing function-like use goes through A.6.F, while an already recovered value is named under its direct pattern. A WBS or Work Package label remains plan- or assignment-episteme content. A performed-Work name is accepted only for one occurrence whose exact actual performers have A.13 cores and which A.15.1 independently grounds. Add assignment and F.6 refs only when the naming record or receiving use expressly represents precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work and its name intact, subject to the premise recheck in section 5.3. Neighbouring production claims, measurement results, evaluation results, decisions, delivery occurrences, and acceptance verdicts stay under their direct patterns. |
+| Reader use | In the text where the designation will be used, a practitioner can identify its referent, apply the relevant limits and reach the subject method when a decision about the referent is required. If a task calls for an independently chosen name, the evidence shows who selected it and what was fixed or supplied. Attribute development of the alternatives or of their distinguishing criteria separately when that contribution is in question. |
+| Work-name boundary | An action nominal remains a morphology cue: a hidden claim-bearing function-like use goes through A.6.F, while an already recovered value is named under its direct pattern. A WBS or Work Package label remains plan- or assignment-episteme content. A performed-Work name is accepted only for one independently grounded A.15.1 occurrence with the A.13 performer basis needed at the claimed scale. Add assignment and F.6 refs only when the naming record or receiving use expressly represents precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work and its name intact, subject to the premise recheck in section 5.3. Neighbouring production claims, measurement results, evaluation results, decisions, delivery occurrences, and acceptance verdicts stay under their direct patterns. |
 
 Regression checks:
 
@@ -10098,7 +12376,7 @@ Read from the opening question to the decision, instruction or conclusion. What 
 
 If a second reading is plausible, try both on the work this reader has to do. Could a technician repair the wrong unit, a designer revise the product drawing when one unit needs repair, or a reviewer accept one successful check as grounds for every unit? Establish what the source actually supplies. State the missing identifier, criterion, condition or relation at the point where the readings diverge. If the evidence cannot decide between them, keep both readings open and obtain the particular fact the decision needs. Where the document already identifies the right unit or operation, use its ordinary name.
 
-Follow the method as well as the object. If the text promises to teach a way to check an item, recover the operation, the conditions under which it applies and what would count as success. When repeatability is in question, try the wording on another item to which the rule should apply. The very same case may admit two ways to do the work. If the passage says which method was chosen or prescribed, identify the separate grounds for that choice. An account of what the technician did on Monday supplies one performance. Recover what permits repeating the check and which choices must be made again. Conversely, a report that one item passed calls for the record of its test. General instructions alone cannot establish that occurrence. Keep the field's own rule in view when moving from a transdisciplinary distinction to a discipline, or from that rule to a local procedure or job.
+Follow the method as well as the object. If the text promises to teach a way to check an item, recover the operation, the conditions under which it applies and what would count as success. When repeatability is in question, try the wording on another item to which the rule should apply. The very same case may admit two ways to do the work. If the passage says which method was chosen or prescribed, identify the separate grounds for that choice. An account of what the technician did on Monday supplies one performance. Recover what permits repeating the check and which choices must be made again. To report that one item passed, obtain grounds for that test and its outcome. A direct observation or an adequately supported report from the tester may suffice. Obtain a particular record where the commission or applicable rule requires it. Keep the field's own rule in view when moving from a transdisciplinary distinction to a discipline, or from that rule to a local procedure or job.
 
 Write for the decision in front of the recipient. A furniture designer can write “Use drawing T, revision 4, for the seat joint.” The workshop order can read “Repair the loose joint on stool 17.” For an order to inspect the May lot, give the lot reference. If inspecting any available stool is sufficient, say so. One agent may need any of these forms. In “giraffes have long necks” the plural can express a characteristic of the kind. In “three giraffes came to the waterhole” it reports observed individuals. Singular wording can also speak of a kind or of one individual. Quantity, criterion and referent come from the statement in use. An explicit “all”, a particular set of items, or an exception belongs in the text when it changes what the reader may conclude or must do.
 
@@ -10154,7 +12432,7 @@ Retain a negative alternative, denied consequence, warning, or non-use statement
 
 An earlier or source claim, an observed recurring mistake, a serious competing position, a visible representation feature, or an applicable safety risk can supply the ground. The guard itself cannot.
 
-Use the smallest clear correction for a grounded guard. When actor allocation is the useful content, state it positively: “On receiving new evidence, the reader decides whether to reopen checking or revision.” When currentness is the useful content, state the direct use: “This guide conveys the seminar of 1 February 2026; check current rules against the current FPF edition.” Keep material negation, documented anti-patterns, fair disputes, and safety stops when their polarity or boundary is itself the claim.
+Use the smallest clear correction for a grounded guard. When actor allocation matters, name the decision: “On receiving new evidence, the reader decides whether to reopen checking or revision.” When the seminar record confirms that the session took place on 1 February 2026 and a reader needs a rule for use today, preserve both facts: “This guide covers the seminar held on 1 February 2026. For current practice, consult the current FPF edition.” Keep material negation, documented anti-patterns, fair disputes and safety stops when their polarity or boundary is itself the claim.
 
 
 
@@ -10180,7 +12458,7 @@ Limit a recovery conclusion to the natural text units and relations examined und
 
 A whole expert reading combined with local actual readings retains that mixed basis.
 
-Reuse a result for the same or explicitly unaffected text, recovery question, reader preparation, access, assistance and budget when those conditions still apply. A local revalidation by a reader familiar with the earlier wording retains that qualification.
+Reuse a result for the same or explicitly unaffected text, recovery question, reader preparation, access, assistance and budget when those conditions still apply. If the commission calls for a new response from a particular reader or a fresh independent check, obtain that performance under the specified conditions. A local revalidation by a reader familiar with the earlier wording retains that qualification.
 
 State a material limit in the receiving judgement or result already needed by the work. When a required reading is unavailable, identify the missing basis and leave only the dependent conclusion open.
 
@@ -10253,20 +12531,20 @@ These cases show repairs and situations in which ordinary wording should remain.
 | Case | Before | Repair or disposition |
 |---|---|---|
 | Pattern use, ordinary | "`A.15` handles the work-planning claim." | Retain ordinary pattern-use wording when its meaning is clear. If the claim specifically concerns a WorkPlan, cite `A.15.2`; no dated Work trace is needed merely to state which pattern governs that claim. |
-| Pattern use, identity-bearing | "The pattern performed the planning." | "Engineer E performed planning Work W. Point to W's basis: A.13 first, independent A.15.1 Work admission second, and F.6 afterward only for precise assignment-bound attribution; use `A.3.2` only if a named episteme describes the enacted Method." |
+| Pattern use, identity-bearing | "The pattern performed the planning." | If the passage prescribes how to plan, recover the instruction. For a report of actual planning, identify the System and Work the evidence supports at the claimed scale, using A.13 and A.15.1. The planner might be a service or team. Leave the performer open when only the plan is known. Use F.6 for precise attribution under an assignment and A.3.2 for a claimed description of the enacted Method. |
 | Pattern and relation, ordinary | "The governing relation is `C.29`." | "Use `C.29` to test whether the mathematical lens is admissible for this task." |
 | Pattern and relation, identity-bearing | "`C.29` says so." | "If a comparison depends on the rule edition, cite the claim-bearing episteme and `ClaimGraph` that contain the admissibility rule." |
 | Pattern-text purpose | "Pattern text must not contain corpus projection evidence." | "Keep projection evidence about a pattern edition outside its practitioner explanation unless that projection is itself the subject of the pattern." |
 | Evaluation scope | "The evaluation has pre-landing host-set use." | "This is a host-only evaluation; corpus-entry values need corpus-projection evidence." |
-| Unsupported negative classification | "This Guide is not a seminar, not a transcript, but a learning route." No seminar-or-transcript confusion has been established. | "This Guide teaches the seminar's subject through explanations, examples, exercises, and checks." |
+| Unsupported negative classification | “This guide is not a seminar, not a transcript, but a learning route.” No seminar-or-transcript confusion has been established. | “This guide sets out a learning sequence.” If the commission or the guide establishes what readers will learn or do, name that result. |
 | Ambiguous scale claim | "The platform owns scale." | Recover what *scale* denotes and which ownership, responsibility or comparison claim is intended. If the source establishes a comparison measure, name that measure and its alternatives; otherwise keep the missing meaning explicit. Do not invent platform-versus-non-platform comparison from this sentence alone. |
-| Publication and evidence mix | "The dashboard is the evidence gate." | "The dashboard presents the evidence. Recover the evidence-use claim under its direct subject rule; use `A.10` for its descriptive provenance and bounded reliance, and `A.21` for a separately current gate decision." |
-| Comparison, carrier, and publication mix | "E.4.PFIP preserves expression, carrier, and publication." | "The framework maintainer compares the predecessor and candidate publication expressions for the declared use. Use `E.10:0.2c.17` to separate the expression comparison from carrier-bearing and publication-occurrence claims." |
+| Publication and evidence mix | “The dashboard is the evidence gate.” | Inspect what the display supplies. If it displays the decision alone, say “The dashboard reports the decision.” If the reader can inspect the supporting evidence there, say so and identify it. Use `A.10` for provenance and bounded reliance and `A.21` for a current gate decision when those claims matter. |
+| Comparison, carrier, and publication mix | "E.4.PFIP preserves expression, carrier, and publication." | For an instruction, write “Compare the predecessor and candidate expressions for the declared use.” Identify a particular performer when the commission requires one. For a report, identify the participant or team whose comparison the evidence establishes, or report the supported comparison while leaving its author open. Use `E.10:0.2c.17` for the separate claims about expression, bearing by a carrier and publication. |
 | A dispatch instruction travels separately | The print supervisor’s procedure says, “Release an edition once the proof approval and rights clearance both cover that edition.” Its detachable instruction says, “Confirm both approvals before release.” | Keep the procedure. With two editions awaiting dispatch, staff could follow the detachable instruction with a proof approved for one edition and rights cleared for another. Carry the edition condition onto that instruction. A separate clerk asked only to record each office’s reply can complete that task by recording the two replies. |
 | Operational-detail loss | "Rewrite 'Boil for five minutes after simmer begins' as 'Cook until ready'." | "Reject the rewrite. It keeps a broad cooking action but loses the five-minute duration, start condition, and usable stop criterion." |
 | Invented foil | “The concluding practical result is not a final scheme of the world, but the ability to problematize again.” | No live world-scheme reading is grounded. Write: “The concluding practical result is the ability to problematize again.” |
 | Denied impossible agency | “The evidence does not notice the error and does not begin a new cycle.” | Evidence supplies grounds; a reader or capable system evaluates them. If the surrounding passage already tells the reader to check or revise the first distinction on receiving new evidence, keep that instruction and delete the denial. Otherwise recover the intended response before naming it. |
-| Unsupported currentness guard | “Historical modality does not turn the seminar claims into the current FPF norm.” | State the dated source and current-use action: “This guide conveys the seminar of 1 February 2026; check current rules against the current FPF edition.” |
+| Unsupported currentness guard | “Historical modality does not turn the seminar claims into the current FPF norm.” | “For the rule in force today, consult the current FPF edition.” If the reader needs to place the seminar account in time, obtain its date from the cited seminar material. |
 | Missing operation operand | “Take the mixture and then pour.” | Recover the missing object or destination from the procedure. If it specifies the flask, write “Pour the mixture into the flask.” If the destination is unknown, resolve it before issuing the instruction. |
 | Incomplete relational noun | “Give the bearer to the next stage.” | Name what is borne and the transfer relation, or use the ordinary domain noun. |
 | False common head | “The method selects, publishes, and evaluates the alternatives,” where the text combines unrelated activities and supplies no common Method or capable participant. | Recover the separate claims and participants. When the context instead supplies one Method and its capable executor, the same wording may be ordinary metonymy; the verb list alone is not a defect. |
@@ -10614,7 +12892,7 @@ When more than one channel is used, retain every channel's independently require
   A local token string (e.g., `T4`) SHALL NOT silently change meaning across patterns; namespace is part of the alias (`G.11:T4` ≠ `A.20:T4`).
 
 * **Granularity discipline:**
-  If a local cause is narrower than an existing canonical kind, map it to that kind and keep the nuance as a local scope note. If the difference matters for planning/selection, add a new canonical kind.
+  Map a narrower local cause to the applicable canonical kind and retain the local distinction when it changes planning or selection. If a shared use needs a new canonical kind, propose it to the authority responsible for G.Core, or introduce it under the delegated change procedure. Use the new kind as canonical from the edition in which it takes effect.
 
 * **Multi-cause discipline:**
   When an event spans multiple canonical kinds, record multiple triggers (preferred) or map the alias to a set `{…}` and require emitting the full set.
@@ -11013,7 +13291,7 @@ CG‑Spec :=
 
 **Local typing notes (normative, non-exhaustive).**
 
-* `ComparatorSpec` MUST be typed against SCP/CHR constraints. The frame author chooses the permitted comparators. Examples include dominance where lawful, lexicographic comparison over typed traits, a medoid or median for ordinal data where lawful, and explicit weighted sums only when legality is proven and units are aligned.
+* `ComparatorSpec` MUST be typed against SCP/CHR constraints. The frame author records the comparators permitted by the governing arrangement. If it leaves a choice open, the party entrusted with that choice can select a comparator. An author commissioned to propose one can return a recommendation for adoption. Examples include dominance where lawful, lexicographic comparison over typed traits, a medoid or median for ordinal data where lawful, and explicit weighted sums only when legality is proven and units are aligned.
 * `MinimalEvidenceEntry` MUST declare: lane requirements, evidence carriers, freshness window (if any), and explicit failure behavior wiring. The semantics of `{pass|degrade|abstain}` and `degrade(mode=…)` are delegated to `G.Core`.
 
 #### G.0:4.4 - Interfaces (normative)
@@ -11046,10 +13324,10 @@ Begin with the receiving question and the available material: the task or decisi
 
    Stop when the grounds suffice for the decision and range actually promised. A property of each member, a dependency between members and a property of their joint operation have different grounds. Preserve any shared resource, condition or handover that can change the answer. Distinguish the facts and modelling assumptions from the criterion the receiver wants to test. For a bound on actual behaviour, at least one configuration must fit the evidence and assumptions. A bound that settles the decision throughout that range can suffice. See C.37.MM:4.1.1 for choosing and connecting the ranges.
 
-   **Set the feasibility criterion for the Method at the scale being judged.** One permitted way of carrying it out that achieves the required result establishes feasibility. To rule out the Method under the stated conditions, show that every way it admits fails, possibly because all need the same missing contribution. B.1.5:4.1 identifies what the whole Method requires and where it allows substitutes. If every successful execution would need a contribution that none of those ways can supply, success of the whole would contradict its own construction. A jointly workable substitute that delivers the required result settles feasibility positively. Separate successes of the constituents still need compatible handovers, resources and operating conditions to establish a way of carrying out the whole. This reasoning applies at each scale where its premises hold. A plan for two jobs describes proposed work. Their number and duration alone do not identify two constituent Methods. To establish that the required result was obtained, identify the dated execution of the specified Method under the relevant conditions and the evidence for its result. An existing report can already establish both.
+   **Set the feasibility criterion for the Method at the scale being judged.** One permitted way of carrying it out that achieves the required result establishes feasibility. To rule out the Method under the stated conditions, show that every way it admits fails, possibly because all need the same missing contribution. B.1.5:4.1 identifies what the whole Method requires and where it allows substitutes. If every successful execution would need a contribution that none of those ways can supply, success of the whole would contradict its own construction. A jointly workable substitute that delivers the required result settles feasibility positively. Separate successes of the constituents still need compatible handovers, resources and operating conditions to establish a way of carrying out the whole. This reasoning applies at each scale where its premises hold. A plan for two jobs describes proposed work. Their number and duration alone do not identify two constituent Methods. To establish that the result is present or was received, use evidence of that result for the subject and time in question. If the commission also specifies a Method, performer or occasion, establish those facts about the execution. An existing report may establish one or more of them. A separately commissioned new execution still has to take place.
 
    **Changing the model changes which conclusions carry over.** If every success under the concrete conditions would also count as success in the abstract model, ruling out every abstract success rules out every concrete success. To establish concrete feasibility, justify that at least one admissible execution meets the concrete criterion. The abstract model can admit a combination its concrete counterpart rules out. B.5.MR:4.2 tests a claim of model refinement. For actual operating conditions, one genuinely admissible execution that meets the criterion establishes possibility. To rule out feasibility, cover the ways the practitioner is permitted to obtain the result. Mutually incompatible requirements can settle that question directly. For a guarantee, establish who chooses the actions and what they can know in time. A promise that every permitted execution succeeds covers each such execution. A promise the operator can fulfil by an authorized policy needs one such policy that succeeds under every condition the other parties or the environment may present. G.5:4.4b develops that distinction for selection. If two defensible readings of a record give different answers, resolve the discrepancy or give the conditional answers. If at least one reading is consistent with the evidence and every admissible reading settles the criterion in the same direction, it can be answered with that input still unknown. A supported negative answer can complete an order to determine feasibility. An order to deliver the result or develop an alternative calls for further work.
-2. **Turn the differences into characteristics.** A.19.ECS:4.2 supplies the construction: start with cases that would satisfy, fail or fall outside the use; identify the properties that distinguish them; split a compound property when its components can vary independently; and establish each characteristic’s subject, meaning, scale, units and observation procedure through G.3/C.16. Existing domain definitions and validated procedures can supply these results directly. If the needed characteristic or procedure is unavailable, return that particular construction to its competent supplier, with the decision it prevents.
+2. **Turn the differences into characteristics.** A.19.ECS:4.2 supplies the construction: start with cases that would satisfy, fail or fall outside the use; identify the properties that distinguish them; split a compound property when its components can vary independently; and establish each characteristic’s subject, meaning, scale, units and observation procedure through G.3/C.16. Existing domain definitions and validated procedures can supply these results directly. If the needed characteristic or procedure is unavailable, the performer entrusted with that construction can develop it if able, or obtain the missing contribution from a competent supplier. Identify the decision it must support.
 3. **Choose the comparisons the question needs.** For each proposed comparison, state what relation between results would change the receiving decision. Match that relation to the characteristics’ lawful operations: equality of categories, an order where justified, or a numerical operation whose scale, units and assumptions permit it. Retain separate coordinates when trade-offs have not been resolved. A weighted total requires a justified aggregation and the receiving preference basis. G.0 then enumerates this finite set of comparators and its legality conditions.
 
    Choose what will count once for that decision. A comparison of two procedures on the same jobs and a comparison of the total workloads those procedures would generate answer different questions if either procedure changes which jobs arise. For results from several sources, establish which observations concern the same unit, population and period. Count shared cases as the chosen unit requires. Where matching is incomplete, a bound on the overlap may already settle a threshold. Preserve separate results when the requested comparison still depends on the unknown matches.
@@ -11136,13 +13414,15 @@ All blocks below are `GPatternExtension` modules (PatternScopeId; not new Patter
 
 #### G.0:5.1 - Archetype 1: System comparability under mixed evidence and unit constraints
 
-**Tell.** Two labs compare energy efficiency results of a physical system where measurements use different rigs and units, and some evidence is missing.
+**Tell.** Two laboratories each test a candidate electric drive on the same specified duty cycle. They want to rank the two drives by energy efficiency. One reports electrical energy in kWh, the other in MJ. The useful output for this comparison is mechanical work delivered at the shaft. Some records are incomplete.
 
 **Show (failure without CG‑Spec).** The team averages an ordinal safety rating, mixes units (“kWh” vs “MJ”), and silently treats missing lanes as zeros. Cross-lab reuse also leaves any differences in measurement meaning and their effects unexplained.
 
-**Show (repair with CG‑Spec).** A conformant `CG‑Spec`:
+**Show (repair with CG‑Spec).** Start with the efficiency question. At the agreed input and shaft boundaries, express useful work and positive electrical input in compatible energy units and compare their ratios over the specified duty cycle. If both drives delivered the same positive useful work, smaller input suffices to rank them. If only input is known, equal consumption is compatible with different useful outputs. A ranking by efficiency then needs another ground.
 
-* pins the lawful comparator(s) (e.g., unit-aligned ratio comparisons only; ordinal comparisons are order-only),
+A conformant `CG‑Spec`:
+
+* specifies the comparator justified for each characteristic, including order comparisons for ordinal safety ratings,
 * declares the `MinimalEvidence` lanes and carriers for each characteristic, together with the freshness windows used in this lab comparison,
 * declares explicit failure behavior wiring (tri-state semantics delegated to `G.Core`),
 * exposes Bridge and bounded-use pins when reuse projects between different local meanings under A.19.CN/F.9; unit conversion within the declared comparison basis follows CN-Spec and SCP,
@@ -11156,7 +13436,7 @@ All blocks below are `GPatternExtension` modules (PatternScopeId; not new Patter
 
 **Show (repair with CG‑Spec).** A conformant `CG‑Spec`:
 
-* defines a comparator bundle (e.g., Pareto dominance + explicit lexicographic tiebreaks where lawful),
+* defines a comparator bundle for the decision. If safety assurance sets an eligibility condition, apply the declared policy before comparing eligible sets on cost and readiness. When one eligible set is cheaper and another readier, Pareto comparison alone can leave both available. Use a priority between the characteristics only when the decision policy gives it. Otherwise, return the trade-off to the chooser,
 * pins `CNSpecRef.edition` and the editioned segments (`ComparatorSetRef.edition`, `SCPRef.edition`, `MinimalEvidenceRef.edition`),
 * makes `AcceptanceStubs` explicit as templates while locating thresholds in CAL (G.4),
 * ensures RSCR triggers are emitted when comparator or policy pins change.
@@ -11399,7 +13679,7 @@ M2 binds the harvested set to the chassis. When a use relies on coverage, cite G
 **Governs (kit surface):**
 
 * `VariantPoolId` bound to `CG‑FrameContext`
-* per‑candidate minimal traceability fields (emitter identity, `EmitterPolicyRef` (policy‑id/ref; defined by the governing pattern), method/generator refs when declared, edition pins, provenance anchors)
+* source, applicable edition and grounds for including each candidate in the pool. For a candidate generated for this pool, also retain the actual emitter, `EmitterPolicyRef` and applicable method or generator references. For an imported proposal, distinguish its origin, where known, from the work of selecting it for this pool. Attribute a choice to a particular participant on evidence of that participant’s contribution.
 * optional, per‑candidate **assurance preview pointers** (e.g., `PathSliceId?` and/or `SCRId?` when early assurance is recorded) and optional **QD/Open‑Ended scaffolding stubs** (only when introduced by explicit `GPatternExtension` blocks)
 
 **Guardrails (via G.Core):**
@@ -11454,7 +13734,7 @@ M6 prepares *refresh‑readiness metadata* and wiring stubs; it does not define 
 | ------ | --------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | M1     | CG‑Frame brief + `entityOfConcern` + `CNSpecRef/CGSpecRef` (edition‑pinned) | `CG‑FrameContext` + context pins                                                       |
 | M2     | discovery inputs + inclusion criteria *(via G.2)*                           | `SoTA_SetId` (+ provenance anchors; optional UTS stubs/rows)                           |
-| M3     | `SoTA_SetId` + local constraints + emitter policy pins *(via Extensions)*   | `VariantPoolId` (+ candidate trace/provenance; optional method payload via Extensions) |
+| M3 | `SoTA_SetId`, local constraints, sources of imported candidates and emitter policy pins for generated candidates *(via Extensions)* | `VariantPoolId` with candidate provenance and, where applicable, method payload via Extensions |
 | M4 | The applicable pool and eligibility rules for selection, or established members and their inclusion basis for a declaration | G.5 outcome in its own kind with the applicable references. Include `ShortlistId` for an identified shortlist. |
 | M5 | References to the result actually obtained and to the applicable CHR/CAL/LOG bundles and UTS names | `CGFrameLibraryId` for the published bindings. |
 | M6     | telemetry inputs + applicable freshness/decay policy pins + RSCR tests                 | `CGKitId` + `RefreshReadinessCardId` (wiring to `G.11`; no orchestration governance)    |
@@ -11619,16 +13899,16 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 
 ### G.1:5 - Archetypal Grounding — Tell–Show–Show (informative)
 
-**Tell.** Use the six cards to reconstruct the frame, sources and candidate pool used for a selected set, the artefacts indexed for publication and the changes that can trigger refresh. The manifest identifies the cards in that kit edition.
+**Tell.** Start with the work the kit must support on its next use. Which conditions will the new user supply, and which selection rules can the kit carry across commissions? The six cards make that design reusable and let a reader reconstruct the sources, candidates and decision for a completed use. The manifest identifies the cards of the kit edition.
 
-**Show A (R&D multi‑criteria decisions).**
+**Show A (R&D decisions about digitizing originals).** A consortium wants a kit for deciding which imaging procedures a collection may use. In the first job the sheets are robust, and both a feeder and contactless photography satisfy all the job’s requirements, including page count and deadline. A second job differs only in the fragility of the originals. Under the applicable handling rule the feeder is forbidden on fragile sheets, while contactless photography remains admissible. The first job admits both procedures and the second only the contactless one. The author can now see which input the kit must obtain from the custodian and how it affects selection.
 
-* **M1:** define `CG‑FrameContext` for “R&D decision options”, pin `CNSpecRef/CGSpecRef` editions, and publish `entityOfConcern` + `ReferencePlane`.
-* **M2:** build `SoTA_SetId` via `G.2` using a living-review funnel with a declared update cadence and source-selection reporting (for example, PRISMA-style reporting) and publish UTS stubs for reusable constructs.
-* **M3:** emit a `VariantPoolId` where each candidate cites its emitter policy and provenance; if QD is used, wire `DescriptorMapRef.edition` and `DistanceDefRef.edition` via `G.1:Ext.NQD`.
-* **M4:** produce `ShortlistId` as a selected-set / shortlist surface via `G.5`, with acceptance predicates sourced from `G.4`.
-* **M5:** publish a `CGFrameLibraryId` indexing the chosen CHR/CAL/LOG bundles and UTS rows; register RSCR tests.
-* **M6:** declare refresh readiness (telemetry pins + canonical RSCR trigger kinds) and wire to `G.11`.
+* **M1:** state the decision, the physical collection under consideration, the deadline and the local information the selection requires, including the relevant handling condition. Pin the comparison specifications and reference plane.
+* **M2:** maintain the qualified handling rule and the sources that support each procedure’s claimed capabilities. Record the edition and applicability of each source in the SoTA set under `G.2`.
+* **M3:** retain the procedures in the candidate pool with their provenance. A procedure disallowed on one job can remain a candidate on another. Record generator policy for generated candidates and inclusion grounds for imported ones. If QD is used, follow `G.1:Ext.NQD` for descriptor and distance editions.
+* **M4:** combine the job’s handling condition with the acceptance predicates from `G.4` and the selection specified in `G.5`. A fragile collection excludes feeding under this rule. If its condition is unknown and could change eligibility, identify that missing input. The outcome for this job belongs with its decision.
+* **M5:** index the reusable CHR/CAL/LOG and UTS contributions and the tests that depend on them.
+* **M6:** identify which selections to revisit if the handling rule changes or a procedure gains a qualified new capability. Use the refresh triggers from `G.11`.
 
 **Show B (clinical operations; safety‑first acceptability).**
 
@@ -11654,7 +13934,7 @@ All method/discipline/generator specifics MUST be expressed as `GPatternExtensio
 | CC‑G1‑01 | The reusable kit has six identifiable cards `M1…M6` and a versioned manifest `CGKitId` that binds them. It identifies its `CG‑FrameContext`, `SoTAPaletteDescriptionId`, `SoTA_SetId`, `VariantPoolId`, `CGFrameLibraryId` and `RefreshReadinessCardId`. The connections must support the generation, selection or declaration actually commissioned. M4’s card identity identifies the design. Pin `ShortlistId` when publishing an identified shortlist, and carry any other G.5 outcome under its own kind. |
 | CC‑G1‑02          | `M1` MUST bind the kit to a single `CG‑FrameContext` and MUST expose the required pins from `GCorePinSetId.PartG.AuthoringMinimal` (including `entityOfConcern` and `CNSpecRef/CGSpecRef` editions). `M1` MUST also expose (or explicitly cite) a `ReferenceMap` surface and MUST NOT restate its semantics (cite `G.0:CG‑Spec.ReferenceMap`).  |
 | CC‑G1‑03          | `M2` MUST be wired to `G.2` (or explicitly cite the `G.2` artefacts governed by cited patterns) and MUST be reconstructible as a scoped set, including `SoTAPaletteDescriptionId` + `SoTA_SetId` (not free‑floating prose). Provenance MUST be anchored via `A.10` for the emitted set.  |
-| CC‑G1‑04          | `M3` MUST record emitter provenance as a wiring surface, including `EmitterPolicyRef` (policy‑id/ref), edition pins, and provenance anchors (via `A.10`). Any method‑specific fields MUST be introduced only via `GPatternExtension` blocks.   |
+| CC‑G1‑04 | `M3` MUST preserve candidate provenance via `A.10`. For an imported candidate, identify the source, applicable edition and reason for inclusion. For a generated candidate, record the emitter, `EmitterPolicyRef` (policy id/ref), edition pins and provenance anchors. Introduce method-specific fields only via `GPatternExtension` blocks. |
 | CC‑G1‑05          | `M4` MUST be wired to `G.5` (or explicitly cite `G.5` artefacts governed by cited patterns) and MUST preserve the actual outcome and, for a set result, its family. When the use consumes a G.5 audit, `SCRId` MUST be present (or recoverable from an explicitly cited SCR record) so the G.5 audit references are addressable; assurance content is required only for an actual named assurance claim; `DRRId` SHOULD be present when a decision‑rationale artefact is minted.   |
 | CC‑G1‑06          | `M5` MUST publish a library/index surface that points to referenced CHR/CAL/LOG artefacts and to any minted public ids (`UTSRowId[]`, Name Cards) via the canonical governing definitions (Part F), without introducing shadow specs (delegation target: `CC‑GCORE‑CN‑CG‑1` via `CC‑G1‑CoreRef`).    |
 | CC‑G1‑07          | `M6` MUST publish `CGKitId` and expose refresh-readiness wiring: canonical `RSCRTriggerKindId[]` applicability, minimal payload pins and RSCR test ids. Planned baseline references MUST follow `G.1:4.2.6`, including the additional references required when `A.15.3` applies; orchestration semantics MUST be cited to `G.11`. |
@@ -11893,11 +14173,11 @@ Apply the following operations to the declared source population. A conforming p
    Derive the search boundary from what the receiving practitioner must compare. Work back from the possible answers to the claims that could distinguish them. If one source describes a method, another reports an occasion when it was used and a third describes its result, identify what connects those claims in this use. To move from a constituent to the whole, look for evidence about how it was used in the encompassing arrangement. To draw on a more general model, establish which of its conclusions carries into the receiving conditions. These needs determine which source regions to seek and which can be omitted. Evidence already qualified for the whole question can settle a bounded inquiry.
 
 2. **Discover and triage sources (ledger‑first).**
-   Populate `CorpusLedger` via:
+   Identify the supplied or previously qualified corpus in `CorpusLedger` and use it when its coverage meets the commission. For a search entrusted to the practitioner, record the work actually done:
 
-   * adding seed sources,
-   * expansion via citation chaining and keyword family exploration,
-   * pruning using load‑bearing relevance tests tied to the declared CG‑Frame scope.
+   * record the seed sources and whether they were supplied or chosen by the searcher,
+   * extend the search through citation chaining or related terms where needed within its authorized boundary,
+   * apply the relevance criteria of the declared CG‑Frame when selecting the sources to retain. A synthesis restricted to a closed corpus can use that corpus directly. A separately commissioned fresh search requires a search on its specified occasion.
 
 3. **Distill claims per `Tradition`.**
    For each `Tradition`, author a Claim Sheet that preserves internal commitments and cites evidence anchors. Do not fuse cross‑`Tradition` claims at this stage.
@@ -11909,7 +14189,7 @@ Apply the following operations to the declared source population. A conforming p
    Where reuse across `Tradition` is desired, record the obtaining correspondence and its exact basis in `BridgeMatrix`: F.9 for sense correspondence, C.3.3 for kind correspondence, or the direct rule for a plane relation, as actually used. State preserved distinctions and losses for the receiving question. Consolidation requires explicit alignment proof. Add bundle or gate anchors only for an independently applicable E.18 flow crossing or A.21 gate, under `CC‑GCORE‑CROSS‑1`.
 
 6. **(Alias: G.2‑F) Construct a needed synthesis and record asserted fusion/substitution.**
-   Use B.1.3:4.4 to construct a joint conclusion from the source claims when the receiving question needs one. Recover their support and conflict relations, shared dependencies, subject and applicability before composing. A qualified synthesis with separately stated support can suffice when no common numerical model is justified.
+   Use B.1.3:4.4 to construct a joint conclusion from the source claims when the receiving question needs one. Recover their support and conflict relations, shared dependencies, subject and applicability before composing. A qualified synthesis with separately stated support can suffice when no common numerical model is justified. When the commission concerns authorship or independence, distinguish the source observations, the selection of the corpus and the inference that relates its claims. Establish the contribution of the participant credited with each. A bibliography can identify the source material even when the identity of its selector is unknown.
 
    Try the proposed synthesis on a situation the source accounts can distinguish. Two practices can agree on what to do today for different reasons. If every permitted reading leads to the same action, that agreement can settle today's choice. A common rule for later uses must also cover the conditions under which their recommendations diverge. Where the premises cannot be made compatible, give each conclusion with its conditions and identify what the receiver can still decide.
 
@@ -11923,7 +14203,7 @@ Apply the following operations to the declared source population. A conforming p
 
    * record the failed criterion, count and basis in `FlowRecord`, with the relevant corpus entries recoverable;
    * identify a missing relevant lineage, venue or source region that could change the result, and judge whether the available search or repair is worth undertaking for the receiving use;
-   * if it is, perform the search or repair and recount under the declared policy. Record what was done and the new result in `FlowRecord`, citing any affected `CorpusLedger` entries. Pin the new references for any justified change to the policy or criteria and keep the earlier judgement with its original basis;
+   * if the search or repair is warranted and covered by the commission or a standing duty, carry it out and recount under the declared policy. When only a coverage report is due, identify the useful further search and the gap it could resolve. Record what was done and the new result in `FlowRecord`, citing any affected `CorpusLedger` entries. Pin the new references for any justified change to the policy or criteria and keep the earlier judgement with its original basis;
    * otherwise return the scoped claims and failed or incomplete pack judgement, its receiving-use limit and any precise remaining inquiry. Preserve the failed gate rather than treating the partial result as a conforming pack.
 
    For example, an exhausted bounded population containing two method families fails a declared `k=3` method-only gate. A further report about either family does not change that count. A known unexamined source region may justify another search; without one, the count and coverage failure can be the completed bounded answer. Missing population or equivalence rules instead leave the count judgement unassessable.
@@ -12623,7 +14903,7 @@ All blocks below are `GPatternExtension` modules (PatternScopeId-scoped; **not**
 
 CHR authoring is where many biases become “baked in” as measurement choices. Typical risks:
 
-* **Proxy bias:** a convenient observable substitutes for the intended construct. Mitigation: require `ObservableOf` + ReferencePlane + micro‑examples; force explicit “what is being measured” rather than relying on labels.
+* **Proxy bias:** a convenient observation can depend on several participants’ contributions. Establish how the observable bears on the stated property of this bearer in these conditions. A shorter time to prepare a book may support a claim about the service after it acquired a faster scanner. To establish a gain in the operator’s skill, compare the operator’s own work under comparable support. To attribute a change in service time to that gain, establish how the changed operation affected completion of the service. If scanning still determines the completion time, quicker sorting can improve the operator’s performance without shortening the service. Retain `ObservableOf`, the `ReferencePlane` and examples that make the measurement interpretable.
 * **Population and protocol shift:** a change in sampling or protocol can alter the interpretation or applicability of a reported value, or the characteristic’s meaning when that procedure is part of its definition. Retain the population, protocol edition and use conditions, including any applicable validity or freshness window. Reconsider dependent claims when those conditions change. Use the corresponding RSCR trigger for a freshness/decay event or a change to the supporting evidence.
 * **Ordinal misuse bias:** ordinal ratings treated as interval/ratio by convenience. Mitigation: publish scale type + admissible transforms; legality matrix + guard macros; reject coordinate upgrades without proof hooks.
 * **Cross-tradition meaning bias:** an imported expression erases its source-local meaning or makes a changed bearer, scope, window, reference plane, evidence basis, or intended use disappear. Mitigation: name those values, cite exact `F.17` cells and an `F.9` relation only when it obtains, and keep any downstream bounded-use claim explicit under `C.2.1` and `F.9`, with evidence-bearing reliance governed by `A.10` and any applicable `B.3` assurance requirement. Retain any mapping limitation and any justified penalty under the applicable `G.Core` rule.
@@ -12915,11 +15195,11 @@ When CAL authoring relies on SoTA coverage, consume G.2's pack `CoverageJudgemen
 
 #### G.4:4.4a - Declaration-to-runtime evaluation boundary (normative)
 
-A CAL pack is a reusable design-time declaration. A stored operator card, clause, flow, `TaskMap`, proof-ledger row, test, or evidence-profile reference establishes neither an actual participant nor performed evaluation. When a CAL declaration is applied, recover the following runtime chain:
+A CAL pack declares reusable operations and clauses. Its stored references describe how to evaluate. For a question about an existing verdict, first establish whether the verdict covers the subject, clause, inputs and use in question. A commission for a fresh application calls for that work. To establish or perform an application, recover the following runtime chain:
 
 1. Name one exact `EvaluationMethod` (`U.Method`). Its `U.MethodDescription` may state generic participants, parameters, effects, and evaluation conditions, but it carries no actual-participant slots and no intrinsic claim that a test, proof, or acceptance event occurred.
 2. Cite the exact `CAL.Operator`, `CAL.Flow`, and `CAL.Acceptance` declarations as `A.6.1` operation semantics. Resolve the clause's `resultInputDeclarationRef`, then bind the exact current C.16 measurement-result episteme in this application and test it against the declaration's Characteristic and admissible result shape. Use the exact `A.6.1` declaration and application bindings; do not infer them from a compatible signature, `TaskMap`, or stored reference.
-3. First recover every precise performer's A.13 core for the exact evaluation action, scope, working situation, and window, including the same obtaining assignment later used by any attribution. A.15.1 then independently admits one dated `EvaluationWork : U.Work` from its performance history, enacted Method, extent, and containing-System relation. Add F.6 afterward only when the receiving claim needs exact assignment-bound attribution through that same assignment. Recover the evaluated or affected referent, actual resources, and every concrete participant through its direct subject relation or an `A.6.1` application binding. A compact attribution account may omit only an assignment identifier unused by its receiving claim; it omits no consumed fact. Ordinary activity not claimed as `U.Work` does not enter this branch.
+3. For an actual application, use A.15.1 to establish the dated evaluation Work or Work occurrences on which the verdict depends, including the enacted Method, temporal extent, performance history and containing-System relation. When results of separate evaluations jointly support the verdict, explain that connection. Apply A.13 at the scale of each performance claim. A service can have evaluated a batch while the operator of a particular instrument remains unknown. To attribute a contribution under a particular assignment, establish that contribution and the obtaining assignment under F.6. Recover the relevant subject, resources, direct participation and A.6.1 application bindings. Retain the grounds consumed by the receiving claim. This Work account applies when evaluation is claimed as `U.Work`.
 4. State the local result under its direct predicate and pattern. A `CAL.Acceptance` application yields its exact `pass | fail | unknown` verdict; use A.19 for comparison and selection results, C.16 for measurement results, and C.11 for a decision result. No generic evaluation-result or work-result field substitutes for these objects.
 5. When a durable assertion is needed, constitute one `C.2.1` result episteme whose ClaimGraph states that local result, evaluated subject, interpretation basis, polarity or domain status, and uncertainty when current. The episteme is not the domain result and does not create it.
 6. Attach source recovery and provenance through A.10/G.6 and currentness through G.11. State the A.10 evidence-provenance account and local `RelianceDisposition` for the bounded use, citing the direct rule for any reliance relation. Enter B.3 when an actual named assurance claim is current; a consequential use without one retains its direct governing rule. A citation, ledger edge, evidence profile, disposition, or assurance record does not establish the work, participant, application, or local result it describes.
@@ -13073,7 +15353,7 @@ The pattern mitigates these by requiring typed acceptance clauses, explicit poli
 | **CC‑G4‑12**      | `CAL Pack@CG-Frame` includes public-id continuity records for public ids: deprecations, edition bumps, and lexical-continuity notes. It exposes refresh payload pins, including editions, policies, UTS ids, and, when present, `PathId` and `PathSliceId`, sufficient for `G.11` to plan RSCR without inferring semantics from prose. |
 | **CC‑G4‑13**      | When `G.4:Ext.NQD` is present, `CAL.NQD[]` is present and is wired only via the declared subject pattern (`C.18`): at minimum it pins `DescriptorMapRef.edition`, `DistanceDefRef.edition`, and `InsertionPolicyRef`, and it treats archive/illumination summaries as report‑only unless explicitly promoted by a CAL acceptance clause/policy. |
 | **CC‑G4‑14** | CAL does not mint new universal types to encode “strategy/policy”. Strategy is expressed as authored flows + acceptance clauses + policy/task pins (and downstream registry/composition in `G.5`); any specialization is introduced only via `GPatternExtension` wiring blocks or cited subject patterns. |
-| **CC‑G4‑15** | Every runtime example keeps the reusable Method, MethodDescription, A.6.1 declaration, each precise performer's A.13 core, independently A.15.1-admitted dated `U.Work`, optional later F.6 assignment-bound attribution, actual bindings and direct participants, local result, and C.2.1 result episteme distinct. Any F.6 relation uses the same obtaining A.13 assignment. A compact account may omit only an unused assignment identifier and no consumed fact; ordinary activity outside `U.Work` does not enter this rule. |
+| **CC‑G4‑15** | A runtime account distinguishes the reusable Method and MethodDescription, the A.6.1 declaration and actual bindings, dated Work under A.15.1, the local verdict and any C.2.1 episteme reporting it. For each performance attributed, establish the performer under A.13 at the scale claimed. For attribution under an assignment, establish the obtaining assignment and the F.6 relation to the contribution. When separate applications support a combined verdict, retain the input and result of each application the verdict uses. A compact account retains the grounds required for its use. |
 | **CC‑G4‑16** | Each performed acceptance or decision path names its exact local result, applies the relevant result pattern, and states the exact later-use relation. Provenance stays with A.10/G.6, currentness with G.11, assurance with B.3, and decisions with C.11; no universal evaluation-result, work-result, evidence-use, or criterion-participant relation is introduced. |
 
 ### G.4:8 - Common Anti-Patterns and How to Avoid Them
@@ -13100,7 +15380,7 @@ The pattern mitigates these by requiring typed acceptance clauses, explicit poli
 
 * **Declaration mistaken for execution.**
   Avoid: treating a CAL card, `TaskMap`, proof-ledger row, worked example, or evidence edge as proof that an operator ran or a verdict obtained.
-  Prefer: recover every precise performer's A.13 core, let A.15.1 independently admit the dated Work, and add F.6 only when the receiving claim needs to establish that the Work was performed under the same obtaining assignment; recover actual direct bindings separately. Compact wording may omit only an unused assignment identifier and no consumed fact. Keep the domain-local result and any result episteme separate from both.
+  Prefer: recover the actual bindings and evidence of the evaluation work under A.15.1. Identify the contributing Systems under A.13 at the scale claimed. Cite F.6 where the conclusion concerns a contribution under a particular obtaining assignment. State the domain result and the evidence supporting it, including any episteme that reports the result.
 
 ### G.4:9 - Consequences
 
@@ -13429,14 +15709,14 @@ When a selector consumes an organization among Methods, cite an exact `SelectedS
 
 S3 states reusable selector behavior. A completed admitted selection establishes the A.6.1 `Select` application, its effective argument bindings and the A.19 `SelectionSlot` binding for the set returned by value. The eligibility evaluation has its own application and guard result; on abstain no Select act proceeds. Keep the actual eligibility and comparison grounds recoverable.
 
-When the account also asserts a dated selector `U.Work`, or a receiving contract requires that identity, first recover each precise performer’s A.13 core for the action, scope, working situation and window, including the obtaining assignment used by any exact attribution. A.15.1 independently admits the Work from its performance history, enacted Method, temporal extent and containing-System relation. F.6 applies afterward only for a required exact assignment-bound attribution through the same obtaining assignment.
+When the account asserts dated selection `U.Work`, or the receiving contract requires that identity, establish the Work under A.15.1 from its performance history, enacted Method, temporal extent and containing-System relation. Identify under A.13 each System credited at the scale of the claim. The commission’s decision can be established from its dated proceedings while authorship of a particular proposal remains open. Apply F.6 when the receiving use requires attributing a contribution under its obtaining assignment.
 
 A compact Work account may omit an assignment identifier unused by its receiving claim; it retains every criterion, classification, assignment, admission or attribution fact the claim consumes. Holder equality or overlapping times alone does not establish the F.6 relation.
 
 Replay upstream CPM applications through their own declaration-local bindings. Separately admitted comparison or selection Work is required when that Work is asserted or consumed. Evidence use, A.10 reliance/provenance, G.11 currentness and a C.2.1 result episteme retain their independent grounds when asserted or consumed by the receiving use.
 
 **S3.A — `TaskFamilySpecializationProfile@Context` (run‑time; conditional).**
-When the selection question is whether or how candidates can acquire usable specialization on a declared task family, the selector may emit one `TaskFamilySpecializationProfile@Context` for each candidate, one `SpecialistHandoff`, or one narrowed handoff plan. Here `profile` means one selector-time comparison record for bounded specialization, not a new U-kind and not a generic narrative profile. Use the adaptation-signature fields defined by `C.22.1` for this comparison. Identify who performed the operation and which help was available in the check and will be available in the receiving work. Carry an observed change on a second task at the strength warranted by the transfer evidence.
+When the selection question is whether or how candidates can acquire usable specialization on a declared task family, the selector may emit one `TaskFamilySpecializationProfile@Context` for each candidate, one `SpecialistHandoff`, or one narrowed handoff plan. Here `profile` means one selector-time comparison record for bounded specialization, not a new U-kind and not a generic narrative profile. Use the adaptation-signature fields defined by `C.22.1` for this comparison. Identify who performed the operation and which help was available in the check and will be available in the receiving work. For a claim about transfer, establish what the participant did on the other task and what was supplied there. State which capability that evidence supports in the receiving conditions. The work can establish mastery of the original operation while transfer remains open.
 
 The profile should therefore cite one `AdaptationSignatureRef` or equivalent pinned field set carrying the declared `TaskFamilyRef` or `TaskSignature`, the work-measure threshold target, prior exposure declaration, time-to-threshold, budget-to-threshold, post-threshold efficiency when relevant, any declared transfer or retention claim, any downside cost or downside on adjacent tasks, and any specialization-entry baseline, specialization-entry evidence, or stepping-stone evidence item that materially affects comparison.
 
@@ -13938,7 +16218,7 @@ Reopen when new evidence changes eligibility, a comparator supplies or defeats a
 * Evidence and crossings: `G.6` for EvidenceGraph citations; `F.17` for exact local senses; `F.9` for the direct Bridge; C.2.1 for the separate bounded-use proposition; and `A.10` or `B.3` for reliance or assurance. Add a `CrossingBundle` under `E.18` or a GateCheck under `A.21` only when that named downstream use requires one. A G.7 calibration artifact remains a cited policy or evidence input; it does not define the Bridge, bounded use, reliance, or selector actuality.
 
 * Planning and enactment boundary: `A.15.2` identifies the `U.WorkPlan` used as `plannedBaselineRef`; A.15.3 defines any planned-filling rows kept inside that WorkPlan. G.5 does not redefine them.
-* Actual selector use and result availability: `A.19.SelectorMechanism` and A.6.1 for the actual `Select` application and bindings; when dated selection Work is asserted or required, A.13 for each precise performer's local-kind criterion, classification, same obtaining assignment, scope, situation, window, and evidence; A.15.1 for that independent Work admission; A.2.1 for the assignment species and occurrence; and F.6 only for a current exact assignment-bound attribution. When asserted by the account or consumed by its receiving use, A.2.4 governs evidence use, A.10 governs reliance and provenance, G.11 governs currentness, C.2.1 governs a persisted result episteme, B.3 governs assurance, the direct authority pattern governs authorization, and E.24.PUB governs publication. Upstream CPM applications retain their local bindings without requiring separately admitted comparison Work unless that Work is asserted. A root-family assignment reference, temporal overlap, or omission from short wording supplies no attribution and removes no world-side fact. G.5 declarations and records create none of those neighboring facts.
+* Actual selector use and result availability: `A.19.SelectorMechanism` and A.6.1 for the actual `Select` application and bindings; when dated selection Work is asserted or required, A.15.1 for admission of that Work and A.13 for the performer at the scale of each performance claim. For a contribution attributed under a particular assignment, use A.2.1 for its species and occurrence and F.6 for its obtaining relation to that contribution. When asserted by the account or consumed by its receiving use, A.2.4 governs evidence use, A.10 governs reliance and provenance, G.11 governs currentness, C.2.1 governs a persisted result episteme, B.3 governs assurance, the direct authority pattern governs authorization, and E.24.PUB governs publication. Upstream CPM applications retain their local bindings without requiring separately admitted comparison Work unless that Work is asserted. A root-family assignment reference, temporal overlap, or omission from short wording supplies no attribution and removes no world-side fact. G.5 declarations and records create none of those neighboring facts.
 * Joint-use members outside Method dispatch: the direct identity pattern identifies every `memberRef`; `C.11` supplies a local choice result when one is current; another accepted decision or governed inclusion basis may establish all-member inclusion; E.4.PFR states framework-edition dependency or pairwise compatibility separately; `G.11` supplies currentness; and E.17/E.24.PUB plus the applicable access-carrier pattern supply exposure and source return. `G.5-6 DeclareSetResult` consumes the exact members and sufficient basis pins and emits only the selector-facing membership result.
 
 * Causal-use method dispatch: `C.28` when method selection involves causal effect, counterfactual comparison, causal fairness, causal policy, causal RL, or simulation-only causal-use claims.
@@ -14010,7 +16290,7 @@ Create an `EvidenceGraph` only after the relied-on claim or bounded use and its 
 | Represented claim or object | Subject pattern before G.6 represents it |
 | --- | --- |
 | Reusable method, generic participants, parameters, effects, and conditions | `A.3.1` for the exact `U.Method`; `A.3.2` for its `U.MethodDescription` |
-| Independently admitted dated Work and refs to its performers; optional obtaining F.6 relation and assignment occurrence refs when the path expressly relies on that attribution; enactment, resources, and direct participation or binding facts | `A.13` to identify each performer of the Work and `A.15.1` for independent Work admission; `F.6` and `A.2.1` only when the path represents the claim that the Work was performed under the stated assignment; the exact direct participation or resource relation; and `A.6.1` for operation-application bindings |
+| Dated Work, contributions attributed to particular Systems, enactment, resources and participation | `A.15.1` for independent Work admission. Use `A.13` for each System credited at the scale of the performance claim. Use `F.6` and `A.2.1` when the path attributes a contribution under a stated assignment. Cite the direct participation or resource relation and `A.6.1` for operation-application bindings as applicable. |
 | Production or inception of an entity or episteme | one exact local A.15.PROD claim when its entry condition is met, or a direct subject predicate under its own pattern |
 | Measurement result and its measurement-specific basis | `C.16` |
 | Acceptance-clause application or other runtime evaluation result | `G.4` or the exact formal, conformance, diagnostic, causal, comparison, selection, gate, or decision governor |
@@ -14027,7 +16307,7 @@ If the subject pattern or relation cannot be recovered, record an unresolved gap
 
 Do not add a local `U.EvidenceRole` or turn proof, measurement, benchmark, source, or status labels into system-role kinds. For any claim that a producer, verifier, laboratory, issuer, or maintainer participates, recover the exact direct relation, the participants it declares, and the place each actual participant fills. Other nearby facts—for example, a local system-role kind, assignment, Work occurrence, responsibility, authority, or permission—are separate and may be cited only when they independently obtain; none establishes participation. Do not infer that a passive laboratory or produced entity performs Work merely because the path cites it.
 
-**Work recovery and compact citation.** Before G.6 represents dated `U.Work`, its subject account must already identify each performer of that Work under A.13 and establish the independent admission of that Work under `A.15.1`. Include an assignment occurrence and obtaining F.6 relation only when the graph path or receiving use expressly relies on the claim that the Work was performed under a stated assignment; any present attribution must use the same obtaining A.13 assignment. If a required Work or performer ref is absent, record a Work gap. If a required F.6 ref is absent or unresolved, retain the Work node and record an attribution gap rather than suppressing the Work. G.6 neither re-admits the Work nor retests assignment species, occurrence identity, holder, classification, predicate duration, or interval coverage. Merely listing an assignment beside Work establishes no relation between them.
+**Work recovery and compact citation.** Cite dated `U.Work` on its independent A.15.1 admission. Identify under A.13 the System or Systems credited at the scale of each performance claim carried by the path. A dated record can establish a shift’s inspection while the identity of the member who inspected a page remains unknown. If a required attribution is unresolved, record that gap and retain the independently established Work node and the uses it supports. If the occurrence itself lacks sufficient grounds, record the Work gap. Include an assignment occurrence and obtaining F.6 relation when the path attributes a contribution under that assignment. G.6 uses these subject results without re-admitting the Work or retesting the assignment’s identity, holder, classification and interval coverage. Co-listing an assignment and a Work occurrence supplies no ground for attributing one to the other.
 
 #### G.6:4.2 - EvidenceGraph as a representation
 
@@ -14063,7 +16343,7 @@ RepresentedNodeRecord:
   RepresentationRef
 ```
 
-Node records use the object kinds and subject patterns in §4.1. Every cited Work occurrence uses the independently established performer and A.15.1 Work refs specified there; add F.6 refs only when the path relies on the claim that the Work was performed under a stated assignment. Co-listing creates no relation among the cited objects.
+Node records use the object kinds and subject patterns in §4.1. Each cited Work occurrence uses its independently established A.15.1 reference. Include the A.13 references for the contributions credited on this path and F.6 references for any claimed performance under a particular assignment. Co-listing creates no relation among the cited objects.
 
 An asserted edge is also a projection:
 
@@ -14152,7 +16432,7 @@ Retain independent results and their qualified paths. For an affected branch, re
 | Current phrase or artifact | Required recovery before G.6 representation |
 | --- | --- |
 | method, protocol, algorithm, clause, or policy | exact reusable declaration; when the path cites dated Work, recover it separately under §4.1; when it cites actual operation bindings, recover them under A.6.1 |
-| work trace, run, test, audit, measurement, or evaluation | independently admitted dated Work ref and refs to the performers identified under A.13 as described in §4.1; enacted Method, resources, exact direct participation facts, and A.6.1 binding facts remain separate; expose an assignment occurrence and obtaining F.6 relation only when the path expressly relies on the claim that the Work was performed under a stated assignment |
+| work trace, run, test, audit, measurement, or evaluation | independently admitted dated Work ref and A.13 refs for the contributions the path attributes at the indicated scale (§4.1). Enacted Method, resources, exact direct participation facts, and A.6.1 binding facts remain separate; expose an assignment occurrence and obtaining F.6 relation only when the path expressly relies on the claim that the Work was performed under a stated assignment |
 | produced carrier, model, report, or episteme | exact produced entity and either its subject-specific direct production relation, when the subject pattern declares one, or the one local A.15.PROD production-work or inception claim that the current use needs |
 | reading, score, verdict, estimate, aggregate, diagnosis, or outcome | exact domain result and direct governor; distinct C.2.1 episteme when durably stated |
 | publication, view, export, or graph rendering | exact source relation, E.17 source-backed face, E.24.PUB publication occurrence, and C.29 representation correspondence when each is current |
@@ -14221,7 +16501,7 @@ The resulting G.6 account identifies the affected paths and their exact dependen
 | `CC-G6-02` Object projection | Does every node cite an exact independently governed object, kind, governor, qualification, and representation ref? | Recover the object or record an unresolved gap; do not mint a graph-only world object. |
 | `CC-G6-03` Relation prerequisite | Does every asserted edge cite one exact direct relation, its actual participants, governor, obtaining claim, and context? | Establish the direct relation first or remove the edge from the relied-on path. |
 | `CC-G6-04` No fallback edge | Are legacy or display labels prevented from acting as universal relations? | Replace each with the exact formal, measurement, work, production, publication, representation, provenance, temporal, status-use, or later-use relation. |
-| `CC-G6-05` Work boundary | For each represented Work, does the path cite its independently admitted A.15.1 Work ref and its refs to the performers identified under A.13? Are assignment occurrence and F.6 refs included only when the path expressly relies on the claim that the Work was performed under a stated assignment, with a missing attribution recorded as a gap rather than loss of the Work node? Are Method, MethodDescription, resources, direct participation, and A.6.1 bindings separate? | Use A.13 and A.15.1 for the already-established performer and Work. Cite A.2.1/F.6 only when the path expressly relies on that attribution, A.6.1 for actual operation bindings, and the exact direct relation for every other participant claim. |
+| `CC-G6-05` Work boundary | For each represented Work, does the path cite its independently admitted A.15.1 Work ref and the A.13 refs needed for any particular performance the path attributes? Are assignment occurrence and F.6 refs included only when the path expressly relies on the claim that the Work was performed under a stated assignment, with a missing attribution recorded as a gap rather than loss of the Work node? Are Method, MethodDescription, resources, direct participation, and A.6.1 bindings separate? | Use A.13 and A.15.1 for the already-established performer and Work. Cite A.2.1/F.6 only when the path expressly relies on that attribution, A.6.1 for actual operation bindings, and the exact direct relation for every other participant claim. |
 | `CC-G6-06` Result boundary | Are produced entity, subject result, result episteme, carrier, outcome, assurance, and later action distinct and independently identified under exact predicates? | Handle each through the exact predicates and assertions located in A.15.PROD, the domain result pattern, C.2.1, E.17/E.24.PUB/C.29, B.3, or the later-action source. |
 | `CC-G6-07` Source and representation | Are source publication, carrier, copy/transform chain, and C.29 correspondence explicit when current? | Recover those relations before treating the graph rendering as source truth. |
 | `CC-G6-08` Time and crossing | Are bounded context, plane, window, bridge/loss, edition, policy, source order, and G.11 currentness visible where they limit use? | Add the exact refs or narrow/block the path slice. |
@@ -14235,7 +16515,7 @@ The resulting G.6 account identifies the affected paths and their exact dependen
 | --- | --- | --- |
 | Edge as fact | Drawing or storing an edge is mistaken for an obtaining relation. | Establish the exact direct relation under its governor, then cite it through a representation record. |
 | Universal evidence edge | `verifiedBy`, `validatedBy`, `measuredBy`, `producedByWork`, or `evidences` absorbs several relation families. | Replace the label with the exact formal, measurement, work, production, source, use, or other direct relation. |
-| MethodDescription as run trace | Generic declarations acquire actual participants, time, or results by graph membership. | Cite one independently admitted dated Work ref and refs to its performers identified under A.13 through §4.1. Keep Method enactment, resources, direct participation, and A.6.1 bindings separate; expose an assignment occurrence and F.6 relation only when the path expressly relies on the claim that the Work was performed under a stated assignment. |
+| MethodDescription as run trace | Generic declarations acquire actual participants, time, or results by graph membership. | Cite the independently admitted dated Work needed for the claim. Follow §4.1 for contributions the path attributes to a particular performer. Keep Method enactment, resources, direct participation, and A.6.1 bindings separate; expose an assignment occurrence and F.6 relation only when the path expressly relies on the claim that the Work was performed under a stated assignment. |
 | Generic result node | Measurement, evaluation, aggregation, episteme, outcome, and decision collapse. | Keep each local result under its domain governor and each durable assertion under C.2.1. |
 | Provenance as result or assurance | A path or ledger row is read as truth, currentness, safety, permission, or acceptance. | Use A.10, G.11, and B.3 under their entry conditions, and state the exact local result under its applicable predicate and pattern. |
 | Citation as actual use | A downstream record cites a path and is assumed to have used it. | Establish the exact premise, reference, argument, or decision-use relation; recover dated Work separately under §4.1 when the claim asserts that occurrence. |
@@ -14500,7 +16780,7 @@ A conformant G.7 publication:
 
 **Paired receiving case — Vehicle to TransportUnit.** Use C.3.3 §9.1's exact source and target kind declarations, pinned scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record the obtaining KindBridge, preserved PassengerCar/Vehicle subkind order and collapsed EV distinction, with the reported `CL^k=2` and battery-health loss. This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
 
-For a G.5 shortlist of independently admitted Methods for a transport review, suppose the applicability criterion uses only the preserved transport/passenger order and explicitly ignores propulsion. The row can support that narrow applicability comparison after receiving admissibility, fresh target classification of the subject vehicles and the matching evidence-reliance result pass. The Methods' other eligibility criteria remain applicable.
+For a G.5 shortlist of independently admitted Methods for a transport review, suppose the applicability criterion uses only the preserved transport/passenger order and explicitly ignores propulsion. The row can support that narrow applicability comparison once the receiving use is admissible, the stated eligibility of the vehicles is established under the target classification rule, and the evidence supports reliance for this use. An existing classification can supply this ground when it covers those vehicles and this use. The Methods' other eligibility criteria remain applicable.
 
 For a battery-health review whose Method-selection rule needs EV/battery information, the same correspondence fails that use because the required distinction is lost. A favourable CL value or a waiver cannot supply the battery premise. The correspondence and calibration can stay unchanged while these two use conclusions differ.
 
@@ -15960,12 +18240,12 @@ The `selectorOutcomeKind`, `setResultFamily`, `handoffKind`, `sourceSetFamily`, 
 Work backwards from what the recipient has to do with the shipment. To replay a selection, the recipient needs the records that governed that selection. To decide a new case using the same method, the recipient needs the rule, its conditions and a way to obtain the inputs that can change in the new case. A past shortlist with every entry traceable can meet the first commission while leaving the second open. Reuse one source for both when it supplies both. If several users rely on a joint result, carry the relation that allows their contributions to be used together. Deliver a separate source directly when that is all the recipient needs. For a pack, preserve the cited definitions as follows:
 
 1. **S‑1 — Gather & pin.** Collect upstream artefact ids and verify the **required pins** implied by the linkage manifest (edition pins, policy pins, UTS/Path pins).
-2. **S‑2 — Compose `SoTA‑Pack(Core)` + MOO disclosure.** Assemble the pack object. For shipped outcomes intended for downstream use, attach a **`MOOManifest`** listing the methods, mechanisms and policies used to obtain them, with the edition of each (ids only; semantics stay with governing definitions).
+2. **S‑2 — Compose `SoTA‑Pack(Core)` + MOO disclosure.** Assemble the pack object. For shipped outcomes intended for downstream use, attach a **`MOOManifest`** with the applicable method, mechanism and policy ids and editions supported by the record. For an agreed set, cite the basis on which its members were included. A decision can establish the membership even when its proposer is unknown. Identify any missing execution or policy evidence that the recipient needs for a requested replay. Keep semantics with the governing definitions.
 3. **S‑3 — Publish the selection/parity roster.** Give the selector a `PortfolioRosterId` with the parity and definition pins needed for reproducibility. No format is prescribed. An inputs-only pack may omit the roster under §4.2.1.
 4. **S‑4 — Anchor and publish path citations.** Ensure A.10 anchors exist and publish/record `PathId/PathSliceId` citations required for downstream explainability (e.g., the `C.23` W2 `AdmissibilityLedger`) and maturity rung changes.
 5. **S‑5 — Expose CrossingBundle.** For each GateCrossing relevant to the shipped artefacts, expose the required `CrossingBundle` references (fail fast on missing or non‑conformant bundles when required).
 6. **S‑6 — Emit telemetry pins for refresh planning.** Whenever illumination increases or archive/OEE pin state changes, emit PathSlice‑keyed telemetry with policy‑id and the active `…Ref.edition` pins (and QD `EmitterPolicyRef`/`InsertionPolicyRef` when applicable).
-7. **S‑7 — Publish to UTS (twin labels).** Mint/refresh UTS Name Cards needed to cite the pack and shipped heads (Tech/Plain twins when required); a claimed cross-context semantic correspondence cites its F.9 relation, separate bounded-use claim and reliance. G.7 calibration and loss notes remain evidence for that use, not identity or permission.
+7. **S‑7 — Publish to UTS (twin labels).** Mint/refresh UTS Name Cards needed to cite the pack and shipped heads (Tech/Plain twins when required); a claimed cross-context semantic correspondence cites its F.9 relation, separate bounded-use claim and reliance. G.7 calibration and loss notes support that bounded use. A commission to prepare the pack can finish with the prepared edition. To issue it, establish who may release it, perform the applicable E.24.PUB publication and verify that its intended audience can obtain that edition. Receipt or use by a particular partner needs evidence for that further claim.
 8. **S‑8 — Optional: ingest interop surface.** If `G.13` interop is in use, ingest/cite `InteropSurface@Context` as annotation-only notes, pinning external index editions; do not redefine interop semantics.
 
 #### G.10:4.4 - Interfaces & hooks (selector‑ and audit‑facing)
@@ -16132,8 +18412,8 @@ For order and illumination, evidence, and bridge or penalty legality, apply the 
 | **CC‑G10.2 (Pack parity pins).** | If QD archive fields are present, pin `DescriptorMapRef.edition`, `DistanceDefRef.edition`, `EmitterPolicyRef` and `InsertionPolicyRef`. Include `CharacteristicSpaceRef` when archive partitioning is declared, with a separate `characteristicSpaceDescriptionRef: U.EpistemeRef` when the exact defining episteme affects reproducibility; resolve the pair under A.19:5.1.1.1. OEE fields pin `TransferRulesRef.edition` under their own extension. When a shipped field consumes a C.21 DHC coordinate, carry every active field of that coordinate's `DHCReplayBasis`. A non-QD generator use does not acquire QD descriptor or archive pins. | Verify the corresponding `G.10:Ext.*` block is present and the pins appear in AuditPins and (when relevant) in telemetry pins. |
 | **CC‑G10.3 (Telemetry discipline).** | Any illumination increase or archive edit SHALL log `PathSliceId`, the active `policy‑id`, the active values designated by the pinned `…Ref` fields and the required episteme editions (including OEE `TransferRulesRef.edition`), and the active `EmitterPolicyRef`/`InsertionPolicyRef` when applicable. | Verify emitted telemetry is PathSlice‑keyed and carries the required pins; ensure causes are recorded using canonical trigger kinds (alias labels are optional). |
 | **CC‑G10.4 (UTS publication & twins).** | Shipped heads use UTS Tech/Plain twins under the delegated publication rule. A shipped cross-context semantic-use claim cites its obtaining relation, separate bounded-use proposition and matching reliance; calibration summaries keep their evidence role. Kind and plane claims retain their own governors. | Verify the published names and exact relation/use evidence; a visible CL or policy pin alone is insufficient. |
-| **CC‑G10.5 (MOO surfaced in shipping).** | For every declared selector set-result or archive published, the pack SHALL list the applicable generation/parity method and mechanism ids (e.g., QD `EmitterPolicyRef`/`InsertionPolicyRef`, parity harness ids, method refs where the method definition is generative) and the active policy‑id(s) in SCR‑visible bindings and telemetry pins (ids only; governing-definition delegating). | Verify `MOOManifestId` is present when outcomes are intended for downstream use and does not redefine semantics. |
-| **CC‑G10.6 (Pack completeness as a citation surface).** | The pack provides the sources and relations needed for the commissioned use, with the applicable ids and pins (`AuditPins`, UTS/Path pins, CrossingBundleIds when required). | Follow the receiving operation through what the reader can obtain from the shipment. A list of fully traceable payloads can still omit a premise or rule the recipient needs. For a replay-only commission, successful reconstruction from sufficient cited material meets this condition. |
+| **CC‑G10.5 (MOO surfaced in shipping).** | For a published selector set-result or archive, the pack SHALL cite the grounds on which its members were selected or included. Identify the actual generation or parity methods, mechanisms, policies and editions where applicable (including QD `EmitterPolicyRef`/`InsertionPolicyRef` or harness ids), using SCR-visible bindings and telemetry pins. Mark missing grounds needed to replay an outcome. | Verify `MOOManifestId` is present for outcomes intended for downstream use. Use its references and stated limits to judge the replay that can be performed. Method semantics remain with their governing definitions. |
+| **CC‑G10.6 (Pack completeness as a citation surface).** | The pack provides the sources and relations needed for the commissioned use, with the applicable ids and pins (`AuditPins`, UTS/Path pins, CrossingBundleIds when required). | Follow the receiving operation through what the reader can obtain from the shipment. A list of fully traceable payloads can still omit a premise or rule the recipient needs. For a replay-only commission, successful reconstruction from sufficient cited material meets this condition. When delivery to an audience is promised, establish its access to the issued edition. For an asserted receipt or use, establish what reached the recipient or how it was used. |
 | **CC‑G10.7 (CrossingBundle exposure).** | If the shipped artefacts have relevant GateCrossings, expose the required `CrossingBundleIds` for each under the delegated crossing visibility rule. If there are none, record that fact. Stop shipping if a required bundle is missing or non-conformant. | Check the recorded presence or absence of bundles against the shipped artefacts’ declared crossings. |
 | **CC‑G10.8 (Baseline binding is explicit when used).** | If the shipped pack claims a planned baseline, `PlanItemRefs := ⟨WorkPlanRef, planLocalContentLocator⟩[]` are present (exact WorkPlan plus plan-local content; no execution logs). | Verify the baseline resolves inside the cited WorkPlan; item and row designators have no independent identity, and decision records or execution logs do not replace the plan. |
 | **CC‑G10.9 (Extension‑scoped pin declaration).** | If QD/OEE/interop fields are present, the corresponding `GPatternExtension` block is present and its required pins/editions/policies are recorded in AuditPins and in emitted telemetry pins when those pins affect refreshability. | For each mode used, check that its required extension pins are present. |
@@ -16312,7 +18592,7 @@ Use the following artifacts for refresh planning and reporting. `RefreshPlanId` 
    An execution or audit report that records:
 
    * `RefreshReportId` (UTS-published id; editioned)
-   * `ExecutedActions[]` with independently admitted A.15.1 Work refs and references to their performers identified under A.13, plus links to the resulting artifacts under their subject patterns (for example, a new parity report or pack id). Add F.6 attribution only when the receiving use needs to attribute the Work to its established A.13 assignment.
+   * `ExecutedActions[]` citing the A.15.1 Work occurrences and the resulting artifacts under their subject patterns, such as a new parity report or pack id. Use A.13 for the System or Systems credited at the scale claimed. Add F.6 when the receiving use attributes a contribution under a particular obtaining assignment.
    * `ObservedDeltas` (telemetry deltas, admissibility changes, evidence-relation or source-relation changes) as refs and pins, not as untyped prose
    * `RSCRRefs[]` (any RSCR or regression harness artefacts invoked)
    * `EmittedNotices[] := DeprecationNoticeId[]` and `EditionBumpLogId[]`
@@ -16403,7 +18683,7 @@ Use C.11.DUA to compare further inquiry with the warranted answer already availa
 * `EmitDeprecationNotice` or `EmitEditionBumpLog` (publication units governed by this pattern)
 
 **4.3.4 Execution and audit.**
-When selected actions are performed as Work or Work-bound audit, identify the actual performers and independently admitted occurrences and publish the corresponding `RefreshReport@Context`.
+When the commission calls for an account of the refresh, record the actual Work or Work-bound audit in `RefreshReport@Context`, with the results and the attribution required for that use. If publication is due, a party authorized to issue the report makes it available to the intended audience under the applicable publication conditions.
 
 Assess the returned subject results for each receiving use, including any result that combines refreshed and retained branches. Reuse sufficient existing observations where applicable; a plan supplies no new observation or performance.
 
@@ -16416,7 +18696,7 @@ When a shipped result consumes C.28, inspect the following changes when they can
 | Sentinel | Affected result | Refresh pins |
 | --- | --- | --- |
 | sampling-realizability shift | `CounterfactualSamplingRealizabilityResult` | target distribution, decision Method and any derivation, physical, ethical, operational, and history constraints, required sampling construction or obstruction, unresolved questions, status, supported use, and unsupported use |
-| performed sampling or resulting-data shift | dated sampling Work plus A.10 evidence path and empirical data regime | WorkPlan when used; actual performer identified through A.13; dated Work independently admitted through A.15.1; Method and window; resulting sample or data; provenance and currentness. Add F.6 with the same A.13 assignment only if the refresh decision needs to attribute the Work to that assignment. F.6 identifies neither performer nor assignment. A missing or failed attribution alone leaves independently admitted Work intact. If the finding invalidates a consumed A.13 or A.15.1 premise, recheck that premise and its dependent conclusions. A realizability result cannot substitute for the sampling Work or the resulting data. |
+| performed sampling or resulting-data shift | dated sampling Work for a performance claim, comparable observations for a data-change claim, A.10 evidence path and empirical data regime | To establish what changed in the data, compare the observations under compatible conditions and identify their provenance and currentness. For a claim that sampling took place, establish the dated Work under A.15.1, with its enacted Method and the time relevant to the claim. Establish which units were sampled and what data resulted when the receiving claim uses those facts. An adequate record may establish that sampling took place even if the sample needed for reanalysis has been lost. Cite the WorkPlan if used. Use A.13 for the performer at the scale credited and F.6 for attribution under a particular obtaining assignment. A finding about the data can stand when the sampler remains unknown. Reassess a dependent conclusion when a premise it uses fails. Feasibility of sampling alone establishes neither its execution nor its resulting data. |
 | identification or bound shift | `CausalIdentificationResult` | data-regime refs, assumptions, identifying derivation, bound or failure witness, sensitivity |
 | estimate shift | `CausalEstimateResult` | identification or design basis, data, estimator Method, diagnostics, uncertainty, sensitivity, and any live estimation-consistency result |
 | target-trial practice shift | protocol and mapping results | question/estimand, protocol-to-data mapping, assumptions, estimate/precision, sensitivity and reporting source edition |
@@ -16936,7 +19216,7 @@ G.12 counters screen-first, “latest”-by-default, scalar-winner, and publicat
 
 ### G.12:11 — Worked Micro-examples
 
-**Decision-making dashboard.** A local view shows exact `ReproducibilityRate`, `FormalRecognitionStatus`, `PracticeAdoptionRate`, `AlignmentDensity`, `TraditionShareEntropy`, and `TraditionShareConcentration` result refs. A row showing 60% adoption among respondents gives the number who replied, the number eligible and the period. The portfolio owner asks whether at least half of all eligible units adopted the practice. Show the C.21 result for that population. If every admissible count reaches the threshold, it is met. If every count falls short, it is missed. Two admissible counts on opposite sides leave the answer open. If only an outer bound crosses the threshold, report the limit of that calculation. A tighter calculation with the existing observations may settle the question. The owner decides what to do. Entropy and HHI occupy separate rows with their directions visible. A portfolio panel preserves the G.5 selected set. No audience publication is claimed.
+**Decision-making dashboard.** A local view shows exact `ReproducibilityRate`, `FormalRecognitionStatus`, `PracticeAdoptionRate`, `AlignmentDensity`, `TraditionShareEntropy`, and `TraditionShareConcentration` result refs. A row showing 60% adoption among respondents gives the number who replied, the number eligible and the period. The portfolio owner asks whether at least half of all eligible units adopted the practice. Use an established C.21 result for that population. When deriving the verdict from incomplete counts, first establish that at least one assignment of statuses fits the population and the evidence used. If the records are jointly inconsistent, report that conflict. If feasibility is unresolved, say what the records still establish. For a nonempty set of admissible counts, if every count reaches the threshold, it is met. If every count falls short, it is missed. Two admissible counts on opposite sides leave the answer open. If only an outer bound crosses the threshold, report the limit of that calculation. A tighter calculation with the existing observations may settle the question. The owner decides what to do. Entropy and HHI occupy separate rows with their directions visible. A portfolio panel preserves the G.5 selected set. No audience publication is claimed.
 
 **Evolutionary architecture dashboard.** A `DHCSeries` episteme orders exact reproducibility and DisruptionBalance results over declared windows. An optional open-ended panel shows transfer events as telemetry. A later E.24.PUB occurrence makes the selected series edition available to a named audience in dashboard form; that occurrence neither changes the series content nor turns the rendering Work into the health result.
 
@@ -17090,7 +19370,7 @@ Start with the input required by the receiving method and records from the exter
 
 1. **Recover the required output meaning.** Read the receiving operation’s input definition and conditions. For a G.2 ClaimSheet, this includes the claim, its subject, scope and source support; for a CHR feature, the subject, characteristic, scale, units and observation basis come from G.3/C.16. For a Bridge hint, preserve the two local meanings and the proposed relation for F.9 to examine. Select only the outputs needed by the receiving question.
 2. **Recover what the available source fields denote.** Inspect actual records together with the provider’s definitions for that edition: the counted or described object, population, inclusion rules, units, dates/windows, missing-value conventions and identifiers. Follow a record’s citation to the underlying source when its metadata does not contain the claim or conditions needed. Use the name to locate the field. Its definition and examples establish what a value represents. If more than one reading is supported, determine whether the difference changes the required output. Resolve it through the provider or the source passage when it does. If every supported reading gives the required answer, give that answer with its grounds. A separately commissioned account of exactly what the field means still requires the distinction to be settled.
-3. **Connect each required output to its basis.** Select the source passage or field that supplies the output, or define the operation that derives it. Direct copying requires compatible meanings. A count requires the population, inclusion predicate and identity/equivalence rule; a unit conversion requires a lawful scale conversion; a claim extraction retains the source’s subject, conditions and contrary evidence under G.2. For a semantic correspondence use F.9’s relation construction and its separate receiving-use test. For a measurement use C.16’s measurement model and G.3’s lawful operations. If those methods and the available domain methods leave a transformation unspecified, identify what is missing and the source or competent supplier needed to construct it.
+3. **Connect each required output to its basis.** Select the source passage or field that supplies the output, or define the operation that derives it. Direct copying requires compatible meanings. A count requires the population, inclusion predicate and identity/equivalence rule; a unit conversion requires a lawful scale conversion; a claim extraction retains the source’s subject, conditions and contrary evidence under G.2. For a semantic correspondence use F.9’s relation construction and its separate receiving-use test. For a measurement use C.16’s measurement model and G.3’s lawful operations. If those methods leave a transformation unspecified, identify the missing operation. A practitioner entrusted with constructing it can develop and justify it using the domain sources, or seek the contribution that requires another supplier.
 4. **Check the transformation at the reach claimed for it.** Use actual records to establish how the published definition applies and to notice conditions the recipe might have omitted. Vary a condition on which the derivation depends. For an answer about a single record, its source and the obtaining mapping can suffice. For a repeatable recipe, establish which records, editions and cases the rule covers and why its transformation preserves the required output there. A disagreement on one in-scope record can expose a fault. A matching value can illustrate the derivation. A general derivation may also be explained through that record. When a recipient must replay a delivered result, retain the source passage, record and relevant value or a reference that retrieves them, together with the derivation actually applied. Missing values support zero, false or a negative claim only where the source meaning and derivation warrant that result.
 5. **Return the input or identify what prevents obtaining it.** A mapped result carries its source edition, applicable scope and transformation basis. A failed compatibility condition supports rejection of that mapping. An unresolved field definition, relation, measurement procedure or source claim prevents only the outputs that depend on it. Identify what source, observation or method construction could settle the gap and what can already be used. When the receiving contract requires a complete bundle, retain that unmet condition rather than treating a partial mapping as the bundle.
 
@@ -17106,9 +19386,9 @@ If `year` means index ingestion year, the recipe must obtain publication dates t
 
 ##### G.13:4.3.2 - Publish and use the established recipe
 
-1. **Register source editions.** Author `ExternalIndexCard@Context` for each external source snapshot mapped through this kit, including `ExternalEdition` and the `entityOfConcern` plane anchor.
-2. **Author mapping recipes.** Create `ClaimMapperCard@Context` for the established transformation and its limits, identifying the produced artefacts and applicable policy/spec references. Include `PlaneMapRef` or `ScaleEmbeddingSpecRef` when the transformation uses them.
-3. **Produce FPF-native inputs.** Apply the recipe and route its obtained outputs to the receiving operation, for example:
+1. **Resolve the source editions.** Use the `ExternalIndexCard@Context` for each relevant external source snapshot, including its `ExternalEdition` and `entityOfConcern` plane anchor. Author or revise the card when the necessary source account is missing or has changed, or a new edition is commissioned.
+2. **Resolve the mapping recipe.** Use the applicable `ClaimMapperCard@Context` for the transformation and its limits. When authoring or revising it, identify the produced artefacts and applicable policy/spec references. Include `PlaneMapRef` or `ScaleEmbeddingSpecRef` when the transformation uses them.
+3. **Supply FPF-native inputs.** Reuse a mapped result whose source edition, scope and transformation answer the question. Apply the recipe when a new mapping is needed or its execution is separately commissioned. Route the resulting inputs to the receiving operation, for example:
 
    * `G.2` harvesting (ClaimSheets / operator & object inventories / candidate bridge hints),
    * `G.3` CHR typing (when numeric signals are formalized as CHR characteristics/scales/coordinates),
@@ -17119,7 +19399,7 @@ If `year` means index ingestion year, the recipe must obtain publication dates t
    * When selection or a selector-facing declaration is needed, `G.5` consumes the applicable grounded inputs and returns its declared outcome: a set result, narrowed handoff, abstain or escalation.
    * When a reproducible parity report is needed, `G.9` consumes the pinned editions and windows under its comparison plan.
    * When shipping is needed, `G.10` may include interop surfaces as cited publications or records.
-5. **Emit telemetry and refresh causes.** On any change in external editions, alignment policies, plane maps, or embedding specs, emit:
+5. **Emit telemetry and refresh causes.** When a change to an external edition, alignment policy, plane map or embedding spec affects a monitored use or activates a notification duty, emit the following for that scope. Keep earlier results tied to their source editions and conditions. State whether the earlier source can still be consulted when replay matters. Where continued access is due, establish who can provide it with the necessary rights and means. Report an unavailable prerequisite if it prevents delivery. Include:
 
    * a canonical `RSCRTriggerKindId` (per `G.Core`),
    * the affected scope (`PathSliceId[]`, `PathId[]` or `PatternScopeId`),
@@ -17250,7 +19530,7 @@ Register external environment/task taxonomies as index cards. Align them into ge
 
 8. **CC‑G13‑SoSFeaturesAreCHRTypedAndLegal.** *(local; governing-definition citing)* If `SoSFeatureTransform@Context` is used, produced SoS features **MUST** be CHR‑typed via `FeatureTypingRefs{CharacteristicId/ScaleId/CoordinateId}` (governed by `G.3`) and any legality/units obligations must be satisfied via CSLC/CG governing definitions (cite `A.18` / `G.0` / `G.4`; do not invent interop‑local legality gates). When those features serve as DHC measurements, the use **MUST** consume C.16 measurement results; every persisted, compared, aggregated, or published coordinate **MUST** make its active C.21 `DHCReplayBasis` recoverable.
 
-9. **CC‑G13‑TelemetryEmitsCanonicalTriggerKinds.** *(delegated)* Interop‑driven changes (external edition bumps, mapping policy changes, plane‑map edits, embedding‑spec edits) **MUST** emit canonical `RSCRTriggerKindId` causes with scope and payload pins.
+9. **CC‑G13‑TelemetryEmitsCanonicalTriggerKinds.** *(delegated)* For an interop change covered by a monitoring or notification duty (external edition, mapping policy, plane map or embedding spec), the responsible party **MUST** emit canonical `RSCRTriggerKindId` causes with scope and payload pins.
    → delegate to `CC‑GCORE‑TRIG‑1`, `CC‑GCORE‑TRIG‑2`, `CC‑GCORE‑TRIG‑3`, `CC‑GCORE‑TRIG‑4`.
 
 10. **CC‑G13‑IDContinuityForExternallySourcedIdentifiers.** *(delegated)* Interop publication **MUST** follow Δ‑discipline: no “renaming by meaning”; use aliases/deprecations as required.
@@ -17321,7 +19601,7 @@ An interop kit lets authors use external scholarly sources while keeping compari
 2. Author a `ClaimMapperCard@Context` with the `MappingPolicyRef` and required edition pins.
 3. If you derive SoS features, declare a `SoSFeatureTransform@Context` and cite CHR typing refs and provenance hooks.
 4. Publish an `InteropSurface@Context` that cites all active `…Ref.edition` values and UTS rows.
-5. On any external edition or policy change, emit canonical RSCR trigger causes with the affected scope and payload pins.
+5. For external edition or policy changes covered by a monitoring or notification duty, emit canonical RSCR trigger causes with the affected scope and payload pins.
 6. Keep provider and method conditions with the applicable extension and its cited procedure.
 
 ### G.13:End
@@ -17351,7 +19631,7 @@ For a precise citation, we recommend naming the actual framework or pattern, its
 
 ## Your own DPF or LPF
 
-Authors choose the license for their own original DPFs and LPFs, including a different open license or a proprietary license. Applying FPF concepts or methods, referring to its PatternIDs, or following its publication form does not require licensing the resulting work under CC BY 4.0. Copyright licenses govern protected expression, not the underlying ideas or methods.
+The rights holder, or the party it authorizes, chooses the license for an original DPF or LPF, including a different open license or a proprietary license. Applying FPF concepts or methods, referring to its PatternIDs, or following its publication form does not require licensing the resulting work under CC BY 4.0. Copyright licenses govern protected expression, not the underlying ideas or methods.
 
 When you share copied or adapted expression under CC BY 4.0, comply with its terms for that material. Applicable copyright exceptions remain available. You may choose terms for your own contributions to an adaptation, provided those terms do not prevent recipients from complying with CC BY 4.0 for the reused material. Identify the reused material and its license separately when the surrounding publication has different terms. CC BY 4.0 has no ShareAlike requirement.
 
@@ -17398,9 +19678,9 @@ Check that the returned text belongs to the intended document and contains the r
 
 ## Distinguish a source from material to apply
 
-A citation such as “this distinction follows X” tells you where a claim or explanation comes from. Use the material already given when it is sufficient; opening its source is not an automatic extra step. Inspect the source when its meaning, assumptions or evidence matter to a question about relying on it.
+A citation such as “this distinction follows X” identifies the source the writer credits. If your grounds depend on the cited passage, establish what it supports and whether its conditions hold here. If the question is how the author arrived at the distinction, look for the passage or operation they actually used and how it entered their work. Another source may now justify the same conclusion even if the author worked from the first. Use the material already available when it settles the question.
 
-An instruction such as “use X to compare these arrangements” asks for a contribution to the present work. Follow its conditions and distinguish a required move from one suggested way. Reuse an adequate result or an already understood Method when it fits; otherwise obtain and use the supplying explanation, then bring the result back to the work that needs it.
+For an instruction such as “use X to compare these arrangements”, establish whether X is required or suggested. A comparison already in hand can finish the work if it meets the order, including any terms about the method, the performer or a new performance. Otherwise make or obtain the comparison under those terms. You can use a known method directly where the choice is yours. If all that was requested was a reference, delivering the applicable reference can finish the task.
 
 The same destination can serve either purpose. Ordinary wording should make the difference clear; short `Source:` and `Apply:` labels can help in compact lists but are not required. A contents entry or plain catalogue locator is only navigation. If a substantive reference is ambiguous, use FPF E.11.PUA:4.1.1 to decide what to read or apply. When writing such a passage, use FPF E.8:4.2.2.2 to make its purpose clear without redundant labels. An extract retains any necessary purpose or condition that would otherwise be lost with its heading or introduction.
 
@@ -17410,6 +19690,8 @@ The same destination can serve either purpose. Ordinary wording should make the 
 Read the question before choosing the work. What could have the property, make the choice or undergo the change the recipient wants to understand? A text or a case can provide evidence about that subject. Check the starting instruction as well as the promised result. If readers must choose whose work matters or what material to investigate, show how to make that choice from the decision they face. Naming the participants or requiring a particular past incident in the first instruction can settle that choice for them. A worked illustration can use named people and a recorded case. Give the conditions that make those choices appropriate, so the reader can start elsewhere when the same commission calls for it. Before choosing an investigation, establish how its answer would serve the original work. [Choosing the question before the answer (C.39.QR:4.1)](FPF-Spec.md#c39qr41---recover-the-question-independently-of-the-proposed-answer). When a question turns on “at every level,” recover the relation, the domain and what is being asked of it. [Interpreting “all” in the original question](FPF-Spec.md#c39qr411---recover-what-all-covers). Apply [FPF C.39:4.1](FPF-Spec.md#c3941---state-the-local-result-and-try-the-cheap-exit) to establish what would let the recipient complete the work entrusted to them. Keep that use in view when the task already names a pattern, a source, a correction or a check. The named operation can supply only part of the needed result.
 
 Use an adequate known answer directly. If a new or changed method is needed, use C.39:4.2–4.5 for methodological synthesis. Work out what each operation acts on. If one requires another’s result, trace what it needs from that result. If several contribute together, establish how their contributions fit under the conditions of the receiving work. A common constraint can determine what is possible even when neither operation supplies the other. When different source meanings change that choice, compare their consequences with F.0.2. That conceptual comparison can also answer an inquiry in its own right. E.4.CM develops the explanation for a maintained framework contribution. A task-local answer, an available supplier or a sufficient partial result may already meet the need.
+
+When the question is what someone or something contributed, identify the result at issue and the relation the answer must establish. The work performed, a share credited and the difference a change makes can call for different grounds. [What did it contribute? (Library.Reference:6.1.1)](FPF-LIBRARY-REFERENCE.md#libraryreference611---what-did-it-contribute)
 
 When you restate or delegate a question, use an illustration, or return a local result, recover the work the recipient needs from the original request. If the question has changed in subject, actor, choice or scope, or if the inference from the local result to the original use remains uncertain, use [C.39.QR](FPF-Spec.md#c39qr---return-results-to-the-original-question) to establish what the new result contributes and answer the remaining question. Use C.39.SA when you need to select the kinds of holons, scales of their composition, or levels of model abstraction for that work. A different question can be proposed to the recipient when there is reason to change the commission.
 
@@ -17431,7 +19713,7 @@ When sources or terminology are uncertain, [FPF F.1:4.4](FPF-Spec.md#f144---find
 
 Inspect a promising passage with its enclosing heading. A pattern body supplies its method; a Reference answer can explain how several contributions work together; a README or contents row helps locate that explanation. Open the substantive source and the conditions needed for the present use. When exploring the repertoire without a useful search phrase, start with Core Part headings or the corresponding Suite overview, then retrieve selected entries. Search a large Table of Contents as text and read the matching rows; do not load it in full merely to begin a lookup. Its technical terms, practical questions and dependencies can help reformulate the search.
 
-To perform a selected method, read its description, applicability conditions, and the related patterns needed for that use. To use a particular technique, read its section together with the conditions it depends on. Apply it to the facts and constraints of the task. If a candidate method presupposes a result you still need to obtain, search for that earlier result or operation rather than silently treating it as given. For example, resolving a known conflict does not by itself explain how to notice a difficulty in ordinary work. A later method's scope limit is not evidence that the earlier contribution is absent from the framework.
+Apply a familiar method directly where its known conditions hold. To learn how it works, check its applicability or use a specified edition, consult the description and the related sections the task needs. Read the specified material afresh when that reading is itself commissioned. For a particular technique, use its section with the conditions on which it depends. Apply it to the facts and constraints of the task. If a candidate method presupposes a result you still need to obtain, search for that earlier result or operation rather than silently treating it as given. For example, resolving a known conflict does not by itself explain how to notice a difficulty in ordinary work. A later method's scope limit is not evidence that the earlier contribution is absent from the framework.
 
 If a pattern includes a conformance checklist, use it to inspect the result. Where a required part is missing, use the relevant operation in the method to obtain it.
 
@@ -17448,6 +19730,8 @@ Explain the connection in the language of the work. C.30.ASV:4.5a helps distingu
 ## Learn the contribution the work needs
 
 Using a method to obtain a result and learning to perform it are different purposes. Decide which contribution you need to make yourself and which can be supplied by a source, tool, specialist or AI assistant. For example, you may need to interpret a model's limits even when another contributor builds and runs it. The answer can meet today's need. For a decision about later work, identify what the performer must do and what help will be available. Earlier work can already show that the performer made the required choices under comparable conditions. When the conclusion depends on a change of situation, establish why the ability carries over or examine what the performer can do under the changed conditions. [Library.Reference:9.3.1](FPF-LIBRARY-REFERENCE.md#libraryreference931---a-shared-repertoire-with-different-holders-and-different-claims) distinguishes an individual contribution from what a team can do together.
+
+When the question is how to help, start from the result the recipient needs. Direct delivery, shared work, restoring access and developing a capability can each meet a different need. Identify what the recipient must still do and what help will actually be available. Follow [Library.Reference:9.2](FPF-LIBRARY-REFERENCE.md#libraryreference92---help-enablement-and-the-organization-of-professional-support) when that choice remains open.
 
 When the goal is a person's learning, use the [Human Capability Development DPF (HCD)](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md). HCD.1–HCD.3 connect later work, current preparation and the choice of development or support. HCD.9 guides practice with feedback and correction; HCD.10 helps vary it for the missing operation. HCD.12 distinguishes evidence of applying an already learned method under a changed condition from evidence of learning a new method with a source. HCD.15 reopens development when the work or its support changes. Read only the contributions needed for your question; the order of publications is not a requirement to learn every method first.
 
