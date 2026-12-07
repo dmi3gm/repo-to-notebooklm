@@ -1,4 +1,879 @@
-tify which comparison or conclusion needs that access. Use what the occasion already establishes, or preserve the cue when that is all it supports.
+igation: the required record can remain lightweight. |
+| **Traceable hypothesis origin.** Later review can reconstruct why a conjecture entered the reasoning cycle. | Adds a small provenance-support load; mitigation: reuse prompt and candidate-set notes from adjacent patterns. |
+| **Downstream use.** A hypothesis-bearing episteme gives the receiving question its scope, rivals, support and limitations. | A candidate can remain useful without being confirmed or receiving a universal level; a stronger claim needs its evidence. |
+| **Admissible reopening.** Rival candidates can be revisited when later work undermines the selected prime hypothesis. | Demands editorial discipline so that abandoned rivals remain legible rather than vanishing. |
+
+### B.5.2:10 - Rationale
+
+For the hypothesis-led empirical inquiry described in B.5, B.5.2 supplies explanation-led abduction before deduction and induction. It keeps hypothesis generation explicit, connects it to typed prompt publications, and prepares the output for later assurance work without pretending that early plausibility is already evidence.
+
+### B.5.2:11 - SoTA-Echoing
+
+Iterative comparison keeps a candidate explanation open to revision as rival explanations and plausibility grounds change. A short publication can preserve the prompt, rival candidates and comparison rationale.
+
+### B.5.2:12 - Relations
+
+- **Supplies explanation-led abduction within:** B.5's hypothesis-led empirical inquiry, before deduction and induction.
+- **Typically operates during:** `B.5.1 Exploration`.
+- **Consumes:** `U.AbductivePrompt` publications from `B.5.2.0`, often reached through `B.4.1` and `A.16`.
+- **Returns:** a hypothesis-bearing `U.Episteme` with conjectural content, supports, fragilities and allowed use when a conjecture is selected; otherwise the justified abort, defer or split outcome.
+- **Provides inputs for:** deduction, probe design and evidence synthesis when those questions are live. C.11 governs a separate feasible-action or acquisition choice; C.28 supplies needed causal-use support. Naming a possible experiment does not by itself fund or schedule its performance.
+- **Uses:** C.28.CM when causal mechanisms and alternatives must be constructed before their implications can inform the plausibility comparison.
+- **Coordinates with:** `A.22.CGUS` when the abductive prompt, `B.4.1` cue publication, rival hypotheses, plausibility constraints, evidence-return loci, and downstream tests must be inspected as an `AbductiveSearchUnfoldingStructure`.
+
+#### B.5.2:12.1 - Prompt-entry broadening via `U.AbductivePrompt`
+
+`B.5.2` accepts `U.AbductivePrompt`. `AnomalyStatement` is one species alongside cue-derived prompt species such as `ProblemCuePrompt`, `OpportunityCuePrompt`, and `ProbeCuePrompt`.
+
+### B.5.2:13 - Prompt, Candidate, and Hypothesis Package Discipline
+
+Keep the **prompt**, the **candidate set**, and the **selected prime hypothesis** distinguishable in the publication. One paragraph can suffice when the question, rivals, selection grounds and outcome remain recoverable. Separate or link their expressions when independent revision or a receiving use needs that separation.
+
+#### B.5.2:13.1 - Prompt package
+
+A conforming prompt package should make explicit:
+
+- the **prompt species** under `B.5.2.0` and its applicable conditions,
+- the **open question** that makes abduction necessary,
+- the **declared scope** under which the question is being posed,
+- the **witnesses or provenance cues** that made the prompt worth preserving,
+- and any **limitation of an existing explanation or model** that motivates the question.
+
+Use the wording-restoration pattern when the explanatory question, its scope or its intended meanings remain unclear: `A.6.P` for a relation, `A.6.A` for action-first wording, or `C.16.Q` for an evaluative term. Use an adequate question account under `B.5.2.0`'s entry conditions.
+
+#### B.5.2:13.2 - Candidate-set note
+
+A candidate-set note preserves the candidates considered and the comparison they support. Make visible:
+
+- candidate identifiers or short names,
+- the differentiating claim each candidate adds,
+- the principal plausibility supports and liabilities of each candidate,
+- whether the candidate remains live, is deferred, or is rejected,
+- and the interpretable implications, deductions or possible discriminating contrasts relevant to the comparison, with an availability limitation when it changes the receiving use.
+
+Keep the serious alternatives considered and the limits of the comparison recoverable, including when no preference is warranted.
+
+#### B.5.2:13.3 - Prime-hypothesis record
+
+For a selected prime hypothesis, make these contents recoverable:
+
+- the **selected candidate**,
+- the **prompt** it answers,
+- the **criteria and grounds** supporting its preference, with the limits of that comparison,
+- the **scope** within which it is being advanced,
+- the **allowed downstream use or next question**, which may concern deduction, a possible probe, a separately justified action or reconsideration; include availability limits when they change that use,
+- and any **known fragilities** visible at selection time.
+
+These terms let the recipient choose a permitted continuation from the conjecture.
+
+### B.5.2:14 - Admissible Transitions, Abort Paths, and Reopening
+
+The abductive loop keeps its outcomes distinct so the recipient can tell whether it receives a qualified conjecture, deferred rivals, or a prompt that needs reopening. None of these outcomes by itself establishes an assurance level or an evidence-acquisition commitment.
+
+#### B.5.2:14.1 - Relation to `B.4.1` and `A.16`
+
+`B.4.1` and `A.16` can help preserve and clarify an initiating publication until it supplies an abductive prompt. `B.5.2` begins only once the publication is ready to function as an abductive prompt. This boundary matters because it prevents two opposite errors:
+
+- **premature abduction**, where a cue is used to begin rival comparison before its question account meets B.5.2.0's entry conditions;
+- **delayed abduction**, where an admissible prompt needs candidate comparison for the receiving question but remains in early cue form without that contribution.
+
+#### B.5.2:14.2 - Abort, defer, and split cases
+
+Not every abductive run should end in a prime hypothesis. Three non-selection outcomes are admissible:
+
+1. **Abort.** The prompt dissolves because the initiating anomaly or opportunity was misread, duplicated, or already answered elsewhere.
+2. **Defer.** The available candidates or grounds do not support a qualified conjecture or a warranted preference. Preserve any supported candidates and the unresolved explanatory or comparison question. A separately warranted present action may proceed under C.11.
+3. **Split.** When distinct questions require separate explanatory comparisons, distinguish those questions and their entry grounds. If the original question concerns how the contributions act together, identify what evidence or reasoning can connect their answers. Keep that question open until the connection warrants an answer.
+
+
+#### B.5.2:14.3 - Reopening and rival reinstatement
+
+A prime hypothesis may later lose support under deduction, probe results, or new evidence. When that happens, `B.5.2` prefers explicit reopening to silent replacement.
+
+A conforming reopening note should identify:
+
+- which prior prime hypothesis is being reopened,
+- whether a stored rival is being reinstated or a new candidate is entering,
+- what change in evidence, scope, or internal contradiction triggered the reopening,
+- and whether the explanatory question, its prompt account, or only the candidate ranking has changed. Apply `B.5.2.0:4.2.1–4.2.2`: a revised account may concern the same question; a changed question needs its entry grounds.
+
+
+#### B.5.2:14.4 - Scope discipline during iteration
+
+Compare the scope of the candidate with the explanatory question. To use an explanation of one occurrence for a recurring phenomenon, identify what makes the account apply across the occurrences that matter. One decisive case can already refute an explanation claimed for every occurrence. A new question about a different setting can be pursued under a commission to explore. For a fixed assignment, give the supported answer to the question asked and identify any change of assignment that needs agreement.
+
+### B.5.2:15 - Worked Examples
+
+#### B.5.2:15.1 - Service degradation diagnosis
+
+A service team notices recurring latency spikes during one operating window. The prompt species is `AnomalyStatement`: *why does latency spike in the evening batch window despite unchanged nominal load?*
+
+Follow one slow request from arrival to completion. A stable count of arrivals can coexist with a growing downstream queue. A separate evening job could reduce the rate at which requests are served. A scheduled backup on the same storage path could also make a request wait. With other traffic held fixed, a cache invalidation regression could generate extra reads per arrival. Each mechanism can lengthen the wait, and several can act in the same window. A trace showing where this request waited may settle its own delay. To explain the recurring spike, establish how the observed requests contribute to the latency statistic and why the proposed relation holds over the relevant windows.
+
+The evening timing and a plausible mechanism keep the backup-interaction conjecture in consideration. The longer queue can fit each proposed mechanism. To prefer one explanation, identify what that mechanism or combination predicts beyond the shared delay and compare those consequences with available observations or constraints. Keep explanations that the available grounds leave tied. A prospective test can still be worth doing. Isolating backup traffic and comparing latency against prior windows is a possible discriminator. When that probe is obtainable and its expected contribution justifies its cost and delay, it can be selected as separate work. The conjecture records no observation from that unperformed probe.
+
+Now keep the same observations and rival set but make the probe window unavailable. The qualified conjecture and its uncertainty remain; if the available comparison cannot select a winner, defer that selection. No new test, waiver or study proposal is needed to finish the present abductive result.
+
+In both variants, suppose an existing operational qualification independently supports a bounded diversion to a spare instance for this traffic and interval, with sufficient capacity and permission, across the causal possibilities still open for this decision. C.11 can support that service response on the available basis. Diverting traffic does not identify the cause; a causal claim about the mechanism needs the appropriate C.28 support. If that operational basis is absent, do not infer a justified diversion from conjecture plausibility.
+
+#### B.5.2:15.2 - Opportunity-driven materials inquiry
+
+A research group sees an opportunity rather than a failure: a new fabrication method appears to create a micro-structure with useful thermal behavior. The prompt species is `OpportunityCuePrompt` rather than anomaly.
+
+Candidate hypotheses include:
+
+- the effect is caused by surface geometry,
+- it is caused by composition gradients,
+- or it is an effect of one measurement regime.
+
+In the trial, smooth and ribbed specimens from each of two batches ran at the same heating power and airflow. In both batches the ribbed specimens ran cooler, on the contact sensor as well as the infrared camera. A larger exposed area could account for that ordering across batches and instruments. A difference between batch averages or a camera-only artefact cannot account for it alone. A composition gradient produced by ribbing is still a rival. The group can compare specimens with the same surface geometry and different measured gradients if distinguishing these explanations serves the next research decision.
+
+#### B.5.2:15.3 - Probe-driven theory repair
+
+A maintenance group models the time needed to process a stream of short and long test jobs. The reported mean rose from 5 to 8 minutes between two periods. In matched trials the short jobs still take 2 minutes and the long jobs 10. Which assumption in a model that treats the mean as a property of the equipment should the group reconsider? This is its `ProbeCuePrompt`.
+
+The reports could cover different shifts, the matched trials could miss a delay in production, or the submitted mix could have changed. Both reports cover the same daily operating hours. Booking notes say long jobs became more frequent. Try that explanation: three long jobs in eight would give a mean of 5 minutes, and six in eight would give 8 while the class times stayed fixed.
+
+The mix can reconcile the two observations and the booking notes support the direction of change. Retain it as the working conjecture. Counts by class and start-to-finish times from the two reporting periods would distinguish that account from a production delay missed by the trials.
+
+### B.5.2:16 - Authoring and Review Guidance
+
+#### B.5.2:16.1 - For abductive-publication authors
+
+For an abductive publication, make the prompt, serious candidates considered, plausibility grounds and outcome recoverable. If a prime hypothesis is warranted, explain its preference, allowed use and interpretable implication, deduction or possible discriminating contrast. Otherwise state the abort, defer or split outcome and its grounds under §14.2. Return to prompt-shaping or lexical repair when the question, scope or intended meanings remain unclear.
+
+#### B.5.2:16.2 - For hypothesis reviewers
+
+Hypothesis reviewers should not ask only whether the chosen hypothesis looks plausible. They should also ask:
+
+- whether the prompt was typed in an admissible way,
+- whether serious alternative explanations were considered and the candidate set and limits of comparison remain recoverable,
+- whether the stated criteria and their grounds support the asserted preference, including any unresolved trade-offs,
+- whether the selected hypothesis has an interpretable implication, deduction or possible discriminating contrast, with the availability and value of any check judged separately,
+- and how the comparison answers the original explanatory question, including the grounds for using a result obtained on a narrower set of cases.
+
+
+#### B.5.2:16.3 - For integrators and assurance leads
+
+Integrators receive a qualified conjecture or the justified abort, defer or split outcome. For a conjecture, preserve its prompt, candidates considered, supports, comparison rationale, fragilities and allowed use. Use B.3.3 only for a receiving assurance question, C.11 for a feasible-action or evidence-acquisition choice, and C.28 for causal support when needed. An unavailable probe can leave the explanation unresolved while an independently warranted bounded service action remains useful; do not turn the conjecture into a mandatory work item.
+
+### B.5.2:17 - Boundaries of abductive use
+
+#### B.5.2:17.3 - Boundary to deduction and evidence
+
+`B.5.2` ends with a qualified prime conjecture or an explicit abort, defer or split outcome. Deduction, evidence acquisition, synthesis, assurance and action choice remain separate questions. Naming their possible contribution states a downstream-use boundary; it does not require a new experiment, guarantee its availability or prevent a present decision already supported on other grounds.
+### B.5.2:End
+
+## B.5.2.0 - Question Form for Entering Abduction (`U.AbductivePrompt`)
+
+> **Type:** Definitional (D)
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative
+
+**Plain-name.** Question form for entering abduction.
+
+**Use this when.** A stabilized cue, opportunity, probe-related observation or anomaly raises an explanatory question for B.5.2. Make the question, its scope and its motivating grounds available to the intended investigator through a permitted channel while rival explanations remain open.
+
+**What goes wrong if missed.** A cue is forced into anomaly form, an opportunity is treated as a hypothesis, or a prompt-like sentence smuggles in the preferred answer before rival hypotheses can be compared.
+
+**What this buys.** A common entry criterion for abduction: prompt species, open question, scope and motivating grounds remain recoverable while candidate explanations stay open.
+
+**Not this pattern when.** When the object is a cue that still needs preservation or stabilization (`A.16.1`), a language-state threshold claim (`C.2.4`, `C.2.5`), a chosen hypothesis (`B.5.2`), or a selector decision about methods, substrates, or portfolios.
+
+### B.5.2.0:0 - Question, account and publication form
+
+`U.AbductivePrompt` is a claim-bearing account of one open explanatory question. It records the question, its scope, prompt species and motivating grounds. It is a same-individual-dependent kind under `U.Episteme`: the account keeps C.2.1 identity, and §4.2.2 supplies its prompt-membership test. It may seed `B.5.2` when those grounds and the applicable language-state thresholds support rival comparison. Expressions of accounts about different questions can follow the same reusable publication form.
+
+### B.5.2.0:1 - Problem frame
+`B.5.2` needs a question account that preserves its motivating grounds, including when they arise from an opportunity or probe rather than an anomaly.
+
+### B.5.2.0:2 - Problem
+If anomaly is the only admissible input, pre-anomaly opportunity cues and route-derived prompt forms are excluded or misrepresented. If anything can enter, abduction loses its typed starting discipline.
+
+### B.5.2.0:3 - Forces
+| Force | Tension |
+|---|---|
+| **Breadth vs discipline** | Admit more than anomaly, but keep a bounded family of admissible prompt species. |
+| **Reuse vs type inflation** | Use one entry form for several prompt species while keeping their questions distinguishable. |
+| **Prompt vs hypothesis** | Keep the initiating prompt distinct from the downstream abductive outcome. |
+
+### B.5.2.0:4 - Solution
+`U.AbductivePrompt` classifies the question accounts used for entry into `B.5.2`. Use `A.16`, `A.16.1` and `B.4.1` when the initiating cue needs preservation, clarification or selection of its next reasoning contribution. Use `A.16.0` only when the cue-to-prompt history needs an explicit trajectory account. Use an existing expression if it makes the question and its grounds recoverable for the receiving inquiry. For a new publication, establish the intended recipients, the evidence they may use and the permitted form of access. Select a reusable form or additional publication faces when that use needs them. Account membership and current entry depend on the content and grounds below.
+
+#### B.5.2.0:4.1 - Starter canonical species and conditional extension species
+- starter canonical species:
+  - `AnomalyStatement`
+  - `ProblemCuePrompt`
+  - `OpportunityCuePrompt`
+  - `ProbeCuePrompt`
+- conditional extension species:
+  - `TaskFamilySpecializationPrompt`
+  - `AdaptationProbePrompt`
+  - `NonHumanUtilityPrompt`
+  - `SubstrateDiversificationPrompt`
+
+##### B.5.2.0:4.1.1 - Specialization-sensitive prompt species
+Use an extension species only when the motivating grounds support one of the bounded task-family, adaptation, utility or substrate questions defined below. Preserve the conditions needed to interpret that question; cue provenance or a trajectory account can carry those grounds.
+
+`TaskFamilySpecializationPrompt` asks what explains a performance difference within the declared task family. `AdaptationProbePrompt` asks which rival explanations predict whether a proposed adaptation can reach the stated threshold. `NonHumanUtilityPrompt` asks what could explain the indicated utility advantage of a low-human-overlap approach. `SubstrateDiversificationPrompt` asks what explains the indicated limitation of the current substrate. For each species, B.5.2 may return a qualified explanatory conjecture or an abort, defer or split result. Preserve its motivating grounds and all conditions needed to interpret the question, including any applicable task-family, utility, threshold or budget conditions.
+
+#### B.5.2.0:4.2 - Core shape
+A conforming abductive prompt makes `promptSpecies`, its explanatory `openQuestion`, `scope` and motivating provenance explicit. The provenance may be carried by `motivatingCueRef`, `witnessRefs` or `routeProvenance`; include the applicable basis even when no routing history exists. A rendering may additionally include `contrastSet` and `GammaTime`.
+
+A prompt is not yet a hypothesis. Prompt admission usually presupposes articulation high enough to publish a stable open question and closure low enough that rival answers remain live; those articulation and closure thresholds remain governed by `C.2.4` and `C.2.5`, typically reached through cue or route provenance from `A.16.1` and `B.4.1`. The published account must satisfy those entry conditions; its layout supplies no additional admission.
+
+##### B.5.2.0:4.2.1 - Identify the explanatory question
+
+Identify the question from what the inquiry asks someone to explain:
+
+- the subject and the fact, contrast or expected effect to be explained;
+- the population, conditions and time horizon in `scope`;
+- the explanatory demand: what remains unknown and what an answer would have to explain.
+
+Resolve the terms against their intended referents and interpretation. These three elements identify the question together. A change of wording, notation or publication preserves it when those elements retain their meaning. Two questions differ when a change in any element changes what an explanation must answer. A list of rival hypotheses helps compare answers; it need not exhaust the possible answers and does not identify the question by itself.
+
+When an observed case motivates the inquiry, recover the explanatory demand from the commission. The reporter of a delay, the service that sets the question and the team that will use the answer may differ. One trace could prompt questions about a delay in one job, the service’s reported delay or a pattern across workloads. When you may choose the scope, vary a condition the trace held fixed. Would an explanation adequate for this trace answer the commissioned question? Use the consequential distinction to bound the prompt. C.39.SA:4 develops this choice when the relevant composition scales or model distinctions are unclear.
+
+Distinguish making an existing condition explicit from changing that condition. Use the earlier expression and its recoverable context to establish which happened. If a table drops an essential condition, first restore the damaged expression. When the earlier question cannot be recovered, leave its continuity unresolved; do not carry an earlier answer across the gap as an answer to the new formulation.
+
+Motivating evidence and `promptSpecies` qualify the entry. Changing them changes the question only when it changes the explanatory demand, subject or relevant scope. A new observation can change the grounds for comparing explanations of the same event. Correcting the reported event can instead remove the reason to seek that explanation or raise a different question. A budget change affects question identity when the question concerns performance under that budget; a change in the resources available to investigate the same event need not do so.
+
+This rule identifies the explanatory content of the question. An occasion on which someone asks it has its occurrence identity.
+
+##### B.5.2.0:4.2.2 - Identify the prompt account and check its use
+
+A prompt account makes claims about one question identified under §4.2.1: what is being asked, its scope, how it arose and the grounds for treating it as open in the stated inquiry. The question is its exact `EntityOfConcern`. C.2.1 identifies that account as one `U.Episteme` through its claim content, the question and the effective `ReferenceScheme`.
+
+Under `FPFCoreReferenceScheme`, that same episteme is a `U.AbductivePrompt` when its content records one recoverable explanatory question, a declared species with the conditions in §4.1, and the scope and motivating provenance in §4.2, while leaving rival answers open. Thus `U.AbductivePrompt(E)` implies `U.Episteme(E)` for the same individual. This is the same-individual-dependent membership rule.
+
+An unfilled layout, an underspecified cue and an account that asserts its preferred answer as settled fail this test for different reasons: no particular account, an unrecoverable question, or an answer-bearing account.
+
+Use §4.2 and §17 to judge whether that account supports entry into B.5.2 now. An account can remain identifiable after its grounds have failed or its question has been answered. Keep it available as the earlier entry and record the warranted continuation; its earlier admission does not authorize a new run without current grounds.
+
+The same question may have several accounts with different claims or effective schemes. Additional evidence changes account identity only when it changes one of C.2.1's identity constituents; adding an evidence relation alone need not do so. Expressions of different accounts can follow the same reusable publication form. E.24.PUB governs the selected account's expression and publication; A.6.3.RT governs a prose-to-table transfer when that representation changes. A note containing several questions may express several prompt accounts in the same document.
+
+When returning to an earlier abductive inquiry, determine what changed and what the receiving work still needs before choosing a continuation:
+
+| Finding | Warranted continuation |
+|---|---|
+| Same question and account; different support or candidate ranking | Reconsider the affected rivals under B.5.2 when further explanatory comparison is needed. |
+| Same question; changed claims in its account | Identify the revised account under C.2.1; reassess current entry if the account will be used in B.5.2. |
+| Changed explanatory demand, subject or relevant scope | State the new question and its relation to the earlier one. If it would replace an assigned question, establish whether the change is authorized or remains a proposal. Check entry grounds for any question taken into B.5.2. |
+| Several distinct questions were bundled | Distinguish their accounts. Use B.5.2's split return when separate explanatory comparisons are needed; continue the needed questions under their entry conditions. |
+| An expression lost a condition needed to recover the question | Restore the expression before reusing the account or its answers. |
+| The initiating ground fails or an adequate answer is already available | Abort or retire the current attempt as appropriate; preserve the earlier account and the reason for stopping. |
+
+#### B.5.2.0:4.3 - Boundary rule
+An account enters B.5.2 only when its question and declared prompt species meet the entry conditions in §4.1–4.2 and §17. For a choice among available probes, actions or specialist options, use C.11. Use C.38 to develop incomplete alternatives for the same intended result, C.11.DUA to examine an unclear evidence demand, and C.19 when the question is policy over a still-live candidate pool. C.18 records generation and comparison results; C.22.1 describes an adaptation signature. Neither performs the missing choice. An explanatory subquestion arising during planning can still enter B.5.2 on its grounds.
+
+### B.5.2.0:5 - Archetypal Grounding
+**Tell.** An anomaly is one prompt species, not the only one.
+
+**Show (System).** A control observation may raise competing explanations of an apparent response improvement without being framed as an anomaly. The abductive result qualifies those explanations; choosing a discriminating probe is a separate C.11 decision.
+
+**Show (Episteme).** Suppose a revised theory appears to account for two previously separate results. An opportunity-style prompt asks what could explain this apparent gain in explanatory reach.
+
+### B.5.2.0:6 - Bias-Annotation
+The pattern admits several prompt species while keeping the explanatory question and its motivating grounds explicit.
+
+### B.5.2.0:7 - Conformance Checklist
+- `CC-B.5.2.0-1` Every `U.AbductivePrompt` **SHALL** declare its prompt species.
+- `CC-B.5.2.0-2` A prompt **SHALL NOT** be confused with a finished hypothesis.
+- `CC-B.5.2.0-3` Cue-derived prompts **SHOULD** preserve route provenance when it exists and contributes to their entry.
+- `CC-B.5.2.0-4` Prompt publication **SHALL** include the explanatory question, its scope and the motivating provenance that make abduction appropriate.
+- `CC-B.5.2.0-5` An account that asserts its answer as settled or suppresses plausible rivals **SHALL NOT** be used as the open prompt for that inquiry.
+- `CC-B.5.2.0-6` When a specialization-sensitive prompt species is used, the prompt account **SHALL** make explicit the declared task family or utility target and the grounds for its explanatory question. Include every threshold, budget or other condition needed to interpret that question or its proposed use, and preserve the cue, witness or route provenance used.
+- `CC-B.5.2.0-7` Before restarting an inquiry, or reusing its prompt after a change in wording, scope or motivating grounds that may affect the question or account, the user **SHALL** apply §4.2.1–4.2.2 to establish the affected continuity and entry conditions. Already established identity and unaffected grounds remain reusable while their basis holds; comparing another rival with an unchanged prompt requires no new continuity assessment.
+
+### B.5.2.0:8 - Common Anti-Patterns and How to Avoid Them
+- **Prompt equals hypothesis.** Keep the prompt distinct from the abductive output.
+- **A choice disguised as abduction.** Recover the explanatory question, if one exists; send the probe, action or acquisition choice to its Method.
+- **Route amnesia.** A cue-derived prompt loses the early route provenance that explains why it entered here.
+
+### B.5.2.0:9 - Consequences
+The benefit is a common entry criterion for cue clarification, abductive comparison and later return to the inquiry. The cost is distinguishing the question from its account when either changes; a new form, file or question identifier is unnecessary when the existing publication makes that distinction recoverable.
+
+### B.5.2.0:10 - Rationale
+A typed prompt lets a preserved cue contribute its explanatory question to `B.5.2` while retaining the grounds that made the question worth asking.
+
+### B.5.2.0:11 - SoTA-Echoing
+An opportunity or a probe-related contrast can raise an explanatory question without being formulated as an anomaly.
+
+As a foundational semantic comparison, Ciardelli, *Why We Need a Question Semantics* (author preprint, 2021; published chapter, 2022), distinguishes an issue from its expression and from the act of asking, and develops resolution conditions for questions. His *Inquisitive Action Logic* (2026) continues to treat questions as semantic content used within a formal system.
+
+Here that distinction supports separating the question from an account about it. The local explanatory-question rule in §4.2.1 is an FPF construction; these sources do not supply its account-membership rule or a universal identity test for explanations. Sources: [chapter record](https://research.unipd.it/handle/11577/3466402), [2026 paper](https://arxiv.org/abs/2606.31866).
+
+### B.5.2.0:12 - Relations
+- Builds on: `C.2.1`, `C.2.2a`, `A.16`, `A.16.1`, `B.4.1`, `C.2.LS`, `C.2.4`, `C.2.5`, `E.24.PUB`, `E.24.UK`.
+- Coordinates with `A.6.3.RT` for representation transfer and `B.5.QD` for developing or changing a question.
+- Coordinates with: `A.16.0`, `A.16.2`, `C.2.6`, `C.2.7`, `B.5.2`, `A.6.P`, `C.16.Q`, `A.6.A`, `F.9.1`.
+- Constrains: admissible prompt entry into abduction.
+### B.5.2.0:13 - Worked Prompt Species
+
+#### B.5.2.0:13.1 - Anomaly statement as canonical prompt
+In a constructed service case, latency rises from 8 ms to 40 ms under the same declared workload. The prompt asks what could explain that contrast, names the service and time window, and cites the measurements. Rival explanations may concern contention or a changed cache path; neither is asserted by publishing the prompt. B.5.2 compares their plausibility and may return a qualified conjecture or defer.
+
+#### B.5.2.0:13.2 - Opportunity-style prompt
+An opportunity cue may raise an explanatory question about an indicated advantage without a failure. For example, an unexpectedly stable response in one operating range invites rival explanations of that stability. Whether to exploit the opportunity is a separate action choice.
+
+#### B.5.2.0:13.3 - Probe-style prompt
+A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? If the question is instead which available probe is cheapest or most discriminating for the purpose, use C.11. The probe choice does not require an abductive prompt merely to acquire that input form.
+
+#### B.5.2.0:13.4 - Specialization-sensitive prompt set
+Use a specialization-sensitive species for its explanatory question in §4.1.1. For example, a measured performance contrast can prompt rival explanations tied to a declared task family and budget. Acquiring a specialist Method or competence bundle instead requires the applicable option or alternative-development decision. Retain task family, threshold, budget and cue provenance in whichever receiving use needs them; prompt publication does not select the acquisition.
+
+#### B.5.2.0:13.5 - Same question, revised account and reused form
+
+Continue the constructed service case in §13.1. The question asks what explains the rise from 8 ms to 40 ms for the named service, workload and time window. A paragraph and a table preserve the same question when both retain that contrast and scope. If the table also preserves the account's claims and effective scheme, C.2.1 identifies the same account; E.24.PUB separately governs its new expression and availability. If the table omits the workload, restore that condition before treating its shortened question as equivalent.
+
+New contention logs can support one rival more strongly while the latency question stays unchanged. An assertion about that new support can belong to a revised account, or to a separate evidence account linked to the unchanged prompt. Determine which content changed.
+
+If corrected measurements establish that latency stayed at 8 ms, the current attempt to explain an actual rise loses its initiating ground. Asking why the monitor reported 40 ms is a different question about the report; its answer need not explain a real slowdown.
+
+For an operator who asked whether the service slowed in that interval, the corrected measurement supplies the answer. For an inquiry into recurring false alarms, determine which other reports the same account could explain and on what grounds. A team commissioned to discover improvements to monitoring may select the discrepancy itself as its next question. If the commissioning service reserved that choice, the team can send it the proposal. The operator can receive the corrected status while confidential traces remain available only to authorized investigators.
+
+The reporting question and a question about an actual slowdown in another service can be expressed in accounts that use the same `AnomalyStatement` layout. Its shared columns do not identify one common question. Record each subject, contrast and scope so that the two accounts and their rivals remain distinguishable; they may occupy two rows of one note. One hypothesis that answers both questions would not make the questions identical.
+
+### B.5.2.0:14 - Prompt package discipline
+
+A prompt becomes reusable in `B.5.2` only when its initiating question is explicit enough to remain stable across downstream hypothesis work.
+
+#### B.5.2.0:14.1 - Minimal prompt package
+
+An abductive prompt should make explicit:
+
+- the **prompt species**,
+- the **open question**,
+- the **motivating provenance used**,
+- the **contrast set**, if one is already visible,
+- the **scope** in which the question is being asked,
+- and the **witnesses or cue grounds** that justify beginning abduction.
+
+This package lets downstream conjectures be assessed against the same identified explanatory question.
+
+For specialization-sensitive prompt species, preserve the declared task family or utility target, the conditions needed for the explanatory question, including any stated threshold or budget, and the motivating provenance used. Preserve alternative prompt shapes when they remain live and matter to entry.
+
+#### B.5.2.0:14.2 - Claims about the question and an asserted answer
+
+A prompt account states what is being asked and why, while leaving the answer open. It may cue one explanation among rivals. If the text instead asserts the answer as settled, it has moved past prompt status and should be treated under `B.5.2` or another governing pattern that carries the asserted answer.
+
+#### B.5.2.0:14.3 - Prompt provenance remains load-bearing
+
+The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If neither makes those grounds available to that investigator, qualify that use.
+
+#### B.5.2.0:14.4 - Check prompt against silent promotion
+An assurance reader should watch for the common mistake where authors silently upgrade a prompt into a hypothesis merely because the prose sounds explanatory. If the text already leans on one preferred answer as settled, either rewrite it back into an open question or explicitly apply the governing pattern that carries the asserted answer.
+
+### B.5.2.0:15 - Species boundary reminders
+
+Use anomaly species for an explanatory question arising from a failure, contradiction or surprising departure from the current model. Use opportunity species for an explanatory question arising from an indicated advantage. Use probe species for rival explanations of an observation or predicted contrast associated with a stated probe.
+
+For the four specialization-sensitive species, use the explanatory questions and conditions in §4.1.1. Questions asking which option to acquire, which probe to perform or which substrate to try follow the choice routes in §4.3.
+
+Name each cue-derived entry as a prompt species, preserving the explanatory question it introduces.
+
+### B.5.2.0:16 - Boundary crossing and invalid drift
+
+Entry into `B.5.2` requires a question explicit enough to compare potential explanations under its scope. An underspecified question needs clarification before that entry. Continue stabilization or routing when needed for the receiving question.
+
+Determine what a missing contrast or witness prevents. If it leaves the explanatory question or other membership conditions unrecoverable, `U.AbductivePrompt` membership is not established. If the account meets those conditions but lacks grounds for entry now, retain the account with that current-use limit under §4.2.2.
+
+A common failure mode is drift from cue -> prompt -> hypothesis without anyone naming the boundary crossings. `B.5.2.0` blocks that drift by keeping the prompt package distinct from both the earlier cue pack and the downstream prime hypothesis.
+
+### B.5.2.0:17 - Scope, rival-set, and comparative-validity discipline
+
+Declare which cases and conditions the explanation has to cover. Choose a tractable subquestion when its answer could settle the inquiry, distinguish live explanations, or establish a premise the inquiry needs. Identify that contribution before sending the subquestion for comparison. If it leaves part of the commission open, return its result with that remaining question. A promising change of subject can be proposed to the person who set a fixed inquiry.
+
+A prompt need not list hypotheses yet. Its explanatory demand and scope must make clear what a candidate explanation would have to explain; any already identified answer types can help clarify that demand.
+
+A prompt may be narrowed to become more discriminating, but the narrowing must not smuggle in the answer it is asking about. Otherwise the prompt ceases to be an initiating question and becomes a disguised conclusion. If its formulation excludes plausible rivals without grounds, repair that restriction; if it asserts an answer as settled, treat the answer-bearing account under its governing pattern.
+
+Prompts may be compared across contexts only when their species, scope, and provenance are explicit. A probe-shaped question and an opportunity-shaped question are not the same kind of abductive entry merely because both invite explanation.
+
+One note may contain a bundle of closely related prompts. If so, the bundle members should be distinguishable and still allow downstream rival comparison without confusion.
+
+An assurance reader can test prompt readiness with three questions:
+
+1. **Is there an open explanatory question?** An asserted answer is no longer a prompt; narrowing the scope must leave the answer open. An action-choice question needs its Method.
+2. **Does the prompt species fit its initiating grounds?** If those grounds are an opportunity or a probe-related contrast, forcing anomaly species misclassifies the question.
+3. **Is the question explicit enough to generate and compare explanations for the needed use?** Check the stated scope against what the recipient asked to understand. For a subquestion, establish what its answer can contribute there. The receiving investigator can generate the rivals in B.5.2.
+### B.5.2.0:End
+
+## B.5.2.1 - Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)
+
+**Normativity:** Normative binding to **B.5.2 Abductive Loop**. The local **NQD-Generate** Method in §4, or an equivalent declared generator, constructs the candidates. **C.18** supplies generation, archive and front records; **C.19** supplies the applicable exploration/exploitation policy.
+
+> **Status:** Stable
+
+**Method and records.** Use A.17/A.18 for Characteristics and A.3.1/A.3.2 for the Method and its description. Distinguish its input and seed conditions, conditions for any actual generation Work, and the generated candidate’s later admission to comparison. C.18 records the identified generator and its results; filling that record performs no generation.
+
+**Terminology discipline.** Use **NQD** consistently (Novelty–Quality–Diversity). Use Surprise and the IlluminationSummary report in comparison only under the declared policy (see §3, §5).
+
+### B.5.2.1:1 - **Problem Frame**
+* **Conceptual binding:** **B.5.2 Abductive Loop** (this pattern specifies the *how* for Steps 2–3).
+* **Characteristics and records:** use **Creativity‑CHR** under **C.17** for the Characteristics in §3, **C.18** for generation/archive/front records and **C.19 E/E-LOG** for EmitterPolicy.
+* **Reading the result (informative).** For an existing front, recover the characteristics actually measured, how they were measured and which ones governed admission and dominance. When designing an exploration, choose the measures of quality, novelty and diversity needed for its intended use. Give the search executor the distinctions, operators and conditions needed to generate and assess candidates. For a commissioned run, identify the generated candidates that were assessed and eligible. Return their **front under the declared DominanceSet**, together with any exploration archive required by the policy or commission.
+* **Further work:** generated hypotheses may contribute to **B.4 Canonical Evolution Loop** when adaptation is needed. **B.5 Canonical Reasoning Cycle** selects the reasoning contribution needed by the question.
+* **Who decides.** Attribute each choice to its `DecisionSubject` at the `DecisionSubjectGranularity` that applies. A committee or service may make one choice under its decision rule. If the outcome requires several independent decisions, establish who holds each and how they combine. A chooser may select a combination of candidates or actions when the options and their joint constraints permit it. The **Context** supplies the measurement spaces and admissible policies that frame the comparison.
+
+### B.5.2.1:2 - Intent & Problem
+
+**Intent.** Use this pattern when an explanatory question needs instrumented exploration of candidate quality and variety, or an appraisal of its results. For an appraisal, use an available candidate package when its population, criteria and evidence cover the question. When new generation is needed or a fresh run is commissioned, use NQD-Generate or a declared equivalent under the applicable exploration policy. Use B.5.2 directly when ordinary generation and plausibility comparison suffice.
+
+**Problem.** Candidate generation can produce too little variety to expose meaningful rivals, or candidates without interpretable implications. **B.5.2** addresses these failures; this method makes candidate construction and comparison explicit through declared operations and Characteristics.
+
+### B.5.2.1:3 - The **Creativity‑CHR**
+
+The NQD Characteristics used here are defined by **C.17** and **A.18**:
+
+- **`Novelty@context`** (C.17 §4.1);
+- **`ΔDiversity_P`** (marginal; C.17 §5.1);
+- **`Q` components** (per A.18).
+
+Surprise is an optional coordinate; IlluminationSummary is a retained-set telemetry report under C.17. Use either in comparison only when the C.19 policy names that use and its constituted basis; promotion into dominance requires an explicit policy.
+**`Use‑Value`** (*alias:* `ValueGain`) is **informative for decision lenses** (Decsn‑CAL) and **MUST NOT** enter NQD dominance by default (see C.17 §4.2).
+
+For each coordinate used, declare its bearer, Characteristic, Scale, polarity, admissible operations, scope, window and evidence basis under C.17. Cite a constituted C.16 measurement result when the coordinate was measured, or a C.2.1 ascription under its declared rule. Candidate must-constraint eligibility and the conditions for performing generation are separate questions.
+
+> **Lexical discipline.** The items above are **Characteristics** in the sense of **A.17/A.18**; avoid reserved names such as “validity” or “operation.”
+> **Comparison basis.** Compare each Q coordinate under its declared Scale, polarity and admissible order. Different units across coordinates do not by themselves require normalization for componentwise Pareto comparison. If the chosen comparator requires a transformation, declare it and preserve the order distinctions on which dominance depends (see CC-B.5.2.1-6).
+> **D and I.** For an addition, `D = ΔDiversity_P(h | R)`, where `R` is the retained set against which that addition is assessed. The pool of hypotheses being considered may include candidates outside `R`. This addition score is outside primary dominance unless explicitly promoted. IlluminationSummary reports the retained set; it is not a per-hypothesis primitive coordinate. A C.19 policy may name a tie-break or promoted use with the corresponding report and basis.
+> **Measurement invariants.** The grids, distances and transforms used by the run MUST be declared, versioned and cited in provenance.
+
+### B.5.2.1:4 - Solution — **NQD-Generate and its C.18 records**
+
+**Method name (Plain/Unified Tech).** *NQD‑Generate* — a **U.Method** that, given (i) a **HypothesisSpace** and (ii) a **CharacteristicSpace** with a **CoverageGrid**, returns a *finite* candidate package: a **front over the eligible candidates assessed in the run** under the declared `DominanceSet`, with any archive or tie-break telemetry required by the active policy or receiving use.
+
+**Minimal signature.**
+
+* **Inputs (declared in MethodDescription):**
+ `HypothesisSpace`, `CharacteristicSpace`, `Seeds?`, `Budget (time/compute)`, `EmitterPolicy` (**E/E-LOG policy id**), `QualityMeasures (Q components)`, `NoveltyMetric?` (required when generation, comparison or retention uses novelty), `CoverageGrid/Granularity`, `CellCapacity K? (default=1)`, `EpsilonDominance ε? (default=0)`, `TieBreakPolicy? (S/I)`, `DedupThreshold?`, `Policy(TimeWindow)`, `DeterminismSeed?`
+
+* **Outputs:**
+  CandidateSet = {h_i: (desc_i, Q_i, N_i?, D_i?:=ΔDiversity_P(h_i | R_i), S_i?, UseValue_i?), genealogy_i?, provenance_i (including **policyId** from E/E-LOG and, when a DHC coordinate is consumed, **DHCMethodRef.edition** and the other active fields of C.21's `DHCReplayBasis`)} where `Q_i` is a vector and `provenance_i` captures generator settings and evaluation sources.
+
+The coordinate entries cite the constituted results used. For an addition score, identify the retained baseline `R_i` for that candidate and decision. Competing additions to one starting archive can share a baseline. A later admission in a sequence may be assessed against a changed archive. When illumination is reported, carry IlluminationSummary separately as a report about its declared retained set. Unused optional readings need not be produced. If Use-Value is present, identify its objective or acceptance criterion and scope. For a gain claim, also identify the baseline and comparison or counterfactual Method; for a predicted reading, identify the model edition and assumptions under C.17.
+
+`N`, `D`, `S`, and `I` are archive, tie-break, telemetry, or policy-promoted signals by default; only the declared `DominanceSet` enters the front. `Use-Value` is decision-side/supporting unless the Context declares it inside the active `Q` tuple / `DominanceSet`; when it is only recorded as a side measure, keep it outside dominance.
+
+**Choosing the spaces for the commission.** A comparison of supplied hypotheses on agreed coordinates can use those inputs directly. If you are asked to design the search, begin with the contrast to be explained. Follow how it could arise, for example within one component, through an interaction, or in the work that produced the observation. Choose operators that can express the resulting alternatives. Could two permissible candidates receive the same proposed scores while explaining different observations or implying different answers to a question the recipient must settle? Preserve the relevant prediction or mechanism in the candidate account. Add a descriptor or comparison coordinate when the archive or the ordering must use the distinction.
+
+**Strategy (notation‑neutral).**
+
+1. **Seeding and constructors.** Declare the explanatory question, hypothesis space and permitted variation operators in the MethodDescription. Initialize with admissible seeds: known explanations, random draws under that grammar or prior hypothesis-bearing epistemes with their grounds and limits. Name how an operator constructs a changed explanatory claim, for example by replacing a proposed mechanism or combining two mechanisms under a stated interaction assumption. When there are no seeds, use the declared finite enumeration or sampling rule.
+2. **Construct and assess.** Apply the selected variation operators to the seeds or retained candidates within the budget; record each resulting hypothesis and its parent/operator provenance. Then test candidate must-constraints for comparison and evaluate each required Q component. Keep an excluded candidate and its reason distinguishable from a candidate not yet generated. Maintain up to K retained entries per declared cell; obtain only the N, ΔDiversity_P and Surprise readings used under C.17, and any required retained-set illumination report. If a full cell would displace an incumbent, evaluate the archive with the proposed replacement when the question concerns its resulting coverage or dispersion. The admission rule itself may use another criterion, such as the performance of the two candidates in that cell. Apply the declared deduplication rule to the return for which it is valid. Keep distinct candidate identities or a way to recover them when the commission asks for every qualifying candidate. A common cell alone establishes only agreement on the cell descriptors.
+3. **Budget‑bounded loop.** Iterate until the budget or declared coverage-convergence condition is reached, or the applicable C.19 policy ends active exploration; report the front over the eligible comparison population under the declared `DominanceSet` and any applicable ε policy. To extend the front beyond that population, account for the remaining eligible possibilities under C.18:4.4. When the Context consumes the ordinary default, that means the declared `Q` components under `DefaultId.DominanceRegime`. Keep `N`, `D=ΔDiversity_P`, `Surprise`, and `IlluminationSummary` as archive/tie-break/telemetry signals unless one Context policy explicitly promotes one of them into dominance and records the policy id. `Use-Value` enters dominance only when the Context declares it inside the active `Q` tuple; otherwise it may appear as one decision-side/supporting side note.
+4. **Traceability.** Keep the generator settings, grids/metrics versions, seeds, policy, `TimeWindow`, filled cells and each exclusion’s reason recoverable in the generation and comparison account. Use C.18 for the archive and front returns. State how the final set was produced, including `ε`, `K` and deduplication. Keep any decision rationale required by the use in that account; reuse an adequate account.
+5. **Algorithmic freedom (informative).** Implementations MAY use MAP‑Elites/illumination, novelty search with local competition, Bayesian/surrogate‑assisted search, or deterministic enumerations; a tolerance that defines dominance belongs to the stated comparator. When ε or a knee-point rule is used only to thin an already computed front, preserve that front and identify the thinned return separately. For a promised approximation, establish the stated error guarantee over its domain. A coverage guarantee, for example, needs an attainable representative within the promised tolerance for every outcome it covers.
+
+### B.5.2.1:5 - Implementation & Binding into **B.5.2** (two injection points)
+
+**Step 2 — Generate candidates.**
+**Before generation.** Establish the Method’s applicable input/seed conditions. For actual generation Work, satisfy its independently applicable authority, assignment, scope, window, budget and permission conditions, including USM coverage and an enactable RSG state when the governing use requires them. A theoretical candidate comparison does not acquire a fictional performer or permission gate. A generated candidate’s ConstraintFit is assessed after construction and controls its admission to the specified comparison.
+
+For a generation task, use NQD-Generate or a declared equivalent. A service can run the generator and a different team can assess the resulting candidates. To assess an existing package, recover the population, measurements and provenance needed for that comparison. A fresh run remains due when separately commissioned. Attribute generation and assessment to the contributors whose work supports each claim. Report diversity within the declared reading. An assurance claim needs its own grounds.
+
+**Step 3 — Plausibility filters.** Compare the candidates whose predictions or mechanisms could answer the explanatory question. A candidate dominated on the chosen coordinates can predict an observation the front leaves unexplained. Restrict this comparison to the front when the exclusions preserve the answers needed here. Apply B.5.2’s plausibility criteria:
+
+* **Falsifiability / probeability** → require an interpretable implication or possible discriminating contrast under B.5.2. Keep a meaningful conjecture distinguishable from the present availability or worth of its check.
+* **Explanatory power** → prioritize candidates whose *Q-improvements* and attached rationales address the stated explanatory question.
+
+Apply B.5.2 to return a qualified prime conjecture when its comparison warrants one, or an explicit abort, defer or split result. Deduction, evidence acquisition and action choice remain separate questions.
+
+For the primary dominance test, identify the eligible assessed candidates and compute their front under the declared `DominanceSet` and applicable tolerance. When the Context consumes the ordinary default, that means the declared `Q` components. For tie-breaking, use only the constituted Novelty, ΔDiversity_P, Surprise or IlluminationSummary results named by the active C.19 policy. Optional archive or telemetry readings retain their declared use; promotion into dominance requires an explicit policy. `Use-Value` remains non-dominant unless the active `Q` tuple includes it.
+
+**Fallback when no narrower local policy is specified**
+> Use the ordinary default `DefaultId.DominanceRegime` from `G.Core/G.5` together with the active `C.19` policy-side defaults; in ordinary Q-front use this means the declared `Q` components, with `ConstraintFit=pass` as the **candidate admission condition for that front**, assessed after generation.
+> **Tie-breakers:** use only the constituted `Novelty@context`, `ΔDiversity_P` or `Surprise` results named by the active C.19 policy. `IlluminationSummary` remains report-only unless that policy names a tie-break or promoted use. Unused optional readings need not be produced.
+> **Archive:** `K=1`, `ε=0`, deduplication in `CharacteristicSpace`.
+> **Policy family:** one uncertainty-aware explore policy family with one declared regime key; `UCB`-class with moderate temperature and `explore_share ≈ 0.3–0.5` is one didactic starter profile, not the semantic default family.
+> **Provenance (minimum):** record `DescriptorMapRef.edition`, `EmitterPolicyRef`, `TimeWindow`, and the seeds used; include `DistanceDefRef.edition` when the run uses a distance definition.
+
+**Scope of the coordinate claims.** Record the **BoundedContext** and **TimeWindow** that qualify each coordinate result.
+
+**`Surprise`: scope and default role.**
+Use `Surprise` as a secondary tie-break only when the active C.19 policy names that use, among candidates otherwise Pareto-equivalent on the declared primary characteristics. A policy may explicitly promote `Surprise` into dominance with its constituted basis. If the policy does not use `Surprise`, omit that reading.
+
+#### B.5.2.1:5.1 - Distinguish the returned results
+
+Identify the population used for the front, the coordinates in the `DominanceSet` and the distinct answers the commission requires. Preserve its computed front before thinning. Report retained candidates under their archive policy when an archive is due (CC‑B.5.2.1‑4a). A shortlist answers a subsequent selection question. A budget stop records the end of the run. For a report on niches actually tested, include the applicable tests, including tests whose candidates were discarded. For an exact front over the full hypothesis space, establish how the rest of that space is covered.
+
+### B.5.2.1:6 - Conformance Checklist (normative)
+
+
+**CC‑B.5.2.1‑1 (CHR discipline).** If this pattern is applied in a Context, that Context **SHALL** declare the Creativity‑CHR **Characteristics** used by the generation and comparison with **A.18**‑style templates (type, unit/range, polarity).
+
+**CC‑B.5.2.1‑2 (Instrumented generation).** When Step 2 calls for new generation, the performer **SHALL** invoke *NQD‑Generate* or use a Context-specific generator justified as equivalent for the required measurable Characteristics. A matching existing package may supply a commission to assess the returned candidates. A commission to perform a new run requires that execution.
+
+**CC-B.5.2.1-3 (Diversity coupling).** An addition score `D` SHALL identify the candidate and retained baseline to which its `ΔDiversity_P` applies, with the common measurement basis required by C.17:5.1. For the score used in a past decision, recover the baseline used then. For a claim about the net change from several admissions or a replacement, account for the resulting membership on both sides of that comparison.
+
+**CC-B.5.2.1-Eligibility.** The MethodDescription SHALL state applicable input/seed conditions. Any actual generation Work SHALL meet its independently governed authority, assignment, scope/window and permission conditions. Assess each generated candidate’s must-constraints before admitting it to the comparison/front that consumes ConstraintFit; a result about that candidate SHALL NOT be a precondition for creating it. Preserve exclusions and their reasons.
+
+**CC‑B.5.2.1‑4 (Non‑dominated candidate front).** The *CandidateSet* **MUST** include the front for the identified eligible comparison population under the declared `DominanceSet`. A claim of completeness for a wider domain SHALL account for that domain at the requested distinction between candidate identities and objective values (C.18:4.4). If the Context consumes the ordinary default, cite that consumed `DefaultId.DominanceRegime` rather than restating one local default doctrine. Every exclusion SHALL retain its reason.
+
+For a dominance exclusion, identify the eligible rival and decisive coordinates when known. An argument showing that every jointly admissible account contains a dominating rival also suffices, even if the rival changes between accounts. Cite the rule for deduplication, archive retention or thinning when used. Preserve the complete computed front for its stated population before thinning and label the thinned result separately.
+
+`N`, `D=ΔDiversity_P`, `Surprise`, `IlluminationSummary`, and similar signals enter dominance only under an explicit recorded promotion policy; otherwise they remain archive, tie-break, or telemetry signals.
+
+**CC‑B.5.2.1‑4a (Archive companion when retained exploration is in scope).** If the active policy depends on retained exploration, stepping-stone retention, or open-ended search, the emitted candidate package **MUST** include the corresponding `ExplorationArchive`. Supply the archive when the commission calls for it. Where the commission permits a run without an archive and the policy allows that mode, cite the policy id for the choice.
+
+**CC-B5.2.1-5 (Hypothesis-led testing).** Before claiming empirical corroboration, the practitioner SHALL derive the consequences needed to interpret the test and retain how the tested hypothesis was obtained. Generation SHALL NOT assign an assurance level, require a new experiment or prescribe the next reasoning contribution independently of the receiving question.
+
+**CC-B.5.2.1-6 (Coordinate comparability).** Dominance SHALL use compatible readings on each declared coordinate and its polarity. Any required transformation SHALL be explicit and preserve the comparator's relevant order distinctions; heterogeneous units across different coordinates alone SHALL NOT trigger mandatory normalization.
+
+**CC‑B.5.2.1‑7 (Use‑Value separation).** If Use‑Value (C.17 §4.2) is recorded outside the active `DominanceSet`, it SHALL remain outside Assurance scores and MAY inform decision lenses (Decsn‑CAL). If the Context places `Use-Value` inside the active `Q` tuple, record that declaration together with its objective id / acceptanceSpec. Do not alter **R/G** semantics based on side-measure Use‑Value. (see **C.17 §4.2** for `Use-Value` and `ValueGain` definitions)
+
+**CC‑B.5.2.1‑8 (Provenance).** Each `h_i` in the *CandidateSet* **MUST** reference its `provenance_i` sufficient to reproduce scores given the same `Policy(TimeWindow)`, score/metric versions, and `DeterminismSeed?`.
+
+**CC‑B.5.2.1‑9 (Secondary metrics).** **I (illumination)** and **S (surprise)** SHALL be used only for tie‑breaking/reporting unless explicitly promoted by policy; the **primary dominance test uses the declared `DominanceSet`**, which under the ordinary default means the context-declared `Q` components.
+
+**CC‑B.5.2.1‑10 (Cell capacity & ε).** If `K>1` or `ε>0` are used, the values MUST be declared and recorded in provenance; any thinning after recording the front SHALL be documented in the generation and comparison account.
+
+**CC-B.5.2.1-11 (Dominance set).** If the Context consumes the ordinary default `DefaultId.DominanceRegime`, the active dominance set **SHALL be the declared `Q` components** and provenance **SHALL** cite that consumed default plus the active C.19 policy or lens id. Any `Novelty@context` or `ΔDiversity_P` tie-break SHALL be named by that policy and use a constituted result on a compatible basis; an unused optional reading need not be produced. Promotion into dominance SHALL be explicit and recorded with the policy id.
+
+### B.5.2.1:7 - Effort and first use
+
+**Preparing or using a search.**
+
+* *Added steps:* selecting descriptor **Characteristics** and granularity; reading the returned front. Use the front for the requested coordinate comparison. For an explanatory question, include any candidate whose specific prediction or mechanism could change the answer.
+* *Mitigations:* a compact comparison note or table can suffice. Keep the required coordinate meanings and provenance available, and reuse applicable Context grids and metrics.
+* *First use.* Recover what the recipient wants compared and which choices are yours. For a returned search, inspect the front over its assessed population and any required archive under the applicable policy. For a new search, use agreed inputs or construct the required spaces and characteristics under §4, declare the generator, policy, budget and stopping condition. A design is usable when its executor can perform the search and interpret what its results would establish. When execution is commissioned, run it and return the results obtained. Apply B.5.2’s plausibility criteria when the work calls for an explanatory judgement.
+
+### B.5.2.1:8 - Placement in the Reasoning Cycle (ADI)
+
+This pattern structures candidate hypothesis exploration within B.5.2. A receiving use determines whether deduction, evidence acquisition, assurance or action choice is needed next. Actual development transitions meet B.5.1's project and domain conditions; a conjecture does not itself make that transition.
+
+### B.5.2.1:9 - Context‑Level KPIs (optional, informative)
+
+Practitioners may monitor these indicators to improve practice; they do not serve as admission conditions:
+
+1. **Profile-specific assurance progression (optional).** When a receiving domain uses an assurance-level profile, report the fraction of cycles whose candidate meets a named level under that profile within the policy window. Name the claim, use and satisfying evidence; omit this KPI when no such profile is used.
+2. **Frontier‑Hit Rate (FHR).** % of cycles where the chosen candidate lies on the **Pareto front** of the eligible population compared at selection time under the declared `DominanceSet`; track novelty/diversity contribution separately as archive, tie-break, or policy-promoted evidence.
+3. **Coverage Gain (ΔI, report).** Change in the illumination summary of the retained archive over a cycle, measured with its stated descriptor grid and occupancy rule.
+4. **Exploration Cost Ratio (ECR).** Under one resource metric, divide generation cost by positive downstream analysis or evidence-acquisition cost savings relative to a stated comparison baseline. State whether the savings are measured or estimated and identify the comparison or estimation Method. If positive savings are not established, report the costs and the supported saving result or unresolved saving claim separately.
+5. **Refutation Learning Yield (RLY).** Among *refuted* candidates, report the percentage that added new coverage or contributed a specified increase in Surprise. For the Surprise branch, identify the constituted result and its baseline or reference set, and use a declared comparison rule on a compatible basis to determine whether the candidate counts.
+
+### B.5.2.1:10 - Worked micro-example: explanatory rivals and a separate next action
+
+**Question and case facts.** In a constructed service case, O1 is a latency rise above eight concurrent requests, O2 an increase in blocked threads, O3 a higher cache-miss rate, and O4 normal latency in a serial replay. The question is what explains this contrast. These are stipulated teaching inputs, not empirical results about a real service.
+
+**Construction.** Declare hypothesis grammar v1 with three mechanism flags: lock contention, cache churn and scheduler stalls. The seeds are A, a lock-contention explanation, and B, a cache-churn explanation. NQD-Generate enumerates two declared variations: combine A with B to construct C, an interacting lock/cache explanation; replace A’s mechanism with scheduler stalls to construct D. The finite budget is four hypotheses including the seeds. Provenance records each seed, constructor and resulting claim. The comparison’s must-constraints are that a candidate addresses these service observations using the declared mechanism grammar and makes a discriminating prediction. All four pass after construction.
+
+**Coordinates and comparison.** Q has two ordered count Scales: predicted observations among O1–O4, maximized, and auxiliary assumptions not established by the case facts, minimized. Prediction coverage is calculated under each candidate’s stated auxiliary assumptions; it is not independent confirmation.
+
+A predicts O1/O2/O4 with one unverified lock-scope assumption. The seed cache model B predicts O1/O3 from the stipulated inputs with no additional assumption. C predicts all four using the lock-scope and lock/cache-coupling assumptions. D predicts O1/O4 using unverified scheduler-threshold and recovery assumptions. Their complete comparison is:
+
+| Hypothesis | Descriptor (lock, cache, scheduler) | Predicted observations ↑ | Unverified auxiliaries ↓ | Novelty | Front result |
+| --- | --- | ---: | ---: | ---: | --- |
+| A: lock contention | (1,0,0) | 3 | 1 | 0 | retained |
+| B: cache churn | (0,1,0) | 2 | 0 | 2 | retained |
+| C: interacting lock/cache | (1,1,0) | 4 | 2 | 1 | retained |
+| D: scheduler stalls | (0,0,1) | 2 | 2 | 2 | dominated by A, B and C |
+
+The declared DominanceSet is exactly the two Q coordinates, with ε=0. Novelty is Hamming distance on the three Boolean flags to the preceding archive containing A only; it is an integer count from 0 to 3 and stays outside dominance. The descriptor grid has one cell per flag tuple, K=1. Exact duplicate claims are removed; none of these four is a duplicate.
+
+D’s scheduler cell is retained under the stated stepping-stone policy even though D is dominated. No D, Surprise or IlluminationSummary reading is needed in this example.
+
+Of the four eligible hypotheses assessed here, A, B and C form the complete front. Each trades prediction coverage against auxiliary assumptions. C.18 records that front separately from the retained archive {A,B,C,D}, and its generation record names this NQD-Generate procedure and the seed/operator provenance. No front thinning is applied. A reviewer can reconstruct this front from the four supplied rows. A request to repeat the enumeration also requires another execution under the requested conditions.
+
+To see what these two counts preserve, consider a possible rival predicting O1, O3 and O4 with one unverified assumption. Its Q vector would equal A's. The coordinates suffice to locate that vector in the stated ordering. A recipient asking about blocked threads in O2 needs to know which observations each candidate explains. Preserve the prediction for O2 and the proposed mechanism for that comparison. This hypothetical rival tests the choice of coordinates and contributes no new assessed candidate to the four-hypothesis run.
+
+**Qualified abductive result.** For a bounded answer to why the blocked threads in O2 occur, B.5.2 compares candidates that explain O2 with at most one unverified auxiliary assumption. A meets that stated plausibility criterion; C needs two, while B and D leave O2 unexplained. A is the qualified prime conjecture, conditional on the lock-scope assumption. A leaves O3 open. Return to the original question about all four observations. Among the candidates compared, C accounts for all four on two unverified assumptions. The one-assumption limit used for the O2 enquiry does not eliminate C as an explanation of the full contrast. Check the assumptions or establish another ground for preferring an explanation at that scope. Evidence that the blocked threads never wait on the proposed lock would defeat A’s explanation of O2. Generation and the coordinate counts supply no assurance level or empirical corroboration.
+
+**Next-use choice.** The separate C.11 question is which available diagnostic action fits a one-hour budget. Reading the existing lock traces takes one hour and addresses A’s open assumption; the combined intervention needed for C takes three hours. Under the declared criterion of addressing the blocked-thread question within that budget, choose the trace reading and decline C’s intervention for this action. C remains a front member and D remains an archive stepping stone. This choice authorizes no performance beyond its independently applicable permission conditions.
+
+### B.5.2.1:10a - Trade‑offs & mitigations
+
+* **Cognitive effort.** Interpreting Pareto sets and coverage maps adds overhead. Use the compact comparison view in §7 with its coordinate meanings and provenance.
+* **Locality.** Reuse novelty/diversity readings only where their declared comparison basis and supported use remain applicable. If a change affects that basis, obtain the needed new reading or establish a suitable mapping and its loss boundary.
+* **Metric gaming & collinearity.** Check whether using correlated Novelty and Surprise readings changes the intended comparison or pool treatment. Preserve both when their distinct meanings matter; revise an unsuitable joint-use rule through the declared policy and record the rationale.
+
+### B.5.2.1:11 - Related Patterns
+
+* **Extends:** **B.5.2 Abductive Loop** (Step 2/3 operationalization).
+* **Driven by / feeds:** **B.5 Canonical Reasoning Cycle**, **B.4 Evolution Loop** (Observe/Refine).
+* **Uses:** **A.17/A.18** for characteristic discipline and **B.5** for choosing reasoning contributions. **May** refer to Context‑specific MAP‑Elites/novelty‑search implementations in the MethodDescription. C.17 (Use‑Value / ValueGain, normative definition).
+
+### B.5.2.1:End
+
+---
+
+## B.5.3 - Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)
+
+> **Status:** Stable
+
+### B.5.3:1 - **Problem Frame**
+
+Working domains use their vocabulary, while an FPF claim must preserve the kind and relations its meaning requires. A thermodynamicist uses terms such as "system", "macrostate", "control volume" and "free energy".
+
+The problem starts when the familiar word substitutes for identifying what the local claim denotes or asserts. The same expression can require different FPF interpretations in different claims.
+
+### B.5.3:2 - **Problem**
+
+How can FPF let project teams keep domain vocabulary while preserving the FPF ontology? A dictionary-style alias is too weak because it only says that two labels are being associated. It does not determine what the local claim asserts or which FPF kind or relation that claim needs.
+
+### B.5.3:3 - **Forces**
+
+| Force | Tension |
+| :--- | :--- |
+| **Domain fluency vs. ontological parsimony** | Teams need familiar words, but FPF must not grow a new root kind whenever a local term appears. |
+| **Same word vs. different claim** | The same expression can make different local claims in different sources or schemes and can point to different FPF values. Spelling alone decides none of them. |
+| **Meaning recovery vs. role overuse** | Some domain uses concern a system-role kind or assignment; many concern another value or relation. Recover the claim before choosing the terminology. |
+| **Small result vs. hidden ontology** | The result should be as small as the use permits, yet expose any kind, relation, loss, and return condition instead of hiding them behind a synonym. |
+
+### B.5.3:4 - **Solution**
+
+Use this interpretation move when domain vocabulary leaves the FPF claim unclear.
+
+1. Start from the expression, source, edition, and relevant passage. Use F.0.1 to recover the source-local claim. Recover an F.17 cell and test its basis relation when the FPF claim needs them, including when an F.9 Bridge is claimed. Add a durable term row only when the receiving use needs that packaging under F.17.
+2. Ask which FPF value or relation the claim needs, then use the pattern that defines or constrains it. For example, the answer may concern a System, characteristic, Method, Work occurrence, episteme, system-role assignment, or evidence-use relation.
+3. Use C.3 when the claim needs a kind: recover its candidate domain and membership distinction. Use E.24.UK when another durable public FPF U-kind is proposed.
+4. If the recovered source-local claim answers the question, return it and stop. If a receiving use must relate two distinct local-sense claims, use F.9 to test whether a Bridge between their F.17 cells obtains. Shared spelling alone proves no such relation.
+5. For an F.9 bounded-use claim, state the proposed use, direction, correspondence rule, loss tolerance, and whether the claim is affirmative or negative. Evidence reliance requires the A.10 path, obtaining relations, and local RelianceDisposition for that use under F.9:4.2; apply B.3 when a named assurance claim is current. State other applicability or reopen conditions when they qualify the use. The semantic relation alone neither authorizes nor performs the use.
+6. When *role* wording is material, use E.10.ROLE and A.2 to distinguish a local system-role kind, classification, assignment, participation, responsibility, or ordinary language before making the claim.
+
+The result can be one sentence. Use a note, row, or card only when a later reader or tool needs durable packaging. The package describes the result; it does not create the FPF value, local meaning, relation, or permitted use.
+
+An alias says only that `L` is another name for `V`. A B.5.3 move instead says what the source means here, which FPF value the FPF claim uses, whether any relation obtains, and what the named receiving use may rely on. Thus a component called "sensor" may lead to a System claim, measurement-capability claim, publication claim, or system-role-assignment claim; the expression alone chooses none of them.
+
+### B.5.3:5 - **Archetypal Grounding**
+
+An engine report uses “system” for the working gas. The equipment register uses it for the engine. Which energy transfers belong in the engineer’s balance? First recover the boundary used in the source.
+
+* During a closed-valve part of the cycle a fixed mass of gas expands against the piston. For a balance on that gas, work done on the piston crosses the system boundary. For a balance on gas and piston together, the same exchange is internal. Use the boundary of the subject whose energy change the engineer needs.
+* "Macrostate" makes a source-local claim about a state description or characteristic bundle over, for example, pressure, volume, temperature, and particle amount. State the scheme and units; recover an F.17 cell and its basis relation when the receiving claim needs them, and add a durable term row only when reuse needs one.
+* In [Reynolds and Colonna's control-volume formulation](https://www.cambridge.org/core/books/abs/thermodynamics/control-volume-energy-analysis/420AFDFE9F5A1CA8ACE69378F42A4F2A), "control volume" denotes a selected region of space. Identify its boundary and the matter and energy transfers across it considered by the model. An engineer could say, “If we choose the outer surface of this casing as part of our control-volume boundary, heat leaving through that surface counts as an outward transfer in our energy balance.”
+
+
+Physical-system claims in this example use `A.1` for system identity. `A.14` distinguishes the part and whole relations claimed; `A.22` defines how to identify a selected organization of established constituents and direct relations. `A.3.4` identifies an actual bounded change when one is claimed. Use `B.1.6` for any work-resource aggregation needed here and `C.16` for measured characteristics.
+
+The control-volume boundary and exchange claims require the thermodynamic rule. If that rule is unavailable, retain the local description and name the missing rule rather than asserting the relation.
+
+
+What this achieves:
+
+* Domain constraints become reviewable without turning every domain word into a root kind.
+* Verification can use the pattern that defines or constrains the recovered value: boundary discipline for a control volume, characteristic-space discipline for state variables, system-role-assignment discipline when an assignment is claimed, and publication-use or evidence-use discipline for reports and dashboards.
+* The heat engine remains the same System across the accounts that discuss it. Any F.9 relation states how two distinct local meanings correspond; the named receiving-use claim states which losses block that use.
+
+The same expression can be reused in an architecture view, a requirements document, and a simulation model only after each local claim identifies its value. If the claims use distinct local meanings, test any required F.9 relation and its receiving use separately.
+
+**Conformance Checklist**
+
+* **CC-B5.3.1 (Recover the FPF value used by the claim):** The result names the FPF value or relation used by the claim before treating a preferred expression as reusable.
+* **CC-B5.3.2 (No kindhood by spelling):** A local expression, dotted name, table row, or diagram label does not become a U-kind. Recover a needed kind's candidate domain and membership distinction under C.3; use E.24.UK for another durable public FPF U-kind.
+* **CC-B5.3.3 (Role boundary):** When *role* wording changes the claim, E.10.ROLE first recovers whether it means a local system-role kind, classification, assignment, participation, responsibility, or ordinary language. Each resulting claim then uses its FPF pattern.
+* **CC-B5.3.4 (Relation and use boundary):** Claim an F.9 Bridge only when its endpoint cells and predicate make it obtain. Judge the named use separately under F.9:4.2, retaining its direction, correspondence rule, loss tolerance, polarity, and any required same-use reliance or assurance result. State other applicability and return conditions when they qualify the use; shared spelling proves none of them.
+* **CC-B5.3.5 (Description boundary):** When the claim depends on distinguishing the described entity, description episteme, publication form, or carrier, use the description or publication pattern to recover that distinction.
+
+**Common Anti-Patterns and How to Avoid Them**
+
+| Anti-Pattern | What it looks like | Better FPF move |
+| :--- | :--- | :--- |
+| **Subtype explosion** | Every domain expression becomes a new root kind. | Keep the source-local wording when it suffices. Use C.3 for a needed kind and E.24.UK for a proposed durable public FPF U-kind. |
+| **Magic synonym** | A table says "sensor = component" and is treated as identity or permission. | Recover each local claim and the FPF value used. If two distinct cells must be related, test the F.9 relation and judge the named use separately. |
+| **Role-for-everything** | Evidence, status, local meaning, responsibility, and document use are all called roles. | Apply E.10.ROLE, then name the value or relation and use the pattern that defines or constrains it. A local system-role kind or assignment is only one possible result. |
+| **Description collapse** | A diagram label is treated as the entity, interface, or method. | Keep entity, description episteme, conventions for reading the representation, and publication form distinct. |
+
+### B.5.3:6 - **Consequences**
+
+| Benefits | Trade-offs / Mitigations |
+| :--- | :--- |
+| **Domain language stays usable:** Experts keep familiar words without forcing every word into the kernel. | **Recovery overhead:** A load-bearing expression needs its source-local claim and FPF value. Keep the returned explanation short; recover F.17 cells and their basis relations for claims that need them, including F.9 Bridges, and add durable rows only when reuse needs them. |
+| **Kind claims have grounds:** A kind's candidate domain and membership distinction are recovered under C.3; another durable public FPF U-kind requires E.24.UK admission. | **Modeling choices:** The bridge may reveal that one local word hides several FPF values. Split them before they drive work. |
+| **Cross-document clarity:** Accounts can be compared while keeping their represented values and uses distinct. | **Need for a use boundary:** Do not reuse a source-local claim or semantic relation in another project, scheme, scope, or action without checking the changed values, tolerated loss, and reliance basis. |
+
+### B.5.3:7 - **Rationale**
+
+This pattern implements open-ended parsimony: FPF can use many domain vocabularies without turning every useful expression into a kernel kind. It recovers the source-local claim first, uses the pattern that defines or constrains the needed FPF value, and introduces an F.9 Bridge only for a relation between distinct local senses.
+
+### B.5.3:8 - **Relations**
+
+* **Builds on:** `A.2`, `A.6.5`, `C.3`, `E.24.UK`, `F.0.1`, `F.1`, `F.2`, `F.3`, `F.5`, `F.8`, and `F.17`.
+* **Coordinates with:** `A.7`, `C.2.1`, `E.10.ROLE`, `E.17`, `A.13`, `A.15`, `B.3.3`, `F.7`, `F.9`, and the domain-specific CHR, LOG, and CAL patterns that define or constrain the value or relation.
+* **Used when:** a project must recover what a source expression means for one FPF claim, or must relate two distinct local meanings for a named receiving use without confusing the wording, FPF value, semantic relation, and use.
+
+### B.5.3:End
+
+## B.5.4 - Recognize a Concept in a Situation
+
+
+
+> **Type:** Method-description pattern
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative
+
+### B.5.4:1 - Problem frame
+
+**Use this when** you understand a concept's explanation but cannot connect it to an unfamiliar situation. You need to interpret what is happening before you can explain it, construct a model or choose the next observation.
+
+Begin with the question this interpretation should help answer. Identify what you can point to or describe, recover the relations a candidate concept requires, and construct their correspondence in this case. The first useful result is an interpretation with a consequence that guides the next action.
+
+This requires an accessible domain account and enough background to understand it. If the concept is unfamiliar, obtain that explanation first. If the interpretation is settled and only a calculation remains, use the calculation Method.
+
+### B.5.4:2 - Problem
+
+A familiar textbook question supplies cues that an encountered situation may lack. Knowing what polarization means can coexist with being unable to use it while looking at water. Even recognizing the material leaves the surface, directions and relations to be identified.
+
+The missing contribution is the passage from the encountered situation to a usable interpretation. A correct interpretation should make a difference to an explanation, prediction, construction or action.
+
+### B.5.4:3 - Forces
+
+- A concept directs attention toward the relations it requires, while the first description of a situation can obscure them.
+- A sketch can expose a correspondence; a premature equation can leave its variables uninterpreted.
+- A familiar example helps learning, while changed conditions reveal which relations the learner can recover.
+- A useful interpretation depends on domain knowledge, whose acquisition may cost more than the immediate recognition work.
+
+### B.5.4:4 - Solution
+
+1. **Name the question.** Say what the interpretation should enable: reducing glare, explaining a changed reading, arranging compatible activities or choosing an observation. This determines which distinctions matter.
+2. **Describe the situation at a useful scale.** Indicate the relevant region, objects, time and conditions. Separate available observations from your proposed explanation. Try another boundary or viewpoint when the first description hides an interaction. If choosing the concept is part of your task, ask what difference in the situation could change the answer. Look in the domain account for a relation that could explain that difference. For example, to decide which tests can run together, ask what prevents simultaneous operation before choosing a representation of conflict. If a concept is given, start from the relation it proposes.
+3. **Recover the candidate concept through its relations.** Consult its explanation, examples and conditions. Identify its participants, how they are related, and the consequences relevant to the question. When a live alternative would change the answer, identify a consequence that distinguishes them. Use the domain account to supply knowledge omitted by a short definition.
+4. **Construct the correspondence.** Point to what supplies each participant here and explain the relations between them. Use a sketch, gesture, annotated observation or short account. If mathematics helps, connect each variable or mathematical object to its interpretation and identify consequential simplifications.
+5. **Derive and examine a consequence.** Work out what should follow in this situation and compare it with relevant available observations or constraints. When an unresolved correspondence or condition can change the needed answer, examine it through a variation, counterexample or feasible trial, or retain it as unresolved. Where competing interpretations support the same sufficient action, keep that bounded answer.
+6. **Return to the question.** Give the explanation, construction, action or next observation supported. When a consequence fails, revisit the object boundary, relation, condition, representation or candidate concept that produced it. Identify the missing domain contribution if the available account cannot resolve the question.
+
+The result can be an interpreted sketch and a next action. Record the reasoning when another participant or later use needs to recover it.
+
+To judge what a reader can do, recover which choice the work left to them. A reader given a concept can still identify the participants, establish the correspondence and derive a consequence. For a claim about choosing the concept, look for work in which the reader made that choice with the assistance allowed in practice. An earlier attempt can supply it. If transfer to different conditions is claimed, use evidence that covers the relevant change.
+
+### B.5.4:5 - Archetypal Grounding
+
+#### B.5.4:5.1 - Glare from water
+
+You want to reduce glare in an image. Identify air, water, an interface patch, incoming light and the direction from that patch to the camera. Draw the local normal and incidence plane.
+
+For unpolarized illumination of a smooth dielectric interface at Brewster incidence, reflected light is polarized perpendicular to that plane. To minimize the reflection from that patch, turn the camera filter’s pass axis perpendicular to the reflected polarization. This is the domain relation supplied by [Feynman, I.33, §33-4](https://www.feynmanlectures.caltech.edu/I_33.html#Ch33-S4).
+
+The interpretation tells you what to adjust. Moving the viewpoint changes incidence; ripples change local normals, so a single planar sketch may need several patches. Inspect a changed view and determine whether the proposed adjustment follows.
+
+#### B.5.4:5.2 - Recognize a conflict relation before colouring a graph
+
+A laboratory must place three tests in two simultaneous-run slots. Its operating conditions say that A and B need the same exclusive fixture throughout a run; B and C need the same exclusive power unit; A and C can run together. There are no other constraints in this constructed case.
+
+Represent tests by vertices and a pairwise inability to share a slot by an edge. The operating conditions imply edges AB and BC. The construction in [B.5:5.1][fpf-b5-5-1-ref] produces slots {A,C} and \{B\}; reading the result back means that neither exclusive resource is double-booked.
+
+Now change the conditions: A and C also require the same observer throughout a run. As the shared resource able to observe only one of A and C at a time, the observer rules out putting those two tests in one slot. The graph therefore gains edge AC. The triangle needs three slots under these conditions; two-colouring no longer supplies an arrangement.
+
+Consider instead three tests with independent fixtures whose shared resource is a 5 A supply. Each draws 2 A. Any pair can run together, but all three exceed the supply's capacity. A graph with no pairwise conflict edges loses that group constraint. Retain the currents and the slot-wise capacity inequality when constructing the arrangement.
+
+### B.5.4:6 - Bias-Annotation
+
+Answer-bearing demonstrations favour recognition from familiar wording. When independent selection matters, examine what the reader chose before the decisive cue was supplied. Representation familiarity can also encourage premature graph, table or equation use; compare the represented relations with the constraint that changes the answer.
+
+When a teacher, colleague or AI supplies the decisive interpretation, retain that contribution in any account of what the learner performed.
+
+### B.5.4:7 - Conformance Checklist
+
+- The question determines which distinctions matter.
+- The interpretation identifies the participants, relations and conditions in the encountered situation.
+- A consequence connects the interpretation to an explanation, construction or action.
+- When a relevant condition changes, recover what follows from the relation in those changed conditions.
+- The domain account, prerequisites and permitted assistance are accessible to the intended reader.
+- An independent-recognition claim is supported by an attempt made before the decisive conceptual cue is supplied.
+
+### B.5.4:8 - Common Anti-Patterns and How to Avoid Them
+
+**Definition recitation.** Return to what supplies the definition's participants and relations in this case, then derive a consequence.
+
+**Representation chosen before the constraint.** Compare what the representation preserves with what the use needs. In the laboratory case, pairwise compatibility leaves aggregate current to be handled separately.
+
+**A demonstrated answer credited as independent recognition.** Use the demonstration for learning. For assessment, recover the choice the reader made under the conditions of the claimed work.
+
+### B.5.4:9 - Consequences
+
+The practitioner obtains an interpretation they can use and revise. A mismatch becomes a question about an object, relation, condition or domain account. A later calculation receives identified quantities; a model receives interpretable elements; further inquiry receives a next question or observation to pursue.
+
+The cost is constructing and examining the correspondence. This work can be small when the relations are clear.
+
+### B.5.4:10 - Rationale
+
+Concepts become useful through their relations to a situation. Recovering these relations and following a consequence connects interpretation to action. Reversing that passage after a failed consequence makes the interpretation correctable. A sketch and an equation can serve this work differently; their usefulness depends on the distinctions they expose.
+
+### B.5.4:11 - SoTA-Echoing
+
+The working question is how to interpret a situation when a usable concept account is available but its participants in that situation are missing. For this entry, use the concept-led correspondence in steps 3–4 as a specialization of the broader first-model route in [B.5:4.1.1][fpf-b5-4-1-1-ref]. The broader route remains useful when the relevant relation has to be proposed.
+
+Compare the two routes on :5.2 using the same operating conditions, an explanation of graph colouring, and a sketch plus the resource checks. B.5 first asks which tests and resources must remain distinguishable, then asks the engineer to propose their connection. An exclusive-resource conflict supplies AB and BC; a cheap consequence supplies {A,C}/\{B\}; challenging an omitted interaction can expose the shared-current constraint. That route can solve the case.
+
+Here the reader's stated difficulty lies inside that “propose their connection” move. Steps 3–4 work back from the understood relation: an edge joins two participants that cannot share a slot. Fill the two participants with A and B, and identify the fixture whose exclusive use makes the relation hold; repeat for B and C and check A with C. This supplies both the graph and the reason for each edge before colouring.
+
+In the 5 A variant, the same correspondence question asks what the empty graph represents: permission for each pair. Comparing it with the required permission for the whole group exposes the missing sum, 2 + 2 + 2 > 5.
+
+Both routes yield the same correct schedule; this specialization supplies the relation and its operating-condition check inside the broader instruction.
+
+The trade-off is participant-by-participant work where the broader instruction leaves that work to the reader. It uses the same domain account and case data; retain it only while constructing the correspondence is the difficulty. When the reader has that correspondence, :1 returns to the calculation. When no usable relation has been selected, B.5's first-model route retains the wider search.
+
+These case comparisons establish the additional instruction and its consequence; comparative learning speed and transfer remain empirical questions.
+
+[Sirnoorkar, Bergeron and Laverty (2023), §III](https://journals.aps.org/prper/pdf/10.1103/PhysRevPhysEducRes.19.010118) supplies the target-to-representation, internal-reasoning and interpretation-back account used in steps 4–6. Its discussion of problem assessment, model construction and interpretation makes the broader modeling route an alternative. The adaptation here unfolds the target-to-representation work from the relations in an understood concept.
+
+The cited account's empirical basis is two physics problem-solving cases; the scheduling comparison above is a constructed comparison of the instructions.
+
+[Kashyap and Singh (2026), §II and case B](https://journals.aps.org/prper/abstract/10.1103/j6lc-c5q8) shows redrawing alongside spatial reinterpretation and continuing grounding errors in electrostatics problem solving. Adapt that contribution in step 2 and :5.1: change a viewpoint when it can reveal a needed relation, then check the relation's physical conditions.
+
+Reconsider this choice if an intended reader cannot fill a decisive relation from the available concept account, or if the broader modeling instruction supplies the same recoverable correspondence with less effort. Obtain the missing explanation, or use the broader modeling route when it supplies the needed correspondence. The optics law remains supplied by the linked Feynman account, and the laboratory consequences follow from their stipulated operating conditions.
+
+### B.5.4:12 - Relations
+
+- C.3 supplies kind recovery, classification applicability and judgment when a classification question arises.
+- C.29 helps select and interpret a mathematical representation, including its preserved and lost structure.
+- B.5 connects the interpreted question to construction, inference, observation and a useful continuation.
+- A.7.1 supplies consequence-guided ontological repair when a working claim gives a defeated engineering result.
+
+[fpf-b5-5-1-ref]: https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b551---a-counterexample-becomes-a-constructive-mathematical-question
+[fpf-b5-4-1-1-ref]: https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b5411---propose-a-first-model
+
+### B.5.4:End
+
+## B.5.PI - Initiate Inquiry from Work
+
+> **Type:** Method pattern
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative
+
+### B.5.PI:1 - Problem frame
+
+Use this pattern to make room for a useful question in work that people or agents treat as ordinary. Reports arrive, calculations run, repairs succeed, and nobody asks whether the way of obtaining or using those results needs examination. Use it also when someone says that an explanation misses something but cannot yet say what. A known error, an anomaly label and a request for help are not prerequisites.
+
+Start where a question about the work could arise. What is its result supposed to enable? In ongoing work, examine a handover, demonstration or resumption and the adjustments the people involved actually made. When the work is being designed, follow a relevant case allowed by the design. What would a participant need to know or do there? The proposed arrangement may already expose a missing connection before anyone uses it. A performer, colleague or team can make time for that inquiry.
+
+A suitable long mantra can give that occasion a connected set of questions before a difficulty is felt. Section 4.2.1 explains how to choose it and use it to find a question, while keeping the substantive Method and its conditions. The useful result is a question with an attainable next move, an early cue retained for further consideration, or a reasoned continuation without change. Here, **inquiry** includes a short question to a colleague or consultation of an existing explanation; it need not become a research project. The method helps bring an unexamined part of work into consideration.
+
+Use an adequate existing answer. When the question is already clear, use its subject method. When a known useful method goes unnoticed at the right moment, A.15.11 helps arrange that encounter. Continuous monitoring, statistical anomaly detection and a full audit have their methods; they are not mandatory implementations of this one.
+
+### B.5.PI:2 - Problem
+
+A worker receives enormous values from a familiar calculation and says, “It sometimes does that.” A team meets every deadline through repeated manual repair. An assistant answers a colleague's objection with a familiar recommendation, then treats the colleague's inability to name a better answer as closure. The work continues without a question about the unexplained part.
+
+More searchable advice cannot help until something makes that advice worth seeking. “Ask for help when there is a problem” assumes the recognition that is missing. “Look for anomalies” leaves both the occasion for looking and the relevant comparison unspecified. A passed checklist establishes only the conditions it checked.
+
+The difficulty is to let ordinary work generate a question without requiring a prior diagnosis, a permanent observer or an expert who knows the answer. The opposite error is to manufacture a defect whenever something differs from expectation, or to turn every small uncertainty into an expensive investigation.
+
+### B.5.PI:3 - Forces
+
+| Need | Difficulty |
+| --- | --- |
+| Begin before a problem is recognized | A worker absorbed in producing a result has no independent reason to search for another method. |
+| Learn from successful work | An adaptation can reveal a dependency worth changing, or be the best available way to do the job. |
+| Preserve an emerging concern | Familiar terminology and a listener's expertise can replace what has not yet been expressed. |
+| Obtain a meaningful comparison | A rare value can be valid; a routine outcome can fail its intended use. |
+| Keep the whole work going | Attention, advice and investigation consume resources and can disrupt the action they support. |
+| Share the work of inquiry | A participant can supply a cue without knowing its cause; another contribution must make interpretation or action possible. |
+
+### B.5.PI:4 - Solution
+
+**At an ordinary work occasion, recover the use and what it takes; compare; keep what the account misses; form a question or retain the cue; obtain a worthwhile next contribution; return to the whole work.** These moves form one connected method. Enter where a contribution is missing, return when a comparison changes the question, and stop when the receiving use is settled. The links below supply operations, not an obligatory chain of pattern applications.
+
+#### B.5.PI:4.1 - Give the work an occasion to become a question
+
+Select a bounded occasion for inquiry before anyone has to report trouble. At a handover, ask the producer to show what the recipient needed and how they obtained it, including useful work omitted from the official account. In preparing a handover, trace the intended result into its next use. A drawing or description can let you locate a question that would change the proposed work.
+
+Choose an occasion with some prospect of a useful comparison: a consequential decision, a result passed to another person, a recurrent activity whose effort is poorly understood, or an available contrasting case. A small agreed sample can expose something that reviewing only failures would miss. Do not require every occurrence to undergo this examination. Keep the immediate work and its constraints in view.
+
+Choose the occasion in light of what you have been asked to find. One handover can yield a worthwhile question when you are free to explore. For a question about why a difficulty recurs in the practice, follow the work that produced the result and what happened when others received it. The same visible outcome might arise from a fixed constraint, a choice by the producer or a recipient's adjustment. Look for something that distinguishes these explanations, such as the information available before a choice or how the result was used. A rule covering all the relevant work can explain a recurring dependency. Its use on a particular occasion and the frequency of an outcome call for grounds about that work.
+
+A performer may adopt this as a habit; a teacher, team or tool maintainer may make it available through A.15.11. For example, an existing handover conversation can include “Show what the recipient can do with this, and what you had to add to make that possible.” This question does not anticipate a specific error. A publication alone does not establish the habit or supply the conversation. If a result, its use or an attentive participant is unavailable, identify which comparison or conclusion needs that access. Use what the occasion already establishes, or preserve the cue when that is all it supports.
 
 #### B.5.PI:4.2 - Compare before deciding what is wrong
 
@@ -62,7 +937,7 @@ After use, examine whether this occasion brought something consequential into co
 
 Make it possible to respond. A worker with no access to receiving outcomes cannot inspect them. A request that nobody can answer does not supply assistance. When raising a concern is punished, changing the conditions of joint work may be necessary; asking for greater personal vigilance does not repair those conditions. Choose support the participants can use when the question arises. Weigh what the observer would supply against the effort of observing, asking and following up. A continuing arrangement can be worthwhile when the need recurs.
 
-Producing a result, keeping it usable and learning from the attempt can be enacted together in an action. B.1.5 and B.1.5.EW help recover the relevant Method composition and how those actions enact encompassing work, including the constituent capabilities and receiving use.
+One action can produce a result, keep it usable and help its performer learn. To decide whether an inquiry forms part of the prescribed Method, inspect its construction rule under B.1.5. To explain what the worker actually did during this job, identify the action and its contribution under B.1.5.EW. A separate claim that the worker can repeat the inquiry under other conditions needs evidence of that capability.
 
 In a time-critical or bodily action, a pause, later replay or another participant's observation may preserve the whole better than an added question during execution. Human learning and changes to an AI system's access, instructions or training require their respective methods. An answer obtained with supplied guidance is not evidence of later independent recognition.
 
@@ -306,7 +1181,7 @@ The reviewer can now answer the question about the evidence in hand. It supports
 
 Now remove the lab window. The account exposes the dependent test and decision. The group revisits the narrower claim, another provider or a later release; it does not preserve an unavailable test by leaving it in the minutes. The component results remain useful for the claims they support.
 
-Suppose instead that a C6 result had established the required joint behaviour. A qualified comparison showing that C7 preserves the configuration and conditions on which that result depends can settle the review from existing evidence. A comparison covering only the tested module settles the transfer of that module's result.
+Suppose instead that a C6 result had established the required joint behaviour. The earlier joint test can serve as evidence for C7 if a qualified comparison shows that C7 preserves the configuration and load conditions on which the tested behaviour depended. A comparison confined to the tested module can justify reuse of a result about that module if it establishes that the conditions supporting that result still hold. A joint test can depend on another module or its interface even when the tested module itself is unchanged.
 
 #### B.5.SD:5.2 - A community disagrees over an explanatory article
 
@@ -489,9 +1364,9 @@ For example, two necessary independent conditions with probabilities 0.9 each ha
 
 **Composition rule.** *Compose knowledge by Γ_epist with explicit support roles, dependence, scope, input meanings and any scales used. Use the receiving model for any R calculation; where no common model is justified, retain a bounded synthesis with its separate support and limitations. Identify the episteme by claim content, EntityOfConcern, and effective reference scheme; keep empirical grounding, edition, viewpoint selection, view conformance, representation, publication form, publication occurrence, and carrier in their own direct relations.*
 
-**System case.** Consider a **battery-pack thermal subsystem** integrating a physics model of heat flow and an operating envelope for fast-charge. As a **system**, it composes pumps, sensors, and controllers through the system, composition, boundary, state, and dynamics guidance in `A.1`, `A.14`, `A.22`, and `A.3.4`, with conservation constraints made explicit; `B.1.6` and `C.16` govern resource and measurement claims as applicable. The assurance story depends on epistemes about the model and envelope; the system **acts**, epistemes constrain.
+**System case.** In a battery pack the pumps, sensors and controller form a thermal subsystem. The design team uses a heat-flow model and a fast-charge operating envelope to decide whether the subsystem can keep the cells within the specified temperature range. “This pump, as a component of the cooling loop, delivered the required flow on the bench. To accept cooling of the pack, I still need the flow through the installed loop and the heat it removes under the specified charge conditions.” The model describes the pack. When the installed loop operates, coolant flowing through it carries heat away from the cells. A.1, A.14, A.22 and A.3.4 govern the system account, B.1.6 its resource balance and C.16 its measurements.
 
-**Episteme case.** Consider a **climate projection episteme**: its claim content covers PDEs and parameterisations; its EntityOfConcern identifies what the projection claims concern; and its effective reference scheme supplies the interpretation rules. A separate `U.ClaimScope` names historical forcings, resolution, and assumptions. Any empirical-grounding occurrence names the grounding holon and covered claim subgraph separately. Its representation may include domain equations and a tabular schema; reasoning between them uses their correspondence and any preservation limits. When composing radiation, cloud, and ocean-mixing contributions, identify which assumptions the projection requires and what each hindcast tests. Shared models or data do not establish independent confirmation. An aggregate R needs the domain quantity and dependency model; otherwise retain the separate tests, assumptions, scope limits, and any disagreements. F describes the required expression properties of the essential constituents and their connections, including the interpretation of the coupled equations.
+**Episteme case.** A water authority asks about mean summer air temperature in its river basin in 2041–2060 under a specified forcing scenario. In this climate projection the basin’s climate is the EntityOfConcern. The equations and parameterisations supply claims about it. The reference scheme fixes the basin boundary, aggregation period and meaning of the reported temperature. A separate `U.ClaimScope` names historical forcings, resolution, and assumptions. Any empirical-grounding occurrence names the grounding holon and covered claim subgraph separately. Its representation may include domain equations and a tabular schema; reasoning between them uses their correspondence and any preservation limits. When composing radiation, cloud, and ocean-mixing contributions, identify which assumptions the projection requires and what each hindcast tests. Shared models or data do not establish independent confirmation. An aggregate R needs the domain quantity and dependency model; otherwise retain the separate tests, assumptions, scope limits, and any disagreements. F describes the required expression properties of the essential constituents and their connections, including the interpretation of the coupled equations.
 
 ### C.2:6 - Bias‑Annotation
 
@@ -1914,7 +2789,7 @@ Also reopen when an entry cue, summary, dashboard, retrieval snippet, or source 
 - project-side publication: dashboards, explanations, cards, documents, front-ends, rendered files, and generated summaries used around evidence, work, gates, decisions, assurance, or methods;
 - external source-expression clarification: seminar fragments, papers, reviews, standards, and tool outputs being clarified before possible FPF use.
 
-In all three situations the same invariant holds: before accepting the wording as current FPF text, recover the distinction between source wording and current FPF wording, claim-bearing episteme, publication construction, carrier-relation construction, relation-like slice, the applicable neighboring pattern for any non-C.2.P field, and remaining reader use.
+For a project reader deciding whether a screen authorizes launch, use the display-and-decision case above. For an author drawing on a paper, identify the claim taken from it and the use the paper’s evidence supports. The reader’s question determines which distinction to recover.
 
 ### C.2.P:6 - Bias-Annotation
 
@@ -2556,7 +3431,7 @@ Use the position facts for the named receiving question. If the next action uses
 ### C.2.2a:5 - Archetypal Grounding
 **Tell.** One note can be used in an operator's acknowledgement procedure yet still have low closure. Another can report an architecture document's assertions in symbolic form while its route choice remains open. Both notes have positions in one language-state chart, but not on one maturity progression.
 
-**Show (System).** A service disturbance is a system-side phenomenon. The positioned `U.Episteme` publication is the alerting episteme published from that disturbance. In `Pump-alert-21` (:13.2), its position combines declared observation terms and unit-bearing values, `CD1`, and local/sparse/symbolic readings for the defined indicator code. The account separately states the operator acknowledgement and diagnostic-check condition.
+**Show (System).** The operator sees a pressure indication at the console. Whether pressure in the installation itself has changed is a question about the plant. “I treat this 70 kPa indication as grounds for a diagnostic check on Pump P7. Sensor bias, low supply and an open bypass could each account for it, so I cannot yet name the cause.” In `Pump-alert-21` (:13.2), the assessed episteme is the alert content. Its position combines the declared observation terms and unit-bearing values, `CD1`, and local/sparse/symbolic readings for the defined indicator code. The console makes that content available. Acknowledgement and selection of the check are actions in the operator’s procedure.
 
 **Show (Episteme).** The research note in :13.1 names a discrepancy and two possible causes. Its reader can compare the causes but cannot yet attribute the discrepancy to either one. To assess the internal encoding of the readings, the reader would need evidence about the meters. The typography of the note supplies no such evidence.
 
@@ -2743,7 +3618,7 @@ Improving an expression can change its assessed properties while preserving the 
 
 **Tell.** Ask what the expression enables its recipient to interpret or do, and which property enables it.
 
-**Show (System).** A controller requirement in controlled language can state a clear bound. Typed invariants make its variables and condition explicit. An executable model enables simulation. A formal derivation can establish an invariant under declared plant assumptions. These contributions can be connected, but execution is not a required intermediate stage for every proof, and a proof does not establish the plant assumptions empirically.
+**Show (System).** A controller requirement in controlled language can state a clear bound. Typed invariants make its variables and condition explicit. An executable model enables simulation. A formal derivation can establish an invariant under declared plant assumptions. These contributions can be connected, but execution is not a required intermediate stage for every proof, and a proof does not establish the plant assumptions empirically. For example, a reviewer can read “in mode M the controller commands at most 0.06” as a bound on the command. A derivation for that output variable can settle the command limit in the model. To conclude that the fitted actuator stays within its travel limit, the reviewer also needs the plant response and the applicable initial conditions.
 
 **Show (Episteme).** A research conjecture can gain stable terminology, explicit predicates and an expressed argument. Each change removes a particular obstacle to examination. A mathematical conjecture may remain non-executable and unproved while being fully precise about what is conjectured.
 
@@ -3152,7 +4027,7 @@ An observer reports a vibration just after startup. The note identifies the mach
 A note evaluates whether a named edition of an architecture description assigns a responder to each failure mode. For one mode the description names two possible responders and gives no rule for choosing between them. The note can express this finding precisely. The assignment remains open in the description. To determine who responded in service, inspect the record of that incident.
 
 #### C.2.LS:13.4 - Same `F`, different profile
-Two notes may supply the same required expression properties and still differ sharply in articulation, closure, source and use conditions, and representation factors. One may be used in an operator's check procedure with diagnostic alternatives still open; another may assess a document's assertions with comparatively closed alternatives. The profile bundle keeps that difference visible instead of letting `F` behave like a master factor.
+For the formality comparison, ask whether each note gives an explicit threshold predicate with a named quantity and unit. The operator’s note says `p_indicated(P7,t21) < 90 kPa` and leaves the cause open. A second note tests a discharge requirement: `p_out ≥ 100 kPa`. It reports an accepted lower bound of 101 kPa at the specified load. Both express the threshold in the required form. The first guides the next observation. The second settles compliance at that load.
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 
@@ -3336,7 +4211,7 @@ Raising `AE` requires additional recoverable anchors, participants, actions, con
 ### C.2.4:5 - Archetypal Grounding
 **Tell.** “Something is off” may preserve a real cue while the meaning needed by the next question remains unclear. If the cue says only “role,” route it through `E.10.ROLE`; do not presume a work-facing kind or assignment.
 
-**Show (System).** An operator alert cue grounded in a disturbance trace may be stabilized as a candidate intervention cue before the intended intervention and its conditions are fully stated.
+**Show (System).** On an operator’s console “P7 low” can draw attention to the pump. Writing “the pressure indicated at P7 is 70 kPa, below the 90 kPa alarm setting” makes the triggering observation explicit. Under a rule that raises the alert for indications below 90 kPa, 70 kPa satisfies the trigger condition. To explain this occurrence, establish that the rule was enabled and ran on this reading. A latched alert from an earlier reading could show the same number alongside an already active alarm. To choose a repair, they still need to distinguish an instrument error from a change in the installation.
 
 **Show (Episteme).** A research note may name a contrast and exemplars before it has a fully articulated claim.
 
@@ -3563,7 +4438,7 @@ An ordinary PatternID in `governingPatternRef` locates the FPF rule relevant to 
 ### C.2.5:5 - Archetypal Grounding
 **Tell.** Two notes may look equally explicit, but one is still intentionally open while the other is already committed to a single route.
 
-**Show (System).** An incident cue can be routed to rollback while remaining reopenable if new evidence arrives.
+**Show (System).** An incident procedure can authorize rollback on a particular alarm while the cause is still open. “This alarm meets our rollback condition. I can start restoration once I have the previous configuration and access to restore it.” The incident investigator can then compare the times of the update, the alarm and recovery when investigating the cause.
 
 **Show (Episteme).** A hypothesis sketch can be highly articulated but still low closure because rival explanations remain live.
 
@@ -3602,10 +4477,10 @@ The constructed `Pump-alert-21` in C.2.LS:13.1 makes its diagnostic question and
 A practitioner choosing the next diagnostic question can use the stated alternatives and observations directly. A chart or comparison that needs both Scales can use the separate readings. The full case supplies the observations and discrimination rule; the two levels alone would not justify excluding a candidate.
 
 #### C.2.5:13.2 - Strong closure under policy guard
-An operator rule may be only moderate in `AE` but high in `CD` because policy already fixes the next step under the current horizon. This shows why closure is governance-facing, not merely stylistic.
+The duty order names Mira as tonight’s recipient for timeout alerts. Only the shift supervisor can change that assignment. The dispatcher can send the alert to her now: the recipient is fixed under that guard (`CD4`). The same order can leave Mira to decide how to investigate.
 
 #### C.2.5:13.3 - Reopen case
-A route may move from `CD4` back to `CD2` when counter-evidence appears. Make the counter-evidence and changed scope of closure recoverable; use `A.16.2` when the publication must be revised.
+The supervisor corrects tonight’s roster: Mira is off duty, and only the North and West crews cover this site. Which of the two will take the alert is still open. Amend the published assignment under `A.16.2`, including the roster correction. For this alert the alternatives have narrowed to those two crews (`CD2`).
 
 ### C.2.5:14 - Authoring and Review Guidance
 
@@ -3764,7 +4639,7 @@ A receiving use may need a semantic relation between local senses from different
 ### C.2.6:5 - Archetypal Grounding
 **Tell.** A felt cue, a controller-side probe score and a textual design note can all help begin an inquiry. Recover the observation, computation or reported assertions that the intended inquiry needs.
 
-**Show (System).** A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential.
+**Show (System).** A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
 
 **Show (Episteme).** A model probe produces a score from an identified internal state. A later prose account reports that result. Recovering the state and probe establishes the derivation; the account's interpretation needs its own stated grounds.
 
@@ -3959,7 +4834,7 @@ Authors may add extra local representation factors only if the extension is publ
 ### C.2.7:5 - Archetypal Grounding
 **Tell.** A model-state cue can use a highly distributed representation and be obtained from an identified recorded state; a symbolic note can be low articulation if its semantics are still vague.
 
-**Show (System).** An operator decision aid may mix sparse alert codes and symbolic method-description text.
+**Show (System).** Suppose a decision aid uses the eight-position code above. Lights 2 and 7 together denote one alarm state. The operator looks up the pair, then reads the procedure for that state. On a panel where each light announces an independent fault, the same two lit positions could call for two separate checks. The codebook tells the operator which reading applies here.
 
 **Show (Episteme).** A researcher can describe a distributed activation pattern in a symbolic hypothesis. Assess the model-side code and the hypothesis's expression separately; the new expression alone establishes neither the hypothesis's articulation nor its warrant.
 
@@ -4001,7 +4876,7 @@ The triple is an FPF starting choice for :4.1.1, with bounded external compariso
 The pair code in :4.1 is distributed. Publishing its unit order and complete decoding rule can make its interpretation highly articulated without changing the code's locality. A symbolic wrapper with an unspecified decoder would leave that interpretation unresolved.
 
 #### C.2.7:13.2 - Symbolic but still low-articulation
-A glossary-like note may be fully symbolic while still low in `AE` because the meaning needed by its receiving use remains unclear.
+A shift card tells the dispatcher to send the alert to `R2`. Two crew lists use that code, one for North and one for West. The symbol is legible on the card. To direct the call, the dispatcher needs the list in force for this shift and its entry for `R2`.
 
 #### C.2.7:13.3 - Mixed representation publication
 An operator decision aid may display alert codes beside text explaining a back-end model. Assess the alert code, the text and the model-side code on their stated units. A text summary of a distributed model does not inherit the model's distribution merely by describing it. If one bundle reports several components, identify which readings concern which component.
@@ -4211,7 +5086,7 @@ E.23.CDI:4.2.1 uses the Method-relative profile to choose learning or provision 
 
 #### C.2.8:5.1 - Architecture account in prose and a diagram
 
-A service account states:
+For a service engineer tracing dependencies, does adding a diagram make the same four architecture claims easier to recover? Compare the expressions against what the engineer must recover. The prose states:
 
 > The API returns “stored” only after the Store confirms a durable write. Reports read a Replica updated from Store and may lag by five minutes. A synchronous report query to Store was rejected because report bursts must not delay request writes. If required report freshness becomes one second, reconsider the replica update design.
 
@@ -4561,13 +5436,13 @@ DeclarativeRepresentationRepair:
 
 Wording: "The evidence path authorizes release."
 
-Repair: name the claim or bounded use and recover its grounds under the direct subject pattern. Add the descriptive A.10 source-to-use account when source recovery, provenance, currentness or bounded reliance must remain replayable. Release, permission, or gate passage requires the authority, gate, or release pattern that defines or constrains that claim. This pattern is used only if `path` wording itself is causing the representation to be overread as a permission route.
+Repair: the release instruction requires a passing test report and the publisher’s approval for this edition. The evidence links lead to the signed report, so the publisher can use it for the test condition. Look up the approval against the same edition to determine whether release has been authorized. Use A.10 if a later reader must be able to retrace these sources.
 
 #### C.2.P.DR:5.3 - Query plan and access path
 
 Wording: "The query plan calls the production work sequence."
 
-Repair: recover whether the query plan represents optimizer choices, expresses claims about an exact method, presents a formal substrate, supplies a source cue or evidence relation, states a work plan, or records an actual query run. If it only represents query-evaluation choices, stop at the representation.
+Repair: in the optimizer’s proposed plan, `Index Scan` selects an access operation for this table. An engineer comparing proposed ways to evaluate the query can use that selection directly. To find out how the query actually ran, examine the matching execution record for the operations and counts observed in that run.
 
 Use A.3.1 for a reusable semantic way-of-doing claim. Use A.3.2 when MethodDescription membership or a use of the method claims is the question; apply the test in 4.4 and retain its positive, negative or unresolved membership result. Use A.15.1 for a performed query run, together with the exact evidence or source-use relation when that later claim is current.
 
@@ -4575,7 +5450,7 @@ Use A.3.1 for a reusable semantic way-of-doing claim. Use A.3.2 when MethodDescr
 
 Wording: "The dashboard green path lets the release move."
 
-Repair: recover dashboard face, source relation, status or state bearer, value frame, source currentness, and gate or release claim. The dashboard may be a publication face and source cue. Recover release permission through the applicable gate decision (`A.21`) or authority relation, including any source contribution required by its governing rule.
+Repair: find out what turns the indicator green. If it shows successful tests, the operator can accept that test condition on the indicator’s stated source and revision. If it reads the publisher’s signed release decision for this exact edition, the same display can tell the operator that release has been authorized. A.21 governs which facts satisfy the release rule.
 
 #### C.2.P.DR:5.5 - Pattern relation
 
@@ -4587,7 +5462,7 @@ Repair: if the current relation is "use `A.10` when the source-to-use account mu
 
 Wording: "The solver algorithm is the mechanism."
 
-Repair: first identify the direct object or relation, any representation use, and which claim is current. A solver configuration may represent claims carried by a separately identified episteme; apply A.3.2 when MethodDescription membership is the question. File form or executability alone does not establish that membership.
+Repair: a planning group needs the fastest feasible schedule. Its MILP states the constraints and how finishing times compare. The solver uses branch-and-bound. It has found a feasible 12-hour schedule and has certified that every schedule in one branch takes at least 13 hours. It can prune that branch while preserving the best achievable finishing time. This gives the author a law for the pruning operation. To identify the A.6.1 mechanism, inspect the declaration of the operation family, its typed arguments and the conditions under which the bound justifies pruning.
 
 The reusable semantic way of solving may be `U.Method`; the MILP formulation may expose a formal substrate; a declaration episteme for a reusable operation family, with its required laws and applicability, may qualify as `U.Mechanism` under A.6.1; a solver run may be `U.Work`; and a run result may support another claim through its direct evidence relation.
 
@@ -4701,7 +5576,7 @@ Use this pattern when a claim needs a reusable kind, a subkind comparison, a jud
 
 **Primary EntityOfConcern.** One typed-reasoning question: the exact `U.Kind` individual, its intended candidate domain and membership distinction, any `U.SubkindOf` comparison needed by the claim, and the C.3.2 candidate question the use asks. The exact `KindSignature` edition makes its effective designation and interpretation rules recoverable; the scheme and practice/source provenance are not stored on the kind.
 
-**First useful move.** Write the ordinary conclusion first. For example: For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. The circuit connections and the interval’s flow reading establish that Pump #14 did so. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
+**First useful move.** Write the ordinary conclusion first. For this plant’s operating report, a cooling pump is a pump circulating coolant through the heat exchanger during the reporting interval. Pump #14 was running and was the exchanger’s only connected supply in that interval. The exchanger meter recorded coolant flow, so #14 met the reporting criterion. Add a reusable declaration, admissibility detail, explicit judgment, support reference, or extension representation only when a named receiving use needs it.
 
 **Not this pattern when.** Use `E.24.UK` when the question is admission of another durable public FPF U-kind. Use the direct subject pattern when the question is whether a physical quality, relation, registration, certification, publication occurrence, Work, or other governed condition obtains. Use `A.2.6` for claim, work, or publication scope and `C.29` when a separate mathematical representation or transfer question remains.
 
@@ -5835,7 +6710,7 @@ These are planning cues, not default F values, R values, classification results,
 - **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question.
 - **K1.** `RetrySafeRequest`: the declared criterion permits repeating a request after a lost reply without duplicating its intended effect. Check that property for the admitted failures, including a reply lost after the first execution completed.
 - **K2.** `Account`: use explicit posting and balance invariants, test relevant subkinds, and evaluate each candidate with the signature edition and slice.
-- **K3.** `UndirectedGraph` up to node relabeling: state the equivalence notion and require equivalence witnesses that preserve it. Any KindBridge use additionally needs the distinct-kind correspondence and preservation basis required by C.3.3.
+- **K3.** For simple `UndirectedGraph` instances, a node relabeling gives the same graph when it pairs the vertices one to one and preserves adjacency in both directions. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. Any KindBridge use additionally needs the distinct-kind correspondence and preservation basis required by C.3.3.
 
 ### C.3.5:10 - Conformance checklist (normative)
 
@@ -7582,7 +8457,7 @@ Resolve these questions when relevant to the receiving use; they are not three m
 
 If the relevant distinction or possible result is not yet expressible, use B.5:4.1.2 to develop grounds from an accessible episode, source or attempt. The immediate comparison can concern a bounded exploration likely to improve the description or reveal a dependency. It need not promise a particular discovery. Return with the basis obtained before demanding a specific action-changing answer. Appraising an already formulated inquiry and constructing its missing basis are different contributions.
 
-For an optional inquiry, identify a plausible result that would change the conclusion, choice or warranted use. Compare it with using present knowledge, taking a smaller reversible step, using a different source, narrowing the claim, deferring or stopping. For a binding inquiry, identify the work due, its recipient and the evidence or report owed under the governing rule. Compare permitted ways of meeting it. A duty to measure and report can hold whatever the reading is.
+For an optional inquiry, identify a plausible result that would change the conclusion, choice or warranted use. Compare it with using present knowledge, taking a smaller reversible step, using a different source, narrowing the claim, deferring or stopping. For a binding inquiry, identify the work due, its recipient and the evidence or report owed under the governing rule. Compare permitted ways of meeting it. If the rule requires a property to be established, other qualified evidence may suffice. If it also prescribes a procedure, that procedure remains due unless the rule permits a substitute or the responsible authority approves a change. A duty to measure and report can hold whatever the reading is.
 
 Include the attainable inquiry's cost, delay, displaced work and downside. Compare what it adds to the present configuration and horizon; `C.11.CRC` supplies that missing comparison when needed. A large uncertainty is not sufficient reason for a large study. Ask how resolving it could improve this use. A cheap probe that can change an irreversible commitment deserves a different answer from an expensive check whose plausible results leave the useful answer unchanged.
 
@@ -7631,6 +8506,8 @@ Follow the selected method through its completion requirements. Keep the recomme
 Apply the same appraisal to any prescribed record. If it has binding force, distinguish its usefulness from what the current procedure requires and use the available revision route. This appraisal does not grant permission to disregard it.
 
 Finish when the recipient has the warranted answer and continuation for the present question, including a justified stop when necessary. Reopen when the receiving use, possible consequence, feasible means, source basis or information opportunity changes materially.
+
+If it is still unclear how a recommendation could take effect, use **C.43:4.3–4.6** to identify the choice it could inform or the action it could affect. The recipient may be free to take up new work or already responsible for a required action. Establish who has the means to act in time and what would warrant revision. To explain what happened, trace which advice reached the recipient, what they actually did, and what the evidence supports about its effect (**C.43:4.1–4.2**).
 
 #### C.11.DUA:4.5 - Keep recognition and assurance about the same advice
 
@@ -7900,7 +8777,7 @@ In this constructed case the team holds the review decision, has the reviewer an
 
 This result covers the stated conditions through D30. For a later reliance, use A.10.1 to identify which premises remain applicable and which qualification, condition or evidence gap needs renewal. A real expiry still limits use; new field investigation is selected for its useful obtainable answer, not merely because the date advanced.
 
-This result does not show that `ALT-M` is universally superior or caused every correct decision. It demonstrates why lower burden alone cannot compensate for the current release stop. The merits of that stop are a separate question when they are disputed; use §4.5 for that appraisal.
+If the release stop itself is disputed, appraise it under §4.5.
 
 ##### C.11.MV:4.4.1 - An Adequate Choice Before the Review Window Closes
 
@@ -8120,6 +8997,8 @@ To infer a value for the whole from observations of its parts, say how the chara
 In this constructed example, Billet-20 is an identified 20 kg stock. EndPortion-5 is the same material between its left end face and a specified cross-section inside that billet; its mass is 5 kg under the same measurement conditions. The account names both objects, those boundaries and the identity conditions of the stock and portion, so it supports `ProperPortionOf(EndPortion-5, Billet-20)` and the ratio 5/20 = 25%. An AspectOf or integrated ComponentOf claim requires its own relation grounds. If the indicated cross-section is unknown, “5 kg of Billet-20” gives an amount but leaves this particular portion unresolved. After physical separation, inspect the new boundaries and stock identity before carrying the earlier relation into the new state.
 
 The same operation can describe identified report text spanning pages 1–10 of a 120-page edition under fixed pagination. That account establishes the text extent; a claim that those pages form a logical constituent needs its separate content relation. Repagination requires recovering the same text span and recalculating its page measure. The text may remain the same while its page-count account changes.
+
+A spatial course between two landmarks can have a measured stretch from a fork to a gate. The distance between the named boundaries along that course answers the surveyor’s question. A claim about an assembled route requires more. Consider three distinct waymarked legs of a walking tour: entrance to pond, pond to pavilion, pavilion to entrance. At each junction a walker can continue onto the next designated leg. The whole tour is **closed**: following the three designated legs once in the stated directions returns the walker to the starting point. Each of the three individual legs has different start and end points. The arrangement of the legs accounts for closure. All three have lengths, too. Adding lengths under a suitable distance rule can yield the distance walked, but the sum leaves open whether the route closes. If recognizing a holon matters, establish its identity and the other A.1:4.2 conditions, including how the same circuit could form part of a longer marked tour under a rule that permits returning to a junction and continuing. A bounded stretch can be measured before that recognition is settled.
 
 When B.3.5 is elected for the PortionOf assertion, link `tv:groundedBy` to this C.2.1 account and declare `validationMode=axiomatic`. Evidence needed to establish its boundary, mass or other facts remains subject to the receiving assurance question. Without that profile election, the direct relation remains usable under A.14.
 
@@ -8534,7 +9413,7 @@ The carrier, dashboard, ledger, criterion clause, and evidence path may represen
 
 ### C.16:8.3 - Archetypal Grounding
 
-**Calibrated detector receiver.** The detector emits raw counts. Its processing yields an indication of `41.8 kPa`. The measurand is gas pressure at port P over the stated sampling window; Characteristic is Pressure; Scale is a ratio quantity scale; Unit is kPa. Measurement model `PressureModel-4` uses counts, reference offset, temperature, and calibration coefficients as inputs and pressure as output. Dated measurement work names its performer, detector, port, resources, bindings, calibration basis, and uncertainty propagation. The C.16 result attributes `41.8 kPa ± 0.6 kPa` to the measurand under that basis; one C.2.1 episteme states it. The raw counts, displayed indication, actual pressure, result episteme, a later leak diagnosis, and a pressure-limit verdict remain different objects.
+**Calibrated detector receiver.** Follow the gas-pressure reading from raw counts to an estimate for port P. What licenses the pressure estimate, and what more would a leak diagnosis require? The detector emits raw counts. Its processing yields an indication of `41.8 kPa`. The measurand is gas pressure at port P over the stated sampling window; Characteristic is Pressure; Scale is a ratio quantity scale; Unit is kPa. Measurement model `PressureModel-4` uses counts, reference offset, temperature, and calibration coefficients as inputs and pressure as output. Dated measurement work names its performer, detector, port, resources, bindings, calibration basis, and uncertainty propagation. The C.16 result attributes `41.8 kPa ± 0.6 kPa` to the measurand under that basis; one C.2.1 episteme states it. The raw counts, displayed indication, actual pressure, result episteme, a later leak diagnosis, and a pressure-limit verdict remain different objects.
 
 **Internal-combustion-engine test bench.** One dated test-bench work occurrence binds the engine, dynamometer, fuel batch, ambient conditions, method, model, and calibration records. Torque, exhaust temperature, and emissions are three Characteristics with separate Scales and result epistemes; their input quantities, output quantities, covariance where relevant, and uncertainties remain separately recoverable. Aggregation work may later construct a declared performance summary, and evaluation work may apply an emissions criterion. Neither the summary nor the pass/fail verdict is the torque or emissions measurement result.
 
@@ -9455,7 +10334,7 @@ A local rewrite is sufficient when the sentence conveys the needed meaning and c
 | `feature` or `property` | Is this an observed feature, characteristic, model feature, entity property, relation property, or ordinary prose? | `Feature` or `property` as automatic characteristic. |
 | `strong` or `weak` | Does it state a degree of a characteristic or another claim? For a degree, on which scale and under which comparison reference or comparator set? | A degree of a characteristic without its scale. |
 | `robust` | Robust to what perturbation, under which scale, comparison, loss, or preserved-structure and lost-structure? | Robust as general praise. |
-| `level` | Which entities or values are ordered, and by what relation? For a rating, recover the category and measurement scale. For a part and its encompassing whole, recover their kind and the constituent relation (C.39.SA:4). For a control layer, identify its function and its relation to the other layers. When its Methods are claimed as constituents of one Method, establish that composition. For model refinement, hold the inquiry and interpretation fixed. Under B.5.MR:4.2–4.3 a strict refinement admits at least one answer, preserves the broader requirements in all admitted cases and excludes a previously possible answer. | A new rating, a move to a constituent or a deeper place in a hierarchy used as proof of model refinement. |
+| `level` | Which entities or values are ordered, and by what relation? Use C.29.PO when the comparison relation remains to be established. For a rating, recover the category and measurement scale. For a part and its encompassing whole, recover their kind and the constituent relation (C.39.SA:4). For membership in a control layer, identify the organizing function. When an ordering, exchange or influence across layers matters, establish that particular relation. When its Methods are claimed as constituents of one Method, establish that composition. For model refinement, hold the inquiry and interpretation fixed. Under B.5.MR:4.2–4.3 a strict refinement admits at least one answer, preserves the broader requirements in all admitted cases and excludes a previously possible answer. | A new rating, a move to a constituent or a deeper place in a hierarchy used as proof of model refinement. |
 | `indicator` | Indicator of what characteristic or claim, through which direct relation? If it is a proxy, what is the proxy relation and distortion risk? | Indicator as the indicated property. |
 | `threshold` | What predicate is applied to which characteristic space coordinates? Identify the applicable comparison operator, cut value, band, region or dominance condition; any scalarization policy; the comparison reference or comparator set; any gate or acceptance relation used by the claim; and necessary applicability or stop conditions. Add an explanatory non-use guard only under F.19:4. | Threshold as characteristic, measure, scalar score, decision, or proof by itself. |
 | `benchmark` | Benchmark for which characteristic, comparison set, front, archive, or harness? | Benchmark result as proof or release. |
@@ -11056,7 +11935,7 @@ For cultural variants, C.18 records the generated or retained variant set and it
 
 ### C.18:6 - Archetypal Grounding
 
-**System-facing case.** A robotics team generates gait variants. The front records non-dominated speed and energy relations under declared measures. The archive retains diverse coordination patterns because some are stepping stones for new terrain. Telemetry reports coverage. A selected-set result may later be declared through `G.5`. If it must be available to an audience, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability. Performed test runs use A.15.
+**System-facing case.** A robotics team uses gait variants to distinguish the speed–energy trade-off from the range of movement patterns retained for further search. Suppose two gaits run equally fast and use equal energy but coordinate their legs differently on the new terrain. Compare the leg movements under the archive’s descriptor rule. If they occupy different cells, retaining both represents both coordination patterns within that archive. The front records non-dominated speed and energy relations under declared measures. The archive retains diverse coordination patterns because some are stepping stones for new terrain. Telemetry reports coverage. A selected-set result may later be declared through `G.5`. If it must be available to an audience, use `E.17` for its source-backed publication face and return to source and `E.24.PUB` for the publication occurrence and availability. Performed test runs use A.15.
 
 **Architecture case.** A cooling-module project keeps an archive of modular layout variants and a front over maintainability and energy use. C.18 records descriptors, archive policy, front relation, and telemetry. Use C.30 to name the selected structure and affected architecture characteristic, then decide whether to make an architecture move with a retained variant.
 
@@ -11189,6 +12068,8 @@ Notation independence vs useful scaling heuristics; local context vs cross‑con
 * **SLL‑5 (Knee test).** A **knee** is claimed only when a monotone rise is followed by a slope drop across adjacent intervals formed by at least three distinct probe points within the ScaleWindow. Compare slopes along one ordered resource coordinate with other influential conditions held comparable. If several resources change together, define the path and its unit of advance, and attribute the knee to that path. The slope comparison must be admissible for the declared Scales and establish a drop exceeding the **policy-defined threshold** under the uncertainty or error treatment appropriate to the probe. For stochastic probes, assess the slope drop under the governing uncertainty rule using a method whose assumptions fit the trial design. If that rule requires a significance test, report its result and significance level. If it specifies a probability or bound on the drop, give the probability or bound and its supporting assumptions. Report the level of any interval used. For deterministic probes, establish the threshold exceedance throughout the applicable error bounds. Cite the threshold policy (E/E-LOG), comparison method and uncertainty basis. Failure to establish a knee leaves that claim unsupported. Report **rising**, **flat** or **declining** only when the probe supports that class; otherwise leave **χ** unassigned. Absence of a confirmed knee is not evidence of rising performance.
 * **SLL‑6 (Telemetry invariants).** Probes **SHALL** export the uncertainty basis, any seeds/replicates used, edition pins, applicable policy ids and resource-account units governed by **C.16** and **B.1.6**, with dated-work and provenance links under **A.15.1** and **A.10**, to **G.11**.
 
+For a claim of scale invariance, give the transformation of the variable and observable, and show which relation keeps its form over the proposed range. A crossover limits that range even when the same investigative method works on both sides. For a proposed scale-free distribution, identify the variable, the range and the evidence that distinguishes the proposed shape from plausible alternatives (C.29.PO:4.4).
+
 #### C.18.1:4.4 - Method — minimal SoTA probe recipe (notation‑agnostic; informative).
 1) **Choose ordered scale variables** `S` from the decision the result will inform. Identify whose resource is varied, which system or work produces the response, and the range of settings the decision must cover. When using component readings to judge a whole service, establish how their allocation, timing and interaction determine the service result. A direct service measurement or sufficient bound can settle the question. Declare the measurement basis for the selected variables.
 2) Choose attainable settings that can distinguish the effects in question. Three to five settings can reveal curvature along a single ordered resource. A two-state variable permits a two-state comparison. For several resources, choose a design that can distinguish the relevant main effects and interactions.
@@ -11203,9 +12084,11 @@ Notation independence vs useful scaling heuristics; local context vs cross‑con
 
 ### C.18.1:9 - Archetypal Grounding (post-2015; informative)
 
+The learning-system cases compare performance as a specified resource budget changes. The compute and data allocations in the first example show why two reported scaling curves need a common comparison basis.
+
 * **LLM scaling.** Historical Kaplan-style and **Chinchilla-optimal** regimes illustrate different compute/data allocations. **Mixture-of-Experts** and **retrieval-augmented** families require their own capacity and inference-budget account.
 * **RL/Planning.** Model-based optimization & general agents vs hand-tuned controllers; slopes reported wrt budget/FoA under safety envelopes.
-* **QD/OEE.** MAP-Elites, **CMA-ME**, **DQD**, **QDax**; **POET/Enhanced-POET** families: coverage/illumination as telemetry metrics; parity uses fixed grids/spaces and edition pins.
+* **QD/OEE.** To compare the coverage of two retained candidate sets, assign their candidates to the same behavior descriptors, ranges and grid. Merging two cells can change the fraction occupied while all candidates stay the same. For a claim about every cell visited during each run, use the visit records or establish that the retained sets preserve those visits on the chosen grid.
 
 **Constructed classification case.** A matched-probe account supports unchanged performance across the declared resource window, with uncertainty small enough for the comparison's stated tolerance. Report `flat`; the absence of a knee does not turn it into `rising`. In a second account, the uncertainty still permits both an increase and a decrease that would matter to the choice. Leave `χ` unassigned and retain that limitation. A supported monotone increase without a confirmed slope drop can instead support `rising`. These supplied accounts illustrate classification and its limit; they are not empirical scaling results.
 
@@ -12491,7 +13374,7 @@ Scale compliance, B.3's requirement for an applicable domain model and stated as
 - B.2 for a separately current whole-reidentification question.
 - C.3 for project-local breadth and tradition classifications.
 - C.22 for selector-facing problem typing and TaskSignature assignment.
-- C.23 for MethodFamily evidence and maturity.
+- C.23 for evidence used in a MethodFamily admission.
 - E.10 for lexical precision.
 - F.17/F.18 for local-sense term publication and durable naming.
 
@@ -13204,7 +14087,7 @@ It obtains only while that exact signature is adopted for that exact card and th
 
 TaskSignature is neither a new root U-kind nor a record kind: its A.6.0/C.2.1 identity tuple and declaration content determine episteme identity; signature membership and edition continuity follow C.22:5.2, while publication, carrier, and serialization remain outside identity. Optional QD, archive, generator, `PortfolioMode`, and telemetry vocabulary appears only when current.
 
-*Used by.* **G.5** (Eligibility and Selection kernel), **G.4** (Acceptance and Evidence), **C.23** (admit, degrade, and abstain rules and method-family maturity checks).
+*Used by.* **G.5** (Eligibility and Selection kernel), **G.4** (Acceptance and Evidence), **C.23** (admit, degrade, and abstain rules and the evidence for a proposed family use).
 
 ### C.22:11 - Consequences (informative)
 
@@ -14506,7 +15389,8 @@ Choose the next pattern by the receiving question:
 
 ### C.22.2:End
 
-## C.23 - MethodFamily Evidence & Maturity (Method‑SoS‑LOG)
+## C.23 - Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)
+
 
 > **Status:** Stable
 
@@ -14518,7 +15402,7 @@ Choose the next pattern by the receiving question:
 
 ### C.23:1 - Problem frame
 
-**Use this when** a G.5 selector must admit, restrict or refuse a registered MethodFamily for a declared TaskSignature and use. Apply executable rules to typed descriptors and the applicable evidence, retaining the branch and its grounds. Family maturity is evidence about that bounded admission use; an admission threshold belongs to a G.4 AcceptanceClause.
+**Use this when** you must decide whether a registered method family may be used for a task, may be used only under stated restrictions, or cannot be admitted for the proposed use. Give the G.5 selector the `TaskSignature` and state what work the family would do. Apply the rule to the facts and evidence for that task. Record which branch the rule took and why. G.4 defines any admission threshold in an AcceptanceClause.
 
 An ordinary application of a sufficient domain Method needs no MethodFamily admission record. Use C.11 for a local choice when no selector-facing family admission is required.
 
@@ -14529,14 +15413,14 @@ Unstructured “readiness” stories and undisciplined evidence lead to:
 * (i) **Illicit scalarisation** across mixed scale types,
 * (ii) ambiguous gating conditions that a dispatcher cannot apply,
 * (iii) reuse after the family, evidence profile, claim scope, qualification window, or comparison basis changed, or reliance on an unstated source-local, kind, or plane relation, and
-* (iv) Immature families entering production.
+* (iv) a family entering production on the strength of tests that covered a different use.
 
 We need a **notation‑independent LOG layer** whose **executable rules** use **TaskSignature (S2)** + **EvidenceProfiles** to return *admit / degrade / abstain*, retaining relation losses and any justified assurance consequences under R4.
 
 ### C.23:3 - Forces
 
 * **Pluralism vs. dispatchability.** Competing Traditions expose different invariants; selection must compare **without semantic flattening**.
-* **Maturity vs. opportunity.** Open‑ended exploration (E/E‑LOG) must coexist with **run‑safe** exploitation; *immature ≠ forbidden* → provide safe **degrade** paths.
+* **Opportunity and operating risk.** A limited trial may be permissible while evidence for production use is still missing. Specify the trial conditions, budget and guards.
 * **Unknowns (tri‑state).** Missing or `unknown` values in live S2 fields must propagate to *Degrade(mode)* (including *sandbox*) or *Abstain*; no silent coercions.
 * **Meaning and implementation.** Keep the family, its description, rule and evaluation result distinct. A particular notation or software implementation must preserve the same admission conditions.
 
@@ -14545,7 +15429,7 @@ We need a **notation‑independent LOG layer** whose **executable rules** use **
 #### C.23:4.1 - Objects & heads (LEX/I‑D‑S)
 
 - **`MethodFamily`** (registered in G.5) carries **Eligibility** and artefact identity.
-- **`MaturityCard`** (this pattern) carries evidence‑aware maturity.
+- **`MethodFamily.AdmissionEvidenceDescription`** states what the evidence establishes about a family for a particular use (§4.3). A rule can cite the evidence directly. Publish a separate description when a recipient needs to cite or reuse that account.
 - **`SoS‑LOG.Rule`** (this pattern) is an executable rule schema.
 
 Evaluating a rule returns one of `{Admit | Degrade(mode) | Abstain}` for a `(TaskSignature, MethodFamily)` pair.
@@ -14583,7 +15467,7 @@ Failure of any ⇒ `Abstain` with reasons.
 - (a) S2 satisfies **Eligibility** predicates of *f* (tri‑state aware),
 - (b) the exact **EvidenceProfile minima** referenced by Acceptance/Flows for *f* are met for the declared claim scope and selected slices, qualification window, and intended selector use (post R0),
 - (c) all relevant **CAL.AcceptanceClauses** (G.4) evaluate to true under lawful CHR comparisons,
-- (d) any **maturity gating** (e.g., a floor on Maturity rungs) is expressed as an **AcceptanceClause** and referenced here by id (no acceptance thresholds inside LOG).
+- (d) any evidence condition used as an admission threshold, including the requirement to meet a class in a contractually specified external scheme, is expressed as a G.4 **AcceptanceClause** and referenced here by id.
 
 *LOG never sets acceptance thresholds; its rules use and cite Acceptance verdicts.*
 
@@ -14611,7 +15495,7 @@ A changed registry row, evidence profile, claim scope, qualification window, or 
 
 Evidence used by a branch retains the lane tags (TA/VA/LA) and freshness windows required by its CG-Spec.MinimalEvidence and EvidenceProfile; missing requirements remain explicit gaps under §4.2.1.
 
-Cite **Bridge ids + loss notes** when the branch relies on a Bridge; the decision is **SCR‑visible**. When **G.6 EvidenceGraph** is present, also **publish EvidenceGraph path id(s)** for the branch (admit/degrade/abstain). **A branch verdict is not its own evidence basis**.
+When the decision relies on a Bridge, cite its id and loss notes and make the decision visible in SCR. Identify the A.10 source, the finding the branch used and where the reader can find it. If a G.6 graph already identifies that evidence, cite its `PathId` or `PathSliceId`. A direct source can suffice. Cite the grounds that led to the branch verdict.
 
 **R6 — Retention, source and selector outcome.** Resolve `PortfolioMode` under G.5 `CC-G5.23`; it governs retention of exploration evidence. After `Admit`, a QD archive may supply candidates to G.5, but the archive remains a source. The emitted outcome follows G.5:4.4b–4.4e, with its result family when applicable, exact members, ordering and basis. Retaining an archive supplies neither a new result family nor a QD requirement.
 
@@ -14650,45 +15534,28 @@ Distinguish these situations for each affected entry:
 | A live S2 value is the admitted `unknown` | Retain that value under its C.22 value rule and cite the family branch that handles it. | `unknown` remains the supplied value; U2/R2 govern the branch. |
 | An evaluated predicate or AcceptanceClause returned `false` | Cite the predicate or clause, its result, and the basis of that evaluation. | Retain the computed `false`; apply R3 or the declared CAL failure behavior as appropriate. |
 
-These descriptions qualify report entries; they do not extend the S2 value sets, the closed maturity rungs, or the Acceptance verdict domain. An applicable earlier judgement used by the branch is reported as reused, not as unevaluated merely because it was not recomputed. A known result not used by this branch may be cited separately with that limited purpose.
+These descriptions qualify report entries; they do not extend the S2 value sets or the Acceptance verdict domain. An applicable earlier judgement used by the branch is reported as reused, not as unevaluated merely because it was not recomputed. A known result not used by this branch may be cited separately with that limited purpose.
 
-**First use.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, maturity `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Do not insert L0 or `false` to fill those result positions. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep a previously established maturity result if it is applicable and used.
+**First use.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, the evidence judgement as `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Leave those values unestablished. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep an earlier finding when its scope fits and this branch uses it.
 
-`Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and any consumed maturity results. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. R2 still requires R0 and eligibility to be checked for that changed use before reliance; a failed R0 or an Eligibility violation for the original attempted use remains `Abstain`.
+`Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. R2 still requires R0 and eligibility to be checked for that changed use before reliance; a failed R0 or an Eligibility violation for the original attempted use remains `Abstain`.
 
-#### C.23:4.3 - Maturity ladder (poset, not a scalar; Description, not Spec)
 
-When a maturity judgement is established for an admission use, publish or cite its editioned **`MaturityCardDescription`** for the exact evaluated `MethodFamily`, G.5 registry edition, evidence profile, claim scope and selected slices, qualification window, and intended admission use (UTS enum ids; scale kind = ordinal; reference plane declared).
+#### C.23:4.3 - Evidence for the intended use
 
-Here L0–L4 name maturity rungs for the evidence about a registered family. For example, *maturity L2 (Replicated)* identifies independent replication under the stated conditions. A *model abstraction level L2* identifies what a disciplinary model specifies (B.5.MR:4.3). A replication can test a claim at any model abstraction level.
+What do you need to know about this method family to admit it for the proposed task? Identify the family members and tasks covered, the conditions under which the claim holds and the result the user needs. Record the exact G.5 family row edition, evidence profile, claim scope and selected slices, qualification window and intended use. Give the editions of the source and method, the applicable evidence lanes (TA/VA/LA), freshness windows and reference plane. Cite the source directly, or use `AdmissionEvidenceRef` to cite an applicable `MethodFamily.AdmissionEvidenceDescription`. R5 gives the requirements for the A.10 source and any G.6 evidence path.
 
-Cite an existing card when its judgement remains applicable. If no applicable judgement is available at an early stop, report that state under §4.2.1 without creating a card or assigning a rung.
+Choose evidence for the claim. A worked example can show that a procedure was carried out for its stated inputs. If two independent evaluators repeat it on those inputs and obtain the specified result, their findings support reproducibility there. Transfer to other inputs needs grounds covering the relevant variation. Repeated wins or parity on severe community benchmarks support the reported comparison within its tested conditions. One group can establish that comparison while leaving independent replication open. When the comparison relies on an F.9 Bridge, identify its direction and loss under R4.
 
-Do not embed acceptance thresholds here; an admission floor remains a G.4 AcceptanceClause cited by R1.
+Keep the original readings and what they qualify. A measured error, a rate with its denominator, a proven bound, an observed handover failure, and a reviewer’s reasoned finding can each decide a different condition. Where several findings bear on one claim, preserve their dependencies. For a QD archive, a claim about stability or improvement uses the applicable insertion and distance definitions, illumination measure and controlled budget. For an open-ended generator, a claim about transfer uses the tested environments and EnvironmentValidityRegion. Require only the tests the claim or its governing clause calls for.
 
-* **L0 — Anecdotal.** Claims exist; lanes sparse; examples ad‑hoc.
-* **L1 — Worked‑Examples.** Multiple **worked examples** with lane tags and **Scope slices** declared; *no replication yet*.
-* **L2 — Replicated.** Identify the independent repetitions and the claim each tests. Two independent evaluators can repeat the procedure on the same material under the same conditions. A claim about transfer to other bearers or conditions needs evidence covering that variation. State the claim scope, slices, source and method editions, qualification and decay windows, and the applicable lane separation.
-* **L3 — Benchmark‑Severe.** Repeated wins or parity on **community baselines** or **severe tests**. Declare any F.9 Bridge on which this comparison relies, with its loss notes.
+A G.4 AcceptanceClause may require a class under an external scheme. Identify what was assessed, the scheme and its edition, how the class was assigned or certified, who or what it covers, its period of validity and the class required. An applicable certificate can settle the contractual classification question. For a claim about performance in service, check what the evidence establishes about that performance. For “at least”, compare the assessed class with the required class in the direction defined by the scheme. The requirement is met if the assessed class equals or exceeds the required one. Known incomparability fails that test. If the comparison is still unknown, follow the clause’s rule for uncertainty.
 
-*Optional rung (for QD/OEE‑heavy families; ordinal, closed enum):*
-* **L4 — QD‑Hardened.** For an active QD use, establish archive stability under the declared **InsertionPolicy/DistanceDef** editions and reproducible **IlluminationSummary** improvements under controlled budgets. For an OEE generator, establish severe tests of its **EnvironmentValidityRegion**. An OEE use without QD does not acquire QD archive or illumination requirements; retain the exact branch and evidence behind the rung.
-
-**Norms.**
-
-**M1.** The ladder is **lane‑aware** (TA/VA/LA) and **freshness‑aware**; it is **not** a global numeric score. Declare **Scale kind=ordinal** and the **closed enumeration** of rungs; register the enum at **UTS** (twin labels; editioned).
-
-**M2.** Transitions **MUST** be justified by **EvidenceGraph** paths (once G.6 is available) and published at UTS; missing anchors ⇒ no advance.
-
-**M3.** A maturity floor used for admission belongs in a G.4 AcceptanceClause. Cite its policy edition, scope, qualification window and verdict. For a floor of “at least L2”, apply the order declared for those rungs under G.8:4.5. A larger numeral alone cannot establish precedence. If the policy requires independent replication, check the evidence for replication or an applicable rule that entails it. Repeated wins by one group on severe benchmarks can support a benchmark claim while leaving independent replication unestablished.
-
-**M4.** Declare the MaturityCard reference plane. If an admission decision relies on a relation to another plane, cite that exact obtaining plane relation, its direction and loss, and the applicable policy edition; any loss assessment or assurance penalty follows R4.
-
-> *Rationale note.* Treating maturity as a **poset** aligns with B.3's requirement for lawful comparisons and avoids **scalarisation across ordinal/ratio** scales; assurance calculations follow R4; maturity and admission retain their separate rules.
+For example, paying a team for favorable benchmark counts can reward repeating the same easy cases. For a decision about service on changed inputs, examine results or a warranted transfer argument covering those inputs. Where a single existing test already settles the actual condition, use it. The decision can be complete today. Reopen the affected claim if the work, evidence, conditions or governing clause change, including after the highest class in an external scheme has been recorded. Neither the team’s development priorities nor an organization’s overall capability follow from a method-family admission.
 
 #### C.23:4.4 - Unknowns & Shift classes (tri‑state discipline)
 
-**U1. (LEX).** Enumerations for `Degrade(mode)` and Maturity rungs **MUST** be declared as **closed value sets** and **registered at UTS** (twin labels). **Lexical SD** (**E.10**) applies.
+**U1. (LEX).** Declare the closed value set for `Degrade(mode)` and register it at UTS (twin labels). Cite any external classification with its own source edition and value meanings. **Lexical SD** (**E.10**) applies.
 
 **U2.** A live S2 characteristic or predicate admits `unknown` only when its C.22 value rule permits it; `unknown` **MUST** map to a branch (`Degrade` or `Abstain`) declared on the **family** (no coercions). Each branch publishes a **branch‑id** and (where used) a `mode` from a **closed enum** registered at **UTS**.
 
@@ -14696,11 +15563,11 @@ Do not embed acceptance thresholds here; an admission floor remains a G.4 Accept
 
 #### C.23:4.5 - Publication & wiring
 
-**W1.** Register the SoS-LOG rule ids. Publish or cite a `MaturityCardDescription` for an established maturity judgement under §4.3; use §4.2.1 when an early stop leaves that judgement unavailable. RSCR tests cover `Admit`, `Degrade`, `Abstain`, and unknown paths, including early reports with missing bases or unperformed judgements. Relation and loss-policy ids appear only where a branch relies on them.
+**W1.** Register the SoS-LOG rule ids. Cite the evidence supporting each relied-on claim under §4.3. When a reusable account is needed, publish or cite its `AdmissionEvidenceRef`. Use §4.2.1 when an early stop leaves a judgement unavailable. RSCR tests cover `Admit`, `Degrade`, `Abstain`, and unknown paths, including early reports with missing bases or unperformed judgements. Relation and loss-policy ids appear only where a branch relies on them.
 
 **W2. Admissibility Ledger.** Publish an editioned `AdmissibilityLedger`. Each selector-facing row identifies the exact `MethodFamilyId`, G.5 registry edition, TaskSignature, RuleId and rule edition, intended admission use, claim scope, qualification window, decisive branch, and decision result.
 
-Record its MaturityRung, EvidenceProfile, AcceptanceClause and policy references, verdicts, evidence paths, DominanceRegime, and PortfolioMode according to §4.2.1: retain established or applicable reused values and explain any required but unresolved reference or unperformed judgement. An explanation of a missing or unperformed result accompanies its unfilled value position; it is not a substitute verdict or rung.
+Record its evidence findings, EvidenceProfile, AcceptanceClause and policy references, verdicts, evidence paths, DominanceRegime, and PortfolioMode according to §4.2.1: retain established or applicable reused values and explain any required but unresolved reference or unperformed judgement. An explanation of a missing or unperformed result accompanies its unfilled value position; it is not a finding or verdict.
 
 Include obtaining relation and loss-policy ids only when used, and G.6 path ids under R5's condition. UTS registers the row vocabulary; the ledger records the admission result and its basis.
 
@@ -14720,11 +15587,11 @@ The following are constructed branch examples. For each later branch, stipulate 
 
 *Rules.*
 
-- `Implicit‑BDF`: with `Jacobian_sparsity=high`, its declared unknown-handling branch permits `Degrade(probe-only)` under exploration policy `EE-ODE-1` and Acceptance-bound guards `Probe-ODE-1`. An applicable L3 maturity judgement remains cited. If later observations establish `stiff?=true` and `Hamiltonian=false`, and the complete R1 basis for the intended use holds, that new input can receive `Admit`; the original unknown is not silently converted to true.
+- `Implicit‑BDF`: with `Jacobian_sparsity=high`, its declared unknown-handling branch permits `Degrade(probe-only)` under exploration policy `EE-ODE-1` and Acceptance-bound guards `Probe-ODE-1`. The report retains the benchmark result for the tested inputs. It leaves stiffness on the present input open. If later observations establish `stiff?=true` and `Hamiltonian=false`, and the complete R1 basis for the intended use holds, that new input can receive `Admit`; the original unknown is not silently converted to true.
 - `Explicit‑RK`: requires `stiff?=false` for ordinary use. Its declared unknown branch permits `Degrade(sandbox)` after R0 and eligibility are checked for that bounded use.
 - `Symplectic`: requires `Hamiltonian=true`; its declared branch for the live `unknown` returns `Abstain`, without reporting a false Hamiltonian judgement.
 
-*Didactic anchor.* This mirrors C.22’s typed‑signature discipline and CHR legality (no ordinal means; unit alignment for **ratio**).
+
 
 > Rackauckas and Nie (2017) describe **DifferentialEquations.jl** as a common problem-and-solve interface for different differential-equation methods. That interface illustrates how task description can remain stable while solver choice varies. The C.23 admission conditions above are FPF's conditions. ([Journal of Open Research Software][17])
 
@@ -14736,9 +15603,9 @@ The following are constructed branch examples. For each later branch, stipulate 
 
 *Rules.*
 
-- `MILP`: **Eligibility** requires `convex_relaxation=available`; the cited L3 MaturityCard edition names the registered family, evidence profile, benchmark basis, claim scope, qualification window, and intended selector use ⇒ `Admit`.
-- `Constraint‑Programming`: **MaturityCard**=`L2`; the ordinal `service_level≥B` Acceptance predicate is met. Baseline parity is an additional CAL condition, not a missing R0 minimum in this example. Its declared failure behavior permits `Degrade(scope-narrow)` while parity is unresolved, after R0 and eligibility pass for the narrowed use. If that parity basis were required by R0, the result would be `Abstain`.
-- `Heuristic meta‑search`: **MaturityCard**=`L1`. The applicable AcceptanceClause and family failure policy decide between a permitted `Degrade(sandbox)` branch and `Abstain`; L1 alone supplies neither outcome.
+- `MILP`: **Eligibility** requires `convex_relaxation=available`. The cited benchmark establishes the performance condition on the task types covered by this family row. With the remaining stipulated R1 conditions met, the result is `Admit`.
+- `Constraint‑Programming`: independent evaluators reproduced the stated result, and the ordinal `service_level≥B` Acceptance predicate is met. Baseline parity is an additional CAL condition, not a missing R0 minimum in this example. Its declared failure behavior permits `Degrade(scope-narrow)` while parity is unresolved, after R0 and eligibility pass for the narrowed use. If that parity basis were required by R0, the result would be `Abstain`.
+- `Heuristic meta‑search`: worked examples show success on the illustrated tasks. The applicable AcceptanceClause and family failure policy decide between a permitted `Degrade(sandbox)` branch and `Abstain` for the proposed use.
 
 *Using these results.* Hand the dispatcher the admission decision and permitted conditions for each family. `Degrade(sandbox)` establishes eligibility under the stated trial conditions. Establish the authorization and resources the trial needs before committing to run it. To report that the trial occurred, use evidence of its actual performance. Before selecting it for ordinary work, establish its eligibility for that use. A shortlist can retain alternatives eligible for the same intended use. To claim that a member is non-dominated, compare performance on cost and service under the stated order and common conditions (C.18:4.4). The admission results above provide no such comparison.
 
@@ -14761,21 +15628,21 @@ The following are constructed branch examples. For each later branch, stipulate 
 
 ### C.23:6 - Bias‑Annotation
 
-Maturity is evidence-relative: a rung established for one family, scope and use does not establish suitability for another. A declared bounded exploration branch can remain useful below an exploitation floor, while keeping its own prerequisites and limits.
+Evidence established for one family, scope and use can leave suitability for another open. A declared bounded exploration branch can remain useful when the production requirements are unmet, while keeping its own prerequisites and limits.
 
 ### C.23:7 - Conformance Checklist (normative)
 
 | ID           | Requirement                                                                                                                                                                                | Purpose                                       |
 | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------- |
-| **CC-C23.1** | An established or reused maturity judgement SHALL be cited through an editioned `MaturityCard` naming the exact family and registry edition, evidence profile, claim scope, qualification window, intended use, rung justification, A.10 anchors, and freshness windows. An early stop with no applicable judgement SHALL report that state under §4.2.1 without inventing a card or rung. Cite a relation and loss note only when the admission claim relies on it. | Makes established maturity auditable and keeps an unperformed judgement distinct from L0. |
+| **CC-C23.1** | Each established or reused finding on which a decision relies SHALL identify its claim, family and registry edition, evidence profile, scope, qualification window, intended use, A.10 sources and applicable freshness conditions. These can be cited directly or through an editioned `AdmissionEvidenceRef`. An early stop SHALL report missing or unevaluated grounds under §4.2.1. Cite a relation and loss note only when the admission claim relies on it. | Makes the actual grounds of the decision auditable. |
 | **CC-C23.2** | Each `AdmissibilityLedger` row MUST identify the exact MethodFamilyId and registry edition, S2, rule edition, intended use, claim scope, qualification window, decisive branch, and decision result. It MUST retain the consulted policy editions, established or applicable reused Eligibility, CG-Spec, evidence-profile and Acceptance results, and Γ-fold contributors where used; required missing bases and unperformed judgements are reported under §4.2.1. The A.10 source basis and any G.6 path ids follow R5; relation and loss-policy ids appear only when relied on. | Keeps the premises of each actual branch reconstructable, including early refusal. |
-| **CC‑C23.3** | Enumerations used by the rules (**Degrade(mode)**; Maturity rungs) **SHALL** be **closed** and **UTS‑registered** (twin labels). | |
+| **CC‑C23.3** | The rule's **Degrade(mode)** values **SHALL** form a closed UTS-registered enumeration with twin labels. | Preserves branch meanings across consumers. |
 | **CC‑C23.4** | **Unknowns** in live S2 fields **SHALL** map to `Degrade(mode)` (including `sandbox`) or `Abstain` with explicit **branch‑ids**; no `unknown→0/false` coercions.                                                          | Tri‑state discipline.                          |
 | **CC-C23.5** | If a branch relies on an F.9 Bridge, kind relation, or plane relation, it MUST cite that exact obtaining relation, direction, what meaning is preserved and what is lost, receiving use, and applicable loss policy; loss assessment and any assurance penalty follow R4. A changed family, evidence profile, claim scope, qualification window, or use is not by itself a crossing. | Keeps relation, loss, assurance and admission claims separate. |
-| **CC‑C23.6** | **No acceptance thresholds** in CHR or Maturity; acceptance thresholds **live only** in **AcceptanceClauses** (G.4).                                                                                             | Separation of concerns.                       |
-| **CC‑C23.7** | `MaturityCard` **SHALL NOT** be turned into a global scalar; treat as **poset**; any ordering **MUST** be lawful over CHR types.                                                           | Forbids cross‑scale scalarisation.            |
+| **CC‑C23.6** | Admission thresholds **SHALL** be defined in **AcceptanceClauses** (G.4). | Keeps an observation or classification separate from the policy that uses it. |
+| **CC‑C23.7** | A comparison **SHALL** use the comparison rule applicable to its evidence or external classification. Different evidence findings can be jointly relevant without a common order. | Preserves admissible comparisons. |
 | **CC‑C23.8** | Publish to **UTS** with twin labels. Run **GateCrossing visibility checks** only for a cited crossing of a selected **E.18** transformation-flow structure. Require **CrossingBundle** attestation only when the named receiving use needs it; apply **E.18/F.9/F.17/E.17** under their respective current uses. Apply **LanePurity** and **Lexical SD** (**E.10**); use GateChecks/GateProfile (**A.21**) only when a named gate decision is current. | Publication & crossing visibility. |
-| **CC‑C23.9** | All enumerations (e.g., `Degrade(mode)`, Maturity rungs) **SHALL** declare a **closed value set** and **Scale kind**, and be registered at UTS.                          | Avoids lexical drift; lawful typing.          |
+| **CC‑C23.9** | Any classification consumed by a rule **SHALL** retain its value meanings, applicable scale and defining edition. | Permits valid reuse of a source-local class. |
 | **CC‑C23.10** | **RSCR tests** cover negative/refusal paths (illegal CHR ops; CG‑Spec gate fail; Bridge missing when relied on; **Φ table/policy‑id missing** when that penalty policy is used; **Lexical SD violations (E.10)**); ensure **branch coverage** (Admit/Degrade/Abstain, unknown). | |
 | **CC‑C23.11** | For an active QD use, **R0.QD MUST** pass: lawful **CharacteristicSpaceRef** (coordinates typed, dimension sufficient for the declared descriptor and comparison rules, planes declared where interpretation or the receiving contract requires them), **ArchiveConfig** (topology, resolution, K, `InsertionPolicyRef`, editioned `DistanceDef`) and **EmitterPolicyRef**. Evidence retention or set-valued selection alone does not activate this gate. | QD requirements apply to the actual QD use. |
 | **CC‑C23.12** | **DominanceRegime** **SHALL** default to `ParetoOnly`; switching to `ParetoPlusIllumination` **MUST** be authorised by **CAL** and cited by id in SCR.                                    | Prevents implicit scalarisation.              |
@@ -14786,12 +15653,12 @@ Maturity is evidence-relative: a rung established for one family, scope and use 
 ### C.23:8 - Consequences
 
 * **Explainable admission.** Every *Admit/Degrade/Abstain* is backed by **anchored** evidence and explicit unknown handling (selector reports are SCR‑linked).
-* **Run‑safe pluralism.** Multiple families can co‑exist with **policy‑governed** exploration (E/E‑LOG) and maturity‑aware gating.
+* **Run‑safe pluralism.** Multiple families can co‑exist with **policy‑governed** exploration (E/E‑LOG) and evidence requirements specific to each use.
 * **Cross-Tradition reuse.** The account identifies the obtaining relation, its limitations, and any justified assurance penalty under R4.
 
 ### C.23:9 - Rationale
 
-For a named admission-assurance claim, B.3 requires each of **F**, **G**, and **R** that the use consumes to have a declared bearer, meaning, and scale. Claim scope and selected USM slices remain explicit; **WLNK** and **Φ(CL)** are used only under an applicable, calibrated aggregation or loss rule. Evidence-typed maturity rungs preserve the declared ordinal distinctions and admissible comparisons.
+For a named admission-assurance claim, B.3 requires each of **F**, **G**, and **R** that the use consumes to have a declared bearer, meaning, and scale. Claim scope and selected USM slices remain explicit; **WLNK** and **Φ(CL)** are used only under an applicable, calibrated aggregation or loss rule. Numeric readings keep their scales, and reported classifications keep the comparison rule of their source.
 
 Separately, locally declared **DesignRunTag** values retain their temporal predicates and C.27 adequacy conditions; cite a **GateCrossing** only when the selected E.18 transformation-flow structure contains it.
 
@@ -14799,11 +15666,11 @@ Separately, locally declared **DesignRunTag** values retain their temporal predi
 
 **Builds on:** **G.5** (selector consumes these rules), **G.4** (Acceptance & EvidenceProfiles), **C.22** (S2 typing), **C.18 NQD‑CAL**, **C.19 E/E‑LOG**, **B.3** (named assurance claims and declared aggregation, including WLNK only when applicable), **A.10** (evidence basis) and **E.10** (naming). **G.6** supplies EvidenceGraph paths when used; **E.18** applies when a selected structural crossing is current.
 
-**Publishes to:** **UTS** (MaturityCards, rule ids), **SCR/RSCR** (branch coverage; parity hooks).
+**Publishes to:** **UTS** (rule ids and any separately published admission evidence), **SCR/RSCR** (branch coverage; parity hooks).
 
-**Constrains:** **G.8** (LOG Bundling must cite MaturityCards), **G.9** (parity harness draws baselines per rung), **G.11** (refresh windows per rung & decay), **G.5** (Open‑Ended Family mode for GeneratorFamily).
+**Constrains:** **G.8** (package the rules and evidence used), **G.9** (justify the chosen baselines), **G.11** (refresh affected claims when their sources or applicability change), **G.5** (Open‑Ended Family mode for GeneratorFamily).
 
-**Outcome.** **Admissibility logic** for MethodFamilies combines LOG shells, the maturity poset, degrade modes, and publication requirements with CG‑Spec legality rules, CHR guard‑macros, and CAL acceptance mechanics.
+**Outcome.** For a registered method family and a particular task, the selector can report which use it admits, restricts or declines and why. The SoS-LOG branch uses the applicable CG-Spec conditions, CHR guards and CAL acceptance clauses. Its record identifies the evidence and any restriction, including a permitted `Degrade` mode.
 
 ### C.23:End
 
@@ -17630,7 +18497,7 @@ reopenTrigger:
   work-mix shift, saturation, quality loss, or a measured rate after sprint N that does not match the planning estimate
 ~~~
 
-Suppose the team needs at most 40 items left at the end of the second one-week sprint. It starts with 120 comparable items, has a baseline net reduction rate of 20 per week, and expects no new arrivals or reopened items. At 40 per week, exactly 40 would remain. This calculation settles whether the proposed rate would be enough. To select extra reviewers on the ground that they can achieve that rate, establish what they can complete and what the shared approval step can absorb. If every one of the 120 items still needs a new approval before it can leave, and the approver can pass only 20 per week, at most 40 can leave in the two weeks. Extra reviewers alone cannot bring the backlog down to 40. If 40 items have already been approved and await final review, that same approval limit permits 80 departures. Check which stages hold the starting backlog before deciding where to add capacity.
+Suppose the team needs at most 40 items left at the end of the second one-week sprint. It starts with 120 comparable items, has a baseline net reduction rate of 20 per week, and expects no new arrivals or reopened items. At 40 per week, exactly 40 would remain. This calculation settles whether the proposed rate would be enough. To select extra reviewers on the ground that they can achieve that rate, establish what they can complete and what the shared approval step can absorb. If every one of the 120 items still needs a new approval before it can leave, and the approver can pass only 20 per week, at most 40 can leave in the two weeks. Extra reviewers alone cannot bring the backlog down to 40. With 40 approved items waiting for final review, approving another 40 during the two weeks would supply all 80 for that review. To promise 80, check whether the remaining reviews can all finish by the deadline given the timing of the approvals. An approval at the end of the second week may come too late for the final review. Locate the starting backlog and the timed constraint before deciding where to add capacity.
 
 If the measured first-sprint reduction is 20, there is progress, but the uniform 40-per-week estimate is not met in that sprint. Reassess ramp-up and the remaining estimate before relying on the second-sprint forecast; the first sprint alone does not determine the two-sprint outcome. No boundary-crossing profile is needed for this local use.
 
@@ -19564,6 +20431,8 @@ For a first candidate, compare with ordinary prose, direct observation or the ac
 
 When expected information gain determines which observation to obtain, choose a feasible way to estimate it. If density approximations are used, allocate samples between fitting them and computing the expected gain. In high dimensions, consider reducing the parameter or observation space and account for the information lost by that reduction. Compare estimation cost and error with the distinction needed for the choice. [Li, Baptista and Marzouk (2026)](https://arxiv.org/abs/2411.08390v3) develop these sample-allocation and dimension-reduction choices.
 
+When a relation is meant to support “higher”, “at least” or “throughout these levels”, C.29.PO constructs the order and tests that inference. C.39.SA:4.1 follows a dependence between scales. C.29.PO:4.4 distinguishes that reasoning, repeated application, a flow of effective models and physical invariance.
+
 #### C.29:4.2c - Bounded-observer structural-information lens
 
 Use this subcase when a mathematical lens estimates, compresses, codes, compares, or otherwise exposes how much selected structure a bounded observer can recover from a description, relation trace, generated graph, model, or reusable-structure accounting result. Typical examples include MDL-like two-part codes, epiplexity-style extracted-structure estimates, compression-complexity comparisons, and information-functionals over relation graphs.
@@ -19603,10 +20472,10 @@ Architecture work may use C.29-local descriptions for graph, flow, control, stru
 | --- | --- | --- | --- |
 | `MLU.Description@ArchitectureGraphDSM` | typed graph, hypergraph, DSM, DMM, or MDM matrix | dependencies, clusters, change propagation, and bottlenecks | for semantic interface correctness, compositional quality, or an architecture decision, apply the pattern for that separate claim |
 | `MLU.Description@TransformationFlowStructure` | graph, morphism-family, wiring, matrix, or network expression over a selected `TransformationFlowStructure` | flow topology, crossings, carried relations, and path slices without hidden scalarization | for a Work occurrence, gate decision, or evidence claim, apply its subject pattern |
-| `MLU.Description@ArchitectureLCA` | layered control structure or multi-rate control model | planner, regulator, plant, observer, feedback timing, and externality separation | stability or causal-use questions require their dynamics, evidence, and `C.28` basis |
+| `MLU.Description@ArchitectureLCA` | a graph that groups functions by control responsibility and represents their connections, or a multi-rate model with an update rule for each controller | Where the design assigns a target to a regulator, show which function sets it and how it reaches the regulator. Different update periods alone identify no such assignment. A timing claim also depends on when measurements arrive and outputs can change. | Stability needs the dynamics and the conditions of operation. A causal-use question also needs its C.28 grounds. |
 | `MLU.Description@EpiplexityStructuralInformation` | bounded-observer structural information or two-part code | learnable reusable structure versus residual or unmodeled structure | establish any utility, assurance, out-of-distribution guarantee, or causal-proof claim through its subject pattern |
 | `MLU.Description@RGArchitecture` | scale map over architecture descriptions, fixed-point or basin metaphor, or declared coarse-graining map | scale-stability of an architecture vector and exploding exceptions | a literal physical-RG claim requires its domain theory |
-| `MLU.Description@MultilevelLearningFrustration` | multilevel learning over structurally renormalizable descriptions, frustrated optimization landscape, or variational residual model | residual-reducing architecture moves across declared scopes or holon levels | a project-wide optimization claim requires a separately justified global function |
+| `MLU.Description@MultilevelLearningFrustration` | multilevel learning over structurally renormalizable descriptions, frustrated optimization landscape, or variational residual model | residual-reducing architecture moves across declared scopes or composition scales | a project-wide optimization claim requires a separately justified global function |
 
 `MLU.Description@RGArchitecture` applies only when the use names a declared aggregation scope, scale variable or scale window, coarse-graining rule, preserved structure, lost structure, source-return condition, declared use, and stop condition. Include a blocked overread only when it passes F.19's plausible-reader test. If the claim becomes a scale-preference claim, `C.31.ASAP` governs the architecture preference side; C.29 keeps the declared mathematical-lens use.
 
@@ -19643,7 +20512,7 @@ R_l : A_l -> A_{l+1}
 
 The index `_l` selects the aggregation scope declared for this representation. State which parts form the whole at that scope and which distinctions the coarse-graining rule leaves open for the requested inference. The index can group system components while the referenced work or specification concerns a different whole. Use the relation to that work or specification when its result supplies a premise. Return to the finer account when a distinction it retains changes the conclusion.
 
-`MLU.Description@MultilevelLearningFrustration` applies only when the use names declared holon levels or declared scopes, a mapping between them, conflicting constraints or residuals, preserved structure, lost structure, and the nearest neighboring FPF pattern for any measurement, causal, evidence, assurance, work, selected-set, or decision claim.
+`MLU.Description@MultilevelLearningFrustration` applies only when the use names declared composition scales or declared scopes, a mapping between them, conflicting constraints or residuals, preserved structure, lost structure, and the nearest neighboring FPF pattern for any measurement, causal, evidence, assurance, work, selected-set, or decision claim.
 
 Content of a multilevel-learning and frustration description, using an adequate existing account where available:
 
@@ -21843,6 +22712,156 @@ Reconsider the quantity, boundary or balance form when membership changes, neede
 
 ### C.29.BB:End
 
+## C.29.PO - Establish What an Order Allows You to Conclude
+
+> **Type:** Method pattern
+> **Status:** Stable
+
+**Use this when** you must decide what follows from “higher”, “at least”, “more concrete”, “the next level” or “at every scale”. If the claim compares positions, choose two things whose comparison matters to the decision. Say what it would mean for the first to be above the second, then test the comparison in both directions (§4.1). If the question is how a change at one scale affects another, trace that connection (C.39.SA:4.1). For a method applied at different sizes or a physical law under rescaling, see §4.4. A known rule may already settle the question.
+
+### C.29.PO:1 - Problem frame
+
+A buyer asks whether one qualification covers another. An engineer asks whether one design description settles more than another. Both can point to entries called “level 3”. Before either can answer, the buyer needs to know which work the qualification covers, and the engineer which designs the description permits. A position in a table supplies neither fact. An author may need to discuss both structures in one passage, refer to a range in each, and name the device that implements a function. Sections 4.3.1–4.3.2 give the writing method for that task.
+
+### C.29.PO:2 - Problem
+
+What exactly does the comparison establish, and what should we call it? A buyer may need to know only whether a qualification meets a threshold. A designer may need to keep several alternatives open. Construct as much of the order as that question requires, and identify any missing fact that could change the answer.
+
+### C.29.PO:3 - Forces
+
+A common label can make a useful distinction easy to recall. A number can also make two profiles look comparable when each preserves something the other lacks. Building an entire hierarchy costs work when one inclusion already settles the decision.
+
+### C.29.PO:4 - Solution
+
+#### C.29.PO:4.1 - State and test the relation
+
+Name the domain, what counts as the same element, the conditions of comparison and one consequence of the direction you propose. Read **x ⪯ y** as a complete sentence. In a qualification scheme it might mean “every task authorized by x is also authorized by y”. Among models with at least one admissible completion under a common interpretation, B.5.MR reads “every completion of x satisfies y”. More authorizations point up in the first order and fewer restrictions point up in the second. State an orientation once and keep it when comparing a pair.
+
+For a non-strict partial order justify three properties on this domain. Each element relates to itself. Whenever x ⪯ y and y ⪯ z, the same meaning carries from x to z. If x ⪯ y and y ⪯ x, they are the same **element of this order**. A strict order instead uses an irreflexive, transitive relation. Distinct records can cover exactly the same tasks. On the records, mutual coverage gives a preorder. If coverage is all that matters here, compare the classes of records with equal coverage. Keep their separate identities whenever issuer, date or other conditions affect the receiving decision. A direct-part or immediate-predecessor relation may require a justified transitive closure before it serves as a strict order. Combining edges for parthood, authority and time does not supply that justification.
+
+For the non-strict relation just defined, test the two directions from their conditions. Both true gives equivalence for a preorder, or equality for a partial order. Exactly one true gives a strict comparison. Both false gives **incomparability**. If a direction still lacks evidence, report what is known and what the unresolved direction could change. For a strict relation first check identity. On distinct elements, two established negative answers give incomparability. One established non-strict direction can already settle “at least this much”. A factual negative in the required direction can settle refusal without determining the reverse.
+
+#### C.29.PO:4.2 - Use branches, thresholds and ranges
+
+Under set inclusion, proving “at least R” requires that every required member of R belongs to the proposed set. For a product order, check each required coordinate under its own comparison rule. Establish an observation, a proof or an applicable acceptance result wherever it can change the conclusion. A lookup suffices when it already supplies those grounds. An order on authority, descriptions or evidence does not by itself say which alternative to prefer.
+
+A **chain** has comparable pairs throughout. An **antichain** has pairwise incomparable distinct elements. An alternative is **maximal** if none in the set is strictly greater. Several can be maximal. A **greatest** alternative must be at least as great as every other one. Branches may never meet, or may have no unique lowest point above both. To count adjacent steps on a path, check that each link is a cover, meaning that no element of the order lies strictly between its ends. If paths have different lengths, specify which path you counted. Differences and ratios require a measurement scale that permits them. Sorting a branching order into a list can give a useful schedule while putting previously incomparable entries in sequence.
+
+For “every level from a to b”, ask what the claim is about. One constituent can belong to several wholes. A graph of those relationships can have several links from that constituent to different wholes. A claim about every node needs grounds for the whole domain. The domain may be one chain, the entire interval a ⪯ x ⪯ b, or the branches named in the question. A bound can settle a claim for every member without anyone visiting them individually. To report work done at each member, establish which members were actually reached. A recursive instruction must say where to start, which related cases call for another application and where to stop.
+
+For equipment, ask which assembly incorporates the component and which larger system incorporates that assembly. For a method, ask what submethods it requires or admits. For work already done, ask which actions made up this particular job. Each question has an answer in its own domain. To navigate a drawing, “follow this branch for two steps” can be precise. Give the drawing, endpoints and direction, and count its links. If a designer claims that these are two successive relations of direct inclusion in a particular breakdown, establish that neither skips an intermediate member of its domain. Another drawing can omit that intermediate member. In a graph with shared constituents more than one path may reach the same item. A step performed by a technician is an occurrence of work and calls for evidence of performance.
+
+#### C.29.PO:4.3 - Name the comparison in the reader’s language
+
+Use the table to interpret established words. To write a passage spanning several structures, use §4.3.1. Section 4.3.2 follows a design change through the resulting explanation.
+
+| What the reader can establish | Names in technical and ordinary use | What else a stronger claim needs |
+| --- | --- | --- |
+| Two models answer the same question under the same interpretation. | Ask about *the model’s level of abstraction*. The technical name is *level of model abstraction*. Use *level of model refinement* when reading the same order towards more concrete models. | Check that the proposed refinement permits at least one case and that every case it permits satisfies the other model’s assertions (B.5.MR). To call it *strictly more concrete for this question*, show an answer it rules out. Several such steps may fall within one of the L0–L4 levels. |
+| A question concerns a part or the whole it belongs to. | Use *system scale* in a mixed systems discussion, *holon scale* for the cross-disciplinary sense. Say *at the scale of a subsystem* and *at the scale of the system it forms part of*. For a method or job, say what its constituents are. | A pump of the right size can be stored at a station without being one of its components. Establish which unit incorporates it and what that unit contributes to the station. *System level* is usable where the particular breakdown is understood. The pump model has its own level of abstraction. |
+| A bearer is assigned a value or a class by a criterion. | *Degree* can ask “to what extent?”. The degree of a node in a simple undirected graph counts its incident edges. A *grade*, *tier* or *band* can designate a value or class under a named rule. A *threshold* states which condition must be met. | Give the assignment rule and permissible comparisons. A service tier may bundle different entitlements. A numerical code for a category supplies no arithmetic. |
+| The question concerns a position in an order. | *Partial order*, *chain*, *branch*, *rank*, *depth* and *precedence* describe different features. For a *hierarchy*, say how its members are ordered. | In a graded partial order, rank increases by one across each cover (§4.2). Different elements of equal rank may be incomparable. For depth, specify the starting points and the rule for path length, including whether the shortest or longest qualifying path counts if lengths differ. |
+| A discipline has an established ordered scheme. | A *ladder* names the arrangement and a *rung* a position. Pearl’s *ladder of causation* distinguishes observational, interventional and counterfactual questions. | Each higher rung can express the questions of the rung below it. An observational question is the case where nothing is set by intervention. Separate outcome distributions under treatment and no treatment suffice to calculate an average treatment effect (rung 2). The fraction of people who would fare better with treatment depends on how the two possible outcomes go together for the same individual (rung 3). C.28 tests which evidence and assumptions can answer the particular question. |
+| Functions or units are grouped. | *Layer*, *stratum*, *stack* or *tier* can preserve a conventional architectural name. *Stage* can mean a phase of work. | Identify an interface, dependency, precedence or control relation when the claim needs one. An image with rows also admits groupings with no order. C.30.STRAT recovers those other senses. |
+
+Suppose a Silver service plan includes collection and a Gold plan includes delivery. The names alone say nothing about substitution. If Gold excludes collection, Gold cannot replace Silver for a customer who needs it. To call the plans incomparable under inclusion of services, establish the reverse too. If Silver excludes delivery, each plan includes something the other lacks. Either could still satisfy a different request for a service they both include.
+
+Keep an established name when its meaning is clear in the discipline. The examples above help interpret words in a source. Use F.18 when a name needs a stable definition for reuse. Library.Reference:6.2.2 lists selected designations and gives a citation for each defined meaning. Everyday phrases can be used directly.
+
+##### C.29.PO:4.3.1 - Name positions and their occupants across ordered structures
+
+Use this when you are writing an explanation or instruction that moves among hierarchies, stacks, tiers or other ordered structures. An engineer familiar with each one may still change the wrong thing after reading “move down a level”. What must the reader locate, change or explain? When a familiar local name already identifies the intended action, use it.
+
+**Name the structure and read one link aloud.** Start with what the claim is about. If a technician changes how two circuits use a shared exchanger, the installation can change. If a drafter separates their overlapping lines, the diagram becomes easier to read. Give the kinds of participants, their relation and the consequence of its direction. “This subsystem is part of that system”, “this layer supplies a service to that layer” and “this description refines that one under the same interpretation” license different moves. A stack of cards has a top. A stack of protocols can have alternative providers for one service. A list of products called a technology stack may give no order at all. If information also flows back, say which relation the order concerns. When A depends on B and B depends on A in the very same sense, that dependency has a cycle. The author can describe the two dependencies and their participants without assigning them different ordered ranks.
+
+**Say what the name picks out.** An author needs several different sentences about the same structure.
+
+| What the reader is being asked about | A general sentence the author can use | What makes the reference determinate |
+| --- | --- | --- |
+| The structure and its ordering | “These assemblies are ordered by which forms part of which.” “This diagram represents that relation.” | Identify the assemblies and their contribution to each whole. Physical size, placement on paper and containment in a crate each support different claims. For classification, give the criterion for membership. |
+| A range of subjects or a path in their representation | “Compare the unit and the installed assemblies that constitute it.” For a diagram, “follow the links from the named starting point to the endpoint.” For an order, “consider every position between these bounds, including both ends.” | A path can omit other members between the same bounds. State whether the result covers named parts, the whole interval or the members on a particular path. |
+| A position, named layer or group | “At this layer the responsibility is to set a target for the layer that controls the process.” “At this rank two positions remain possible.” | A position can be a single element. A rank, class or layer can also select a group. State which grouping exists here and what orders the groups if the claim depends on it. |
+| A particular subject at that position | “This function is assigned to the planning layer.” “This question belongs on the interventional rung.” | Identify the occupant and the assignment. Several occupants can share a layer or rung. |
+| A connection to another structure | “This controller implements that function.” “This record represents that model.” | Keep the two kinds of subject and the connecting verb. To transfer a comparison across the connection, establish what the correspondence preserves. |
+
+When the members of two groups interact, one link from group A to group B may coexist with a different link from B to A. Inferring a layer order from the existence of one such link would order both ways. Establish the rule for the layers themselves. A named stratum may be useful even when the work calls for membership alone. Likewise, a branch can run from O through A to T in two immediate steps while a second branch from O through B and C to T has three. You can count on either branch. There is no rank increasing by one at every step of both. If these are all the paths from O to T, a project numbering levels by greatest depth from O puts A at level 1 and T at level 3, even though the direct link from A to T is one step. With other paths possible, three is only a lower bound for the greatest depth of T. Two records can occupy one position under the chosen equivalence and still identify different records.
+
+Suppose each function is allocated to one deployment tier, and for every declared dependency the provider must be in the same or a higher-numbered tier than the client. A path from client to provider then gives a nondecreasing sequence of tier numbers. An immediate dependency may stay within one tier or span several. Functions sharing a tier need not depend on each other. To infer a dependency from placement would require a separate rule. When a function spans several tiers, specify which placements or sets you are comparing before carrying such a conclusion across.
+
+**Choose words that carry the distinction through a sentence.** In a mixed discussion, *at the scale of the cabinet* draws attention to the cabinet as an assembly and *at the planning layer* to a group of responsibilities. A systems engineer can use *system level* when both colleagues know which breakdown locates the part. For the same system, *the model’s level of abstraction* identifies another comparison. Use the full phrase at a switch of subject, in an isolated caption, or where a shortened instruction has two plausible readings. Within a passage devoted to one identified stack, “the next layer” can suffice. Choose the established words in each language. OSI calls its logical position the *network layer*, a layer distinct from individual protocols and from a device implementing them. Another language may conventionally use its word for *level* here. In a discussion of another architecture, *deployment tier* can identify a physical division and *layer* a logical grouping. A degree can measure a characteristic; a graph vertex can have degree three without standing on a third tier. A ladder names a whole arrangement, a rung one of its positions. The table above gives the naming method; the discipline supplies these particular names.
+
+For a discussion among engineers, combine the name from the discipline with the transdisciplinary role in the same sentence. “The engine is the system we design, the fuel pump is one of its subsystems, and the engine in turn is a subsystem of the aircraft.” A colleague can now reconstruct the whole, the intermediate whole and the part. “Three systems of different sizes” would also fit three unrelated machines. “At three scales” identifies the engineer’s choice of reach when followed by the actual participants and their relationships. The roles can change when the question changes. A request to a storekeeper who already knows the installation may need only the pump identification.
+
+**Read the explanation back.** Give a colleague the passage and ask them to point to the whole structure, the range covered, the position and the thing under discussion. Move a function to another device or replace a model while keeping its subject. Which statements must change? Try a pair on different branches and a caption read alone. Keep one short name if these moves are unambiguous. Give back the qualifier or the linking verb where two readings would lead to different actions.
+
+##### C.29.PO:4.3.2 - Follow a design through several orders
+
+A control team asks whether moving a control function would preserve the response promised to an operator. **At the scale of the cabinet**, the controller is one of the cabinet’s components. **At the scale of the installation**, the installed cabinet is a component of the installation. It houses and powers that controller. A wiring list can identify the cabinet and controller even if the overview drawing shows only the cabinet. **At the planning layer**, one function selects a target. At the control layer another function corrects deviations from the target. The planner sets the target for the regulator, and a report of a deviation can travel back. Both functions can run on the same controller. To find which device to change, the team needs the allocation of functions to devices.
+
+“Move correction to the second controller” changes the allocation of a function. The control layer can keep its responsibility. Suppose the second controller is an immediate component of the cabinet and the device deployment scheme assigns that controller to the field tier. Both descriptions locate the controller itself. The function it runs is a member of the control layer. The communications link introduced by this move can still make the old timing argument fail. A physical tier can host several logical layers. Where one function runs across two devices, neither device alone necessarily carries the whole function. If the question is about the **model of the same installation**, one version can leave the delay open and a refinement can select values within the earlier bound. The refinement preserves the earlier claims under their common interpretation. If a required mode misses the deadline, the engineer can revise the allocation or the link.
+
+The team can also ask about the commissioning **method** as a whole and its submethods, and about the commissioning **work** and its constituent actions on Tuesday. The method may allow two timing tests. A record of Tuesday’s check can establish that one test was performed as part of that job. To say that this action enacted a named method, establish that its execution met that method’s conditions. One action can enact two compatible methods. Deciding which of two exclusive alternatives was used requires evidence that distinguishes them. Changing that assessment neither moves the controller nor changes the model’s level of abstraction. The architecture decision now has an answer it can use: recheck the timing of the new allocation for the promised conditions. A bound covering every allowed delay may settle that question without enumerating every device or test run.
+
+The same operation works beyond system composition. In Pearl’s ladder, the ladder as a whole distinguishes kinds of causal questions. Its interventional rung contains many questions. “What would changing the target do to the average response?” belongs on that rung. To answer it from an operating record, establish how targets were chosen and which other influences on response changed with them. Similarly, registering a third protocol layer counts under a named stack convention; it need not add a third physical machine. In each passage the familiar noun helps the reader recognize the structure and the verb supplies the claim.
+
+#### C.29.PO:4.4 - Decide what “scaleless” means here
+
+**Reasoning across scales.** A limit on total power can rule out an otherwise suitable component. Conversely, the load drawn by the components when they run together can rule out a power supply for the assembly. Which interaction or constraint lets you draw the conclusion you need? In systems thinking, *scaleless reasoning* can mean following such connections as far as the question requires. The question may specify two scales in advance. If they settle it, stop there. If the answer also depends on an overlooked scale, include it. Both are examples of multiscale reasoning (C.39.SA:4.1).
+
+**Applicability across sizes or durations.** A method of inquiry may apply to different-sized systems and events of different durations, including unrelated ones. Name the question and the conditions that carry over. For a desk instrument and an observatory, ask who needs the measurement and what uncertainty would suffice for that use. Each still needs its own calibration. If the larger instrument needs synchronization that the smaller one could ignore, carry over the question and revise the measurement arrangement. The two systems need no common enclosing assembly or common physical scaling law.
+
+**No privileged composition scale.** A rule can apply to a part, its enclosing whole and a larger whole wherever its premises hold. Applying the same method independently to two assemblies can establish its usefulness in each. The application is *recursive* when solving the present question calls for the method again on a constituent or an enclosing whole. Say which relation leads to the next application and when to stop. The system doing the work and the system it changes can vary independently. A technician and a team can each reason about the same drive, and one technician can reason about either a seal or the drive. Check what each performer can do and what is true of each system. At a new boundary, check that the same rule still applies. Stop when another distinction cannot change the answer or when the premises for another application cease to hold.
+
+**No characteristic scale in a regime.** Name the variable, observable and range for which no particular length, time or other scale is picked out by the claimed law. For *scale invariance*, say how coordinates and observables transform and what form is preserved. For example, a proposed scaling law F(bx) = b^α F(x) predicts a definite relation between two readings when x and bx lie in its regime. The readings themselves may differ. Compare the prediction with a derivation or observations of sufficient accuracy, and state a cutoff or a crossover if it limits the result. A finite correlation length can separate different regimes. A change of units simply redescribes the same observation, and a dimensionless ratio can still vary with size.
+
+**Change of effective description.** In a real-space renormalization-group calculation, group microscopic degrees of freedom into blocks, sum over the eliminated degrees of freedom and express the effective model at the new resolution. Successive transformations describe a flow of effective couplings. A parameter can grow, shrink or remain fixed. For instance, the block-spin model can acquire interactions absent from the assumed short list. Check which long-distance observable or prediction the effective model reproduces and to what accuracy any truncation is justified. The flow also describes departures from criticality and crossovers. A claim of scale invariance at a fixed point requires the transformation law for the observables of interest and its regime. At a fixed point, an observable with nonzero scaling dimension can change its numerical value under rescaling.
+
+If a source calls a network *scale-free*, recover the particular distribution and tested range. Evidence for a power-law tail bears on that distribution. C.29 connects the mathematical claim to the subject. In physics, PHY.1 selects the regime and PHY.5 examines a change of regime. In its empirical generator or selector use, C.18.1 supplies the scale window and conditions of comparison.
+
+### C.29.PO:5 - Archetypal grounding
+
+A maintenance lead needs a crew authorized for both isolation and pressure testing. Under the same jurisdiction and conditions, the blue crew is authorized for isolation and flushing, and the green crew for isolation and pressure testing. These are the complete lists. Read x ⪯ y as “y is authorized for every operation x is authorized for”. Blue can flush and green cannot. Green can pressure-test and blue cannot. Neither authorization covers the other, although both list two operations. The green crew is authorized for both tasks in this job. A third certificate mentions isolation. Until the lead knows whether it covers pressure testing, it settles only the isolation question. If the contract also specifies the issuer, check who issued the certificate.
+
+Now compare two models of the same valve. The common model permits either seal material and either opening speed. One revision fixes the material and the other fixes the speed. For the permissible material/speed combinations the common model is an abstraction of both. Each revision admits a completion the other excludes. A fully specified permissible combination can refine both revisions, so one model can have several incomparable abstractions. Counting how many items the drawings show cannot recover either comparison.
+
+### C.29.PO:6 - Bias-Annotation
+
+Lists and diagrams tend to suggest a vertical ranking. A declared preference for one option, an ordering used for display and an order derived from the subject can all lead to different choices. Give the reader the one the work relies on.
+
+### C.29.PO:7 - Conformance Checklist
+
+Can the reader say what x ⪯ y means for the two things in question and check that this relation has the claimed order properties? Can they distinguish a pair known to be incomparable from a comparison still open? If the conclusion is used at another scale or for another decision, what makes it hold there?
+
+### C.29.PO:8 - Common Anti-Patterns and How to Avoid Them
+
+Two certificates called “advanced” can cover different tasks. Compare their authorizations. A team can attain the highest appraisal class while an important delivery problem remains. Inspect the work whose result needs to improve and determine whether the change helped there. When an external appraisal is an explicit contract condition, check it on its own terms. Previous grades, high ranks and further opportunities answer different questions.
+
+### C.29.PO:9 - Consequences
+
+An engineer can justify a sufficient threshold, keep two incomparable candidates available or identify the one unknown fact worth finding. If a stakeholder requires a single choice among maximal alternatives, obtain the additional preference, authority or constraint on which that choice depends.
+
+### C.29.PO:10 - Rationale
+
+An ordering relation tells you what carries over. If every operation allowed to one crew is allowed to another, permission for a particular operation carries in that direction. Whether a different certificate, operating condition or scale preserves the conclusion depends on the criterion used for that comparison.
+
+*Level* brings height to mind. A higher shelf does not incorporate a lower one. *Scale* can suggest size or extent, which helps a reader ask what the whole assembly must achieve. Neither size nor the word *scale* establishes membership. A large crate can contain a spare pump. An antenna mounted outside a cabinet can be a component of its radio system. Establish the contribution in each case. *Layer* can be apt for a recognizable service or responsibility, even when two layers share a device. *Level of abstraction* invites a different question about one subject. What distinctions do the models allow the reader to make?
+
+The familiar name earns its place when it helps distinguish the whole arrangement, one position and a member at that position. In a protocol *stack*, the transport *layer* groups protocols by the service they provide. A deployment *tier* says where a component runs. A *rung* on the causal *ladder* identifies a class of questions. A new *stage* of work can begin once its actual start conditions hold. A *grade* names a class under its grading rule, and the *degree* of a vertex in a simple undirected graph counts its incident edges. None of these words supplies a universal height. Before using a number as a *rank* or a *depth*, give its rule. When the scales themselves are the subject, identify the constraint or inference connecting them (§4.4).
+
+Consider two systems, neither of which is part of the other, and a single exchanger incorporated in both. A drawing can repeat its symbol using the same equipment tag, and a table can list both memberships. To settle whether there is one exchanger or two, check the asset and its connections. In the order consisting of that exchanger and those two systems, with each part below its whole, the exchanger is their greatest common lower bound, and the systems have no common upper bound. The first result can already answer which part they share. A model of shared parts can be a lattice if every pair has a greatest lower bound and a least upper bound within the chosen domain. For example, all subsets of two independently selectable channels have intersection and union as those bounds. This gives an operation on channel selections. Whether a combined installation exists is a further question. A.22:4.3a gives the test for carrying information from a representation back to a named structure.
+
+### C.29.PO:11 - SoTA-Echoing
+
+Order theory supplies the pairwise laws and the distinction between maximal and greatest elements. Pearl’s causal hierarchy orders the information expressed by different classes of queries. Renormalization relates descriptions under a specified change of scale. For empirical scaling, determining the supported range and competing explanations matters to the conclusion. [Ordering relations](https://cs225.uni-book.ac.nz/relations-and-functions/) · [Bareinboim et al.](https://causalai.net/r60.pdf) · [Wilson on transformations and fixed points](https://doi.org/10.1103/PhysRevB.4.3174) · [E, Engquist and Huang on coupling models](https://doi.org/10.1103/PhysRevB.67.092101) · [Clauset, Shalizi and Newman](https://doi.org/10.1137/070710111)
+
+In OSI the model distinguishes the layer, the entities within it and the service across its boundary. An actual interface can have several lower interfaces. In N-tier design logical layers and physical deployment tiers can be allocated separately. These practices inform §4.3.1’s distinction between naming an arrangement, assigning a member and following a relation across arrangements. [ITU-T X.200, §5.2](https://www.itu.int/rec/T-REC-X.200-199407-I/en) · [IETF RFC 8343](https://www.rfc-editor.org/rfc/rfc8343.html) · [Azure N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
+
+### C.29.PO:12 - Relations
+
+A.18 and A.19 govern scale values and an order over a characteristic space. B.5.MR establishes model refinement. C.30.STRAT recovers the object behind an architectural label. C.28 handles a causal query. C.18.1 covers empirical scaling in its generator, selection and comparison uses. In the Mathematical Practice DPF, MATH.22 tests the additional order properties needed by a calculation and MATH.18 can recover an order from its defining operation.
+
+### C.29.PO:End
+
 ## C.30 - Architecture and Selected-Structure Adequacy
 
 > **Type:** Architectural pattern
@@ -22379,7 +23398,7 @@ Lens use by architecture problem:
 | Hidden dependency or modularity. | Typed graph, DSM, or hypergraph. | Dependency, coupling, or clustering. | Semantics, interface law, evidence, and work remain outside unless bridged. |
 | Flow bottleneck. | Mathematical expression for the selected transformation-flow structure; network flow; or queueing. | Path, crossing, valuation, and capacity. | Purpose, proof, causality, and safety remain non-architecture claims. |
 | Control-rate mismatch. | Feedback equations, hybrid systems or assumption-guarantee reasoning. | Which measurements drive which commands and how the modeled response evolves at the stated rates. | A stability proof applies to the behaviors its assumptions admit. Compare the installed feedback path, response and timing with those assumptions before relying on it for that loop. |
-| Cross-scope residual. | Coarse-graining or renormalization-group-style lens. | Preserved and lost structure across scale. | Utility, causal-use claims, and selector authority remain outside unless separately grounded. |
+| A choice at one scale can change a result at another. | Model the coupling or common constraint (C.39.SA:4.1). A coarse-graining or renormalization-group description can apply where a transformation between models is specified (C.29:4.2d). | Identify which distinction, constraint or long-distance prediction carries through the transformation. | If the coarser model merges arrangements requiring different choices, recover the distinction or bound its effect. Scale invariance needs a separate physical argument in the claimed regime. |
 | Extracted structure from traces. | Epiplexity or MDL-style bounded-observer lens. | Learnable structural regularity. | Task relevance, assurance, and causal proof remain non-architecture claims. |
 | Physical separation or spatial arrangement. | Topology, geometry, or spatial graph lens. | Adjacency, containment, separation, reachability, energy-transfer relation, or material-transfer relation. | Safety proof, accessibility, regulatory acceptance, and causal-use claims remain outside unless separately grounded. |
 | Composition relation. | Category, open-systems, or compositional lens. | Interface, composition, and coherence. | Domain semantics remain outside unless bridged. |
@@ -22462,7 +23481,7 @@ Use `ArchitectureCharacteristicQBundleClaim` only when publication, comparison, 
 | Tell-Show-Show row | Grounding |
 | --- | --- |
 | Tell | A project team says "architecture" while looking at a diagram, model, generated relation graph, ADR, or module list. C.30 asks which subject relations obtain, which A.22 structure is selected, whether the architecture relation obtains or the content is candidate or expected only, how the inspected material is being used, and what architecture move remains admissible. |
-| Show: `U.System` | A payment system, plant, vehicle, product platform, AI-agent system, or neural-network model has actual subject relations from which functional, flow, control, module-interface, information, placement, scale, work, evidence, or declared logical structures can be selected. When the C.30 predicate is satisfied, the selected structure stands in an `ArchitectureRelation` to that holon; a claim or publication about it is not the relation. |
+| Show: `U.System` | A payment system, plant, vehicle, product platform, AI-agent system, or neural-network model has actual subject relations from which functional, flow, control, module-interface, information, placement, scale, work, evidence, or declared logical structures can be selected. When the C.30 predicate is satisfied, the selected structure stands in an `ArchitectureRelation` to that holon; a claim or publication about it is not the relation. A maintenance lead can use the station’s module layout to locate the pump to be changed. To decide whether production can continue during that change, the lead establishes how the required supply can be maintained for the duration of the change. A functioning bypass or standby unit might carry the duty. With enough usable stock for a bounded outage, production can also continue while the pump is isolated. |
 | Show: `U.Episteme` | An `ArchitectureClaim`, architecture description, model, view, generated relation graph, ADR-like note, safety-case view, or dashboard is an episteme or publication-side object. It can state or describe actual, negative, unresolved, candidate, or expected content and can participate in source or grounding relations, but it does not create the selected structure, `ArchitectureRelation`, evidence sufficiency, gate result, assurance case, or project decision. |
 
 ### C.30:6 - Bias-Annotation
@@ -22789,7 +23808,7 @@ Common architecture-description views:
 | Mathematical-lens view | `C.29` when formulation, transfer or reliance remains unresolved; retain an adequate domain result. `C.30.AD` handles the architecture-description use and its needed correspondence conditions. |
 | Boundary, interface, or Markov-blanket view | `A.1`, `A.6.RSIR`, `A.6.P`, `A.6.0`, `A.6.5`, `A.6.M`, `A.6.F`, `C.26`, `C.26.3`, and `C.29` according to the recovered claim; `A.6.B` only when the recovered object is L, A, D, or E statement classification inside a boundary package. `C.30.AD` records only description identity, description-set use, cross-view correspondence, source-to-use path when a source is used, an applicable stronger-use return condition, freshness, representation, or publication use. |
 | Evidence or assurance reuse view | Use `A.10`, `B.3`, or the evidence or assurance pattern for the non-architecture claim. |
-| Architecture residual view | Use `C.30.ILC` for a cross-scope or interlevel architecture residual. C.30.AD records only the view episteme, its conformance, description-set use, correspondence to other views, and allowed use; add a source-use relation only when a source is used. |
+| Architecture residual view | Use `C.30.ILC` when meeting a component criterion still leaves the installed system outside its limit, or when a change shifts a difficulty to another named scope. C.30.AD identifies the view used to show that discrepancy, its conformance, its correspondence to other views and what the description warrants. Record a source-use relation when the account actually relies on the source. |
 | Multilevel-learning or frustration mathematical-lens view | Recover the level or scale mapping and the distinctions its use preserves or loses. Use `C.29` for a remaining formulation, transfer or reliance question; `C.30.AD` records the architecture-description use. |
 | Residual-reducing candidate or optimization view | Use `C.32.MLAO` for the residual-reducing multilevel candidate frame, `C.32` for the candidate architecture palette, `A.19.CPM` or `A.19.SelectorMechanism` for comparison or selector-policy use, `C.18` and `C.19` for archive, front, or current-pool treatment, `G.5` for selected-set result declaration, and `C.11` for final local choice. Record with C.30.AD only the description identity, description-set use, cross-view correspondence, source-to-use path when used, applicable source-return condition, freshness, representation, publication use, or specification use. |
 
@@ -22917,7 +23936,7 @@ For an architecture-description claim, record its C.2.1 identity and only the vi
 | A multi-view description set has functional, deployment, control, and evidence-reuse views. | Identify every description episteme separately, including its EntityOfConcern and scheme. Each cited view also names its viewpoint and obtaining conformance relation; an `ArchitectureDescriptionViewUseClaim` records how the views are used in the set. Evidence-reuse claims do not stay inside C.30.AD. |
 | A plant safety architecture description combines control, deployment, evidence, and operator-view material. | `C.30.AD` records description identities, view conformance, description-set use, and correspondence among views. Use `C.30.LCA` for the control view and `A.10`, `G.6`, or `B.3` for evidence or assurance. If a system-role assignment, F.6 Work attribution, authority, allocation, or responsibility is claimed, cite its separate direct relation, or record the missing governor if a rule needed to state or test that claim is absent. |
 | A product-line platform document reuses module-interface, variability, and deployment views across products. | `C.30.AD` records description epistemes, architecture claims carried as content, structural views, and source-to-use paths for reused views. A source-return condition is added only when a product-specific use exceeds the declared reuse boundary. `A.6.M` normalizes module-interface claims and routes any proposed direct relation; `C.31.RSA` accounts reusable structure or bespoke residue only after structure refs and accounting frame are declared. |
-| A multi-view architecture description says local optimization at one declared holon level creates frustration in another. | `C.30.AD` records set use, correspondence, and each view use boundary. Use `C.30.ILC` for the residual; use `C.29` only when the description contains a recoverable level or scale mapping with preserved and lost structure. |
+| A multi-view architecture description says local optimization at one declared composition scale creates frustration in another. | `C.30.AD` records set use, correspondence, and each view use boundary. Use `C.30.ILC` for the residual; use `C.29` only when the description contains a recoverable level or scale mapping with preserved and lost structure. |
 | An operations model groups individual queues and interactions into three broad bands. | Name the operating subject, the fine and coarse description structures, the grouping map, the distinctions preserved and lost, and the use of the three-band view. This establishes a coarser description, not three subject levels. Use `C.30.STRAT`, `C.29`, `A.22`, or `C.30` only if their separate subject or model claims are needed and supported. |
 | An architecture document compares residual-reducing candidate decompositions or optimization moves. | Record with `C.30.AD` only the description or publication use of that comparison. Use `C.32.MLAO` for residual-reducing frames, `C.32` for candidate palettes, `A.19.CPM` or `A.19.SelectorMechanism` for comparison and selector-policy use, `C.18` or `C.19` for archives, fronts, and current-pool treatment, `G.5` for selected-set result declaration, and `C.11` for final local choice. For a measurement claim, use the pattern that defines or tests the measured characteristic and result. |
 | A review note, dashboard, or generated report describes gaps in an architecture description rather than the architecture itself. | Treat the second description as its own `U.Episteme` and name its source, representation, publication, review, or evaluation relation. Keep the path to the first description and its EntityOfConcern visible without treating either description as architecture, residual, decision, or proof. |
@@ -23474,7 +24493,7 @@ Reopen the wording when a changed source meaning, intended use, subject predicat
 
 | Wording | Repair |
 | --- | --- |
-| "The architecture is the diagram." | Recover how the diagram is used: as a publication, carrier, source cue, architecture-description rendering, or structural view. It is not the architecture itself. Apply `C.2.P` only while the source-publication distinction remains hidden, then `C.30` or `C.30.ASV` only if the architecture claim or structural view is recovered. |
+| "The architecture is the diagram." | Distinguish the arrangement the engineer must change from the drawing used to locate it. On a drawing of the cooling loop, the line from the pump to the header represents a connection. For a question about the design, check that it is the approved drawing for this unit. For a question about the installed plant, obtain its as-built connection record or inspect the line. A change to the installed pipe can leave the drawing out of date. Apply `C.2.P` only while the source-publication distinction remains hidden, then `C.30` or `C.30.ASV` only if the architecture claim or structural view is recovered. |
 | "`ArchitectureOf@PlantOps` is defined over structures S1 and S2 under context C." | Direct `C.30`; no `C.30.P` unless another selected structure, architecture-description use, structural-view use, source-return relation, or named C.30 subcase remains hidden. |
 | "This ADR changed the architecture." | Recover what took effect. An authorized decision adopting a design can settle which design the team must follow. To say that equipment or software was reconfigured, identify the changed relations in that installation. An organizational delegation can itself take effect through the decision when the governing rule gives it that force. State the supported change and date. Use `C.2.P` for unresolved publication wording, `C.32.PAD` for the project decision or `C.30` for the architecture relation. |
 | "The flow graph proves the architecture is safe." | Keep the flow-graph expression, selected flow structure, architecture-use account, and any proof or safety-assurance claim separate. Use `E.18.2` for the mathematical expression, `E.18` for the selected flow structure, `C.30.TFS-REL` for its bounded architecture-use record, `B.3` for assurance and the defining pattern for any separate proof, safety, or evidence claim; use `C.30` only for the grounded architecture claim or thin conditional architecture-description bridge, and `C.30.AD` when the full architecture-description mechanism is being used. |
@@ -23563,13 +24582,15 @@ Use this pattern when a source uses a compact architecture or stratification lab
 
 Typical labels are `layer`, `level`, `tier`, `stack`, `ladder`, `rung`, structural uses of `vertical` or `horizontal`, and architecture-operation words such as `block`, `expert`, `cache`, `router`, and `gate`.
 
-**What goes wrong if missed.** A useful local label is treated as ontology. A `layer` is assumed to be a holon level, control layer, publication layer, scale window, or module boundary without deciding which. A `stack` is treated as architecture; a `block` as a module; an `expert` as a system-role kind or performer; a `cache` as a state or memory relation; a `router` as a decision policy; a `gate` as a gate decision. Word shape establishes none of these.
+**What goes wrong if missed.** A useful local label is treated as ontology. A `layer` is assumed to be a composition scale, control layer, publication layer, scale window, or module boundary without deciding which. A `stack` is treated as architecture; a `block` as a module; an `expert` as a system-role kind or performer; a `cache` as a state or memory relation; a `router` as a decision policy; a `gate` as a gate decision. Word shape establishes none of these.
 
 **What this buys.** The reader can keep the source word while making its meaning and safe use explicit. Once the object, relation, or claim is clear, use the pattern that defines, constrains, or tests it.
 
 **First useful move.** Read the sentence in context and ask: “What does this label name here, what may I infer from it, and what must I do next?” If it is ordinary wording, keep it and stop. If the answer is already clear, use the applicable pattern directly. Otherwise write one line: `label -> recovered meaning and useful conclusion; any needed next action or return condition`.
 
 **Not this pattern when.** Do not detour through C.30.STRAT when the object, relation, or claim is already clear. Do not use it merely because a familiar word appears. Ordinary source prose with no FPF claim remains ordinary prose or a quotation.
+
+When the task is to write a connected explanation using two or more structures, apply C.29.PO:4.3.1 after recovering the source meanings. In an N-tier architecture one machine may host several logical layers. Giving the reader both the function and its deployment lets them follow a move to another machine.
 
 ### C.30.STRAT:1 - Problem frame
 
@@ -23636,9 +24657,9 @@ The note is neither the selected structure nor the relation, claim, publication,
 | Control structure | `layer`, `level`, `tier`, sometimes `gate` | Which relation the design specifies or which control relation actually obtained, what the participants do, and the relevant rates or locality. A claim of supervisor-subholon feedback needs its B.2.5 basis. | `C.30.LCA` for the control account. Use B.2.5, dynamics, temporal, evidence, assurance or gate patterns for those further claims. |
 | Selected structure or structural view | `layer`, `level`, `stack`, `block`, `view` | The selected, hidden, lost, or preserved structure; view selection; correspondence; source return; an `ArchitectureClaim` when claim content is needed; and a separate `ArchitectureRelation` only when that relation obtains. | `A.22`, `C.30`, `C.30.ASV`, or the applicable C.30 subpattern. |
 | Module, interface, or substitution | `block`, `cache`, `router`, `expert`, sometimes `layer` or `stack` | Module boundary, interface specification, substitutability relation, variation point, conformance relation, or reliance boundary. | `A.6.M`; stop using C.30.STRAT once that relation is clear. |
-| Function or transformation flow | `block`, `expert`, `cache`, `router`, `gate`, sometimes `layer` | Transformation or effect, path selection, graph node, path or crossing, architecture-to-flow relation, or E.18 flow valuation. | `A.6.F`, `E.18`, or `C.30.TFS-REL`. |
+| Function or transformation flow | `block`, `expert`, `cache`, `router`, `gate`, sometimes `layer` | Identify the transformation or required effect, the participants, and any transfers the claim uses. For a graph node or path, identify what it represents. A flow valuation measures or assigns a value under its declared rule. | `A.6.F`, `E.18`, or `C.30.TFS-REL`. |
 | Levels of model abstraction or refinement | `level`, `more concrete model`, `more abstract model` | The two models, their common inquiry and interpretation, the completions that preserve earlier assertions, and which answer differs if a strict step is claimed. | `B.5.MR:4.2–4.3` |
-| Characteristic, scale, or mathematical lens | `level`, `tier`, `ladder`, `rung`, `layer`, `stack`, `block` | Characteristic and bearer, coordinate or value, scoring method, comparison criterion, scale window, resolution, coarse-graining, preserved or lost structure, lens-use result, and stop condition only where the claim needs them. State separately how the subject is mapped to a scale value; a scale or band does not by itself establish levels in the subject. | `C.16.P`, the applicable characterization pattern, or `C.29`. |
+| Characteristic, scale or mathematical lens | `level`, `tier`, `ladder`, `rung`, `layer`, `stack`, `block` | What was measured or classified, on what scale and by what rule? For a score, identify the scoring rule. When changing resolution or grouping measurements, identify the range and the information the decision still needs. For a mathematical analysis, state what it establishes and when to stop. A measured value or band alone says nothing about how the system is divided into levels. | `C.16.P`, the applicable characterization pattern, or `C.29`. Use C.29.PO:4 for an ordering, a name for a position or an interpretation of *scaleless*. |
 | Episteme, publication, view, or source use | `stack`, `layer`, `section`, `view`, `cache`, `gate` | Description episteme, publication unit, face, form, carrier, source-currentness or source-use relation, source-return condition, or ordinary publication label. | `C.2.P` for a remaining epistemic distinction; otherwise use `C.2.1` for episteme content, `E.17.0` for `U.View` membership, `E.17` for reader-facing publication of an accepted account, `E.24.PUB` for publication availability, or the pattern defining the source-use claim. |
 | State, currentness, time, or dynamics | `cache`, `stable`, `level`, `readiness`, sometimes `gate` | Bearer, state frame and values, validity window, currentness relation, dynamics, temporal aspect or rate band, authored temporal-claim adequacy, and reopen condition. | `A.19.SPR` only while the state-family meaning is unresolved; otherwise `A.3.3`, `C.27.TA`, `C.27`, or the applicable state or temporal pattern. |
 | Evidence, assurance, gate, work, decision, or causal use | `gate`, `proof`, `safety`, `decision`, `work`, `effect`, or any label used as authority | Evidence path, assurance argument, constraint-validity record, gate decision, Work occurrence, decision record, causal-use record, and any limits imposed by the applicable pattern on that claim. | `A.10`, `G.6`, `B.3`, `A.20`, `A.21`, `A.15.1`, `C.11`, `C.28`, or the applicable neighboring pattern. |
@@ -23646,9 +24667,15 @@ The note is neither the selected structure nor the relation, claim, publication,
 
 **Functional layers and modular levels.** A functional layer groups functions by what they contribute or are intended to achieve. A module interface states conditions under which another module can use or replace what it supplies. To speak of modular levels, name the order, such as enclosure by a composite module or an acyclic dependency among modules. Two peers may exchange data through a well-defined interface. Their exchange alone supplies no higher or lower module. Dependencies can leave some modules unordered. When a numbered level for each module matters, state how the levels are assigned. A functional layer can span several modules and a module can serve several functions. Use A.6.F for the functional contribution and A.6.M for the module and interface claims.
 
-**Composition, extent and model abstraction.** A system-composition level locates an identified system along a stated chain of integrated components. Physical size requires a named quantity, such as length, and a basis for comparison. For a Method, Work, episteme or discipline, recover the composition relation for that kind. A system level can thus identify a scale of System composition. A stack of Methods can identify scales of Method composition when its Methods actually stand in those relations. Following several such chains in one inquiry requires the links that connect them. When a number is used for a level, recover the ordering and the reference whole. A composition with several branches need not give all participants one common ranking. Model abstraction compares what two models admit for the same inquiry under B.5.MR.
+**Parts, extent and model abstraction.** “Review the installed instrument, then the rack assembly of which it is a component” takes the reader from a part to its whole. A spare instrument stored in the same rack would require a different account. “Use a simpler model of this instrument” can leave the assembly untouched. A system breakdown may define numbered *system levels* relative to a reference whole and a rule for assigning depth. With technical readers who use *holon*, *holon scale* identifies where in a specified part–whole relation the inquiry takes place. For another kind of whole, establish its own relation. A method can admit a sampling technique; records of a particular job can show that the crew used it on Friday. When the question is about size, state the physical quantity and basis of comparison. B.5.MR compares what two models admit for the same inquiry.
 
-In a functional account, *functional layer* names the local kind of grouping defined by its organizing contribution. Identify a particular grouping through its organizing function, its membership criterion and the functions included in that design or operation. Different Methods can realise the same functional layer. When the source uses *layer* to designate the repeatable Method itself, identify that Method under A.3.1. Call the Method composite when its construction admits the specified constituent Methods and organizes their contributions under B.1.5.CM. If the layer denotes a functional grouping, the composition claim concerns its implementing Method. Membership of that Method in a further encompassing Method needs its own basis. A supervisor's command to a controller may establish a control relation across layers while both perform separate Methods. Use C.30.LCA or C.32.LCA for that relation. Library.Reference:6.2.2 collects the working terms for these different uses.
+“Separate the layers” could ask a team to separate responsibilities in the code or to put components on separate hosts. Several logical layers can run on one physical tier. Ask which deployment or change of dependency the architecture requires. A stack diagram can show order of calls, dependence, or simply which techniques people use together. To infer precedence or support, identify the connection that gives that inference. [Microsoft, N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
+
+Two occurrences of the same tagged sensor in different boxes can denote one sensor serving two systems. Check its identity and function in each. An inventory table and two system schematics can agree about that arrangement. Removing a duplicated icon, correcting an inaccurate inventory and installing a second sensor are different assignments. A.22:4.3a supplies the test for orientation in a representation.
+
+In a functional account, *functional layer* names the local kind of grouping defined by its organizing contribution. Identify the organizing function and the membership criterion. An analyst can group observations in one layer of a model to locate information loss. In a design, identify the functions allocated to the proposed observation layer and the estimates it is to deliver. For a claim about an operating installation, trace who or what produces the estimates and how the intended users obtain them. Different Methods can realise the same functional layer. When the source uses *layer* to designate the repeatable Method itself, identify that Method under A.3.1. Call the Method composite when its construction admits the specified constituent Methods and organizes their contributions under B.1.5.CM. If the layer denotes a functional grouping, the composition claim concerns its implementing Method. Membership of that Method in a further encompassing Method needs its own basis. A supervisor's command to a controller may establish a control relation across layers while both perform separate Methods. Use C.30.LCA or C.32.LCA for that relation. Library.Reference:6.2.2 collects the working terms for these different uses.
+
+When a source names several functional layers, ask what orders those groups for the present claim. A grinding operation can supply material to packing; two different grinders can supply packing independently. A supervisor can set the speed limit that local regulators apply; their observations can travel back. Receiving a result and being subject to a control decision are different relations, even when the same network carries both messages. On a flowsheet, a layer may instead group symbols, dimensions or labels that a reader can show or hide. If a controller actually loads a diagram as its program, trace its interpretation and commands as part of the operating arrangement. E.18:5.1, E.18.2:4.3 and C.43:4.1.1 supply the corresponding subject tests.
 
 **When a level claim matters.** When an explanation, comparison or design relies on a sentence such as “X is at level L” or “A is above B,” name the subject at stake (the `EntityOfConcern`), what is being ordered, compared, grouped, or mapped, the relation or scale mapping that gives the claim its meaning, when it applies, and whether the sentence asserts, proposes, assumes, or illustrates the claim. Apply the same test when `layer`, `tier`, `band`, `scale`, or `stage` carries the stronger claim.
 
@@ -23674,7 +24701,8 @@ Use the source context and receiving question to select plausible readings from 
 | `level` | Before relying on “X is at or above level L,” name the subject, what is being ordered, compared, grouped, or mapped, the relation or scale mapping that gives the claim its meaning, when it applies, and whether the claim is asserted, proposed, assumed, or illustrated. List order, a diagram row, first-then sequence, carrier section, curriculum, scale label, stage sequence, or coarse-grained view supplies none of these. Then test holon or aggregation use only when a named relation or structure pattern defines it; when the level concerns what two models permit for one inquiry, use B.5.MR. Otherwise test characteristic or scale, ordinal classification, organization scope, Work scope, evidence scope, publication grouping, or ordinary source-label non-use. |
 | `tier` | Test deployment, service, organization, classification, aggregation, and publication meanings. When the sentence makes one of those claims, use the pattern that defines or tests it; `tier` itself is not the ontology. |
 | `stack` | Test signature or slot construction, relation set or relation chain, architecture or control arrangement, aggregation arrangement, virtualization arrangement, deployment arrangement, publication-section ordering, or ordinary source-label non-use. A stack is not architecture by itself. |
-| `ladder` and `rung` | Test ordinal or classification scale, declared maturity or readiness progression, C.28 causal-use ladder or rung, publication taxonomy, or ordinary source-label non-use. Do not use ladder wording for an undeclared progression scale. |
+| `ladder` and `rung` | Recover the arrangement and the meaning of a position within it. Pearl’s ladder separates three classes of causal questions under C.28:4.1. For a claimed ordering, choose and justify the comparison in C.29.PO. A class required by an external policy uses that policy’s stated conditions. |
+| `degree`, `grade`, `rank`, `hierarchy`, `scaleless` | What does the word let the reader determine here? In a simple undirected graph, a node’s *degree* counts the edges meeting it. For a *grade*, *rank* or *hierarchy*, find the rule that assigns a class or orders the elements (C.29.PO:4.3). In systems thinking, *scaleless reasoning* can mean following a connection across the scales the question calls for (C.39.SA:4.1). For a method used independently at several sizes, or a model transformed under physical rescaling, see C.29.PO:4.4. A source that distinguishes *cross-level* for positions on one axis from *cross-scale* for interactions between axes uses its own definition of those axes. |
 | `block` | Test module or interface, selected structure or structural view, function or transformation flow, mathematical lens or coarse-graining, evidence, causal use, gate, and decision meanings. |
 | `expert` | In MoE-like prose, first test submodel, subholon, specialized transformation, path-selection relation, candidate-selection relation, ordinary wording, or source-label non-use. If claim-bearing wording still means only “role,” use `E.10.ROLE`; then recover independently any local system-role kind, separate System-classification judgment, obtaining assignment, performer System, Work occurrence, complete F.6 basis only when assignment-bound Work attribution is at issue, responsibility or authority relation, or another subject relation. Infer none from `expert`. |
 | `cache` | Test module-interface, flow buffer or path, state or currentness, capacity characteristic, latency characteristic, memory characteristic, reuse characteristic, source-currentness, publication cache, temporal-aspect or rate-band claim, authored temporal-claim adequacy, or ordinary source-label non-use. |
@@ -23689,7 +24717,7 @@ C.30 placement does not decide the recovered meaning. After recovery, use the ru
 
 | Wording | Repair |
 | --- | --- |
-| `The module layer is stable.` | Keep `layer` as a source label until the sentence reveals a module or interface relation, scale or comparison, publication or view, state, dynamics, or temporal claim. Use only the matching pattern: for example `A.6.M`, `C.16.P`, `C.29`, `C.2.P`, `A.19.SPR`, `A.3.3`, `C.27.TA`, or `C.27`. |
+| `The module layer is stable.` | Find out what the maintainer wants to keep stable. If clients must work across a replacement, compare the old and new contracts at the module boundary against the operations those clients use. If the author means that the same diagram has been published for two releases, compare the two diagram editions. Use only the matching pattern: for example `A.6.M`, `C.16.P`, `C.29`, `C.2.P`, `A.19.SPR`, `A.3.3`, `C.27.TA`, or `C.27`. |
 | `The expert routes the token.` | In mixture-of-experts prose, first test submodel or subholon, specialized transformation, path selection, architecture-to-flow relation, candidate selection, ordinary wording, or non-use. Only an unresolved claim-bearing use of *role* opens `E.10.ROLE`; any system-role kind, classification, assignment, performer, Work, responsibility, or authority claim must be established independently under its pattern. |
 | `The cache proves the architecture scales.` | Recover the cache's subject, the scaling claim and grounds appropriate to that claim. A formal bound may follow by derivation under stated assumptions; empirical performance and named assurance claims need their own grounds. Use only the corresponding domain, measurement, evidence or assurance branch. |
 | `The LCA upper layer guarantees safety.` | First decide whether `layer` names a control relation. If so, C.30.LCA records the relation, participant meanings, rate band, and relevant locality or model-use boundary. Safety, evidence, assurance, dynamics, temporal, and gate claims remain separate. |
@@ -23742,7 +24770,7 @@ Use ordinary wording or quotation when that is the intended result. Narrow or bl
 | Template element | `U.System` illustration | `U.Episteme` illustration |
 | --- | --- | --- |
 | Source-label cue | A neural-network source says an `expert block` sits above a `router layer`. | A publication note says a `cache layer` keeps a diagram or view current. |
-| Recovery result | The words stay source labels until module, function, path-selection, flow, or selected-structure facts become clear. | The words stay source labels until publication, view, state, currentness, temporal, or ordinary non-use facts become clear. |
+| Recovery result | Learn which operation chooses the receiving submodel for a particular token. Under a top-one routing rule, compare the router’s scores for that token: the admitted submodel with the highest score receives it, subject to the stated tie and capacity rules. | Decide whether the cached diagram represents the required source revision. Compare the revision from which the cache entry was generated with the revision the recipient needs. If the revisions match and the entry is intact, use the copy. |
 | Next move | Use `A.6.M`, `A.6.F`, E.18, C.30.TFS-REL, G.5, or C.11 only for the recovered claim. | Use the episteme/publication route in C.30.STRAT:4.2, or A.19.SPR, A.3.3, C.27.TA, or C.27 only for the recovered claim. |
 
 ### C.30.STRAT:6 - Bias-Annotation
@@ -24631,7 +25659,7 @@ Structural AI-agent security is architecture structure when these structure kind
 | Tell-Show-Show row | Grounding |
 | --- | --- |
 | Tell | A practitioner looks at an architecture "view" and asks whether it is functional, flow, control, module-interface, information or data, placement, scale, work, evidence, or declared logical structure. C.30.ASV turns that question into structure-kind triage or a full description-plus-conformance record. |
-| Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. One module view does not exhaust the system architecture, and one flow graph does not prove work, evidence, safety, or release. |
+| Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she follows the flow from the source to that user in the remaining installation. |
 | Show: `U.Episteme` | A diagram, model, generated relation graph, ADR, dashboard, SysML view, or C4 diagram may express or publish a description episteme. That same episteme is an architecture structural view only when C.2.1 identity, selected structure, structure kind, viewpoint, obtaining E.17.0 conformance relation, hidden and lost structure, correspondence, source or reliance relation, and admissible use are recoverable. |
 
 The Method case in §4.5a shows a different use: composition, result acceptance, method development and performer placement answer different change questions. The practitioner chooses the needed structures before drawing their representations.
@@ -24759,1284 +25787,3 @@ Use these patterns for the other claims:
 `C.30.ASV` covers structural-view adequacy for the selected structure being viewed.
 
 ### C.30.ASV:End
-
-## C.30.LCA - Control Structure View Adequacy (LCA)
-
-> **Type:** Architectural subpattern under `C.30`
-> **Status:** Stable
-> **Normativity:** Normative unless marked informative
-
-### C.30.LCA:1 - Problem frame
-
-Use this pattern when a control diagram, control-language source, or selected control structure changes the next architecture move. Start by asking: what controls what, through which observation, command, reference, supervision, or feedback relation? A label such as controller, plant, observer, planner, supervisor, or policy loop is only a cue; identify the relation and what each participant does in it before relying on the diagram.
-
-A participating System, local system-role kind, System-classification judgment, assignment, Method, or Work is a separate fact. Add it only when it independently obtains and changes the use of the control-structure result.
-
-A first result can state what the drawing specifies: “Supervisor S is to send allowed-mode commands to controller C and receive its status.” To describe the installed arrangement, establish the inputs the enabled rule uses in the mode of interest and where its commands can reach. For a particular update, trace the input used and the command that followed. Establish the physical response when the question concerns what that command achieved. A failed actuator can receive a command without acting. A short architecture claim can retain the proposal. Use the note below for an identified control relation and its participants. If the source gives only a label such as `layer`, `level`, `tier` or `stack`, C.30.STRAT helps recover the intended relation.
-
-What goes wrong if C.30.LCA is missed: a control diagram is treated as the control structure, `U.View`, or proof; stratification labels bypass `C.30.STRAT` and carry undeclared scope; and `B.2.5`, E.18 transformation-flow prose, or Layered Control Architecture prose is overread as control adequacy.
-
-What C.30.LCA buys in practice: the practitioner can keep useful controller, plant, observer, regulator, supervisor, feedback, rate, and control-layer language while recovering a selected control structure, one description episteme, its possible E.17.0 view conformance, and the pattern used to state or test each proof or claim.
-
-When the question is how to construct or change the cooperation of observations, decisions and interventions, use `C.32.LCA`. It develops alternatives with their information, timing, authority and continuation conditions. Supply the recovered control account to that construction; return here when a candidate's description or view needs qualification. An adequate arrangement needing only a clearer account can finish with C.30.LCA.
-
-Do not use C.30.LCA when the issue under repair is generic stratification or source-label repair, only an E.18 transformation-flow path slice, function description, module boundary, measurement head, causal intervention, or safety case. Use `C.30.STRAT`, `C.30.TFS-REL`, `A.6.F`, `A.6.M`, `C.16`, `C.28`, or the assurance or evidence pattern to state or test the claim at issue.
-
-The primary EntityOfConcern for a full C.30.LCA description or view is one selected control `U.Structure`. The description, selected structure, controlled holon, architecture relation, architecture claim, viewpoint, conformance occurrence, control relations and their participants, any participating Systems, classifications, assignments, Methods or Work, diagram, representation, proof claims, and publication remain separate. Start with the smallest useful note:
-
-```text
-ControlStructureViewNote ordinary minimum:
-  controlledHolonRef:
-  selectedControlStructureRef?:
-  structureGap?:
-  selectedControlRelationRef:
-  controlRelationParticipantRefs:
-  feedbackClosureState: closed | oneWay | unclear
-  nextPatternUseRef?:
-  stopCondition:
-```
-
-Use either `selectedControlStructureRef` or a `structureGap`. A positive control claim also names at least one obtaining control relation and its participants. This note is enough when those values make the next action clear; its fields do not turn it into a C.2.1 episteme or `U.View`.
-
-Add a described holon, an architecture-relation occurrence or claim, rate bands, control-layer relations, boundaries, view and viewpoint-conformance facts, source return, representation, or publication only when they change the intended use. Add participating Systems, local classifications, assignments, Methods, Work, and F.6 attribution only when those neighboring facts are independently current.
-
-When either form includes control Work, each Work ref names an occurrence independently admitted under A.15.1 after every performer is recovered through A.13.
-
-`assignmentRows` and `actualControlWorkAttributionRefs` remain optional: include them only when the note, view, or receiving use expressly represents precise assignment-bound attribution. Any present attribution ref resolves through F.6 to the same obtaining A.13 assignment; absence or failure of attribution alone leaves independently admitted Work intact.
-
-If the same finding invalidates an admission premise, recheck that premise and the conclusions that used it. The note or view creates none of these facts.
-
-Use full `ControlStructureView` only when an independently identified architecture-description episteme about the selected control structure satisfies the fixed E.17.0 predicate for one viewpoint. Full use is justified when control-participant meanings, direct relations, rates, recovered control-layer labels, boundary refs, source return, representation or publication, or the patterns used for claims matter beyond the note.
-
-An obtaining relation can be ineffective or harmful. Describe the command, observation and response, including their delay, rather than supplying missing ideal connections. Distinguish an established absence from a relation not yet known: `oneWay` and `unclear` support different next inquiries. A controller whose feedback amplifies a deviation still has describable feedback; adequacy is a judgement on its behavior for the receiving use. **C.43:4.1.1–4.1.3** connects that description to explanation and a possible change. **C.32.LCA** develops the new arrangement when that is required.
-
-### C.30.LCA:2 - Problem
-
-Control diagrams are persuasive because they look operational: arrows imply feedback, boxes imply responsibility, and recovered control-layer labels imply separation. In practice that is often enough for orientation, but not enough to identify selected structure, make direct relations obtain, admit the description as `U.View`, or establish architecture adequacy. A control-stack description can overclaim stability, safety, evidence sufficiency, gate validity, assurance, or causality; a non-control `layer`, `level`, `tier`, or `stack` label belongs first to `C.30.STRAT`.
-
-Keep control terminology useful for recognition while distinguishing its cues from structure, relation, and proof. Direct control relations, their participant meanings, feedback relations, externality boundaries, and rate separations can enter an architecture structural description. The same episteme is a view only through viewpoint conformance. Systems, local kinds, separate System-classification judgments, assignments, Methods, and Work are optional neighboring facts; use the relevant patterns to state or test authority, responsibility, safety, stability, gates, evidence, assurance, and causal effects.
-
-### C.30.LCA:3 - Forces
-
-* Control terminology helps engineers identify observations, commands, feedback and their participants; preserve it when its local meaning is clear.
-* The same source labels can name different things. C.30.LCA applies after a direct control relation, rate-band relation, control-layer relation, or `B.2.5` supervisor-subholon relation is recovered. An assignment is neither required nor sufficient for control; include it only when it independently obtains. A model-use structure is cited only when that independently selected structure changes interpretation.
-* Layered and multi-rate control descriptions often need timing and dynamics claims before they can carry stability or safety claims.
-* `B.2.5` supplies a compound supervisor-subholon feedback claim grounded in observation, return and coupling facts. A feedback diagram alone establishes none of those facts.
-* Mathematical graph descriptions of E.18 `TransformationFlowStructure` values can describe flow, path, crossing, or transformation-flow relations relevant to control, but the selected flow structure, graph expression, and control structure remain distinct.
-* Practitioners need one small first output; viewpoint conformance, dynamics, C.29, evidence, assurance, and gate records are used only when the question calls for them.
-
-### C.30.LCA:4 - Solution
-
-Start with the controlled holon and the decision at hand. For design work, recover the observation, command, reference or supervision relations that the proposed structure specifies, including the meaning of each participant. For a claim about a running loop, establish which of those relations obtained in the named configuration and period. A full structural view also requires the selected control structure, its described-holon trace and the E.17.0 viewpoint conformance. Include an architecture relation only on its C.30 basis. For B.2.5 feedback, retain the compound assertion alongside its base relations.
-
-Add participating Systems, local kinds, separate System-classification judgments, assignment species and obtaining occurrences, Methods, and Work only when the corresponding fact is independently established. Use A.22 to identify the selected structure from its constituents, selected obtaining relation occurrences, applied constraint claims, and receiving-use frame; a note, diagram, list, description, kind, or assignment creates none of them. If a source label is not yet control-specific, apply `C.30.STRAT` first. Then state the supported conclusion and any further pattern needed by the question.
-
-Retain any needed boundary, admissible-use or handoff detail in the existing account. This expanded `ControlStructureViewNote` can organize it:
-
-```text
-ControlStructureViewNote:
-  architectureRelationOccurrenceRef?: ArchitectureRelationRef
-  architectureClaimRef?: U.EpistemeRef constrained to ArchitectureClaim
-  describedHolonRef?: U.HolonRef
-  selectedControlStructureRef?:
-  structureGap?:
-  controlledHolonRef:
-  selectedControlRelationRef:
-  controlRelationParticipantRefs:
-  feedbackClosureState: closed | oneWay | unclear
-  controlLayerRelationRef?:
-  rateBandRef?:
-  observationBoundaryRef?:
-  actuationBoundaryRef?:
-  feedbackBoundaryRef?:
-  externalityBoundaryRef?:
-  stratificationRepairRef?:
-  nextPatternUseRef?:
-  admissibleUse:
-  nonAdmissibleUse?:
-  stopCondition:
-```
-
-Use `rateBandRef?`, `controlLayerRelationRef?`, and `externalityBoundaryRef?` only when that object or relation changes the control-structure use. Read the feedback-closure state for the selected return path, operating configuration and interval. One control relation and its feedback-closure state can answer a bounded question; name a further pattern only if its contribution is needed. Generic stratification labels stay with `C.30.STRAT` until a control-specific relation is recovered.
-
-For a decomposition or replacement, identify the behavior the enclosing arrangement requires across the layers and establish how the proposed combination preserves it. A qualified assumption–guarantee contract, a common constraint on the reachable joint states, or evidence that covers the combined behavior can supply the ground. Use `interLayerControlRelationRefs?` for an identified control relation on which the design or assurance claim relies.
-
-```text
-InterLayerControlRelationNote:
-  upperLayerAssumptionRefs:
-  lowerLayerGuaranteeRefs:
-  observationConditionRefs:
-  actuationAuthorityRefs:
-  latencyBoundRefs?:
-  rateEnvelopeRefs?:
-  violationFallbackRefs:
-  admissibleUse:
-  nonAdmissibleUse?:
-```
-
-Use this note only when a recovered control-layer relation is used for decomposition, substitution, a safety or stability claim, or an architecture decision. It is not proof and does not make the relation obtain. Otherwise keep C.30.LCA at the small note or ordinary description form, or use `C.30.STRAT` to recover the source label.
-
-A full `ControlStructureView` carries the common `ArchitectureStructuralView` content from `C.30.ASV:4.1` plus the control-specific fields below. Here `selectedControlStructureRef` names the same structure as the common `selectedStructureRef`; the full view retains `hiddenOrLostStructure` and includes `viewConstruction?` when the receiving use needs that provenance even though this form does not repeat them.
-
-```text
-ControlStructureView ::= ArchitectureStructuralView & {
-  viewEpistemeRef: U.EpistemeRef,
-  claimGraph: NonemptyClaimContent, byValue, // complete claim content of viewEpistemeRef
-  entityOfConcernRef: selectedControlStructureRef,
-  effectiveReferenceScheme: EpistemeInterpretationScheme, byValue,
-  selectedControlStructureRef: SelectedStructureReference,
-  structureKindRef = ControlStructure,
-
-  viewpointRef: U.ViewpointRef,
-  viewpointConformanceRelationRef: EpistemeViewpointConformanceRelationRef,
-  concernRefs?: FinSet(U.EntityRef),
-
-  describedHolonRef?: U.HolonRef,
-  architectureRelationOccurrenceRefs?: FinSet(ArchitectureRelationRef),
-  architectureClaimRefs?: FinSet(U.EpistemeRef constrained to ArchitectureClaim),
-  claimScope?: U.ClaimScope, byValue,
-  modelUseStructureRef?: SelectedStructureReference,
-  empiricalGroundingRelationRefs?: FinSet(EpistemeEmpiricalGroundingRelationRef),
-  controlledHolonRef: U.HolonRef,
-
-  selectedControlRelationRefs: FinSet(U.RelationRef),
-  controlRelationParticipantRefs: FinSet(U.EntityRef),
-  observationRelationRefs?: FinSet(U.RelationRef),
-  actuationRelationRefs?: FinSet(U.RelationRef),
-  referenceProvisionRelationRefs?: FinSet(U.RelationRef),
-  feedbackRelationRefs?: FinSet(U.RelationRef), // obtaining base relations, or separately admitted feedback occurrences
-  feedbackClaimRefs?: FinSet(U.EpistemeRef), // B.2.5 compound assertions
-  controlLayerRelationRefs?: FinSet(U.RelationRef),
-  rateBandRefs?: FinSet(RateBandRef),
-  interLayerControlRelationRefs?: FinSet(U.RelationRef),
-  supervisorSubholonRelationRefs?: FinSet(U.RelationRef), // only independently obtaining relations
-
-  participatingSystemRefs?: FinSet(U.EntityRef constrained to U.System),
-  localSystemRoleKindRefs?: FinSet(U.KindRef),
-  systemRoleClassificationJudgmentRefs?: FinSet(U.RelationRef),
-  assignmentRows?: FinSet({
-    assignmentSpeciesRef: U.RelationKindRef constrained under U.SystemRoleAssignment,
-    assignmentOccurrenceRef: U.RelationRef constrained to an obtaining occurrence of assignmentSpeciesRef
-  }),
-  actualControlWorkRefs?: FinSet(U.EntityRef constrained to U.Work),
-  actualControlWorkAttributionRefs?: FinSet(U.RelationRef constrained to obtaining performedUnderAssignment relations),
-
-  observationBoundaryRefs?: FinSet(BoundaryRef),
-  actuationBoundaryRefs?: FinSet(BoundaryRef),
-  feedbackBoundaryRefs?: FinSet(BoundaryRef),
-  externalityBoundaryRefs?: FinSet(BoundaryRef),
-  transformationFlowPathSliceRefs?: FinSet(PathSliceId),
-
-  stratificationRepairRefs?: FinSet(C30STRATRepairRef),
-  sourceToUsePathRefs?: FinSet(PathCitationRecordRef),
-  downstreamPatternUseRefs?,
-  representationRefs?: FinSet(U.EntityRef),
-  publicationOccurrenceRefs?: FinSet(EpistemePublicationRelationRef),
-  publicationFormRefs?: FinSet(U.EntityRef),
-  carrierRefs?: FinSet(U.EntityRef),
-  admissibleUse,
-  nonAdmissibleUse?,
-  sourceReturnCondition?
-}
-```
-
-The full view is the same C.2.1 episteme identified by its exact claim graph, selected-control-structure EntityOfConcern, and effective scheme. Its E.17.0 conformance occurrence has exactly that candidate episteme and one viewpoint episteme as participants. It obtains only when the fixed five-part predicate is true, and those participants determine its identity.
-
-Authoring, A.6.3 construction, a `viewpointRef`, query, selection, bundle membership, diagramming, rendering, publication, or current use does not make it obtain.
-
-`controlledHolonRef` names the holon whose state is observed or changed by independently obtaining control relations and may be the described holon or one of its parts. Architecture claims, `ClaimScope`, model-use structure, concern, and empirical grounding remain optional neighboring objects or relations. `modelUseStructureRef` appears only when an independently selected DDD-style bounded-model-use structure changes interpretation or selection.
-
-For publication use, each carrier reference resolves to an independently identified physical or digital entity whose actual state or realization yields the relevant expression. The carrier's domain supplies its identity rule. When the bearing claim needs inspection, recover its `PublicationExpressionBearingRelation` and exact expression under E.24.PUB. A reusable form has its separate conformance relation. A file object, immutable snapshot value and individual copy retain their different identity rules.
-
-For every positive control-relation reference, identify the occurrence and use the relevant pattern to recover what its participants mean. Identify any participating System, local classification, assignment, Method, Work, or F.6 attribution independently on its own admitted basis. A classification or assignment establishes neither control nor action.
-
-The description, control note, view record, and diagram create none of these occurrences. Representation, publication occurrence, form, and carrier likewise remain separate from the selected structure and view episteme.
-
-#### C.30.LCA:4.0a - Safety-loss control-structure note
-
-Use a `SafetyLossControlStructureNote` only when safety wording is being used for a loss-control claim and the practitioner first needs the architecture-side loss-control structure, not a safety-case verdict:
-
-```text
-SafetyLossControlStructureNote:
-  lossOrHarm:
-  hazardOrUnsafeState:
-  unsafeControlActionOrMissingControl:
-  controlledProcessOrPlantRef:
-  controlConstraintRef:
-  feedbackOrObservabilityBoundary:
-  timingOrRateBoundary:
-  operationalDesignScopeOrMisuseScope:
-  foreseeableMisuseRefs?:
-  architectureStructureKindRefs:
-    ControlStructure | ConstraintRequirementStructure |
-    SecurityTrustBoundaryStructure | InformationDataStructure |
-    EvidenceAssuranceStructure
-  claimPatternUseRefs:
-    A.3.3 dynamics, C.27.TA temporal aspect or rate, and C.27 authored temporal-claim adequacy,
-    C.28 causal-use, A.10 bounded source-to-use reliance, G.6 citable provenance paths,
-    B.3 named assurance, A.20 internal-constraint validity, A.21 gate decisions
-  nonAdmissibleUse?:
-    not safety proof, not safety-case verdict, not regulatory acceptance
-```
-
-The note gives a safety-triggered architecture move: find the loss-control structure, controlled process or plant, constraint, foreseeable misuse, operational design scope, and action-relevant boundary. It does not replace the generic control-structure view and does not replace evidence, assurance, gate, causal, dynamics, or temporal claims.
-
-#### C.30.LCA:4.1 - Interpret control relations and the claims they support
-
-**Control-participant interpretation.**
-
-| Source label | FPF recovery |
-|---|---|
-| Plant or controlled holon | `U.Holon` whose state evolves; reusable state-evolution claims use `A.3.3`. |
-| Regulator or controller | Recover the regulation or control relation and its participant meaning. If control Work is claimed, recover the performer System through A.13 and admit the Work independently through A.15.1 with its enacted Method. Add an assignment occurrence and F.6 only when the control account expressly consumes precise assignment-bound attribution. Add local classification only when relied on; assignment supplies none. |
-| Planner | Recover the reference-provision, planning, or other direct relation. A planning System and planning Work are separate; for a plan, authority, or allowed-region result, use its own pattern. |
-| Observer or estimator | Recover the observation or estimation relation and participant meaning. If observation or estimation Work occurred, recover the performer System through A.13 and admit the dated Work and enacted Method independently through A.15.1. Add assignment and F.6 only when precise assignment-bound attribution is expressly consumed; a reading or evidence result remains separate. |
-| Supervisor | Recover the supervision or `B.2.5` supervisor-subholon relation. Use separate patterns for any constraining Work, policy change, authority, responsibility, gate, or control-mode change. |
-
-**Control-specific stratification gate.** `Layer`, `level`, `tier`, and `stack` enter C.30.LCA only after `C.30.STRAT` or the local sentence recovers a direct control relation, inter-layer control relation, rate band, or `B.2.5` supervisor-subholon relation. An assignment alone is insufficient, and the label by itself establishes neither control structure nor separation.
-
-**B.2.5 boundary.** Use `B.2.5` for the compound supervisor-subholon feedback assertion. The description cites its observation and returned-influence base relations in `feedbackRelationRefs` and the assertion in `feedbackClaimRefs`; it does not coerce an episteme into U.Relation. Keep the coupling rule and facts recoverable from the assertion. Use the relevant patterns for stability, safety, causality, evidence, gate and assurance claims.
-
-If a dated Work occurrence involving an episteme is claimed, recover the performing System through A.13 and admit the Work and enacted Method independently through A.15.1. Add an assignment occurrence and F.6 only when the account expressly consumes precise assignment-bound attribution; keep publication, source-to-use, and work-reliance relations separate.
-
-**Transformation-flow boundary.** An `E.18` transformation-flow path slice may supply flow-structure, path, crossing, or transformation-flow-structure input to the control view when that relation is being used. The transformation-flow description may use a mathematical graph expression under `E.18.2`; the description is a `U.View` only when E.17.0 conformance obtains. Neither the expression nor the description becomes the functional architecture, the control structure, or proof of control adequacy.
-
-**Use of a mathematical model.** A proof can settle the response of the modeled loop for all disturbances and operating conditions covered by its assumptions. To apply that proof to the installed loop, identify the operating mode and check the feedback path, plant response and timing on which the conclusion depends. A successful trial can establish the response in that trial. C.29 handles the transfer, A.3.3 the dynamics, C.27.TA and C.27 the temporal claims, and C.28 a claim about the effect of changing the controller.
-
-**Nesting and scale.** Identify the property at issue and which control relations could produce it. A regulator can use feedback while a supervisor supplies a fixed reference. For a claim of supervisory control, show how the reference, limit or operating mode set by the supervisor governs the regulator’s action. For supervisory feedback, also trace the observation returned to the supervisor and how it can affect that setting. Several regulators can produce a joint response through their interactions and shared limits. Trace these when they account for the behavior of the whole. Recover the bounds needed to judge latency, stability, observability, accountability or assurance, and keep a scale-audit reference when the receiving rule calls for it.
-
-**Worked slice A — a diagram used as proof.** A safety note claims that a plant is safe because the supervisor monitors the lower controller. A display can show measurements even while commands run on a timer. For feedback between the supervisor and the lower controller in one episode, establish what the supervisor observed about the lower controller, how the rule or judgement in use depended on that observation, and which resulting influence reached the lower controller. A timestamp can fit both a fixed schedule and an observation-dependent rule. Records of the input and decision can distinguish them even when both would issue the same command. A claim about the physical effect of that command needs evidence of the plant response. To extend the feedback claim to another operating mode, check the signals available in time, the rule enabled in that mode and the return to the controller. To assess safety, identify the hazard and establish how the response addresses it under the conditions at issue.
-
-Use the applicable safety pattern for the safety claim, `B.3` only for a named assurance claim, `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, `C.27.TA` for temporal aspects and rate bands, `C.27` for authored temporal-claim adequacy, and `A.3.3` or the applicable dynamics pattern for dynamics or stability.
-
-**Worked slice B - multi-rate controller.** A source says a control stack has a slow planner, a faster regulator, and an observer with a different update period. Apply `C.30.LCA` only after the stack label has been recovered as reference-provision, regulation, observation, or other control relations with their participant meanings and rate bands; otherwise use `C.30.STRAT` first.
-
-Systems, classifications, assignments, Methods, and Work are added only where independently current. A C.30.LCA description establishes no rate adequacy. If the rate relation matters for oscillation, latency, stability, or safety, next use `C.27.TA` for temporal aspect or rate-band structure, `C.27` when an authored temporal-claim adequacy question is under repair, and the dynamics or assurance pattern named by value when that claim kind is being made.
-
-**Worked slice C - supervisor-subholon loop.** A subsystem is supervised by an external controller System. The C.30.LCA note cites the observation and returned-influence relations together with B.2.5's compound assertion and its coupling basis.
-
-If that System performs mode-change Work, recover it through A.13 and admit the Work and enacted Method independently through A.15.1. Add an assignment occurrence and F.6 only when this slice also expressly represents precise assignment-bound attribution; missing or failed F.6 attribution alone leaves the mode-change Work intact while its independent A.13/A.15.1 grounds still hold.
-
-Authority, responsibility, gate passage, safety, stability, and policy-constraint results remain separate claims under their own patterns; the supervisor relation establishes none of them.
-
-**Currentness and smallest reopen.** When a decisive input changes, reopen only the control-structure locus and the use conclusions that depend on it.
-
-- A changed selected control structure or controlled holon reopens the affected `ControlStructureViewNote` or full description and view.
-- A changed direct control relation or participant meaning reopens that occurrence and its dependent structure selection.
-- A changed classification, assignment, Method, Work, or F.6 attribution reopens only that neighboring fact and any view use that relied on it.
-- A changed B.2.5 coupling rule, supervised set or report/return fact reopens the affected pair and interval assertion, its cited base relations where changed, and dependent structure uses.
-- Changed rate or control-layer relations reopen only their matching relation or boundary fields.
-- Changed view conformance reopens only the E.17.0 admission.
-- A changed source edition reopens its source-to-use and source-return locus.
-- A changed authority, responsibility, safety, proof, evidence, assurance, or gate claim reopens only that neighboring claim unless a control-structure input also changed.
-
-A communication break need not end an assignment; reconnection requires new supporting facts.
-
-Update the affected locus, demote full view use to a note or orientation, narrow use, or reopen the control-structure question; unrelated structures and claims stay closed.
-
-### C.30.LCA:5 - Archetypal Grounding
-
-| Archetype | Without C.30.LCA | With C.30.LCA |
-|---|---|---|
-| System | A plant, controller, or supervisor diagram is treated as if the drawing itself established the controlled system's behavior. | The controlled system, controller, observer, planner, supervisor, boundaries, rate bands, control relations, and selected control structure remain separately recoverable. |
-| Episteme | A control-description publication is read as structure, `U.View`, or proof because it uses familiar control labels. | The description episteme has one selected-structure EntityOfConcern; it is a view only through E.17.0 conformance. Representation, publication, and proof-like claims stay separate. |
-
-### C.30.LCA:6 - Bias-Annotation
-
-* **Diagram authority bias.** A neat feedback diagram can look more persuasive than the structure, source-to-use path, work-reliance relation, or claim it supports. Repair by naming each object or relation and the pattern used to state or test the claim.
-* **Stratification-label bias.** A `layer`, `level`, `tier`, or `stack` label can hide whether it names a control relation, rate band, aggregation, scale, organization, Work scope, evidence scope, deployment, or publication section. Repair with `C.30.STRAT`; C.30.LCA applies only to the recovered control-specific case.
-* **Supervisor anthropomorphism.** A supervisor label can make an episteme, policy, assignment, or dashboard sound agentive. Repair by recovering the supervision relation first. If a dated Work occurrence is claimed, recover the performer System through A.13 and admit the Work and enacted Method independently through A.15.1. Add assignment and F.6 only for an expressly consumed precise assignment-bound attribution; recover authority, responsibility, gate, safety, and evidence separately.
-* **Transformation-flow and LCA conflation.** A transformation-flow graph expression and a control description or view can inform each other, but neither replaces the other. Repair by naming the EntityOfConcern, structure kind, and direct relations for each.
-
-This checklist verifies the preceding guidance after the practitioner has chosen the repair action; it is not a required project control form and not a substitute for the note, description episteme, conformance occurrence, direct control relation, or repair guidance above.
-
-### C.30.LCA:7 - Conformance Checklist
-
-| ID | Check | Why it matters |
-|---|---|---|
-| CC-LCA-1 | A conforming full description or view has one C.2.1 identity whose EntityOfConcern is one selected control structure; the described and controlled holons and any `ArchitectureRelation` remain separately recoverable. | Prevents a free-floating diagram, claim, or unspecified relation set from being treated as structure or episteme identity. |
-| CC-LCA-2 | A conforming use records the direct control relations and participant meanings present: for example, reference provision, regulation or control, observation or estimation, plant or controlled-holon participation, or supervision. Systems, classifications, assignments, Methods, Work, and F.6 attribution are separate optional facts. | Keeps the view tied to control relations and their participants. |
-| CC-LCA-3 | `Layer`, `level`, `tier`, or `stack` wording enters only with a recovered direct control relation, inter-layer relation, rate band, or `B.2.5` supervisor-subholon relation. An assignment alone is insufficient. | Prevents generic stratification wording from standing in for control structure. |
-| CC-LCA-4 | A claimed `U.View` names the viewpoint episteme and independently obtaining `EpistemeViewpointConformanceRelation`; bundle membership, viewpoint label, authoring, query, diagram, and publication are insufficient. | Keeps structural description and view membership distinct. |
-| CC-LCA-5 | Use the relevant patterns to state or test stability, safety, dynamics, temporal-aspect or rate-band structure, authored temporal-claim adequacy, causal use, empirical grounding, evidence, gate, and assurance claims. | Prevents LCA-as-proof. |
-| CC-LCA-6 | Use `B.2.5` to state or test its compound feedback claim; keep that assertion separate from the base relation references. | Keeps the assertion, base relations and stronger stability, safety, evidence, gate and assurance claims distinct. |
-| CC-LCA-7 | Use E.18 to identify and test any transformation-flow path slice used by the control view. The slice is not the control structure or actual transformation itself. | Keeps transformation-flow and LCA relations distinct. |
-| CC-LCA-8 | Use C.29 for the mathematical-lens portion of cross-domain transfer, prediction, reusable explanation, or assurance input when that lens changes the use. | Preserves mathematical-lens use and representation boundaries. |
-| CC-LCA-9 | The account states the supported use and any material limitation. A source-return condition is included when the use depends on hidden source-side distinctions; representation, E.24.PUB publication occurrence, form and carrier remain separate. | Prevents narrowed recognition or publication from becoming unchecked reliance. |
-
-### C.30.LCA:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Symptom | Repair |
-|---|---|---|
-| LCA-as-proof | The text says the control stack proves safety, stability, or gate readiness. | Keep the control view and use the relevant dynamics, evidence, assurance, gate, or safety pattern for each proof or claim named by value. |
-| Control-layer-as-generic-level | `Layer`, `level`, `tier`, or `stack` is used without a direct control relation, inter-layer relation, rate band, or `B.2.5` supervisor-subholon relation. | Apply `C.30.STRAT`; use C.30.LCA only after a control-specific relation is recovered. |
-| Agentive episteme, kind, or assignment | A policy, model, dashboard, local system-role kind, assignment, or architecture note is said to watch, decide, plan, or adapt. | Recover the direct control relation and participant meanings. For a dated action asserted as Work, recover the performer through A.13 and admit the `U.Work` occurrence independently through A.15.1. Ordinary instrumental wording alone does not assert such an occurrence. Add assignment and F.6 only when precise assignment-bound attribution is expressly consumed; keep publication, source-to-use, work-reliance, authority, responsibility, gate, safety, and evidence relations separate. |
-| Transformation-flow and LCA substitution | A transformation-flow graph expression is treated as control architecture, or an LCA diagram is treated as the transformation-flow graph expression. | Recover both selected structures and description epistemes separately; use E.17.0 only for viewpoint conformance. |
-| Hidden rate claim | Multi-rate control is used to claim adequacy, but the timing relation needed by that property is not established. | Recover the stated rates, their relations and bounds. Use `C.27.TA` for temporal aspects or rate bands, `C.27` for an action-guiding temporal claim, and the applicable dynamics or control rule for stability or performance. Merely reporting different update periods need not assert adequacy. |
-
-### C.30.LCA:9 - Consequences
-
-The gain is a small control-structure output that preserves common architecture language while blocking structure, view, and proof overread. Practitioners can still say `controller`, `plant`, `supervisor`, `feedback`, and `control layer`, but the record shows the selected structure, the boundary between description and view, and the direct relations those words carry; generic stratification labels use `C.30.STRAT` first.
-
-The cost is recovering missing control facts or checking the conformance or property on which the use depends. Reuse an adequate existing account. Recognition can finish with an ordinary sentence; view membership, safety, stability, evidence, assurance or gate passage requires its own basis.
-
-### C.30.LCA:10 - Rationale
-
-Keep the practice cue and recover control-structure content first: selected structure, controlled holon, architecture relation when current, direct control relations and participant meanings, recovered rate or control-layer labels, observation and actuation boundaries, externality boundaries, and next admissible move. Systems, classifications, assignments, Methods, Work, and F.6 attribution are added independently; use their own patterns for authority, responsibility, gate, safety, stability, and evidence.
-
-The full view is one description episteme admitted as `U.View` through E.17.0 conformance; its record represents the relevant content and references. It can cite `C.30.STRAT`, `B.2.5`, E.18 transformation-flow structure, dynamics, `C.27.TA`, `C.27`, `C.28`, evidence, assurance, gates, and C.29, but does not absorb their claim kinds.
-
-This protects subject, structure, episteme, View, representation, and publication boundaries. Several descriptions may have the same selected control structure as EntityOfConcern, and one description may be published repeatedly without changing identity, creating the structure, granting view membership, or making direct relations obtain.
-
-### C.30.LCA:11 - SoTA-Echoing
-
-| SoTA and practice source | What it contributes | FPF adoption stance | Practitioner implication |
-| --- | --- | --- | --- |
-| Anderson, Doyle, Low, and Matni, "System Level Synthesis" (Annual Reviews in Control, 2019). | Structured controller-synthesis practice treats closed-loop responses, constraints, locality, and distributed implementation as explicit synthesis variables and implementation relations rather than as a box-and-arrow guarantee. | Adopt and adapt: use SLS as a source for explicit control-participant meanings, direct relations, locality, rate, and implementation boundaries; do not import SLS proof claims into C.30.LCA. | A distributed-control diagram can start a control-structure description; for stability or robust-performance claims, use the relevant dynamics or control-proof pattern. |
-| Ames, Coogan, Egerstedt, Notomista, Sreenath, and Tabuada, "Control Barrier Functions: Theory and Applications" (ECC, 2019). | Safety-critical control separates a controller structure from a safety property and the mathematical certificate or enforcement method used for that property. | Adopt and adapt: keep safety wording visible as a neighboring safety or proof claim, not as control-view adequacy. | When a sentence says the supervisor or controller makes the plant safe, keep the control description and use the relevant safety, dynamics, evidence, or assurance pattern to state and test that claim. |
-| Rawlings, Mayne, and Diehl, *Model Predictive Control: Theory, Computation, and Design*, 2nd ed. (2017). | Planner and regulator distinctions, receding horizon, constraint, update period, and model-boundary distinctions are MPC structure cues. | Adopt as control vocabulary: recover direct control relations and participant meanings, rates, model boundaries, and constraints; add Systems, classifications, assignments, Methods, and Work only when independently current. Handle temporal or rate claims under `C.27.TA`, authored temporal adequacy under `C.27`, and dynamics under `A.3.3`. | A multi-rate or MPC-style note names relation participants, rate bands, and model boundaries before claiming adequacy. |
-| Leveson and Thomas, *STPA Handbook* (2018), as systems-theoretic safety-control practice. | Safety analysis treats unsafe control actions, feedback, process models, constraints, and losses as control-structure-relevant distinctions. | Adopt and adapt: allow safety-loss control-structure notes, while keeping safety-case verdicts and evidence sufficiency outside C.30.LCA. | A loss-control diagram can organize the description; it does not close the safety case. |
-| FPF `C.2.1`, `A.22`, `C.30`, `C.30.AD`, `E.17.0`, and `C.30.ASV`. | These patterns separate selected control structure, architecture relation, architecture claim, description episteme, viewpoint episteme, conformance occurrence, described holon, and controlled holon. | Bind `ControlStructureView` to one selected `U.Structure` and viewpoint conformance; recover every control relation through the pattern that defines it. | A control view can coordinate several relations without becoming the architecture, relation occurrence, or proof. |
-
-### C.30.LCA:12 - Relations
-
-* Builds on `C.30` for direct architecture relations and selected-structure adequacy, `C.30.AD` for description identity and use, `E.17.0` for viewpoint conformance, and `C.30.ASV` for structural-view adequacy.
-* Uses `A.22` for structure identity and structure-kind discipline.
-* Coordinates with `C.30.STRAT` when layer, level, tier, stack, ladder, rung, block, expert, cache, router, gate, or similar source labels must be recovered before control-specific use.
-* Coordinates with `B.2.5` for supervisor-subholon feedback relation recognition.
-* Coordinates with `C.32.LCA` for constructing and comparing control arrangements. C.30.LCA supplies the recovered control account and its use limits; C.32.LCA returns explained alternatives whose descriptions can be examined here. Construction and view qualification retain their different results.
-* Coordinates with E.18 and C.30.TFS-REL when transformation-flow path slices supply structure input to the control view; use E.18.2 for a mathematical description when that description is at issue.
-
-For neighboring claims, use these patterns:
-
-| Pattern | Claim or use |
-| --- | --- |
-| `A.3.3` | Dynamics or stability. |
-| `C.27.TA` | Temporal-aspect or rate-band structure. |
-| `C.27` | Authored temporal-claim adequacy. |
-| `C.28` | Causal use. |
-| A.10 | Bounded source-to-use reliance. |
-| G.6 | Citable provenance paths. |
-| B.3 | Only a named assurance claim. |
-| A.20 | Internal-constraint validity. |
-| A.21 | Gate decisions. |
-| A.15 | Work alignment. |
-| A.15.6 | Project-Work recovery. |
-| E.24.PUB | Publication. |
-| C.29 | Representation or transferable mathematical-lens use. |
-
-Use C.30.LCA only for the control-structure description or view-adequacy question at issue.
-
-### C.30.LCA:End
-
-## C.30.ILC - Cross-Scope Architecture Residual Triage
-
-> **Type:** Architectural subpattern under C.30
-> **Status:** Stable
-> **Normativity:** Normative for FPF pattern, companion-text, and project-description use that claims architecture-specific residuals across declared scopes.
-
-### C.30.ILC:1 - Problem frame
-
-Use this pattern when a project situation contains a cross-scope architecture residual for a described holon, often described in project speech as:
-
-```text
-"Optimization at the component scope breaks the wider holon."
-"We added modularity, but integration exceptions grew."
-"Local agent autonomy conflicts with the control or policy scope."
-"At one scale window the architecture is stable; at the next, bespoke bridges appear."
-"The team optimizes latency, but the evidence or assurance scope becomes unrepairable."
-"We may need to add, split, or mediate a declared holon level, declared scope, control layer, interface grammar, work scope, or evidence scope, but it is not clear which architecture move is admissible."
-```
-
-**First-minute use slice.** After an assembly team retunes its arm controllers, individual arms finish faster. The team also reports more cell stoppages and more audit exceptions. The engineer takes the assembly cell as the holon of interest and separates the two decisions.
-
-- For the stoppages, compare the time required for an arm to acknowledge a request with the interval the cell controller allows. Use the active configuration and the recorded reason for a stop to distinguish a timeout from a shortage of material. To explain an increase across jobs, also check which jobs and operating conditions were compared.
-- For the audit exceptions, compare the records the retuned controllers supply with the information the audit now requires. Changed audit criteria can produce more exceptions even if the controllers supply the same records.
-
-A documented timing incompatibility rules out timely acknowledgement through that interface. If timely acknowledgement is required, the specified exchange cannot meet that requirement. Carry this finding into redesign when a different arrangement is commissioned. If timeout with a fallback is permitted, check whether that alternative meets the cell’s need. Evidence that the interface caused a particular stop warrants addressing that occurrence. The aggregate counts alone leave both diagnoses open. A mediator or changed control layer becomes a candidate when the diagnosed coupling calls for it. Use C.30.ASV when its structural view is needed.
-
-The first result names the affected holon levels or scopes, the structure that carries them, the residual-bearing locus, any attempted local repair or reason for its insufficiency, and the first warranted architecture move. An adequate ordinary explanation can finish the question. `CrossScopeArchitectureResidualTriageRecord@Context` can organize the result when its fields help the receiving use.
-
-The primary `EntityOfConcern` is the cross-scope or interlevel architecture residual in the described holon or holon family for a named architecture concern and intended use. The described holon may be an admitted system, organization-as-system, episteme, work occurrence, discipline, or another admitted holon kind. Publication-family material uses the episteme and publication patterns. A MethodDescription is an episteme; a Method uses `A.3.1` and the relations claimed for it.
-
-A phrase in a description, a diagram label, or a mathematical-lens output may make the residual visible, but it is not the residual itself and does not become the center of this pattern.
-
-`InterlevelConflict@Context` applies when two or more declared holon levels, declared scopes, or level-bearing structure relations of the same described holon or holon family impose incompatible or tensioned constraints, objectives, admissibility conditions, tempos, resource allocations, information-transfer relations, or assurance requirements.
-
-Examples include declared system levels, declared episteme levels, aggregation scopes, typed control layers, declared organizational scopes, work scopes, evidence scopes, system scopes, environment scopes, description-use scopes, publication-use scopes, or other declared scopes.
-
-A selected structure matters here only when it carries, separates, or relates the declared levels or scopes. A conflict between structures belongs in C.30.ILC only when those structures are assigned to different declared holon levels, declared scopes, scale windows, or coarse-graining steps; a conflict confined to the same level and scope, or one whose relevant assignment remains unknown, belongs elsewhere until that cross-level or cross-scope basis is recovered.
-
-`FrustrationResidual` applies when a persistent cross-scope or interlevel residual remains after local repairs have been attempted or deemed insufficient: local optimization in one declared holon level or declared scope improves local fit while degrading, blocking, or destabilizing another declared holon level, declared scope, or level-bearing structure relation.
-
-`ComplexityGrowthPressure` is admitted only as conditional architecture pressure: reducing an interlevel residual may require adding, splitting, mediating, or stabilizing a declared holon level, declared scope, aggregation scope, interface grammar, control loop, evidence scope, work-method scope, abstraction scope, source-return scope, or declared system level when that special case is being claimed. It is not a claim that complexity is good or that complexity necessarily grows.
-
-**Entry condition.** For the described holon in context, name:
-
-- declared holon levels or declared scopes;
-- the selected structure or architecture structure kind that carries them;
-- one residual-bearing locus;
-- one first admissible architecture move or a supported `noArchitectureMove` result.
-
-If any cannot be named, keep the issue at ordinary problem framing or `ProblemCard@Context`; do not claim `CrossScopeArchitectureResidualTriageRecord@Context` yet.
-
-What goes wrong if C.30.ILC is missed: a local improvement, control layer, scale label, interface grammar, or evidence reuse is treated as whole-holon architecture adequacy while the residual moves into another declared holon level or declared scope.
-
-What this buys: the practitioner can keep conflict or frustration language as an entry label while naming the residual-bearing locus, the affected declared holon levels or scopes, the selected structure that carries them, any local repair or reason for its insufficiency, and one first architecture move or sufficient `noArchitectureMove` result.
-
-`Interlevel conflict` and `frustration` may appear in ordinary project descriptions, but the conforming record describes the residual through declared holon levels or declared scopes, the selected structure that carries them, and a residual-bearing locus. The pattern does not create a generic level scale or `U.Frustration`.
-
-It asks which declared holon level, declared scope, aggregation scope, control layer, organizational scope, work scope, evidence scope, system scope, environment scope, scale window, interface grammar, allocation boundary, publication section, or source-return condition bears the residual. When a level concerns holon composition, identify the kind of whole involved, its constituents and the relation the residual depends on. A system, a body of knowledge or an occurrence of Work can each have relevant constituents. Comparing a service model with a less detailed model of the same service raises a different question. Which relevant distinctions does the second model still carry? Use B.5.MR if the comparison is one of refinement.
-
-Use the subject pattern when the issue under repair is only ethical value framing, interlevel ethical conflict structure, ethical mediation or decision use, measurement, scale relation, coarse-graining relation, mathematical-lens validation, candidate generation, residual-reducing candidate-set work, final selection, causal outcome, evidence, or assurance. Use C.30.ILC only for the architecture residual-bearing locus.
-
-### C.30.ILC:2 - Problem
-
-Architecture work often starts from a residual: a local fix works in one declared holon level or declared scope and fails in another. Component optimization increases whole-holon or product-line integration cost. A new module boundary reduces local complexity and increases exceptions at the product-line scope. A control layer improves local safety and creates accountability or latency claims elsewhere. A reusable evidence set reduces repeated work and hides a new source-return condition.
-
-The architecture intuition concerns how local optimization at one declared holon level or declared scope can create a persistent residual in another declared holon level, declared scope, or level-bearing structure relation. It does not introduce a new `Frustration` kind.
-
-When a recoverable multilevel, scale, or coarse-graining mapping is claimed, use `C.29` to state and test that lens use. When the claim compares architecture alternatives over a declared scale window, use `C.31.ASAP`.
-
-Use `C.32.MLAO` and `C.32` for residual-reducing candidate work, and use `G.5` only to declare a selected-set result. If that result is made available to an audience, use `E.17` for a source-backed publication face and return to source and `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability.
-
-An ordinary conflict between structures is not enough for the RG lens or frustration mathematical lens, but a conflict between structures assigned to different declared holon levels or scale windows may be enough when the mapping, preserved-structure line, and lost-structure line are recoverable. The first C.30.ILC output is the grounded residual account and first warranted move.
-
-Without a pattern, teams either discuss the residual as vague `complexity`, treat it as an ordinary negotiation problem, jump into measurement, use mathematical frustration language as proof, or jump to candidate generation too early. `C.30.ILC` keeps the first move small: identify whether the residual is architecture-shaping and name the first admissible architecture move or subject-pattern application.
-
-The practical work is often not to draw another view. It is to assign the residual to the locus named by value that can bear it: declared holon level, declared scope, level-bearing selected structure, structure kind, constraint, characteristic or Q-bundle, evidence-reuse boundary, source-return condition, or non-architecture claim kind.
-
-### C.30.ILC:3 - Forces
-
-* Local optimization can be real and still be harmful at another declared holon level or declared scope.
-* `Level`, `layer`, `scope`, `scale`, `abstraction`, `organization`, `system`, and `environment` labels can sound precise while naming different project-side entities, relations, scopes, or claim kinds.
-* Frustration language can be useful because it points to incompatible constraints or fitness contributions, but it can also implicitly introduce a physics, biology, psychology, or global-optimizer ontology into architecture prose.
-* Measurement is tempting because the residual feels numeric, but a measure before declared-scope and structure-kind recovery can hide the conflict.
-* Ethical conflict or mediation may be present, but not every cross-scope residual is an ethical conflict or mediation problem.
-* Architecture synthesis may be needed, but a small triage output often identifies a narrower move: split scope, add mediator, add interface grammar, change allocation, expose coupling, add evidence scope, use an applicable exception, propose one for decision, or return to source.
-* The pattern is not a prescribed sequence of moves; architecture work is often case-managed through loops, checks, and dead ends.
-
-### C.30.ILC:4 - Solution
-
-When an architecture concern involves residuals across declared levels or scopes, identify the related structures, the conflicting conditions and the locus where the loss remains. Preserve an adequate ordinary account; use `CrossScopeArchitectureResidualTriageRecord@Context` when its fields help retain or compare those distinctions. The record does not itself establish the conflict. When a bounded exception would address it, determine what makes that exception effective. A standing rule may already cover the case. If the decision is reserved, an architect can propose the exception and explain its scope. Giving it effect requires the decision entrusted to the named person, service or joint body. Where no exception is permitted, seek a design within the constraint.
-
-```text
-CrossScopeArchitectureResidualTriageRecord@Context ::= {
-  describedHolonRef,
-  architectureConcernCue,
-  intendedArchitectureUse,
-  claimScopeRef?: U.ClaimScope,
-  qualificationWindowRef?,
-  boundedModelUseStructureRef?,
-
-  declaredHolonLevelRefs?: FinSet(DeclaredHolonLevelRef),
-  declaredScopeRefs: FinSet(AggregationScopeRef | DeclaredSystemLevelRef |
-                            ControlLayerRef | WorkEvidenceScopeRef |
-                            OrganizationScopeRef | SystemEnvironmentScopeRef |
-                            RateBandRef | ScaleWindowRef |
-                            PublicationSectionRef | OtherDeclaredScopeRef),
-  structureKindRefs: FinSet(ArchitectureStructureKindRef),
-
-  interlevelConflictDescription?,
-  conflictCarrierRefs?:
-    FinSet(ConstraintRef | ObjectiveRef | AdmissibilityConditionRef |
-           TempoRef | ResourceAllocationRef | InformationTransferRelationRef |
-           AssuranceRequirementRef | OtherDeclaredConflictCarrierRef),
-  localScopeOptimizationClaim?,
-  widerScopeOptimizationClaim?,
-  conflictingConstraintRefs?,
-  conflictingCharacteristicRefs?,
-  conflictingQBundleRefs?,
-
-  symptom,
-  crossScopeResidualDescription,
-  crossScopeResidualLocusKind:
-    hiddenCoupling | interfaceException | controlRateConflict |
-    scaleWindowLoss | evidenceReuseFailure | regulatoryBespokeResidue |
-    workMethodException | dataSemanticDrift |
-    placementJurisdictionConflict | securityTrustBoundaryBreak |
-    otherDeclared,
-  frustrationResidualBefore?,
-  complexityGrowthPressure?,
-  localRepairAttempted?,
-  whyLocalRepairInsufficient?,
-
-  firstAdmissibleArchitectureMove:
-    splitDeclaredHolonLevel | mergeDeclaredHolonLevel |
-    splitDeclaredScope | mergeDeclaredScope |
-    splitDeclaredSystemLevel | mergeDeclaredSystemLevel |
-    addMediator | addInterfaceGrammar | addControlLayer |
-    addEvidenceScope | addWorkMethodScope | changeAllocation |
-    exposeHiddenCoupling | acceptBoundedException |
-    applyD3D4 | applyC28 | otherDeclared | noArchitectureMove,
-
-  triggeredPatternLocators?,
-  admissibleNextMove,
-  stopCondition,
-  sourceReturnCondition?
-}
-```
-
-**Layer, level, tier, stack, and declared-scope labels.** Use `declaredHolonLevelRefs` for levels in the established composition of the holon kind at issue. A mismatch between a particular work occurrence and its constituent actions, for instance, can matter to a handover. For control functions, ranges of operation and other scopes, recover the relation the claim actually uses (C.30.STRAT:4.2). `System level` may remain as ordinary recognition language when a practitioner would naturally use it, but the record recovers the project-side scope references through `declaredHolonLevelRefs` or `declaredScopeRefs`; a system level is not the default architecture level.
-
-When the source says layer, level, tier, or stack, recover one or more of: `declaredHolonLevelRef`, `controlLayerRef`, `declaredSystemLevelRef`, `aggregationScopeRef`, `rateBandRef`, `organizationLevelRef`, `workEvidenceScopeRef`, `scaleWindowRef`, or `publicationSectionRef` when the wording only names a document layer.
-
-A move such as `splitDeclaredHolonLevel`, `splitDeclaredScope`, or, in the special system-level case, `splitDeclaredSystemLevel` is admissible only when the affected declared holon level, declared scope, selected structure, declared system level, aggregation scope, control layer, organization scope, work scope, evidence scope, system scope, environment scope, rate band, scale window, publication section, or source-return condition is named.
-
-A layer label is not a structure kind, not a system level, not a rate band, and not evidence of separation by itself.
-
-**Interlevel conflict, frustration residual, and complexity-growth recovery.** A conflict is architecture-shaping only when the account identifies the declared holon levels or declared scopes, the selected structure or structure kind that carries them, and the conflict carrier: constraint, objective, admissibility condition, tempo, resource allocation, information-transfer relation, or assurance requirement. A frustration residual is architecture-shaping when the cross-scope loss persists after attempted local repair, or when a stated reason shows why that repair would leave the loss unresolved. Complexity-growth pressure is only a candidate reason to add, split, mediate, or stabilize structure when that change is expected to reduce the residual enough to justify the new cost and its own residue.
-
-Identify the constraints whose combination matters, their connections and what their sources establish. When different models group the arrangements differently, check whether the apparently conflicting conditions can occur together in the use under inquiry. If separate summaries lost their pairing, restore the joint constraint before attributing a conflict to the architecture. The loss of that relation can itself answer a question about the descriptions. If an exchange can return an acknowledgement no earlier than 10 seconds after a request and the receiver accepts it only within 5 seconds of that same request, the design cannot complete that exchange as specified. The two bounds already settle the design decision. To attribute a particular cell stop to this conflict, establish which request was outstanding at the deadline, whether a reply had arrived by then and which rule actually stopped the cell. A competing explanation matters when it changes the causal account or the action the recipient needs. Apply C.28 when attributing a change in the rate of stops across jobs to the retuning.
-
-**Multilevel optimization boundary.** First establish whether local optimization in one declared holon level or scope degrades another declared holon level or scope. This triage neither optimizes the architecture nor proves that one global function exists. A mathematical treatment needs a recoverable mapping between declared levels, scopes, scale windows or coarse-graining steps, with the distinctions preserved and lost for its use. Retain an adequate domain treatment directly. Use C.29 when formulation, transfer or reliance remains unresolved; its `MLU.Description@MultilevelLearningFrustration` form is optional unless the receiving interface requires it.
-
-Conflicting structures can enter this lens only when each structure is assigned to a declared holon level, scope, scale window, or coarse-graining step and the mapping shows why the conflict is interlevel. If scale window, RG relation, coarse-graining relation, preserved structure, lost structure, or conflict residual slope becomes an architecture scale-preference claim, use `C.31.ASAP` and use C.29 for any remaining mathematical formulation, transfer or reliance question.
-
-If the practitioner needs to generate residual-reducing candidate architecture moves, apply `C.32.MLAO` for the residual-reducing multilevel candidate frame and `C.32` for the candidate palette. Use `A.19.CPM` for comparison under a declared comparator, `G.5` only when selected-set result declaration is current, and `C.11` when final local choice is current. For audience publication, use `E.17` for a source-backed face and return to source and `E.24.PUB` for the publication occurrence and audience availability. Use `C.32.PAD` when a project architecture decision is current.
-
-Stop the C.30.ILC use at the residual and first admissible move. If the case is only a conflict between two selected structures with no recoverable assignment to different declared levels or scopes, keep it in `C.30`, `C.30.ASV`, `D.3`, `D.4`, `C.28`, evidence, assurance, or decision patterns as applicable.
-
-**Stop condition.** Stop when the account names the residual and the first warranted move, including a supported conclusion that no architecture move is needed. The triage does not measure scale preference, generate candidate architectures, mediate ethical conflict, or select a decision. Apply a subject pattern only when making a claim of its kind:
-
-| Claim kind being made | Subject pattern to apply |
-|---|---|
-| measurement or characteristic claim | `C.16` or the characteristic pattern that defines or constrains the characteristic under evaluation |
-| scale window, RG relation, coarse-graining relation, preserved structure, lost structure, or conflict residual slope | `C.31.ASAP` for an architecture scale-preference claim; `C.29` for a remaining mathematical formulation, transfer or reliance question. |
-| multilevel learning or frustration mathematical treatment with recoverable level or scale mapping | Retain an adequate domain result; use `C.29` for an unresolved formulation, transfer or reliance question, with its MLU form when needed. |
-| candidate generation or residual-reducing candidate architecture moves | `C.32.MLAO` when the residual-reducing multilevel frame is current; `C.32` for the candidate palette; `G.5` when selected-set result declaration is current; `E.17` for a source-backed publication face and source return and `E.24.PUB` for the publication occurrence and audience availability when publication is current; `C.11` when final local choice is current; `C.32.PAD` when a project architecture decision is current |
-| final local choice | `C.11` |
-| causal outcome claim | `C.28` |
-| evidence or assurance | `A.10` for source recovery and bounded reliance; `G.6` for addressable provenance paths; `B.3` when a named assurance claim is current |
-| ethical conflict description, mediation, or decision use | `D.3` for the interlevel ethical conflict description; `D.4` for mediation and decision use of that description |
-
-**D.3 and D.4 boundary.** D.3 connects each ethical claim to the affected entity, declared level relation or scope, value premise and any frame edition used, expected consequence, horizon, and evidence use or uncertainty when current, then states the tension among the sides. Identify the conflict-description episteme when the receiving use needs to cite or revise it. A D.4 use takes that description into mediation, refusal, evidence demand, causal return, assurance return, architecture return, accepted residual, or bounded decision use.
-
-`C.30.ILC` handles architecture-specific recognition: whether the conflict or residual is borne by declared holon levels or declared scopes within a selected structure. Such a residual may concern allocation, interfaces, control rates, work reuse, evidence reuse, scale windows, or coarse-graining loss. Structural views may help describe the selected structure and locate the residual. `C.30.ILC` is a triage and architecture-move pattern, not an ethical mediation pattern.
-
-**Architecture-move examples.**
-
-| Cue | Admissible architecture move | Non-admissible overread |
-|---|---|---|
-| Component optimization breaks integration | expose hidden coupling; add interface grammar; change allocation | Treat local performance as whole-holon adequacy. |
-| Modularity reduces local work and increases exceptions | Use a covered exception, seek a decision about a proposed one, or revise the module boundary, work scope or evidence scope. | Treat a proposal as permission, or hide exceptions in an average with no declared scope, comparator and measurement basis. |
-| Local autonomy conflicts with control scope | add control layer; change allocation; apply `C.30.LCA` | Treat autonomy label as causal or safety proof. |
-| Evidence reuse hides source loss | add evidence scope; add source-return condition; use `A.10` for source recovery and bounded reliance, and `G.6` when the provenance path must remain addressable | Treat reused evidence as automatically valid in the wider scope. |
-| A scale window changes the residual | apply `C.31.ASAP`, with `C.29` when scale-lens use is being made | Treat two observations as a universal scale law. |
-| A frustration lens with recoverable level mapping or scale mapping makes candidate moves comparable | use `C.29` for lens adequacy; use `C.32.MLAO` and `C.32` when a residual-reducing candidate palette is current; use `G.5` only when selected-set result declaration is current | Treat an unassigned or same-scope structure conflict as RG mathematics or frustration mathematics, or treat an interlevel residual without recoverable mapping as a global optimizer, proof, or selected architecture. |
-
-**Worked slice A — clean module layout, bad flow.** A team redraws its module boundaries and reports more order-to-cash exceptions. For the proposed layout, trace one eligible order through the required handoffs and identify any new transfer the design imposes. For the current workflow, compare the handoffs actually used for comparable orders before and after the change. The redrawn boundaries may simply expose transfers that already occurred. A new transfer can justify inspecting its interface. Attributing the rise in exceptions to that transfer requires comparing its effects under the relevant conditions. Use C.30.TFS-REL for the flow and C.16 for the exception measure. Suppose an order specification permits an alternate handoff for returns under a stated amount. A qualifying return can use it under that rule. If another order requires the customer’s agreement to the change, the team can explain the delay and request the exception. The original handoff stays due until the agreement takes effect.
-
-**Worked slice B - AI agent control conflict.** A local agent optimizes its local objective and violates a supervisor's allowed-mode constraint. `C.30.ILC` names the agent scope, supervisor scope or control scope, control relation, local optimization claim, residual-bearing locus, and local repair attempted. The first move may be add control layer, change allocation, or apply `C.30.LCA`. Safety, causality, and gate claims use their subject patterns.
-
-**Worked slice C - evidence scope residue.** A reusable certification evidence set removes repeated evidence work for several product variants, but one variant has a hidden environment difference. `C.30.ILC` names the work scope or evidence scope and source-return condition. The practitioner uses `A.10` for source recovery and bounded reliance, and `G.6` when the provenance path must remain addressable. Whether the evidence meets the certification requirements for that variant is tested under the applicable certification rule.
-
-**Worked slice D - frustration residual before synthesis.** Several decompositions reduce local module work but each creates a different integration, control-rate, or evidence-reuse residual in another declared scope. `C.30.ILC` records the residuals and first architecture moves. If the team needs a residual-reducing candidate palette, stop the C.30.ILC use and apply `C.32.MLAO` for the residual-reducing frame and `C.32` for the candidate palette. Use `G.5` only when the palette or retained set must be declared as a selected-set result for downstream use.
-
-A multilevel-learning or frustration treatment retains the relevant level, scope, scale-window or coarse-graining mapping and the distinctions it preserves or loses. Use C.29 for a remaining formulation, transfer or reliance question; an adequate domain result can finish without its record form.
-
-### C.30.ILC:5 - Archetypal Grounding
-
-| Archetype | Without C.30.ILC | With C.30.ILC |
-|---|---|---|
-| Holon levels | A residual across component, system, episteme, publication-use, control, environment, or product-line scopes is called generic complexity. | The affected declared holon levels or declared scopes, the level-bearing structure, the residual, and the first architecture move are named. |
-| Episteme as described holon | A diagram, measurement note, or conflict memo has its own structure, but a second description about it is interpreted as if it selected a repair. | The episteme can be the described holon; the description of that episteme remains separate from decision, evidence, measurement, selection, or mediation and is governed by the subject pattern when those claims are being made. |
-
-### C.30.ILC:6 - Bias-Annotation
-
-* **Local-success bias.** A local improvement is treated as whole-architecture improvement. Repair by naming the wider declared holon level or declared scope and the residual.
-* **Pseudo-level bias.** `Level`, `layer`, or `scope` sounds precise but no declared holon level or declared scope exists. Repair through `declaredHolonLevelRefs` or `declaredScopeRefs`.
-* **Generic-structure-conflict bias.** A conflict between selected structures is treated as cross-scope or interlevel conflict although the relevant levels or scopes and their relation are unrecovered. Identify those levels or scopes and the structure that carries them; otherwise keep the case in `C.30`, `C.30.ASV`, or its subject pattern. Different declared scopes can matter at the same level.
-* **Frustration-ontology bias.** A useful conflict or frustration entry label becomes a new first-order architecture kind, physics ontology, biology ontology, or psychology claim. Repair by recovering declared holon levels or declared scopes, the level-bearing structure, conflict carriers, residual-bearing locus, and the subject pattern for any lens, proof, evidence, mediation, or synthesis claim.
-* **Global-optimizer bias.** Local optimization in one declared holon level or declared scope is used as if the architecture optimizes one global function. Repair by keeping the local optimization claim as a triage input unless `C.29` supplies an admissible mathematical-lens use with recoverable level mapping or scale mapping and the candidate-set or decision pattern carries any synthesis or selection claim.
-* **Measurement-first bias.** A number is used as a cross-scope residual without identifying its characteristic, bearer or comparison basis. Use `C.16` or the applicable characteristic rule to establish that measurement; it may help discover the residual before architecture triage is complete. The architecture conclusion still needs the affected scopes and structural relation.
-* **Mediation-default bias.** Every conflict is treated as ethical mediation or negotiation. Repair by checking whether the use under repair is architecture structure, allocation, interface grammar, control, work or evidence scope, source-return, or another declared level-bearing architecture relation.
-* **Synthesis-jump bias.** A local residual immediately triggers candidate generation. Repair by identifying the first admissible architecture move before applying `C.32.MLAO` and `C.32`; use `G.5` only when selected-set result declaration is current.
-
-The conformance checklist below verifies the preceding guidance after the practitioner has chosen the repair action; it is not a required project control form and not a substitute for the card, note, view, relation, or repair guidance above.
-
-### C.30.ILC:7 - Conformance Checklist
-
-| ID | Check | Why it matters |
-|---|---|---|
-| CC-ILC-1 | A conforming use names `describedHolonRef`, the architecture concern, intended use, ClaimScope or qualification window when each changes the result, and any independently selected bounded model-use structure relied on. | Keeps the triage grounded without narrowing architecture to systems or making a generic context field supply locality. |
-| CC-ILC-2 | A conforming use names declared holon levels or declared scopes, not only `level`, `layer`, `scope`, or `scale` prose. | Prevents pseudo-level and pseudo-scope reasoning. |
-| CC-ILC-3 | A conforming use names the selected structure or structure kind that carries, separates, or relates the declared levels or scopes affected by the residual. | Distinguishes a cross-level or cross-scope residual from a conflict confined to the same level and scope or one whose relevant assignment is unknown. |
-| CC-ILC-4 | A conforming use identifies the conflict carriers. For a claimed frustration residual, it states any attempted local repair and its insufficiency, or the reason that such repair would leave the loss unresolved. | Prevents premature synthesis and repeated local fixes. |
-| CC-ILC-5 | A conforming use states one first admissible architecture move or `noArchitectureMove`. For `acceptBoundedException`, distinguish the proposed next decision from an exception already in force and establish which rule or authorized act supports the claimed status. | Makes the output action-guiding without candidate generation. |
-| CC-ILC-6 | Evidence, assurance, measurement, causal, ethical, selection, scale, RG, coarse-graining, mathematical-lens, and residual-reducing candidate-set claim kinds use their subject patterns. | Prevents triage from becoming proof, lens adequacy, mediation, synthesis, or selection. |
-| CC-ILC-7 | If a source-return condition is needed, the record states what hidden or lost distinction triggers return to the source. | Protects compressed and extracted views. |
-| CC-ILC-8 | The stop condition is visible. | Prevents the triage pattern from expanding into a hidden prescribed sequence. |
-| CC-ILC-9 | A mathematical treatment retains the mapping, assumptions and preservation/loss conditions needed by its use. C.29 is selected for unresolved formulation, transfer or reliance, not merely because mathematics is present. Candidate synthesis, selected-set declaration and publication retain the applicable C.32.MLAO/C.32, G.5, E.17 and E.24.PUB conditions. | Preserves the multilevel treatment and the ordinary sufficient result without importing ontology, proof or selection from the triage record. |
-
-### C.30.ILC:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Symptom | Repair |
-|---|---|---|
-| Generic complexity bucket | Everything becomes `complexity` or `interlevel conflict`. | Name declared holon levels or declared scopes, level-bearing structure, residual, and first architecture move. |
-| Structure conflict as interlevel conflict | Two structures are in tension, but the relevant declared levels or scopes and their relation are unrecovered. | Use `C.30`, `C.30.ASV`, `D.3`, `D.4`, `C.28`, evidence, assurance, or decision patterns as applicable; use C.30.ILC only when the conflict is across declared levels or scopes. |
-| Frustration-as-ontology | `Frustration` is treated as a new FPF kind, psychological state, physics kind, biology kind, assurance score, or proof. | Keep frustration as an entry label; recover `FrustrationResidual`, conflict carriers, residual-bearing locus, and subject patterns for `C.29`, evidence, assurance, causal, mediation, or synthesis claims when those claim kinds are being made. |
-| Optimization-as-global-proof | A local optimization claim is treated as proof that the whole architecture optimizes one global objective. | Record local and wider-scope claims separately; use `C.29` only for an admissible mathematical lens with recoverable level mapping or scale mapping and use candidate-generation, comparison, or decision patterns for synthesis and selection. |
-| Measurement-first conflict | An unspecified measurement is treated as the architectural conflict. | Recover the measured characteristic, bearer and comparison under `C.16` or its domain rule, then establish which declared scopes and relations make any observed loss architectural. Useful measurements need not wait for completed ILC triage. |
-| Risk color as cross-scope decision | A red, yellow, or green risk cell, risk matrix, or maturity score decides the cross-scope architecture move or resource-allocation priority. | Recover the affected scopes, structure, residual and the loss or threat and measurement basis used. Establish an allocation or gate conclusion under its own applicable rule. A color alone supplies neither that rule nor its supporting facts. |
-| Mediation-only conflict | A structural residual is treated as ethical mediation with no architecture move. | Use `D.3` only when an interlevel ethical conflict needs a description and `D.4` only when that description is being mediated or used in a decision. |
-| Hidden candidate generation | The residual immediately spawns many designs. | State the first admissible move; apply `C.32.MLAO` and `C.32` only when residual-reducing candidate work is being claimed, and apply `G.5` only when selected-set result declaration is current. |
-| Scope word without recoverable scope | The text relies on `level`, `layer`, `scale`, or `scope` without making its meaning recoverable. | Name the level, scope or mapping in ordinary wording or the record. Keep an already clear local term; word shape alone establishes no scope relation. |
-
-### C.30.ILC:9 - Consequences
-
-The gain is an early architecture move that is small and precise. The practitioner can preserve useful problem language such as conflict, frustration, level, layer, or local optimization while making the affected scopes, relations and remaining loss inspectable.
-
-C.30.ILC supplies the residual account and first warranted move, which can complete the receiving question. A further construction or evaluation uses the applicable subject pattern. Measurement, scale relation, RG relation, coarse-graining relation, mathematical lens use, ethical mediation, candidate generation, evidence, assurance, and final choice remain outside until those claims are being made.
-
-Use `C.30.ILC` to identify the residual that makes optimization relevant. Use `C.29` for a remaining mathematical formulation, transfer or reliance question, retaining the applicable level or scale mapping and preservation/loss boundary; an adequate domain result can be used directly. `C.32.MLAO` and `C.32` supply residual-reducing candidate frames and palettes, `G.5` supplies selected-set result declaration, and `C.32.PAD` governs a project architecture decision when those results are needed. For publication, use `E.17` for a source-backed face and source return and `E.24.PUB` for the publication occurrence and audience availability.
-
-### C.30.ILC:10 - Rationale
-
-Interlevel conflict and frustration serve as Plain entry labels by pointing to a recurrent architecture failure: local repair in one declared holon level or declared scope leaves a residual in another. Used as generic labels, they can hide which level, scope, level-bearing structure, relation, conflict carrier, or source-return condition bears the residual.
-
-A local optimum or successful local repair is therefore not treated as whole-architecture adequacy. It becomes relevant to C.30.ILC triage only when the residual-bearing locus is recoverable and the next architecture use can be named.
-
-`C.30.ILC` keeps the entry label but recovers the architecture relation or structure claim. It treats conflict or frustration as architecture-shaping only when declared holon levels or declared scopes, the level-bearing structure, conflict carriers, and residual-bearing loci are named. This lets FPF preserve the practical intuition without introducing a second ontology of levels, a hidden measurement pattern, a physics or biology transfer, a global optimizer proof, or a prescribed architecture work order.
-
-### C.30.ILC:11 - SoTA-Echoing
-
-| SoTA and practice source | What it contributes | FPF adoption stance | Practitioner implication |
-|---|---|---|---|
-| Scenario-based architecture trade-off practice, with ATAM-like reasoning used here as lineage and practice source for concern, scenario, sensitivity point, and trade-off recognition rather than as a decision or evidence method. | Architecture work often starts from cross-concern and cross-scope trade-offs rather than one local measurement result. | Adopt and adapt: use the conflict cue for triage, require declared holon levels or scopes, level-bearing structure, and subject patterns for final selection, evidence, assurance, and gate passage. | A residual can start an architecture move without becoming a decision, proof, or safety case. |
-| Vanchurin, Wolf, Katsnelson, and Koonin multilevel learning and frustration line, plus the Akhtyrchenko, Katsnelson, and Ustyuzhanin 2026 MSPD paper as selected source pressure rather than full-literature ranking. | Local optimization at one declared holon level, scope, or level-bearing structure relation can create persistent residual in another; frustrated optimization and MSPD-like reasoning can be candidate mathematical lenses when a level mapping or scale mapping is recoverable. | Use this line for architecture triage. A remaining mathematical formulation, transfer or reliance question uses `C.29`, with `MLU.Description@MultilevelLearningFrustration` available when that form helps retain the mapping and preservation/loss boundary. | First recover holon levels or scopes, level-bearing structure, conflict carriers, residual-bearing locus, local repair, and the first architecture move. Keep an adequate domain result; apply `C.32.MLAO` and `C.32` when residual-reducing candidate work is needed and `G.5` when selected-set result declaration is current. |
-| Control and cyber-physical systems practice. | Local autonomy, feedback, supervisor relations, and rate separation can create cross-scope conflict. | Reuse through `C.30.LCA`, `B.2.5`, `C.27`, and `A.3.3`; do not let ILC carry control proof. | A control conflict is governed by control-structure or dynamics patterns only when those claims are being made. |
-| FPF source-return and semantic-coarsening discipline. | Compressed views and reusable records can hide distinctions that matter in a wider scope. | Adopt: add `sourceReturnCondition?` when hidden distinctions carry the residual. | A bounded exception or source-return trigger may be the correct first move. |
-
-### C.30.ILC:12 - Relations
-
-* Builds on `C.30` and `C.30.ASV` for grounded architecture, selected-structure, and structural-view adequacy.
-* Uses `A.22` for selected-structure grounding.
-* When the residual concerns flow, control, function, allocation, module, or interface structure, use the applicable pattern: `C.30.TFS-REL` for the bounded architecture-use record connecting an architecture locus to a transformation-flow structure or network; `C.30.LCA` for the selected control structure, its description, and view conformance when current; `A.6.F` for function-use repair; and `A.6.M` for module-interface claim repair.
-* Applies `C.16` or the characteristic pattern that defines or constrains the characteristic under evaluation for measurement or characteristic claims.
-* Uses `C.29` for a remaining question about mathematical formulation, transfer or reliance. For a multilevel-learning or frustration lens, retain the applicable level or scale mapping and preservation/loss boundary; `MLU.Description@MultilevelLearningFrustration` is an available form for that account. Apply `C.31.ASAP` for a separate architecture scale-preference claim.
-* Applies `C.32.P2S` when residual triage must continue through problem-to-structure architecturing; applies `C.32.MLAO` for residual-reducing multilevel candidate frames and `C.32` for candidate palettes; applies `G.5` only when selected-set result declaration is current.
-
-For these claims and uses, apply:
-
-| Claim or use | Pattern |
-|---|---|
-| Final local choice | `C.11` |
-| Causal outcome claims | `C.28` |
-| Source recovery and bounded reliance | `A.10` |
-| Addressable provenance paths | `G.6` |
-| A named assurance claim, when current | `B.3` |
-| Interlevel ethical conflict description | `D.3` |
-| Mediation and decision use of that description | `D.4` |
-
-When audience availability is current, use `E.17` for a source-backed face and return to source and `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability. Use `C.30.ILC` only to triage a cross-scope architecture residual.
-
-### C.30.ILC:End
-
-## C.30.TFS-REL - Use Transformation-Flow Structures and Networks in Architecture
-
-> **Type:** Architectural pattern
-> **Status:** Stable
-> **Normativity:** Normative unless marked informative
-> **Tech-name:** `ArchitectureTransformationFlowStructureRelation` (relation record)
-> **Plain-name:** architecture transformation-flow structure relation
-> **Governed object:** the bounded architecture-use record connecting an actual `ArchitectureRelation`, selected architecture structure, structural-view or description episteme, or bounded architecture claim to one selected `TransformationFlowStructure` under `E.18` or one selected `TransformationFlowStructureNetwork` under `E.18.NET`; the record does not itself instantiate a direct relation.
-
-### C.30.TFS-REL:1 - Problem frame
-
-Use this pattern when an architecture discussion depends on one selected `TransformationFlowStructure`, one selected `TransformationFlowStructureNetwork`, or a current path, path slice, crossing, flow valuation, edition pin, plane pin, context pin, no-hidden-scalarization claim, or mathematical description of the selected flow structure.
-
-Begin with what the architecture account must explain or help someone decide. If an existing flow map establishes the required path, use it even if its author is unknown. To construct a missing account, work back from the required effect to the participating transformations and the relations that could change it. Use E.18:5.1–5.2 to identify a flow structure and assess the path through it. For several such structures use E.18.NET:4.1 and :4.5 to establish how their connections matter. Show what the selected structure establishes for the architecture in question. To assess the designer's own contribution, distinguish the dependencies they identified from those already supplied. `ArchitectureTransformationFlowStructureRelation` can retain the resulting architecture-to-flow account.
-
-The locus can be an `ArchitectureRelation` occurrence, selected architecture structure, architecture-description or structural-view episteme, or bounded architecture claim. For a network, distinguish an actual containing-holon relation, a bounded claim about one named holon, and a use spanning several named holons.
-
-When the optional scheme field is used, supply the rule collection by value in the C.2.1:4.1.2 range `EpistemeInterpretationScheme`. It must interpret the designations and claims used by this architecture-flow record.
-
-```text
-ArchitectureTransformationFlowStructureRelation:
-architectureRelationOccurrenceRefs?:
-architectureClaimRefs?:
-selectedArchitectureStructureRefs?:
-architectureStructuralViewRefs?:
-architectureDescriptionRefs?:
-architectureUseConcernRefs?:
-claimScope?: U.ClaimScope, byValue
-effectiveReferenceScheme?: EpistemeInterpretationScheme, byValue
-modelUseStructureRef?: SelectedStructureReference
-empiricalGroundingRelationRefs?:
-
-functionalStructureViewRefs?:
-functionalElementClaimRefs?:
-functionalBehaviorClaimRefs?:
-requiredOrDesiredEffectClaimRefs?:
-actualTransformations?:
-transformerSideSystems?:
-candidateBearerRefs?:
-inputConditionRefs?:
-outputConditionRefs?:
-functionalPortRefs?:
-
-transformationFlowStructureViewRefs?:
-transformationFlowStructureRef?:
-transformationFlowStructureNetworkRef?:
-networkCrossFlowRelationRowRefs[]?: E.18.NET NetworkCrossFlowRelationRowRef
-networkArchitectureUseBranch?: namedContainingHolon | singleHolonClaim | explicitInterHolon
-containingHolonRef?:
-containingArchitectureRelationRef?:
-containingArchitectureClaimRef?:
-participatingHolonRefs[]?:
-participatingArchitectureRelationRefs[]?:
-participatingArchitectureClaimRefs[]?:
-noNetworkBearerHolonAsserted?:
-transformationFlowUnfoldingStructureRef?:
-selectedPathOrSliceRefs?:
-crossingBundleRefs?:
-flowValuationRefs?:
-
-mathematicalDescriptionRefs?:
-mathLensUseRefs?:
-correspondenceClaimOrRelationRefs?:
-sourcePublicationOrEditionRef?:
-representationRefs?:
-publicationOccurrenceRefs?:
-publicationFormRefs?:
-carrierRefs?:
-extractionOrProbeLocusRef?:
-relationObservationClassRef?:
-unexploredRegionRefs?:
-hiddenRelationStructureReturnCondition?:
-admissibleUse:
-stopOrReturnCondition:
-nonAdmissibleUse?:
-```
-
-This is a use/trace record, not a universal direct `U.Relation` declaration and not an obtaining-condition shortcut. Establish each positive `architectureRelationOccurrenceRef`, flow relation, cross-member relation, correspondence relation, empirical-grounding relation, publication occurrence, or project/work relation under its direct pattern before asserting it. Keep a bounded claim or description separate from an obtaining relation occurrence.
-
-`groundedNonAdmissibleUse?` is an alias for the optional `nonAdmissibleUse?` value, used only for a supported restriction that matters to the receiving use.
-
-Ordinary minimum: name at least one architecture-side reference (`architectureRelationOccurrenceRefs`, `selectedArchitectureStructureRefs`, `architectureStructuralViewRefs`, `architectureDescriptionRefs`, or a bounded `architectureClaimRefs` entry) and at least one flow-structure reference (`transformationFlowStructureRef`, `transformationFlowStructureNetworkRef`, `transformationFlowUnfoldingStructureRef`, `selectedPathOrSliceRefs`, `crossingBundleRefs`, or `flowValuationRefs`), the admissible use, and one stop or governing-pattern application. A network use also selects exactly one network architecture-use branch and supplies its required holon and relation/claim refs.
-
-Keep another trace field only when it changes the next architecture move or receiving use; unused optional fields may be omitted. State non-use, uncertainty, or missing information when that distinction changes the operation.
-
-Include an explanatory `nonAdmissibleUse` guard only when an independently grounded alternative is plausible for the intended reader here and distinguishing it changes understanding or use. An unused guard may be omitted without an absence entry unless a concrete receiving use needs to distinguish absence from missing information.
-
-Use this record only when an actual architecture relation, bounded architecture claim, selected architecture-relevant structure, structural-view episteme, functional-structure view, transformation-flow-structure claim, or conditional architecture-description use depends on an E.18 TFS, an E.18.NET network, or one of the selected TFS's paths, crossings, or valuations. Stop when that architecture-to-flow-structure use and its stop or return condition are clear. If another claim is being made, apply its governing pattern and keep this record to the architecture/flow boundary.
-
-What goes wrong if this pattern is missed: a transformation-flow diagram, graph-shaped mathematical description, path slice, flow valuation, requirement, or functional-view row becomes functional architecture, whole architecture ontology, actual `U.Transformation`, performed Work, work-result record, evidence, gate passage, or project decision by appearance.
-
-What this buys in practice: the practitioner can use E.18 for one TFS or E.18.NET for one network while C.30 remains the direct architecture-relation and selected-structure adequacy locus and C.30.ASV remains the architecture-structural-view locus.
-
-Not this pattern when the question is only the TFS or network, a mathematical description, path, crossing, or flow valuation and no architecture use is being made. Use E.18 for one TFS, E.18.NET for one network, E.18.2 for its mathematical description, and C.29 when mathematical-lens use is current. Use C.30 for a direct architecture relation or architecture claim without this flow-structure use; use C.30.AD for a durable architecture description and C.30.ASV/A.6.F for a functional view without it. Apply any other claim's governing pattern and keep C.30.TFS-REL only for the architecture/flow relation.
-
-### C.30.TFS-REL:2 - Problem
-
-Using actual architecture relations, selected architecture-relevant structures, architecture structural views, and conditional architecture descriptions often requires E.18 TFS objects or one E.18.NET network when the question concerns transformation-flow structure, required functional dependencies, actual change, data movement, control paths, evidence-flow descriptions, neural-network dataflow, or code-agent relation graphs.
-
-C.30.TFS-REL prevents collapse by requiring the architecture-side reference before any E.18 TFS, E.18.NET network, path, slice, crossing, or valuation receives architecture use. It also keeps required or desired behavior/effect claims distinct from actual A.3.4 transformations. A network use chooses the branch in :4.4a from its named holons and actual relation or bounded claim; its graph, description, publication, or record cannot supply those facts.
-
-### C.30.TFS-REL:3 - Forces
-
-| Force | Tension |
-| --- | --- |
-| Transformation-flow relation vs architecture takeover | One E.18 TFS, one E.18.NET network, or a selected path or crossing can be essential, but none becomes all architecture ontology or an unnamed characteristic bearer. |
-| Functional view vs transformation-flow view | A functional structure view may need a transformation-flow relation, but a required effect, path, crossing, valuation, or mathematical description is not a functional element or actual transformation by itself. |
-| Structure precision vs work/change overread | E.18 gives selected structure, path, and flow-valuation objects; actual transformation, Work occurrence, and work results remain outside this record unless their own patterns admit those claims. |
-| No-hidden-scalarization vs architecture scoring | E.18 set-return and no-hidden-scalarization discipline can inform architecture reasoning, but it does not by itself define a general architecture score. |
-| Small relation vs unneeded non-architecture apparatus | One recoverable architecture-to-flow use may finish the question. Mathematical, evidence, assurance and decision claims require their own grounds only when made. |
-| Flow-structure-owner stability vs C.30 integration | An actual architecture relation, selected structure, structural view, or conditional architecture-description use needs a trace to E.18 for one TFS or E.18.NET for one network without rewriting either owner as generic architecture adequacy theory. |
-
-### C.30.TFS-REL:4 - Solution
-
-C.30.TFS-REL is the C.30 entry record to E.18 and E.18.NET when an actual architecture relation, bounded architecture claim, selected architecture-relevant structure, architecture structural view, or conditional architecture description uses one selected `TransformationFlowStructure`, one selected `TransformationFlowStructureNetwork`, or a current path, crossing, or flow valuation.
-
-It supplies only the architecture-to-transformation-flow use boundary. The field set in section 1 names the contributions that a use may need. An existing account can carry these contributions if it is sufficient and qualified and has accessible exact returns. No separate form or entries for unused optional fields are required, and no populated field makes a direct relation obtain.
-
-```text
-ArchitectureTransformationFlowStructureRelation minimum:
-  architectureLocusRef: exactly one actual ArchitectureRelation,
-    selected architecture U.Structure, description/view episteme,
-    or bounded ArchitectureClaim used by this question
-  flowLocusRef: exactly one E.18 TFS, E.18.NET network,
-    unfolding, member-local path/slice/crossing, or valuation
-  requiredOrDesiredEffectClaimRefs?: claim content only
-  actualTransformations?: only with complete A.3.4 basis
-  networkArchitectureUseBranch?: one complete branch from section 4.4a
-  admissibleUse:
-  stopOrReturnCondition:
-  nonAdmissibleUse?:
-```
-
-At least one architecture-side field and at least one E.18 or E.18.NET field must be named by value. Network branch fields obey `C.30.TFS-REL:4.4a`; other optional trace fields follow the ordinary minimum in section 1. The explanatory `nonAdmissibleUse` guard follows the ordinary minimum in section 1 and needs no absence entry unless a concrete receiving use requires that distinction.
-
-#### C.30.TFS-REL:4.1 - Use trigger
-
-Use this pattern only when an `ArchitectureRelation` occurrence, bounded architecture claim, selected architecture-relevant structure, architecture structural view, functional-structure view, transformation-flow-structure claim, or conditional `ArchitectureDescription` use depends on one or more of the following:
-
-- `TransformationFlowStructureRef`;
-- `TransformationFlowStructureNetworkRef`, when architecture use selects an E.18.NET-conforming network;
-- `PathId` or `PathSliceId`;
-- `CrossingBundleRef`;
-- a flow valuation on the E.18:5.2 connection/cut domain, with its channels and regime and its resolution to the same selected structure;
-- edition, plane, or context pin;
-- no-hidden-scalarization or set-return discipline;
-- a correspondence claim or independently governed relation between functional structure and transformation-flow structure;
-- a generated or extracted relation graph used as candidate input for the architecture-to-transformation-flow use.
-
-For a dated Work claim, recover its A.13 basis and independent A.15.1 admission; use F.6 only for precise assignment-bound attribution. Ordinary practitioner action wording needs no invented occurrence or assignment. If it says that a referent changed, use A.3.4 before citing a `U.Transformation`. If it only says that one selected TFS exists, use E.18; if it only says that one independently identified E.18.NET-conforming TFS network is selected, use E.18.NET. If the sentence uses a graph-shaped expression as mathematical description, use E.18.2. If it relies on a mathematical lens, use C.29.
-
-Use `transformationFlowUnfoldingStructureRef?` only when the architecture use depends on one A.22-selected CGUS qualified under `E.18.3`. The ref names that selected CGUS; its E.18.3 account separately names one independently identified E.18 substrate branch and the positions, bindings, and already-obtaining occurrences the CGUS uses.
-
-Architecture, decision, work, feedback, narrative, or refresh values connect only through already-obtaining supporting relations, with predicate-definition content and current facts when the claim needs them; the pattern reference adds no connection relation.
-
-Generic architecture use of a constraint-governed unfolding structure belongs in `C.32.P2S` or the direct C.30 architecture governing pattern; this pattern keeps only the architecture-to-transformation-flow trace.
-
-#### C.30.TFS-REL:4.2 - Relation to functional structure
-
-A `FunctionalStructureView` under C.30.ASV may cite `ArchitectureTransformationFlowStructureRelation` when a transformation-flow use is current. That record does not make the selected E.18 structure a functional element or actual transformation, and does not make a functional-element claim identical with the system, module, method, bearer, or flow. It states a bounded claim or trace that functional-view content corresponds to, or is declared relative to, one E.18 selected structure, member-local path, crossing, or valuation. Positive co-reference states that the functional-structure and flow-structure designations refer to the same selected `U.Structure`.
-
-`actualTransformations`, `transformerSideSystems`, and the single `transformerSideSystem` in the note below use the direct-value designation and external-address resolution rules in C.30.ASV:4.6.
-
-Keep the same three branches used by C.30.ASV:
-
-- `functionalBehaviorClaimRefs` and `requiredOrDesiredEffectClaimRefs` remain C.2.1 claim content under their requirement, architecture, capability, method, functional-view, or other direct owner;
-- `actualTransformations` cite only independently identified A.3.4 occurrences with changed referent, boundary or extent, boundary conditions, before/during/after facts, and continuity or reidentification basis;
-- `selectedTransformationFlowStructureRefs` cite E.18 structures, which may organize several independently identified transformations and transfers but are not themselves required effects or actual transformations.
-
-A `FunctionalElementClaim` is a bounded C.2.1 claim about one selected functional structure. Its bearer or candidate-bearer locus, capability, port, allocation, transformation, and correspondence refs retain their direct owners. A graph-shaped expression, path, valuation, required-effect statement, or flow packet is therefore not the functional element by default.
-
-```text
-FunctionTransformationFlowRelationNote:
-functionalStructureViewRef:
-functionalElementClaimRef?:
-functionalBehaviorClaimRefs?:
-requiredOrDesiredEffectClaimRefs?:
-actualTransformations?:
-selectedTransformationFlowStructureRefs?:
-transformerSideSystem?:
-candidateBearerRef?:
-inputConditionRefs?:
-outputConditionRefs?:
-functionalPortRefs?:
-transformationFlowStructureViewRef?:
-architectureTransformationFlowStructureRelationRef:
-pathOrSliceRef?:
-crossingBundleRef?:
-correspondenceClaimOrRelationRefs?:
-preservedStructure:
-lostOrHiddenStructure:
-sourcePublicationOrEditionRef?:
-extractionOrProbeLocusRef?:
-relationObservationClassRef?:
-unexploredRegionRefs?:
-hiddenRelationStructureReturnCondition?:
-admissibleUse:
-stopOrReturnCondition:
-nonAdmissibleUse?:
-```
-
-**Required-cooling-effect / later-actual-cooling countercase.** `RequiredCoolingEffect-1` can require Rack 7 to be below 30 °C and can correspond to a selected cooling-flow structure before any change occurs. In that first use, fill `requiredOrDesiredEffectClaimRefs` and the selected TFS fields; leave `actualTransformations` empty.
-
-A later `Rack7CoolingTransformation-42` is actual only when A.3.4 fixes Rack 7 as the changed referent, its thermal boundary and operating/ambient conditions, 38 °C before facts, heat-removal during facts, 27 °C after facts, and continuity or reidentification of Rack 7.
-
-Apply the requirement to the rack and period it names. A reliable reading of 27 °C establishes “below 30 °C at the specified instant” when it belongs to that rack and instant. For “below 30 °C throughout the shift,” one reliable 38 °C reading within the shift already establishes a violation. A reading before the shift leaves that guarantee open. Temperature and net heat removal can agree under two different cooling routes. Observed transfer through the named route can establish its participation. To decide whether that route was necessary for bringing the rack below 30 °C, compare what would have happened with the other heat exchanges but without that transfer.
-
-Use this note when the practitioner needs to see whether the function-to-transformation-flow relation changes inspection, split, relation-making, downgrade, selection of the governing pattern for the claim named by value, candidate generation, or stop.
-
-Use C.30.ASV for the functional structure view, A.6.F for function-like wording recovery, A.3.4 for an actual transformation, A.6.M for module-claim repair and the direct allocation/interface owner, and E.18 for selected transformation-flow structure.
-
-`FunctionTransformationFlowRelationNote` is the one-TFS form. When architecture use selects a network, use the top-level `ArchitectureTransformationFlowStructureRelation` and the branch in `C.30.TFS-REL:4.4a`. Name a member TFS in this note only when the function correspondence is to that member; membership in the selected network alone does not create a function correspondence.
-
-When several transformation-flow variants are kept or compared as candidate architecture inputs, keep each selected transformation-flow structure, path, crossing, valuation, graph-shaped expression, or mathematical description under `E.18`, `E.18.2`, and this record. Apply `C.32` only to the architecture candidate palette that uses those selected structures. The graph, path, and flow description do not become architecture adequacy, evidence, assurance, gate passage, selected-set result declaration, publication occurrence, or decision by serving as a candidate input.
-
-#### C.30.TFS-REL:4.3 - Claim-kind applications named by value
-
-| Claim kind being made | Governing pattern to apply |
-| --- | --- |
-| Work occurrence or work result | `A.15.1` for the occurrence; `A.15` for Method/Work alignment; the governing work-result or P2W relation for those claims |
-| Gate decision | `A.21` |
-| Evidence claim | `A.10` for source recovery and bounded reliance; `G.6` for an addressable provenance path; the applicable subject rule to judge whether the evidence supports the named claim or meets the named requirement |
-| Assurance claim | `B.3` |
-| Causal flow or intervention claim | `C.28` |
-| Mathematical-lens use | `C.29` |
-| Architecture adequacy, description use, or structural-view adequacy | `C.30` for architecture adequacy, `C.30.AD` for architecture-description use, or `C.30.ASV` for structural-view adequacy |
-| Function-like wording | `A.6.F` |
-| Interface, signature, or module compatibility | `A.6.M` for module-claim repair and the direct pattern for the interface claim; `A.6.5` only when reusable relation-participant typing is needed, and `A.6.0` when a signature declaration is being made |
-| Architecture decision | the project-side architecture decision pattern when the corresponding claim is being made |
-
-Apply a row when its claim is made; a sufficient architecture-to-flow account can finish without those further inquiries. For another claim kind, use the rule that governs it.
-
-#### C.30.TFS-REL:4.4 - E.18 selected-structure boundary statement
-
-For an E.18-governed selected `TransformationFlowStructure` used by an `ArchitectureRelation` occurrence, selected architecture structure, `ArchitectureStructuralView` episteme, or conditional `ArchitectureDescription` episteme, the architecture-use record may cite that E.18 structure plus MVPK faces and correspondence claims or independently governed relations.
-
-Grounded architecture adequacy and bounded architecture claims are governed by C.30; description identity by C.30.AD; view conformance by E.17.0 and C.30.ASV. E.18 supplies selected transformation-flow structures and relations; it does not define all architecture structure kinds, create an architecture relation, or turn required flow content into actual change.
-
-#### C.30.TFS-REL:4.4a - Architecture use of a transformation-flow structure network
-
-First recover the independently selected E.18.NET network and the architecture question. For one named holon, distinguish an obtaining architecture relation whose selected structure is that network from a bounded claim that does not assert such an occurrence. Use the inter-holon branch when the claim concerns a connection among participants. Use the containing-holon branch when the question depends on the network actually organizing that whole. A connection between two participants can be the subject of inquiry even when a containing holon is known. Select the branch for the particular claim.
-
-1. **Named containing-holon use.** Set `networkArchitectureUseBranch=namedContainingHolon`. Name exactly one `containingHolonRef` and one actual `containingArchitectureRelationRef` whose selected structure is the same network. `containingArchitectureClaimRef` is optional claim/trace content. Keep all participating arrays and `noNetworkBearerHolonAsserted` absent. Member TFS values and their Work, valuations, boundaries, actual transformations, and direct relations remain independently governed.
-2. **Explicit inter-holon use.** Set `networkArchitectureUseBranch=explicitInterHolon`. Put at least two distinct holons in `participatingHolonRefs[]`. Add exactly the actual `participatingArchitectureRelationRefs[]` and bounded `participatingArchitectureClaimRefs[]` on which this question relies; a network member whose architecture is not used by the question stays outside those arrays. Keep all containing fields absent and set `noNetworkBearerHolonAsserted=true`. This states one architecture-use question spanning named holons; it does not invent a containing holon, architecture relation, or characteristic bearer whose identity is the network.
-3. **Single-holon claim use.** Set `networkArchitectureUseBranch=singleHolonClaim`. Name one C.30 `ArchitectureClaim` Q in `architectureClaimRefs`; its content names the described holon H and the same selected network N. Preserve Q's `doesNotObtain`, `unresolved`, or `candidateOrExpectedOnly` disposition and its scope, reference scheme, and supporting or missing basis. Keep the containing fields and participating arrays absent; set `noNetworkBearerHolonAsserted=true`.
-
-   Use N's admitted positions and relations to inspect the bounded architecture question. Keep the resulting claim or question with its basis. Use `admissibleUse` and `stopOrReturnCondition` to state what may be done with it and what must be recovered before stronger reliance. An unavailable fact remains unknown; a negative claim needs its own C.30 basis.
-
-   An architecture use that relies on an actual R(H,N) belongs in the containing-holon branch; retaining Q does not supply that occurrence.
-
-Every other populated architecture-side reference must agree with the selected branch.
-
-- In `namedContainingHolon`, each value in `selectedArchitectureStructureRefs` belongs to the containing architecture relation's selected structure route, and each structural view, architecture description, functional structure view, or architecture claim used by this record traces to the same containing holon and relation.
-- In `singleHolonClaim`, each reference traces to H or Q and retains its own actual or modal status; an independently grounded current relation R(H,S) used for comparison does not establish R(H,N).
-- In `explicitInterHolon`, each such reference traces to one named participating holon and, when actual, its architecture relation; a singular reference names only that participant and does not imply a containing architecture.
-
-If a reference depends on another holon or architecture relation, add it only when the current question relies on it, or use a separate record.
-
-The branches are mutually exclusive. When `transformationFlowStructureNetworkRef` is absent, `networkCrossFlowRelationRowRefs[]` and all network branch fields are absent. A network ref without one complete branch is not ready for architecture use.
-
-When the record also names a path, slice, crossing, valuation, required effect, or actual transformation, bind it to the member TFS that owns the value and to the local positions, participants, or bindings that identify that value. When it names a network-aware unfolding, the E.18.3 substrate branch must name the same network and preserve its admitted position mappings, while `selectedCGUSRef` continues to name the separate A.22-selected CGUS. The network ref does not lift member-local values into network-global state.
-
-Use `networkCrossFlowRelationRowRefs[]` only for E.18.NET-owned composite locators. Each locator's current containing record must describe the same selected network, and the direct occurrence plus complete ordered endpoint-binding identity must resolve exactly one nested row. Zero matches, several matches, or a record for a different network stop this architecture use. The locator identifies the row; it neither creates the relation occurrence nor changes its direct governor.
-
-For every maintainability, capability, responsibility, production, safety, or other architecture-characteristic claim made or used by this record, name the holon, actual architecture relation, selected structure, description/view episteme, bounded claim, or other bearer governed by C.30 or the characteristic's direct owner. A network may have selected structural facts—members, relations, recursion, or exposed positions—but those facts do not make an unnamed network the bearer of holon characteristics, agency, Work, production, required effects, or actual transformations.
-
-A network diagram, member graph, mathematical description, publication, or `TransformationFlowStructureNetworkRecord` may supply facts or claims used in the account. Its form alone establishes neither an architecture relation nor the applicable branch. Keep its identity distinct from the network and any architecture relation, and qualify its representation, description or publication use under the applicable pattern.
-
-**Named containing-holon case.** The holon `ManufacturingPlatform-7` has one obtaining architecture relation whose selected structure is the product-development/production-system-change network. C.30.TFS-REL may use that network to localize an architecture change while each member TFS, production relation, Work occurrence, and actual transformation keeps its own owner.
-
-**Explicit inter-holon case.** A supplier holon and a plant holon use one selected E.18.NET-conforming supply-linked TFS network to inspect a cross-company dependency. Both appear in `participatingHolonRefs[]`, with only the actual architecture relations and claims the question uses in their corresponding arrays. No containing supply-chain holon has been grounded, so `noNetworkBearerHolonAsserted=true`. The network is not called the architecture of an unnamed enterprise.
-
-**Single-holon claim case.** N is an independently selected development/production network. Q asks whether N organizes `ManufacturingPlatform-7`; the available account leaves one constituent's inclusion in that holon unknown. Keep Q `unresolved` and inspect N's admitted cross-member dependency to identify which allocation or boundary fact must be recovered. A proposal to use N instead keeps `candidateOrExpectedOnly` and may support a bounded comparison. If a sufficient C.30 basis establishes that N does not organize this holon, retain `doesNotObtain`; missing facts alone do not support that result. These uses retain a useful architecture question without an actual R(H,N).
-
-If N's own cross-member relation or endpoint binding is missing, stop at E.18.NET's proposed description or selection blocker instead of naming a selected N.
-
-A detached account carries Q's disposition, H, N, basis and usable return; the bare phrase “N is the platform architecture” would lose the distinction on which this use depends.
-
-#### C.30.TFS-REL:4.5 - Worked slices
-
-**Functional architecture with a transformation-flow relation being claimed.** A team says, "The functional architecture is this flow diagram." The repair is:
-
-```text
-functionalStructureViewRef: view episteme about required effects and dependencies
-functionalBehaviorClaimRefs?: required-effect claim `authorize payment`
-requiredOrDesiredEffectClaimRefs?: required-effect claim `authorize payment`
-selectedTransformationFlowStructureRefs: selected payment-authorization TFS
-transformationFlowStructureViewRef: description/view episteme about the selected E.18 structure, path, crossing, or flow valuation
-transformationFlowStructureRef: TransformationFlowStructure@PaymentAuthorization
-selectedPathOrSliceRefs: path slices used for the architecture claim
-correspondenceClaimOrRelationRefs: bounded claim that the required effect corresponds to the flow path
-stopOrReturnCondition: stop at the bounded correspondence claim; open actual transformation, Work, evidence, gate, or decision use only through its direct predicate
-nonAdmissibleUse?: flow diagram as functional architecture itself
-```
-
-This required-effect account asserts no actual transformation.
-
-For the filled record below, suppose the current checkout configuration and its verified connections independently establish the cited CheckoutService architecture relation. With only the proposed diagram, retain the bounded architecture claim and omit the occurrence. For the designer’s question, identify the effect the path is meant to support and which dependency the drawing preserves. An operator asking how a particular request was authorized needs evidence of the decision actually returned. The route matters to that question to the extent that it distinguishes the answer.
-
-```text
-ArchitectureTransformationFlowStructureRelation:
-architectureRelationOccurrenceRefs: obtaining CheckoutService architecture relation
-architectureClaimRefs: bounded CheckoutService architecture claim when current
-selectedArchitectureStructureRefs: selected request-handling and payment-authorization structure
-architectureStructuralViewRefs: CheckoutRuntimeFlow view episteme
-functionalStructureViewRefs: CheckoutRequiredEffects view episteme
-functionalBehaviorClaimRefs: required-effect claim `authorize payment`
-requiredOrDesiredEffectClaimRefs: required-effect claim `authorize payment`
-selectedTransformationFlowStructureRefs: TransformationFlowStructure@Checkout-v3
-transformationFlowStructureViewRefs: PaymentAuthorizationPath description/view episteme
-transformationFlowStructureRef: TransformationFlowStructure@Checkout-v3
-selectedPathOrSliceRefs: PathSlice@request-to-payment-authorization
-correspondenceClaimOrRelationRefs: claim that required effect `authorize payment` corresponds to the E.18 path slice; this is correspondence, not identity or actual change
-sourcePublicationOrEditionRef: model or generated-graph edition when the flow relation was extracted from one
-extractionOrProbeLocusRef: path-slice extraction or code-agent probe locus when current
-relationObservationClassRef: observed, inferred, or unknown relation class when current
-hiddenRelationStructureReturnCondition: reopen if mathematical-description edition, path slice, relation observation class, or required-effect declaration changes
-admissibleUse: inspect whether the functional structure view depends on the E.18 path slice and whether an architecture split or correspondence claim is needed
-stopOrReturnCondition: stop at the bounded architecture-to-flow correspondence and reopen when its source, path, observation class, or required-effect declaration changes
-```
-
-For the Rack 7 case in §4.2, the flow design supplies a candidate route for the required cooling. A dated temperature reading can settle the specified end condition. Before, during and after facts about Rack 7 can establish the cooling occurrence. Identified heat transfer through the selected route establishes participation. A second route might already have been sufficient to reach the target. Use the heat balance and a warranted comparison for a claim about the first route’s effect on the outcome. These uses can be decided separately.
-
-Near miss: if the selected transformation-flow structure has no C.30-side architecture reference named by value, the case stays in `E.18`. If the same sentence is a mathematical description, use `E.18.2`; if it is a math-lens-use claim, use `C.29`. If it is a Work log, evidence claim, gate decision, or benchmark result, apply the governing pattern to that non-flow claim and keep this record only for the architecture-to-transformation-flow use.
-
-**Pump-station flow relation.** A plant team says, "the safety architecture is the bypass flow." C.30.TFS-REL applies only if the plant holon, its actual architecture relation or bounded architecture claim as current, selected control or material-flow structure, and E.18 selected bypass-flow structure are named.
-
-The bypass path may be architecture-relevant, but it is not an actual cooling/pumping transformation, safety proof, performed maintenance Work, gate passage, or release permission.
-
-The account names the plant architecture locus, selected E.18 path or crossing, any action-changing hidden relation and return condition, and what the bypass relation lets the team conclude or change. An adequate conclusion need not propose an architecture change.
-
-**Supply-chain transformation-flow relation.** A logistics architecture view may use an E.18 selected flow structure for supplier handoff, transport crossing, freshness window, and valuation. The subject holons, actual architecture relations when claimed, and selected supply-chain structures remain named; Work occurrences, contractual commitments, evidence, and gate decisions stay with their governing patterns.
-
-**Neural-network dataflow change.** Source labels such as attention block, SSM block, convolution block, memory mechanism, cache mechanism, and MoE expert-selection go through `C.30.STRAT` unless the changed value is already recovered. C.30.TFS-REL applies only when the changed structure kind and transformation-flow relation are named. A benchmark, ablation, or pruning result may bear on a non-architecture claim named by value, but it does not make the flow relation an architecture decision, actual transformation, or evidence sufficiency by itself.
-
-**Extracted relation graph.** In a generated graph distinguish an import present in a source edition, a call permitted in a configuration and a call actually observed. An allowed path with jointly compatible conditions establishes a possible route in the model. A response marked `authorized` could have come from a cached decision or an invoked payment service. Matching send and receive records can establish contact with the handler. To identify the source of the issued response, establish which decision the responding branch used. A background refresh can contact the service while the caller receives the cached decision. One response known to have used the cached decision refutes the claim that every response used a fresh decision from the service. To refute the claim that every request contacted the service, establish a completed request with no such contact. A feasible path that completes without contacting the service can refute a claim that the architecture requires contact, while leaving the history of particular requests open. To conclude that no bypass exists, account for the permitted alternatives, including any paths outside the extraction. Retain the edition, extraction locus and relation semantics needed to repeat that judgement. If a generator supplied both branches and an analyst verified which decision Q used, the analyst established which branch supplied Q’s response. Any other calls made while handling Q remain a separate question. To credit the analyst with discovering the bypass, recover how they identified it and what the generator had already supplied.
-
-#### C.30.TFS-REL:4.6 - Lowering and currentness conditions
-
-Lower, narrow, or reopen the relation at the smallest changed locus when:
-
-- E.18 one-TFS structure, path, crossing, or flow-valuation semantics change;
-- E.18.NET network identity, direct membership, exposed positions, cross-member relations, or nested-row locator resolution changes;
-- the selected network architecture branch or any architecture claim used by that branch changes;
-- edition, plane, context pin, set-return, or no-hidden-scalarization discipline changes;
-- source publication or graph edition, path slice, relation observation class, edition or context pin, unexplored region, or hidden relation-structure return condition changes;
-- the C.30 architecture locus, selected architecture-relevant structure, architecture structural view, conditional architecture description, or C.30.ASV relation changes;
-- functional-to-transformation-flow correspondence changes;
-- a non-flow claim is being made and requires the direct governing pattern identified in `C.30.TFS-REL:4.3` rather than this architecture-to-flow record;
-- C.29, C.16, C.28, A.10, G.6, B.3, A.20, A.21, A.15.1, A.15, C.30, C.30.AD, C.30.ASV, A.6.F, C.30.STRAT, E.18, or E.18.NET changes the governing boundary used by the relation.
-
-Admissible repair results are the following alternatives:
-
-- update the affected TFS or network reference, network branch, or row locator;
-- add or change correspondence or the hidden relation-structure return condition;
-- narrow admissible use;
-- keep the one-TFS claim inside E.18 and the network claim inside E.18.NET;
-- keep the mathematical-description claim inside E.18.2;
-- keep the math-lens-use claim inside C.29;
-- apply the governing pattern to a non-flow claim;
-- lower to quote-only or reduced-use cue;
-- block the architecture-to-transformation-flow use.
-
-### C.30.TFS-REL:5 - Archetypal Grounding
-
-| Tell-Show-Show row | Grounding |
-| --- | --- |
-| Tell | A practitioner sees one TFS or several connected TFSs and wants to use that flow structure in an architecture question. C.30.TFS-REL makes them name the TFS or network and architecture locus; for a network, distinguish an actual containing-holon relation, a bounded single-holon claim, or an explicit inter-holon use. The result is one usable trace or a stop. |
-| Show: `U.System` | A software system, plant, AI agent, neural network, vehicle, or supply chain may have transformation-flow structure. A diagram or mathematical description can inform architecture reasoning about that structure without carrying the required-effect, actual-transformation, or other non-flow claims named in `C.30.TFS-REL:4.3`. |
-| Show: `U.Episteme` | For a mathematical graph description, generated relation graph, code-agent probe output, neural-network diagram, dashboard, or architecture note, distinguish the description episteme from its representation or publication; E.17.0 governs whether that episteme is a view. The episteme can support the transformation-flow use only when E.18 TFS or E.18.NET network, the selected network architecture branch when applicable, edition/plane/context pins, correspondence, any relied-on row locator, hidden relation-structure return condition, and admissible use are recoverable. |
-
-### C.30.TFS-REL:6 - Bias-Annotation
-
-| Bias risk | Mitigation |
-| --- | --- |
-| Structure-or-description-as-architecture bias | Direct architecture relations and bounded claims stay with C.30, descriptions with C.30.AD, mathematical representations with C.29, mathematical descriptions with E.18.2, math-lens uses with C.29, and structural views with C.30.ASV/E.17.0. |
-| Function-flow/change collapse | Required functional content, selected transformation-flow structure, and actual A.3.4 transformation remain separate. Functional and flow structures are related, not identical by default. |
-| Non-flow claim overread | The relation table assigns non-flow claim kinds to their governing patterns. |
-| Mathematical overread | Mathematical-lens use of a graph or valuation is governed by C.29. |
-
-This checklist verifies the preceding guidance after the practitioner has chosen the repair action; it is not a required project control form and not a substitute for the card, note, use record, direct relations, or repair guidance above.
-
-### C.30.TFS-REL:7 - Conformance Checklist
-
-| ID | Requirement | Failed-check repair |
-| --- | --- | --- |
-| **CC-C30TFR-1 Flow-structure object.** | The record names the E.18 TFS, E.18.NET network, path, slice, crossing, or flow valuation object it uses. | Add the E.18 or E.18.NET reference named by value, or use C.30 or C.30.ASV without this record. |
-| **CC-C30TFR-2 Architecture locus.** | The record names an actual `ArchitectureRelation`, selected architecture structure, `ArchitectureStructuralView` or `ArchitectureDescription` episteme, or bounded `ArchitectureClaim`. | Add the architecture relation/structure/episteme/claim as the selected use requires; otherwise keep the TFS or network claim with E.18 or E.18.NET, the mathematical-description claim with E.18.2, or the math-lens-use claim with C.29. |
-| **CC-C30TFR-3 Functional, required, flow, and actual-change separation.** | Required/desired behavior and effect remain claim content; selected TFS remains structure; an `actualTransformationRef` appears only with the complete A.3.4 changed-referent, boundary, conditions, before/during/after, and continuity/reidentification basis. Functional and flow structure co-reference is explicit rather than assumed. | Repair through `FunctionTransformationFlowRelationNote`; split the required claim, selected structure, and actual transformation; add correspondence or positive selected-structure co-reference only when its predicate is governed. |
-| **CC-C30TFR-4 No architecture takeover.** | The selected transformation-flow structure, network, mathematical description, or use record is not treated as generic architecture ontology or all architecture structure kinds. | Assign actual architecture relations, selected architecture-relevant structures, bounded claims, or description use to C.30/C.30.AD and keep this pattern to the architecture-to-transformation-flow trace. |
-| **CC-C30TFR-4a Network architecture branch.** | A network use selects exactly one branch. The containing branch has one holon and actual architecture relation whose selected structure is the network. The single-holon claim branch has Q about H and independently selected N, preserves Q's `doesNotObtain`, `unresolved` or `candidateOrExpectedOnly` disposition and basis, has no containing fields or participating arrays, and sets `noNetworkBearerHolonAsserted=true`. The inter-holon branch has at least two holons, exactly the actual architecture relations and bounded claims this question uses, no containing fields, and `noNetworkBearerHolonAsserted=true`; a singular participant ref never implies a containing architecture. | Complete the applicable branch and its return, remove or reroute a conflicting architecture-side ref, or keep the network claim under E.18.NET without architecture use. A missing network discriminator still stops E.18.NET selection. |
-| **CC-C30TFR-4b Named characteristic bearer and representation boundary.** | Every architecture characteristic claimed or used remains on a named holon, actual architecture relation, selected structure, view/description episteme, bounded claim, or other governed bearer; no graph, representation, mathematical description, publication, or network record becomes that bearer merely by presenting it. | Name the bearer under C.30 or its direct owner; demote the visible object to representation, description, or publication use. |
-| **CC-C30TFR-4c Member-local, unfolding, and row-reference boundary.** | Every path, slice, crossing, valuation, required effect, or actual transformation named with a network remains bound to its owning member TFS and local positions, participants, or bindings; a network-aware unfolding selects the same network through its E.18.3 locator; every `NetworkCrossFlowRelationRowRef` resolves exactly one row in a current record for that network without replacing the obtaining relation occurrence. | Restore the member-local binding or network-locator match; repair or remove a row locator that resolves zero or several rows or points to another network; keep occurrence truth with its direct governor. |
-| **CC-C30TFR-5 Work boundary.** | Establish a dated Work occurrence from its A.13 basis and independent A.15.1 admission; establish a work-result claim through its governing predicate. | Keep the selected TFS, network, path, or slice as the flow-structure reference used by that claim; use A.15 for Method/Work alignment. |
-| **CC-C30TFR-6 Evidence, assurance, and gate boundary.** | Establish any evidence-sufficiency, assurance, internal-constraint, gate-decision, or release-permission claim through its direct governing application and result. | Apply A.10 for source recovery and bounded reliance, G.6 for an addressable provenance path, and the applicable subject rule for evidence sufficiency; use B.3 for assurance, A.20 for an internal-constraint result, A.21 for a named gate decision, or the direct domain pattern for the release, admissibility, or approval claim. |
-| **CC-C30TFR-7 Causal and mathematical boundaries.** | Causal or intervention claims and mathematical-lens claims are assigned to C.28 and C.29. | Apply those governing patterns or narrow the record's admissible use. |
-| **CC-C30TFR-8 Pin and scalarization boundary.** | Edition, context, and plane pins plus no-hidden-scalarization claims remain E.18-governed. | Add E.18 pin and set-return references or remove the comparison or selection claim. |
-| **CC-C30TFR-9 Hidden relation return.** | Extracted, generated, coarsened, or partial relation graphs or flow diagrams state the source publication or edition, extraction or probe locus, relation observation class, unexplored regions, and hidden relation-structure return condition when hidden distinctions affect action. | Add the missing relation-structure fields or narrow the admissible use. |
-| **CC-C30TFR-10 Useful action.** | The repair leaves a remaining use: name the selected TFS, path, or crossing; choose the applicable architecture-use branch for a selected network; add correspondence; return to source; assign the claim being made to a governing pattern; or stop. | Restore that use, or classify the phrase as reduced-use cue, quote-only wording, blocked transfer, or incomplete rewrite. |
-| **CC-C30TFR-11 Lowering and currentness.** | The record states the smallest changed locus when E.18 TFS semantics or pins, E.18.NET network identity or relations, selected network branch or architecture loci, a relied-on row locator, relation observation class, correspondence, hidden relation-structure return, or related governing boundary changes. | Update the affected TFS/network reference, branch, architecture locus, or row locator; narrow admissible use; keep subject claims with their direct owners; lower the record; or block architecture-to-transformation-flow use. |
-
-### C.30.TFS-REL:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Symptom | Repair |
-| --- | --- | --- |
-| **Structure-as-architecture** | The E.18 selected transformation-flow structure is called the whole architecture. | Use C.30 for the actual architecture relation, selected structure, or bounded claim; C.30.AD for description; keep this record only for the transformation-flow use. |
-| **Unnamed network as architecture bearer** | A connected network or its graph is assigned maintainability, capability, responsibility, agency, production, required effect, or actual transformation without a named bearer and the basis for that claim. | Use the applicable branch in :4.4a, restore every characteristic to a named bearer, and preserve the actual or modal status of the architecture claim. |
-| **Graph-description-as-functional-architecture** | A graph-shaped mathematical description or diagram is treated as functional architecture, functional element, or actual change. | Split functional claim, selected TFS, actual transformation, mathematical description, representation, and publication; add correspondence when needed. |
-| **Flow-as-work-log** | Path or slice wording is treated as Work occurrence. | Use A.15.1 for the occurrence and the governing work-result or P2W relation for those claims; keep E.18 to selected structure, path, slice, or valuation. |
-| **Crossing-as-gate-result** | A crossing relation is treated as gate passage. | Assign gate-decision claims to A.21 and keep crossing relation under E.18. |
-| **Valuation-as-score** | A flow valuation is used as a generic architecture score. | State E.18 valuation and set-return discipline; assign measurement, characterization, selection, or candidate-set claims to `C.16` or an admitted governing pattern. |
-| **Generated relation-graph proof** | A code-agent relation graph or probe output is used as proof of architecture understanding or safety. | Recover source publication/codebase edition, extraction/probe locus, observation class from {observed, inferred, unknown}, unexplored regions, hidden structure, and direct evidence or assurance application. |
-| **Prompt-data-tool flow as authority proof** | A prompt, data, or tool-flow diagram is treated as permission for tool action or proof that authority is safe. | Keep it as a transformation-flow use or E.18.2 mathematical description. Route a selected `SecurityTrustBoundaryStructure` view through C.30.ASV; for agentic tool use, route call planning to `C.24` after the action or option is fixed and autonomy-budget enforcement to `E.16`. Use `A.20` for an internal-constraint result, `A.21` for a named gate decision, or the direct domain pattern for the release, admissibility, or approval claim when that claim is current. |
-
-### C.30.TFS-REL:9 - Consequences
-
-| Benefit | Cost or trade-off |
-| --- | --- |
-| E.18 TFS paths, crossings, valuations, and E.18.NET network structure become usable across actual architecture relations, bounded claims, selected architecture structures, structural views, and conditional descriptions without merging owners. | Every use names the architecture locus. A network use also distinguishes the actual containing-holon, single-holon claim, or explicit inter-holon branch and keeps every characteristic on a named bearer. |
-| Required functional content, transformation-flow structure, and actual transformation stay separable. | Concise "the diagram is the architecture/change" prose is repaired before it carries an FPF claim. |
-| Non-flow claim kinds are assigned to their governing patterns. | More governing patterns are named when practitioners try to overuse the diagram, mathematical expression, or selected structure. |
-| The E.18 selected-structure boundary stays narrow. | Generic architecture adequacy remains outside E.18. |
-
-### C.30.TFS-REL:10 - Rationale
-
-E.18 governs one selected TFS, its paths, crossings, valuations, and pins; E.18.NET governs one selected network and its cross-member relations. Architecture needs to use either object without taking over its ontology or inventing an unnamed architecture bearer. The smallest stable result is therefore one qualified C.30-side account identifying the architecture and flow objects it uses and preserving the applicable architecture-use branch from :4.4a when a network is selected.
-
-This pattern also protects functional architecture and actual-change semantics. A functional structure may correspond to a transformation-flow structure, and in some cases both views may designate the same selected `U.Structure`; that identity is not automatic. Required or desired effect remains claim content, while an actual `U.Transformation` requires the independent A.3.4 basis.
-
-### C.30.TFS-REL:11 - SoTA-Echoing
-
-| Practice or reference line | C.30.TFS-REL adoption | Action consequence | Boundary |
-| --- | --- | --- | --- |
-| E.18 one-TFS discipline and E.18.NET network discipline | Adopt E.18 as owner of one TFS, paths, crossings, and valuations; E.18.NET as owner of one selected network, member-local references, and cross-member relations. | Name the TFS or network, then add only the C.30 architecture locus and selected network branch. | Neither flow-structure owner becomes generic architecture or architecture-description ontology. |
-| ISO/IEC/IEEE 42010:2022 and multi-view architecture practice | Adapt view and correspondence discipline to architecture-to-transformation-flow reliance. | Transformation-flow views relate to actual architecture relations, selected structures, structural views, or conditional descriptions through C.30, C.30.AD, C.30.ASV, and correspondence claims/relations. | Architecture views do not become proof, evidence, gates, decisions, required-effect realization, or actual transformation by view status alone. |
-| MBSE and SysML v2 view and relation practice | Adapt model-derived flow views and path views as descriptions derived from a model publication or edition. | A model-derived flow description states model edition, selected structure, hidden/lost structure, and admissible use. | Tool models or query results do not establish FPF E.18, C.30, A.3.4, or E.17.0 relations without their defining predicates and case facts. |
-| Neural-network dataflow and GonzoML architecture-operation corpus | Adopt practitioner recognition for block replacement, path selection, memory/cache placement, MoE expert selection, pruning, distillation, ablation, and compute/memory/latency tradeoffs. | Keep source labels with `C.30.STRAT` until the values are recovered; C.30.TFS-REL applies only when recovered flow structure changes the architecture move. | Benchmarks, ablations, pruning masks, or search outputs do not become evidence, assurance, gate passage, actual transformation, or architecture decision by themselves. |
-| Theory of Code Space (arXiv:2603.00601) code-agent relation graph probing | Adapt component-belief statuses from {observed, inferred, unknown} and partial-observability warnings to relation-graph use. | Generated code relation graphs can be used only with typed relation semantics, source/codebase edition, extraction/probe locus, unexplored regions, and hidden-relation return condition. | Do not mint `U.CodeSpace`; probe output alone does not prove internal belief or establish architecture adequacy, assurance, or a release-evidence claim. |
-
-**Currentness boundary.** Inputs are E.18 TFS semantics and pins; E.18.NET network identity, cross-member relations, and row-locator resolution when selected; the chosen network architecture branch and its named holons, relation refs and claim content; C.30/C.30.AD/C.30.ASV architecture-side rules; observation class; required-versus-actual status; and non-flow governors named in `C.30.TFS-REL:4.3`. When one changes, the record changes only at the affected reference, branch, row locator, correspondence, hidden relation-structure return condition, admissible-use boundary, or governing-pattern assignment.
-
-### C.30.TFS-REL:12 - Relations
-
-Builds on: `C.30`, `C.30.AD`, `C.30.ASV`, `A.22`, `A.6.F`, `A.3.4`, `E.18` for one TFS, `E.18.NET` for one selected conforming network and obtaining cross-member relations, `E.17.0`, `E.24.PUB`, `A.7`, `E.10`, `C.2.P`, and `F.18`.
-
-Coordinates with:
-
-- `C.30.STRAT`;
-- `C.32.P2S` when architecture-to-transformation-flow grounding is one stage of problem-to-structure architecturing;
-- `C.32` when selected transformation-flow variants become candidate architecture inputs;
-- `C.33` when transformation-flow relation descriptions capture or lose selected architecture structure;
-- `C.34` when transformation-flow claims must be preserved across a mapping, model, generated output, or realization;
-- `C.35` when a generated or discovered carrier may seed synthesis;
-- `A.15.1` for Work occurrence;
-- `A.15` for Method/Work alignment;
-- `A.20`, `A.21`, `A.10`, `G.6`, `B.3`, `C.28`, `C.29`, `C.16`, admitted measurement, selection, or candidate-set governors;
-- `A.6.M` module-claim repair and direct interface owner;
-- `A.6.5` when reusable relation-participant typing is needed;
-- `A.6.0` when a signature declaration is being made.
-
-Related claims stay with their governing patterns:
-
-| Governing pattern | Related claim or use |
-|---|---|
-| `C.30.STRAT` | Stratification wording and source-label repair |
-| E.18 | One selected TFS, path, crossing, and flow valuation |
-| E.18.NET | Network identity and cross-member relations |
-| E.18.2 | Mathematical descriptions |
-| C.29 | Mathematical representations and lens use |
-| C.30 | Direct architecture relations and selected-structure adequacy |
-| C.30.AD | Description identity/use |
-| E.17.0/C.30.ASV | Structural-view conformance and adequacy |
-| A.3.4 | Actual transformations |
-| C.32.P2S | Connected problem-to-structure carry-through |
-| A.6.F | Function-use repair |
-| Non-flow governors named in section 4.3 | Non-flow claims |
-
-C.30.TFS-REL governs only the bounded architecture use of the selected TFS or TFS network.
-
-### C.30.TFS-REL:End
-
-## C.31 - Modularity and Reusable Structure Characteristics
-
-> **Type:** Characterization pattern
-> **Status:** Stable
-> **Normativity:** Normative unless marked informative
-
-### C.31:1 - Problem frame
-
-Use this pattern when modularity or reusable-structure language is doing work in an architecture discussion and the practitioner needs to know which few characteristics matter, what repair follows, and whether any measurement or comparison is admissible.
-
-First identify the few characteristics that matter to the architecture question, the observed difficulty and any needed repair. An adequate ordinary account can finish; `ModularityVectorLite` offers a compact way to retain it:
-
-```text
-ModularityVectorLite:
-  describedHolonRef:
-  architectureQuestion:
-  intendedArchitectureUse:
-  claimScopeRef?: U.ClaimScope
-  qualificationWindowRef?:
-  architectureClaimRef?:
-  selectedStructureRefs:
-  structureKindRefs:
-  liveCharacteristics:
-  observedProblem:
-  repairDirection:
-  relatedClaimPatternLocatorsIfClaimed:
-  nonAdmissibleOverread?:
-  stopCondition:
-```
-
-For the first diagnostic move, select the characteristics needed to explain the observed problem and choose the next warranted repair. Keep this first inquiry small while preserving every distinction that changes that move. A bounded report-only proxy can be a sufficient result.
-
-Claim-use boundary: before relying on a characteristic for comparison, causal explanation, assurance, selection or another further use, establish the grounds required by that claim. Making a qualified local account available to an audience preserves its limits; publication alone does not turn it into a measurement or a selection result. Add only the information on which the receiving use depends.
-
-What goes wrong if C.31 is missed:
-
-- "modular" becomes a binary label;
-- a single modularity score hides incompatible characteristics;
-- interface publication is confused with substitutability;
-- internal cohesion is improved while evidence reuse gets worse;
-- bespoke residue moves from templates into work or assurance; and
-- complexity language becomes a commensurable score without a declared characteristic, scale, measurement basis, comparison basis, or admissible-use boundary.
-
-What C.31 buys in practice: the practitioner can choose the modularity characteristic that matters, identify a warranted repair, and determine what further measurement, evidence, causal, scale, selection or accounting grounds the intended use requires.
-
-For a question limited to one of the following, use the indicated pattern instead of C.31:
-
-| Question | Pattern |
-| --- | --- |
-| Source-label recovery | `C.30.STRAT` |
-| Module-interface relation repair | `A.6.M` |
-| Reusable-structure accounting | `C.31.RSA` |
-| General measurement admissibility | `C.16` |
-| Quality-family claim | `C.25` |
-| Architecture scale-preference claim | `C.31.ASAP` |
-| Mathematical-lens use | `C.29` |
-| Candidate architecture synthesis | `C.32` |
-| Selection | `G.5` for selected-set result declaration; `C.11` for local choice |
-
-### C.31:2 - Problem
-
-Architecture work often asks for more modularity, better reuse, lower coupling, more explicit interfaces, cleaner allocation, or less bespoke residue. These phrases point to engineering work, but they do not name one scalar property.
-
-Modularity can improve along one characteristic while worsening another. A design can reduce external coupling and increase interface alphabet size. A platform can standardize interfaces and create unhelpful rigidity. Evidence reuse can improve while functional-to-module allocation remains tangled. A report can show a high reuse share while hiding source-return work or residual uncertainty.
-
-C.31 turns modularity talk into a small characteristic vector plus repair direction. It does not promise that every characteristic is measurable now, comparable across cases, causal, admissible for decision use, or evidence-backed.
-
-### C.31:3 - Forces
-
-| Force | Tension |
-| --- | --- |
-| Fast architecture repair vs measurement admissibility | Practitioners often need the next modularity move before a full measurement template exists. |
-| Characteristic plurality vs scalar pressure | Different modularity interpretations have different subjects, scales, evidence, declared measurement or comparison basis, subject-pattern needs, and risks; one score hides that plurality. |
-| Useful proxy vs proxy substitution | A cheap share, count, or graph interpretation can guide local repair, but it may become a false quality, evidence, or decision claim. |
-| Module-interface view vs broader structure | Modularity can involve functions, flows, control, work, evidence, data, placement, or scale, not only modules. |
-| Local repair vs cross-case use | A local diagnosis can stop at report-only use. Cross-case comparison needs the bearers, characteristic and comparison rule under C.16, with C.25 when a broader quality claim is made. G.5 governs a selected-set declaration and C.11 a local choice. E.24.PUB governs publication and audience availability; E.17 applies when a source-backed face and return are needed. |
-| Complexity pressure vs complexity ontology | Residual pressure and growth signals are useful, but complexity is not one commensurable architecture characteristic. |
-
-### C.31:4 - Solution
-
-C.31 defines and constrains modularity and reusable-structure characteristic assertions as C.16-compatible characteristic heads, composite descriptions, lens-backed characteristic interpretations, temporal or scale-sensitive characteristic interpretations, causal-use-sensitive characteristic interpretations, or report-only proxies. It starts from action guidance and adds fields for beyond-local-repair use only when a use being made requires them.
-
-#### C.31:4.1 - Ordinary output: `ModularityVectorLite`
-
-Start with the change someone has to make, such as replacing a module, qualifying an interface or servicing a variant. Identify the characteristics that could alter that action. For a substitution, specify what the replacement has to do with the receiving equipment under its operating conditions. Compare the proposed replacements against those conditions. A shared interface name can help find candidates. A check that covers the required fit and behavior can establish technical eligibility directly. If the governing rule makes that result sufficient for admission, apply it. If the installation requires a separate acceptance decision, recover who holds it and whether they accepted. To claim that changing the interface would save work, compare the installation, migration and qualification work under the alternatives over the same planned uses. `ModularityVectorLite` can retain the account.
-
-```text
-ModularityVectorLite:
-  describedHolonRef:
-  architectureQuestion:
-  intendedArchitectureUse:
-  claimScopeRef?: U.ClaimScope
-  qualificationWindowRef?:
-  architectureClaimRef?:
-  selectedStructureRefs:
-  structureKindRefs:
-  liveCharacteristics:
-    - characteristicRef:
-      characteristicScaleRef?:
-      evidenceRefs?:
-      comparisonBasisRef?:
-      currentCue:
-      repairDirection:
-      claimUseClass:
-      forbiddenOverread?:
-  observedProblem:
-  relatedClaimPatternLocatorsIfClaimed:
-  stopCondition:
-```
-
-A diagnosis can finish a request to locate a modularity problem. If the commission asks which change would reduce service or qualification work, compare the work required with and without the change for the same required service under comparable external conditions. Keep a fixed installed fleet when the commission fixes it. Where an alternative changes the fleet or the number of service calls, include the work that actually follows from each arrangement. An identified repair supplies a candidate for that comparison.
-
-`relatedClaimPatternLocatorsIfClaimed` locates a governing pattern; it supplies neither the claim nor its grounds. Further use needs the subject, assertion and applicable rule. Rule identity is required only under section 4.3. Architecture scale-preference claims use `C.31.ASAP`.
-
-#### C.31:4.1a - Filled `ModularityVectorLite`
-
-```text
-ModularityVectorLite:
-  describedHolonRef: ProductPlatform@FieldPumpFamily
-  architectureQuestion: which structural repair would reduce field-replacement and certification burden?
-  intendedArchitectureUse: choose the next modularity repair for field service and procurement
-  claimScopeRef?: field-service and procurement architecture claims
-  qualificationWindowRef?: 2026Q2
-  architectureClaimRef?: ArchitectureClaim@PumpControllerPlatform
-  selectedStructureRefs: PumpControllerModuleInterfaceStructure, PumpControllerEvidencePackageStructure
-  structureKindRefs: ModuleInterfa

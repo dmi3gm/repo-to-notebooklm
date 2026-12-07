@@ -1,3 +1,86 @@
+## MNT.Application:End
+
+
+# Maintenance Engineering and Management Principles Framework Sources and Edition Notes
+
+## MNT.Sources:1 - Source roles and scope of reliance
+
+This framework combines selected source contributions into its own account of maintenance decisions. For complete procedures, derivations and jurisdictional provisions, consult the cited works.
+
+| Source return | Contribution used here | Limit that changes reliance |
+| --- | --- | --- |
+| [NASA, Reliability-Centered Maintenance Guide, 2008](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf), task-selection discussion | Historical task-applicability and effectiveness reasoning in MNT.2. | This is not a current universal standard or a universal interval source. |
+| [Arts, Boute, Loeys and van Staden, Fifty years of maintenance optimization, 2025](https://orbilu.uni.lu/bitstream/10993/61558/1/1-s2.0-S0377221724005241-main.pdf), EJOR 322(3), 725–739, DOI 10.1016/j.ejor.2024.07.002 | Coupled physical-failure and decision reasoning in [MNT.2](#mnt2---select-and-reopen-the-maintenance-policy) and MNT.3; support remains part of feasible response. | Models and the source's data-oriented maturity account do not rank every maintenance practice. |
+| [Dadfarnia, Sharp and Herrmann, Comprehensive evaluations of condition monitoring-based technologies in industrial maintenance, 2025](https://www.nist.gov/publications/comprehensive-evaluations-condition-monitoring-based-technologies-industrial), JMS 82, 449–477 | Receiving-use consequences in [MNT.4](#mnt4---monitor-and-interpret-system-condition-for-maintenance), MNT.13 and MNT.14. | Heterogeneous study evidence does not supply a universal effectiveness estimate. |
+| [Orošnjak, Saretzky and Kedziora, Prescriptive Maintenance, 2025](https://orbilu.uni.lu/handle/10993/65591), Applied Sciences 15(15), 8507 | The condition-to-action question used in MNT.6. | The inspected abstract and synthesis do not warrant adopting a particular deployed algorithm. |
+| [Gan and colleagues, preparation-aware scheduling](https://journals.sagepub.com/doi/abs/10.1177/09544054251350538), 2026 issue, first online July 2025 | Preparation overlap as a candidate choice in [MNT.5](#mnt5---prepare-maintenance-service-capability-spares-tools-and-authority), MNT.7 and MNT.15. | The inspected abstract's scheduling model supplies neither plant-wide proof nor these case times. |
+| [Kasuya and Jin, flexible decision timing, 2026](https://www.sciencedirect.com/science/article/abs/pii/S095183202600342X), DOI 10.1016/j.ress.2026.112528 | Operating-rate and maintenance-timing alternatives in [MNT.7](#mnt7---coordinate-maintenance-intervention-and-continuing-operation) and MNT.14. | The inspected abstract/introduction concerns modeled systems, not universal field transfer. |
+| [GFMAM, The Maintenance Framework, second edition, 2021](https://www.gfmam.org/sites/default/files/2021-02/GFMAM%20Maintenance%20Framework%20-%202nd%20Edition%20Final.pdf), §6 | Breadth of task, support, information and programme concerns. | Its subject inventory is not copied as a compulsory Method sequence. |
+| [IAM, An Anatomy of Asset Management, version 4, 2024](https://theiam.org/media/5615/iam-anatomy-version-4-final.pdf), §§7.5.9 and 7.7.5 | Maintained function and the relation to value-oriented decisions about an individual asset, an asset System or a portfolio. | Comparing continued use, renewal, replacement, repurposing or withdrawal by value, costs, risks and service effects is broader than MNT's maintained-functioning result; portfolio scale is not compulsory. |
+| [OSHA, 29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | A bounded example of operative energy-control, verification and restoration requirements. | Actual use requires the applicable current rules, scope and equipment procedure. |
+| [EASA, September 2025 Part-145 guidance](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-272), 145.A.50 and GM1 145.A.50(a) | Distinguishing specified maintenance certification from a broader use claim in MNT.11. | This is a dated illustration; the [edition notice](https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-continuing-airworthiness) identifies missing later requirements. |
+| [CASA, maintenance-activities risk profile: Fatigue, 24 April 2026](https://www.casa.gov.au/operations-safety-and-travel/safety-management-systems/sector-safety-risk-profiles/maintenance-activities-sector-safety-risk-profile/fatigue) | A human-performance counterexample to attention-only responses in [MNT.9](#mnt9---perform-and-record-the-maintenance-intervention) and MNT.16. | An aviation account does not supply a universal threshold or quantified causal effect. |
+
+The [Architectural Reference](#maintenance-engineering-and-management-principles-framework-architectural-reference) explains the connected language and the consequences of these sources for its use.
+
+## MNT.Sources:End
+
+
+# SOURCE_FILE: DPFs/Engineering DPF Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md
+---
+# Semantic Integration Engineering Principles Framework
+
+**DocID:** `SIE` within **FPF Library**.
+
+> A domain pattern language for making separately governed meanings and representations usable together for a named receiving use.
+
+- **Author:** Anatoly Levenchuk, with AI-assisted development and review
+- **Version:** 22 November 2026
+- **Status:** Eternal alpha, open to correction as methods, sources, and applications change. The thirteen Methods support construction of a receiving-use integration, model reuse or development, semantic interfaces, affected-use revalidation, and modular semantic commons.
+- **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content; third-party material retains its own terms.
+- **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
+
+Use the Readme to enter from a working difficulty, or the Table of Contents to open one available pattern. The Architectural Reference explains how the contributions work together and the scope of their use. For references to this version, use the [Citation](#citation).
+
+# Table of Contents
+
+Use the Readme to follow several methods through a receiving-use problem. Use this Table of Contents when you know the result you need.
+
+`SIE.*` is the PatternID namespace. Numbers are stable addresses, not a Work sequence.
+
+## Public units
+
+| Unit | Reader use |
+| :--- | :--- |
+| [Semantic Integration Engineering Principles Framework Readme](#semantic-integration-engineering-principles-framework-readme) | Follow connected inspection, provider and semantic-commons uses, including changed premises and partial results. |
+| [Citation](#citation) | Cite this edition or one pattern with its PatternID and date. |
+| [Semantic Integration Engineering Principles Framework Architectural Reference](#semantic-integration-engineering-principles-framework-architectural-reference) | Understand how the contributions connect, why their boundaries matter, and which combined results the repertoire can support. |
+| [SIE.Reference:1](#siereference1---meanings-identifiers-claims-carriers-and-world-side-referents-remain-distinct) | Meanings, identifiers, claims, carriers, and world-side referents remain distinct |
+| [SIE.Reference:2](#siereference2---source-authority-and-receiving-authority-remain-separate) | Source authority and receiving authority remain separate |
+| [SIE.Reference:3](#siereference3---pattern-relations-do-not-prescribe-a-lifecycle) | Pattern relations do not prescribe a lifecycle |
+| [SIE.Reference:4](#siereference4---the-first-whole-result) | The first whole result |
+| [SIE.Reference:5](#siereference5---use-the-repertoire-at-the-scale-of-the-missing-result) | Use the repertoire at the scale of the missing result |
+| [SIE.Reference:6](#siereference6---qualify-the-combined-arrangement) | Qualify the combined arrangement |
+| [SIE.Reference:6.1](#siereference61---a-shared-request-limit-changes-the-provider-result) | A shared request limit changes the provider result |
+| [SIE.Reference:7](#siereference7---architectural-rationale) | Architectural Rationale |
+| [SIE.Reference:7.1](#siereference71---source-contributions-behind-the-arrangement) | Source contributions behind the arrangement |
+| [SIE.Reference:8](#siereference8---costs-perspectives-and-correction) | Costs, perspectives, and correction |
+| [SIE.Reference:9](#siereference9---before-relying-on-the-whole-result) | Before relying on the whole result |
+| [SIE.Reference:10](#siereference10---intended-use-and-ordinary-non-use) | Intended use and ordinary non-use |
+| [SIE.Reference:11](#siereference11---patternid-and-reader-order) | PatternID and reader order |
+| [SIE.Reference:12](#siereference12---supplied-pattern-repertoire) | Supplied pattern repertoire |
+| [SIE.Reference:13](#siereference13---package-anatomy-and-direct-result-relations) | Package anatomy and direct result relations |
+| [SIE.Reference:14](#siereference14---pattern-selection-and-first-returned-result) | Pattern selection and first returned result |
+| [SIE.Reference:15](#siereference15---related-modeling-and-engineering-work) | Related modeling and engineering work |
+| [SIE.Reference:16](#siereference16---fpf-neighboring-practice-and-authority-boundaries) | FPF, neighboring practice, and authority boundaries |
+| [SIE.Reference:17](#siereference17---representative-case-coverage) | Representative case coverage |
+| [SIE.Reference:18](#siereference18---publication-boundary) | Publication boundary |
+| [SIE.Sources:1](#siesources1---source-use-and-currentness) | Source use and currentness |
+| [SIE.Sources:2](#siesources2---edition-return) | Edition return |
+| [Authoritative Pattern Bodies](#sie1---bound-the-receiving-use-and-semantic-contract) | Use the thirteen SIE bodies under their own entry conditions. |
+| [SIE.Application - Cross-Pattern Application](#cross-pattern-application) | Inspect AP242/QIF, semiconductor identity, quality/provenance, high-change-provider, and semantic-commons cases. |
+| [Semantic Integration Engineering Principles Framework Sources and Edition Notes](#semantic-integration-engineering-principles-framework-sources-and-edition-notes) | Check package anatomy, availability, sources, neighboring modeling work, owners, and edition limits. |
+
 ## Part I - Semantic Integration Engineering Methods
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
@@ -1826,7 +1909,7 @@ After repair, a positive conclusion for that receiving use needs the corrected i
 | --- | --- | --- |
 | Governance | The validation team is treated as release, quality, safety, or business authority. | State the semantic conclusion and return the owning decision with its conditions. |
 | Architecture | Available automated tests define all validation layers. | Add qualified semantic, identity, authority, and receiving-work evidence where automation cannot decide. |
-| Ontology/Epistemology | Well-formed representation, true relation, supported claim, and usable decision collapse. | Test each claim at its layer and keep the whole-use composition explicit. |
+| Ontology/Epistemology | Well-formed representation, true relation, supported claim, and usable decision collapse. | Test each claim against the evidence it calls for, then establish which claims the receiving decision needs together. |
 | Pragmatics | A decisive failure still triggers every layer test. | Finish the bounded failure with sufficient evidence; require full load-bearing coverage for a positive whole-use or permitted subset claim. |
 | Didactics | A score invites compensation across hard stops. | Use categorical layer dispositions with evidence and state that stops are non-compensatory. |
 
@@ -1868,7 +1951,9 @@ The cost is several kinds of evidence and collaboration with domain and receivin
 
 ### SIE.10:10 - Rationale
 
-Semantic integration is a claim chain. Different links require different evidence, and the receiver depends on their composition. Layered validation keeps the scope of each test result explicit. A positive conclusion requires support for every load-bearing premise of the claimed whole use or contract-permitted subset.
+Semantic integration can bring several claims together. In this validation programme, a layer groups checks by the question they answer, such as which item a record identifies or what a reported value means. Some checks depend on the result of another. Others can supply independent grounds for the same receiving decision. A positive conclusion requires support for every load-bearing premise of the claimed whole use or contract-permitted subset.
+
+An analyst can explain the difference in a handover. “Sensor 4” on one worksheet identifies the probe at the return line. On another it identifies the probe at the inlet. Knowing that both readings use degrees Celsius settles the **unit correspondence**. To use their difference as the change over time at one site, the analyst also needs **referent correspondence**. Both readings would have to concern that site at the respective times under comparable measurement conditions. For a change over time, use readings from the same site. If the inlet and return readings were taken together under the specified conditions, their difference instead gives the temperature drop across that circuit.
 
 ### SIE.10:11 - SoTA-Echoing
 
@@ -1882,7 +1967,7 @@ The best-known line combines constraint validation, ontology-alignment evaluatio
 | [OAEI 2025 results](https://oaei.ontologymatching.org/2025/results/) | adapt | Provide alignment-evaluation tasks and evidence; a local correspondence set still needs evidence for its intended use. |
 | one conformance gate or aggregate score | reject as sufficient | Unlike layers and hard stops must remain separately visible before a whole-use conclusion. |
 
-Reopen when a relied-on source, model, identifier, correspondence, composition, mapping, realization, interface, quality threshold, or receiving workflow changes; when new evidence defeats a layer; or when a representative case exposes an untested load-bearing obligation.
+Reopen when a relied-on source, model, identifier, correspondence, composition, mapping, realization, interface, quality threshold, or receiving workflow changes; when new evidence defeats a claim used in one of those checks; or when a representative case exposes an untested load-bearing obligation.
 
 ### SIE.10:12 - Relations
 
@@ -2937,7 +3022,7 @@ action that depends on it.
 
 ### SYSE.Reference:1.1 - The system-thinking long mantra in engineering
 
-The **system-thinking long mantra** first looks toward intended receiving use at the operating time. Recover the product systems-of-interest, their extended enterprises and agreements, and the intended uses or withdrawal from use that give those commitments their reason. From each proposed system boundary, examine the larger whole and how its parts function together. Derive the contribution required from the product system before looking inward to construction and backward to obtaining Methods, capable creators and their cooperation. An unknown whole or composition calls for inquiry; leave the dependent function or construction judgement open until it has sufficient grounds. When engineering an organization as a creator, keep those product grounds and examine the creator's own use, functions, construction and obtaining needs. A separate organizational project has its own contribution and acceptance; its name or contract does not create another SoI. Make the answers fit and follow results into use. A proposed future use gives a reason for inquiry; its mechanism and conditions need engineering grounds. The general construction and its reasons are developed in FPF A.1.STM:4.1–4.3.1. Use that pattern when the shared project account is unresolved. The engineering Methods connect through the results that one supplies to another.
+The **system-thinking long mantra** first looks toward intended receiving use at the operating time. Recover the product systems-of-interest, their extended enterprises and agreements, and the intended uses or withdrawal from use that give those commitments their reason. At each proposed boundary, ask what must interact for that use to succeed. If the product is to act as a subsystem, identify the encompassing System and how its relevant parts must function together. For a question about an exchange with an external System, establish what each side supplies or accepts. Matching declared units, for example, can settle whether a temperature reading needs conversion while the eventual installation remains open. Investigate the composition of that installation when the engineering judgement depends on it. From the contribution required in use, reason inward to construction and backward to obtaining Methods, capable creators and their cooperation. When engineering an organization as a creator, keep those product grounds and examine the creator's own use, functions, construction and obtaining needs. A separate organizational project has its own contribution and acceptance; its name or contract does not create another SoI. Make the answers fit and follow results into use. A proposed future use gives a reason for inquiry; its mechanism and conditions need engineering grounds. The general construction and its reasons are developed in FPF A.1.STM:4.1–4.3.1. Use that pattern when the shared project account is unresolved. The engineering Methods connect through the results that one supplies to another.
 
 The needed effect gives a reason to investigate how the system could produce it. A proposed construction permits some behaviour and requires particular ways of realization. For a fixed arrangement, determine what it can deliver under the conditions that matter. To explain an episode, follow the evidence of what operated then. Where the project faces a choice, SYSE.2 and SYSE.5 develop the related alternatives and SYSE.6 compares whole candidates. A proposal cannot borrow performance from one configuration and realization cost from another. SYSE.7 keeps the related engineering descriptions usable together. SYSE.8 develops the offering and provider concept alongside the technical concept, so the promise to a user and the ways of fulfilling it constrain the same proposed result.
 
@@ -2955,6 +3040,10 @@ of evidence. Each position expresses a different relation. Each pattern states t
 for which it matters. Ownership does not prove parthood; interaction does not prove membership; a description is not
 the described System; a release record is not the released configuration; and a passed component test does not establish an
 outside benefit.
+
+An engineer can say, “I am considering the aircraft at three scales: the fuel pump, the engine of which it is a subsystem, and the aircraft incorporating that engine. At the engine scale I need the pump interface. To release the aircraft under our local requirement I also need the demonstrated supply in the installed configuration.” Here pump, engine and aircraft are all Systems. A drawing of the same aircraft can include or omit the pump. Each version may serve a different inquiry. For procurement of a pump already qualified at its interface, the full release argument may be unnecessary.
+
+The engineer can also name the rule connecting those scopes. “At the engine inlet the fuel system must maintain at least the specified pressure at the take-off flow. The bench run establishes the pump’s outlet pressure at that flow. To carry it to the **installed fuel system**, I subtract the pressure loss between the pump outlet and the engine inlet, provided the pump still delivers that outlet pressure with the installed supply conditions and the loss model applies to our installation. Without a bound on that loss, a passing pump can still leave the engine inlet below its minimum.” This calculation assumes the stated path and no other pressure contribution along it. A direct inlet measurement under the required conditions could answer the inlet question by another route.
 
 Describe the operational environment through the containing, using, neighbouring, and interacting Systems
 and the conditions that matter to the current use. Call a System a suprasystem only when the engineered System under discussion is its proper part. `SYSE.16` restores those relations; `SYSE.17` follows the
@@ -3085,7 +3174,7 @@ Start at the receiving result and work backward to the first contribution that i
 
 Construct a first complete path around a small useful change. Work backward from the user task to its actual runtime, required information and dependencies, then to the artifact, feedback and build inputs that can produce it. Work forward through the same joins to establish that each result is usable by its consumer. A test result for one package cannot qualify a rebuilt package merely because their source label matches. Check that the environment has the data and access it needs, and that the installed application shows the behavior its user needs. Working backward and then exercising the path reveals missing contributions that a list of individually green tools can hide.
 
-On the construction side, use SYSE.30 to recover the build dependency graph and control the inputs needed for the chosen reconstruction claim. Use SYSE.31 to integrate small compatible changes against the current mainline and obtain actionable feedback on the resulting combination. Retain the resulting artifact and connect its own observations to its identity through SYSE.32. Choose a faster check or reuse valid evidence when it answers the next question; keep an unresolved slower question visible rather than rebuilding or retesting everything by habit.
+On the construction side, use SYSE.30 to identify the dependencies between the build operations and represent them as a graph when that helps plan reconstruction and control the inputs needed for the chosen reconstruction claim. Use SYSE.31 to integrate small compatible changes against the current mainline and obtain actionable feedback on the resulting combination. Retain the resulting artifact and connect its own observations to its identity through SYSE.32. Choose a faster check or reuse valid evidence when it answers the next question; keep an unresolved slower question visible rather than rebuilding or retesting everything by habit.
 
 Prepare the conditions in which that artifact will be used. SYSE.33 derives environment fidelity from the task and establishes the resources, information and access available for the task. Those contributions must be available together for long enough to complete the task: a short-lived environment that expires while data or permission is still being prepared is not a usable supported path. SYSE.34 constructs the application/data transition by comparing old and new readers, writers, retained state and in-flight work. Choose a compatible expansion, adapter, qualified synchronization or planned interruption from the actual need; establish the return or forward-repair boundary before depending on it.
 
@@ -11204,7 +11293,7 @@ The first useful result has three parts:
    claims about a joint arrangement with named participants and relations, and supported causal or contribution
    claims;
 2. separate specifications of possible-future selected structures for the project system-of-interest and builder arrangement, including the
-   genuine holonic levels, non-holonic dependencies, and Work relations that matter to the decision; and
+   established scales of System composition, non-holonic dependencies, and Work relations that matter to the decision; and
 3. one replayable `ChoiceResult` for a bounded investment or reconfiguration.
 
 **First move.** Recover the changes that the investment has to support. It may serve one supplier replacement, several permitted adaptations or a continuing stream that shares equipment and support. Keep the differences that affect the choice, including changes that can occur together. For each claim, identify the observations, qualified models or estimates
@@ -11313,14 +11402,14 @@ These tensions recur when choosing how to support future changes.
 
 ### SYSE.23:4 - Solution
 
-Classify the current claims before deciding what should change. Recover the obtaining structures of the project system-of-interest and builder arrangement, including genuine
-levels where they matter. Keep their non-holonic relations separate from temporal Work structure. Specify possible-future structures separately, compare materially different
+Classify the current claims before deciding what should change. Recover the obtaining structures of the project system-of-interest and builder arrangement, including the relevant parts and wholes
+within each. Keep their non-holonic relations separate from temporal Work structure. Specify possible-future structures separately, compare materially different
 investments against the current arrangement, and return one replayable architecture `ChoiceResult` whose later
 consequences can be observed.
 
 **Local mantra.** For an expected change, identify the claim that matters to the choice: an architecture characteristic,
 capability limit, change-Work result or resource, joint-arrangement constraint, or suspected contribution. Several
-views show genuine levels, dependencies between the project system-of-interest and builder arrangement, and Work order or overlap without
+views can show how the product and its builders are composed, which builder supplies which result, and which Work occurrences precede or overlap others, without
 merging them. Compare retaining the incumbent with changes to the project, the builder arrangement or both on one current
 basis. Record the bounded choice. If Agents later carry out an authorized change, their Work can supply observations.
 
@@ -11577,7 +11666,7 @@ content only for views used in this decision.
 #### SYSE.23:4.3 - What Changes in Practice
 
 Managers can tie an evolvability investment to a named future-change family. Engineers can say what kind of claim matters and whether it holds,
-which current structure or Work result it concerns, which part–whole or membership level or
+which current structure or Work result it concerns, which part–whole, membership or
 system-of-interest–builder relation matters, what burden each alternative moves, and why the `ChoiceRule` permits the present result. They
 compare platform investment and redesign of the project system-of-interest on one declared basis.
 
@@ -11604,14 +11693,13 @@ The team then fills three different architecture views:
 
 | View and `EntityOfConcern` | Relations used and their status | Decision use |
 | --- | --- | --- |
-| holonic and membership view of controller `C17`, rig `R4`, and family `F7` | `C17` has processor board, I/O assembly, and network module as constructive parts. `R4` has a host, I/O rack, compressor emulator, and network-fault injector as constructive parts. Six actual controllers are members of `F7` under the current effectivity basis. | A versioned compressor boundary can localize component replacement while adding processor load at controller level and configuration/evidence burden at family-member level. Rig parameterization can reduce rewiring Work while adding maintenance and qualification burden at rig-whole level. These are simultaneous cross-level conflicts, not stages. |
+| holonic and membership view of controller `C17`, rig `R4`, and family `F7` | `C17` has processor board, I/O assembly, and network module as constructive parts. `R4` has a host, I/O rack, compressor emulator, and network-fault injector as constructive parts. Six actual controllers are members of `F7` under the current effectivity basis. | A versioned compressor boundary can localize component replacement while adding load to the processor in C17. Each affected F7 member can also require configuration-specific evidence. Parameterizing R4 can reduce rewiring while increasing the cost of maintaining and qualifying the rig. These burdens can arise together. |
 | non-holonic system-of-interest–builder relation view of the `C17`–`R4` test arrangement | the controller compressor interface corresponds to a rig adapter; the rig provides a test service to release Work; the evidence pipeline depends on configuration identity | The controller does not contain the rig, team, or Method as parts. Changing either side can move the supplier-change and assurance burden. |
 | Work view of the next supplier-change trial | The trial plan requires adapter parameterization before closed-loop testing. It schedules evidence review alongside later tests, and rollback preparation and service planning alongside the release decision. | The investment comparison assumes that the people and equipment needed for the planned overlap will be available. If the reviewer is committed elsewhere, secure that time or compare a schedule with serial review. Actual work times can establish which activities overlapped after the trial. |
 
-The holonic and membership view exposes processor and evidence burdens at levels different from the interface
-change. The rig provides a test service from outside the controller. The Work view supplies the precedence
+The interface change can burden both the processor in C17 and the teams gathering evidence for affected members of F7. The rig provides a test service from outside the controller. The Work view supplies the precedence
 and resource assumptions for estimating completion time. An order of work establishes precedence for that
-trial. Levels of system composition require a part–whole relation.
+trial. A change in the scale of System composition requires a part–whole relation.
 
 Three alternatives survive admission beside the incumbent:
 
@@ -11759,7 +11847,7 @@ not answer the physical tooling or stock constraint.
 | software-transfer bias | Feature flags, CI/CD, fitness functions, or microservices are copied into physical engineering unchanged. | Preserve material configuration, manufacturing, integration, specialist, safety, assurance, release, and service constraints. |
 | platform halo | A new engineering platform is assumed to improve product outcomes. | Compare its finite contribution to representative changes of the project system-of-interest and displaced provider burden. |
 | automation and AI bias | Variant generation or code change is treated as autonomous whole-project evolution. | Identify the performing Agents, assignments, Work, review, authority, evidence, and release decisions. |
-| level-and-stage bias | The project system-of-interest, family, builders, platform, Methods, capabilities, and culture are arranged as one vertical sequence, or genuine part–whole levels disappear with the false stack. | Recover part–whole or membership levels, non-holonic system-of-interest–builder relations, and Work order or overlap separately; state cross-level conflicts when they matter. |
+| level-and-stage bias | The project system-of-interest, family, builders, platform, Methods, capabilities, and culture are arranged as one vertical sequence, or the actual composition of the Systems disappears with the false stack. | Identify the constituents at each relevant composition scale. Recover membership, the relation between a System and its builder, and the order or overlap of Work on their own grounds. State where their demands conflict. |
 | success-story bias | One fast change is treated as establishing a durable characteristic or cultural improvement. | State the case, exposure, horizon, competing explanations, transfer limit, and later observations required. |
 
 ### SYSE.23:7 - Conformance Checklist
@@ -11787,7 +11875,7 @@ Apply all ten conditions, within the scope each one states.
 | *The system is evolvable* | No claim kind, subject, change family, scale, horizon, or evidence is named. | Classify the claim, identify its subject, and use `C.25` only when several typed quality coordinates are required. |
 | Work result becomes System quality | One change duration or defect count is assigned to a platform, family, Method, or team. | Keep the Work occurrence, enacted Method, result/resource coordinate, configuration, and conditions visible; make a separate architecture or capability claim only with its own evidence. |
 | Mechanism equals characteristic | The presence of modules, APIs, tests, a digital twin, or AI establishes evolvability. | Assess the declared architecture characteristic or Work result and preserve the mechanism as an explanatory input. |
-| Builder mistaken for a system-of-interest part | A factory, test rig, platform, or team is drawn below the project system-of-interest as a holonic level. | Recover the builder, service, dependency, assignment, or Work relation separately; also retain genuine part–whole levels inside the project system-of-interest and builder Systems when they matter. |
+| Builder mistaken for a system-of-interest part | A factory, test rig, platform, or team is drawn below the project system-of-interest as though it were a constituent. | Recover the builder, service, dependency, assignment, or Work relation separately; also retain the relevant scales of composition within both the project system-of-interest and the builder Systems when they matter. |
 | Possible future equals current architecture | Roadmap benefits enter the baseline. | Keep current relations, candidate specifications, implementation Work, and later readings separate. |
 | More variants equals improvement | Candidate count rises while admissibility, integration, evidence, and selection degrade. | Preserve archive value, Front basis, guardrails, and finite resource constraints. |
 | Platform metric chooses product investment | Deployment or test speed improves locally, but consequences for the project system-of-interest and provider burden are absent. | Compare changes to the project system-of-interest and builder arrangement on one shared basis and expose displaced burden. |
@@ -11814,7 +11902,7 @@ relate the project system-of-interest and family to builder and enabling Systems
 evidence, and consequences for named affected Systems. Use those relations to decide whether to retain the present arrangement
 or change a selected structure for that family of future changes.
 
-The pattern keeps builder Work separate from Work on the project system-of-interest and retains genuine levels.
+The pattern distinguishes work on the product from work that creates or develops its builders. When a decision needs more than one scale, name the part and whole within each system involved.
 It can use a constructive part–whole view of either System, a family-membership view, a builder-dependency view, the composition of a Method, and the composition and timing of the Work because these answer different concerns. Each view
 states its `EntityOfConcern` and relations. Correspondences and contribution claims among views need their own
 basis.
@@ -20464,6 +20552,8 @@ Formal computational epiplexity has a specified model and computational bound. A
 
 Recover the account that supports the connection the recipient needs. It may be a mathematical definition and derivation, a causal finding, a Method account or a recommendation's rationale. Select its relevant claims while preserving answer-changing conditions, alternatives and limits. The minimum useful account can be very short. Recover the required connection from the commission and the subject sources before using a draft or a worked case as the measure of what the explanation owes. For a claim about a whole, establish whether the reader needs a rule holding at each relevant composition scale, a conclusion carried from a part to its whole or back, or a conclusion about how the parts work together. Where models differ in abstraction, identify the distinction the reasoning must preserve. A case may itself supply the required general argument.
 
+A stores clerk checking an order can ask, “Which pump did we fit?” To explain the maintenance decision to a peer, the engineer can say, “This fuel pump is a subsystem of the engine, and the engine is a subsystem of our aircraft. The bench result tells me what the pump delivered at its outlet. Our release requirement concerns pressure at the engine inlet at take-off flow. At that flow the installed line loses pressure between those two points, so I need the installed pump’s outlet pressure and a bound on that loss, or an applicable inlet measurement, before I can sign off that requirement.” A pump identification answers the clerk. The pressure locations, duty and loss explain why the installation matters to the engineer. EXD.2:4.2 applies the same question about the reach of evidence to a valve and its test sheet.
+
 For example, an analyst asks you to explain why the unit named in a report changes the figure it should publish. As the explainer, decide which relations the analyst needs and which facts make the calculation legitimate. For a nonempty list the mean is its sum divided by its count. First decide what gets counted once. Group A contains two people with values 2 and 4. Group B contains six other people, each with value 8. The mean per person is `(6 + 48)/8 = 6.75`. If the decision gives each group equal influence, the mean of the group means is `(3 + 8)/2 = 5.5`. The word *other* supplies a premise of the first calculation. If the same person occurs on both lists, adding their counts gives the number of entries. For one value per person, first settle which value represents someone with several measurements. With one entry per person per list and a common value for a shared person, add the two group sums and the two counts, then subtract the overlap’s sum and count to obtain the figures for the union. Other evidence can settle the mean directly. If every person has the same value, any nonempty union has that mean whatever its size. Return to the report question. Explain how the requested unit determines the calculation, and whether the available records settle that calculation or only a bound the analyst can use.
 
 If a consequential connection lacks grounds, identify the missing premise, derivation or other subject contribution. A causal explanation requires suitable evidence about the cause. A recommendation needs the premises and conditions supporting it, including any alternatives material to its rationale. A mathematical step may follow from a definition or a derivation already available. Use a qualified existing result when it supplies the connection. Otherwise state the conditional answer or the limit and seek further subject work when the task warrants it.
@@ -20617,6 +20707,8 @@ Finish when the question and its conditions are clear enough for the requested u
 
 ### EXD.1:5 - Archetypal Grounding
 
+An explainer must find out which question the recipient needs answered. The same two group means can lead to a question about individuals or a question about branches.
+
 Suppose a learner asks why averaging two group means gave the wrong result. Group A contains 2 and 4, and group B six values of 8. The task explicitly calls for the mean across all eight individuals. The learner can add and divide but has calculated `(3 + 8)/2 = 5.5`.
 
 The question is why group sizes matter when every individual receives equal weight. Multiplying each count by its mean recovers its group sum: `2 × 3 = 6` and `6 × 8 = 48`. Both sums belong in the numerator, and both counts in the denominator. The pooled mean is `(6 + 48)/(2 + 6) = 6.75`. Explain this connection when it is what the recipient lacks.
@@ -20732,7 +20824,11 @@ Choose the example for its role in the whole explanation. Derive the relevant va
 
 #### EXD.2:4.2 - Work the correspondence, not only the answer
 
+Read the worked explanation as someone who knows the field but is learning the general rule. At the outset of each worked example, make the general question and its field subjects recognisable together. “What can an archivist infer about the original letter from agreement between two transcriptions?” brings evidence and its claim into one editorial decision when the archivist identifies which claim each transcription supports. For every relation essential to its conclusion, point to the author’s words naming both the relation and the particular rule, action or evidence that instantiates it here. Then carry out the inference using those words. If the text says “apply the general rule to this case”, an expert may be able to supply the relation unaided. Teaching that very move requires the author to demonstrate it. In E.7:4.1 an archivist traces the second transcription’s reading of the surname to the first transcription. That provenance explains why an error in the first can give the same reading in both. The source relation belongs to those two documents and changes what their agreement can establish about the original letter. A separate exercise can leave that choice to the learner.
+
 Show the quantities, operations, relations and conditions needed for the result. Identify which feature of the instance corresponds to which part of the claim and why each consequential inference follows. When explaining how to design an example, show the explainer’s choice and the reason for it. In the example with two nonempty groups, unequal counts and unequal means distinguish the two weighting rules. Multiplying count by mean is the mathematical operation used within that example.
+
+For an explanation that teaches a transferable way of thinking, put the instance and the category to which the explainer assigns it together in the practical inference. “The signed sheet records that valve V17 passed the seat-leak test. V17 is the **subject of that result**. We installed V28, and our release rule requires the installed valve to have passed. I therefore need an applicable result for V28.” The serial recorded in the sheet’s *valve tested* field identifies the object that was tested. The sheet can answer what happened to V17. Which valve the rule covers determines its use in today’s decision. A reader in another field can take the same question to a different record without assuming the answer. A colleague who only needs a serial number can ask for it directly.
 
 For a calculation, name the units and what each numerator or denominator counts. For a causal example, separate the observations and the inferred mechanism. For an analogy, identify the relation that carries over and a consequential condition or difference that limits it. Two things can look alike while the relation needed for this inference differs.
 
@@ -20761,6 +20857,8 @@ Continue a worked case when its earlier result or conditions help explain the ne
 Assess the example against the recipient’s task. Does it supply the relation, its reason and the conditions that could change its use? For a claim about what the recipient actually recovered, examine their contribution. Recalling a story or giving the right number can establish a narrower result. Correct missing subject content when repair is part of the task, and distinguish the worked example from evidence that someone learned from it.
 
 ### EXD.2:5 - Archetypal Grounding
+
+To build an example about weighting, vary the group sizes while keeping their means fixed. The reader can then see which result follows from equal influence for each individual.
 
 A recipient can average a list but combines group means without considering counts. The question is the mean across eight distinct people. Each person appears in exactly one of the two groups.
 
@@ -20898,6 +20996,8 @@ Check how the specified inference or comparison can be made under the intended c
 Identify changes in content, expression and help. A warranted design comparison can justify a choice under the stated conditions. Identify any uncertainty that makes the choice provisional. A claim of observed advantage needs evidence of the relevant comparison. Identify a missing condition or check the subject source when the representation suggests a different claim. Restore the condition when preparing or repairing the explanation. Stop adding forms when the arrangement suffices.
 
 ### EXD.3:5 - Archetypal Grounding
+
+Use two expressions of the same pooled mean to see which relations their layout makes easy to follow. Both the prose and the table must still show whose values are being averaged.
 
 The account explains the mean across all eight individuals in two groups. Its prose form states:
 
@@ -21038,6 +21138,8 @@ If the exchange ends with a gap, report the established part and the missing inp
 
 ### EXD.4:5 - Archetypal Grounding
 
+The two groups give the listener and the explainer a way to change the conversation. A request about a mean across individuals calls for one explanation. A report that weights branches equally calls for another.
+
 In this constructed exchange, group A contains 2 and 4, so its mean is 3. Group B contains six values of 8, so its mean is 8. The initial task asks for the mean across all eight individuals.
 
 | Contribution | What it changes or establishes |
@@ -21058,7 +21160,7 @@ In advisory work, a recipient might say, “I understand why the assignment fits
 
 An engineer explains that a proposed service reduces response time from eight minutes to five. A colleague replies: “You keep treating my objection as resistance to speed. I need somebody available throughout the night.” The comparison of response times does not answer that staffing concern.
 
-Take up the correction the colleague supplied. “You need continuous overnight coverage. The two response times leave open whether somebody is available throughout the night.” For a coverage decision, explain what service the colleague needs and use evidence about the people and arrangements that could provide the overnight presence requested. If the question concerns how the five minutes were measured, use the actual conditions of that measurement.
+Take up the correction the colleague supplied. “You need someone available throughout the night. Let’s look at who can take the call during each shift and at the handover.” Compare the coverage the colleague needs with the duty arrangement. That gives the colleague a way to accept the coverage, identify a gap or ask for a different arrangement.
 
 ### EXD.4:6 - Bias-Annotation
 
@@ -21190,6 +21292,8 @@ When the learning purpose calls for a further attempt, choose one that can show 
 If a difficulty persists and the learning task continues, reconsider its cause and the help needed. Stop immediate correction when the learner’s response meets the criterion. Use HCD and suitable evidence for a separate question about later retrieval, reduced help or transfer.
 
 ### EXD.5:5 - Archetypal Grounding
+
+The learner’s written average lets a tutor ask which things the learner weighted equally. The response determines how much of the explanation the learner can construct.
 
 The fixed task asks for the mean across eight different people. Two people in group A have mean 3. The other six people, in group B, have mean 8. The learner's first product is “(3 + 8) / 2 = 5.5, because there are two averages.”
 
@@ -22323,9 +22427,7 @@ The results depend on the stipulated formation, modification and payment-allocat
 
 #### FDM.4:5.2 - Deriving the position through an interpreted calculation
 
-Suppose the lender receives 60 under terms classifying it as refundable cash collateral. The loan obligation of 105 remains outstanding. Subtracting 60 from 105 gives 45 arithmetically. Here the appropriate account retains **105** due on the loan and identifies the separate collateral position.
-
-By interpreting the receipt under the contract, the modeler derives its financial effect and constructs the position account. The repayment terms permit subtraction from the debt. The collateral terms require a separate collateral position. The bank receipt is the financial event interpreted in that work.
+The borrower owes 105. On day 30 the lender’s bank account is credited with 60. What balance should the lender report on the loan that evening? Under the repayment terms in §5.1 the receipt reduces the debt to 45. Now keep the same receipt and change the agreement. The lender must hold the 60 as refundable collateral and may first apply it to the loan after day 35. At the close of day 30, the lender therefore reports 105 outstanding on the loan and 60 held as collateral. The cash receipt is the same in both accounts of what happened. Its effect on the obligation follows from the terms in force on that date.
 
 If the modeller can calculate but lacks the required interpretation, use an adequate existing interpretation or obtain one from a qualified source. Develop the modeller’s own interpretive capability if the work also requires that ability. With the terms established, use the existing evidence of receipt. If collateral can later be applied to the debt, establish the relevant event and its effect before updating the obligation.
 
@@ -27034,130 +27136,3 @@ Several alternatives answer different needs:
 The present choice keeps the first alternative's independent use and the narrower alternatives' useful connections without reducing all five branches to supporting roles in a physical or engineering task. Its cost is an explicit boundary: *Foundational Thinking* is the local name of this explained field, not a claim that these are the only foundations of thought or a universal educational sequence. The five-branch scope displayed with the name makes that boundary recoverable. A theme-only Reference would not solve the problem, because it could organize useful reading without explaining a discipline whole.
 
 An application or new medium alone does not change membership. A music score can expose a notation problem; an operations decision can expose a modeling problem; an instrument can make an observation possible. A broader discipline architecture becomes worth reconsidering when the intended primary results change, a required kind of contribution disappears or is replaced, or the relations no longer support the whole characteristic. The reader can then ask what the revised whole would explain that the present account cannot. A larger assembly needs that positive account rather than an exclusive folder choice.
-
-## Foundational.Reference:7 - Sources and conceptual synthesis
-
-[Fong and Spivak's *Seven Sketches in Compositionality*](https://arxiv.org/abs/1803.05316) develops category-theoretic constructions through several applications. The available MATH bodies use particular constructions, including paths and interpretation; they retain direct finite calculation as an alternative when it suffices. The Suite uses composition across practices without requiring one mathematical foundation for every inquiry. The MATH Preface supplies further source comparisons for universal algebra, constructive proofs, symmetry and variation.
-
-[Sussman and Wisdom's *Structure and Interpretation of Classical Mechanics*, Preface](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/preface001.html), connects physical investigation, mathematical notation and executable procedures. Its functional notation exposes operations hidden by conventional expressions. This supports an important direction here: recover what each expression asks its interpreter to do. Mechanics and Scheme are the book's worked setting; they do not set the Suite's subject or language requirements.
-
-[Frigg and Hartmann's *Models in Science*](https://plato.stanford.edu/entries/models-science/) distinguishes questions about what models are, how they represent and how they support knowledge. The MMP Preface develops its adopted source comparisons further, including Nguyen and Frigg, SIMULA history and equation-based modeling. The Suite consequently asks which use of a model is intended and how its result is obtained and interpreted, instead of prescribing one carrier for every model.
-
-[Rodin's *Axiomatic Method and Category Theory*](https://link.springer.com/book/10.1007/978-3-319-00404-4) compares different ways of forming axiomatic theories, including constructive and categorical approaches. Its methodological question helps explain why this architecture includes operations as objects, comparison of interpretations and changes of axioms. A difference in permitted constructions or equality can itself be investigated. The selected methods let the reader examine such a difference while retaining the grounds specific to each mathematical account.
-
-[Dutilh Novaes's *Formal Languages in Logic*](https://research.rug.nl/en/publications/formal-languages-in-logic-a-philosophical-and-cognitive-analysis) studies formal languages as tools used in human reasoning, including their historical and cognitive effects. This contributes a different question from whether a string is well formed: which reasoning operations does the notation make accessible, difficult or implicit? Notational Engineering therefore includes interpretation and reader-use changes, alongside expression rules. Extending these methods to AI or embodied carriers is part of this Suite's synthesis; claims about human cognition retain their own scope.
-
-[Blackwell and Green's chapter on the cognitive dimensions of notations](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf) examines notations together with the activities and environments in which people use them, including musical notation. It makes the costs of particular reading or changing operations visible rather than treating one notation as uniformly better. This supports retaining notation design as a subject in its own right and comparing concrete trade-offs. Its account of human activities is not evidence that every AI interpreter or embodied carrier has the same cognitive properties.
-
-[Marletto, Deutsch and Vedral's *Tests of Constructor Theory*](https://arxiv.org/html/2606.07352v1), especially §§1.4 and 3.2, compares allowed evolution with repeatable performance of a transformation. This informs the separate attention to preparation, physical means, attainable transformations and their limits. Its new physical principles are proposals accompanied by tests. A physical method here must state the principles its consequence uses, so that a different physical account can be compared at the affected premise. This preserves the source's methodological contribution without making acceptance of its whole physical programme a prerequisite.
-
-[Risi, Tang, Ha and Miikkulainen's *Neuroevolution: Harnessing Creativity in AI Agent Design*](https://neuroevolutionbook.com/) develops complete constructions for obtaining, combining and continuing neural behavior. Section 3.10 connects those constructions to their receiving uses and the existing FPF, computational and modeling methods. The book provides the sustained applied explanation; particular primary accounts supply algorithm details and comparisons. The application retains corrections where they change the work, including the walking environment's observations and reward, the complete CMA-ES update, stochastic action, bounded retention and the salamander model's actual construction. Evolutionary search, gradient learning, direct design and their combinations are alternatives whose task, information and complete costs must be compared. The cited newer constructions change particular available choices; neither the book nor this synthesis establishes an exhaustive current ranking or a verified implementation of every method.
-
-The organization here is a conceptual synthesis: retaining each contribution's conditions, connecting knowledge with its application, and making the methods themselves available for criticism and change. These sources develop particular constructions and couplings; they do not provide a canonical five-branch taxonomy named Foundational Thinking that this Suite merely reproduces. The subject and whole account in Section 2 explain the architectural synthesis adopted here. The small cross-practice cases explain this construction; they do not establish a general learning effect. A changed source matters when it changes an operation, premise, cost, interpretation or useful result. Consult the affected framework's or pattern's source discussion when deciding whether and how to revise the contribution.
-
-
-
-
-### Foundational.Reference:7.1 - Investigate how results become obtainable and how their obtaining ways change
-
-Use this connection when a successful construction raises a further question about how it can be reproduced, changed or made available in a different situation. A robot may lift one object while its designers cannot explain the limits of the grip. A generator may produce one useful controller while failing to produce another from a fresh start. An account of adaptation may fit observed behavior while leaving its proposed mechanism untested. The useful result is a research programme whose questions distinguish these possibilities and whose proposed investigations can change an explanation or a way of working. A sufficient established method can answer the immediate practical question without resolving the wider programme.
-
-Such a programme can combine physical inquiry, mathematical construction, computation, engineering and inquiry into learning or organization. This Suite supplies the five contributions described in Section 2 and their connections. The subject practice supplies the phenomena, consequential distinctions and requirements of the intended use. Research practice supplies the further means of obtaining evidence. These contributions can support one programme while retaining their own subjects and grounds.
-
-The starting connection is between what happens and how it is obtained again under changed conditions. A state description can tell us what an object is like; a model of interaction can explain how it behaves. Reproducing that behavior also requires the preparation and means that realize it. When those means use a retained description, changing the description can change later realizations. Developing a better way to produce that description introduces another object of inquiry. Keeping these objects distinct makes the dependency useful:
-
-| Question | Object whose change matters | What the result must explain or supply |
-| --- | --- | --- |
-| How does this system produce the effect during use? | The system during operation, interacting with its surroundings | Relevant state, interaction and conditions of continued behavior |
-| How is a further instance or increment obtained? | The materials and existing system changed by a creating arrangement | The realized increment and the preparation, resources and means needed to obtain it again |
-| How does the design change across realizations? | The retained design from which instances or increments are obtained | An interpretable change, its realized consequences and the useful earlier properties that it preserves |
-| How can better designs or acting procedures be obtained? | The method used to construct, learn or select them | The changed obtaining operation, its application and the resulting performance under its stated starting conditions |
-
-The second and third questions explain a useful engineering difference. Replacing a gripper on an existing robot changes that robot. Altering the retained gripper design changes what can be built for later robots, provided their creators can interpret and realize the revision. Neither change alone develops a better design method. Conversely, a changed search procedure can produce a better design even while the current robot remains untouched. [Section 3.10.4](#foundationalreference3104---develop-the-way-that-learns-or-obtains-a-result) and [FPF C.40:4.7](../../FPF-Spec.md) develop the latter relation through applications of the candidate way.
-
-These are distinctions among changes, not a requirement for four stages or four fixed time scales. Operating adjustments, production and design work can overlap. Their characteristic times and information exchanges are questions for the chosen account. A retained description may reside in a creator's tools rather than in the resulting system; identify its carrier and interpretation when that difference determines what can be copied, changed or resumed.
-
-### Foundational.Reference:7.2 - Connect the questions through their consequences
-
-Build the programme around a consequential uncertainty: *which result becomes possible, reproducible or affordable when a particular construction, representation or obtaining operation changes?* Name the proposed change and the result that would make its investigation worthwhile. [FPF C.39:4.1–4.6](../../FPF-Spec.md) develops the missing way from the receiving result, connects available contributions and returns from failed conditions. The following connections explain how the foundational contributions enter that work; they can be pursued independently when the other needed results are already available.
-
-**Physical possibility constrains construction, and construction exposes omitted conditions.** Specify the transformation, permitted inputs, resources and what must remain usable afterward. [PHY.3:4.1–4.5](PHYSICAL-THINKING-DPF.md#phy3---derive-a-physical-limit-from-permitted-transformations) derives a restriction that covers the relevant class of mechanisms and distinguishes that restriction from realizing an admissible mechanism. A failed prototype can reveal an omitted resource or an incorrect model. Failure of one prototype leaves other mechanisms open unless the argument covers them. For repeated use, include the preparation and restoration that make the next performance attainable. These requirements let a programme ask both why a transformation is limited and how a useful construction approaches that limit.
-
-**Composition makes a larger result possible only through the right interpretation and interfaces.** A mathematical construction can supply an operation or a preservation theorem. The corresponding physical, computational or organizational composition needs its own identification of operands and interactions. Specify what the formal objects represent and which operation realizes the formal connection. Then derive the claimed consequence through that interpretation. A formal operation constructing a description of a group, for example, obtains that description; the group's ability to act together still depends on the participants' interactions. The mathematical work can remain valid when the proposed interpretation fails. The construction-and-interpretation connections in :2.2 and :3.1–3.2 retain this selective return.
-
-**A representation and its changing operations determine which developments can be attempted.** A parameter vector, a graph, executable code and a learned generator make different alterations available. Determine what is inherited, decoded, learned during an application and retained for the next one. Then compare what those alterations can produce and what they cost. Sections :3.10.3–:3.10.6 develop these operations. For example, changing an encoded network can change many interacting connections, while editing one symbolic instruction can identify a specific operation; either representation can make a needed change easy or obstruct it. Compare the relation between the edit and behavior.
-
-A proposed correspondence between symbolic expressions and learned representations must likewise identify the task, interpretation and operations it preserves. If the question is whether two representations support the same decisions, compare those decisions on the relevant inputs, including consequential changes. If it is whether the learner uses the same internal mechanism, behavioral agreement leaves a different question. NOT's interpretation and translation methods, MMP's subject correspondence and CMP's realization can supply their respective contributions. A general theory unifying these representations remains a research proposal wherever those correspondences have not been supplied.
-
-**Persistence and changes of organization connect local performance to longer development.** Identify the units that persist, the interactions that sustain them and the changes through which a later configuration is obtained. When local improvements conflict, derive the conflict from their shared conditions. Ask whether a changed interaction, boundary or organization makes a previously unavailable result attainable, and compare the added burden with a simpler adequate construction. Sections :3.10.5 and :3.10.8 show such questions for interacting and continuing behavior. A new level of organization, a simpler arrangement and ending an unproductive line are different possible outcomes. The result of this inquiry determines which continuation is justified.
-
-The connections also generate discriminating investigations. Two accounts can agree about one successful performance yet disagree about a fresh start, a disturbance, a changed input family or repeated operation. Derive the records each account predicts under a feasible comparison, including what the observation procedure retains. [MMP.16:4.1–4.6](MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp16---design-observations-to-separate-mathematical-model-alternatives) constructs that comparison. Return the obtained result to the uncertainty it can resolve: an interpretation, physical premise, changing operation or claimed scope. A result that leaves the practical choice unchanged may still advance a stated explanatory question; that value needs its own reason for the further work.
-
-### Foundational.Reference:7.3 - Keep the strength of each ground visible
-
-A programme can use several kinds of support together. Preserve the inference each supplies.
-
-| Ground | Supported consequence | What remains to establish for a stronger use |
-| --- | --- | --- |
-| A derivation from stated premises | The consequence holds if the premises and derivation hold | Whether the subject satisfies the premises; whether the required construction is available |
-| A model with specified inputs and operations | A construction from which a conditional behavior can be derived or computed | The derivation or computation giving the particular conclusion, and the correspondence to the subject if that conclusion is used there |
-| Output tied to an identified simulation run | What that implementation returned for those inputs and settings | Numerical accuracy, whether other runs meet the claim, and the physical conditions needed to use the result for the subject |
-| Evidence of a performed intervention | The action taken on the identified subject under the established conditions | What happened in response, including whether the response was measured or recorded |
-| An observation or a retained indication tied to the subject and procedure | A conclusion about the observed quantity within the instrument's coverage and uncertainty | Which further conditions, objects or explanations the observation can support |
-| A conjecture or analogy | A candidate account or connection worth developing | Its precise correspondence, distinct consequences and grounds for relying on them |
-
-The hypotheses can be substantial. [Constructor theory](https://arxiv.org/html/2606.07352v1) proposes physical principles about possible and impossible tasks, including repeatable performance. This suggests asking whether the means retain the ability to perform again and what makes an inverse transformation available. PHY.3 carries that useful distinction while retaining the particular physical premises of each argument. Accepting the complete proposed theory is a further physical question.
-
-[Fields, Glazebrook and Levin's minimal physicalism](https://chrisfieldsresearch.com/min-phys-NC-2021.pdf) proposes an information-based account extending cognition across physical scales. Its subject and assumptions matter: the proposed extension can guide questions about interaction, memory and persistence, but adopting those questions does not settle attribution of cognition or experience to every system. A programme investigating an adaptive machine can identify its observation, internal update and action without first resolving that broader attribution.
-
-[Vanchurin and colleagues' multilevel-learning account](https://arxiv.org/pdf/2110.14602), especially its stated principles and treatment of conflicting interactions, motivates questions about learning across different temporal scales and changes of organization. The account assumes a loss function, scale separation and further conditions on information flow and change. A proposed application must supply those counterparts or state the altered hypothesis. An engineering conflict alone does not establish an inevitable increase of complexity or an obligation to continue development indefinitely.
-
-These are productive lines of inquiry with different premises and targets. Similar equations can suggest a correspondence, but the correspondence must explain which quantities, operations and consequences are preserved. In particular, an objective called free energy needs its own definition and units before it can enter a physical energy account. Keep a successful conditional model or engineering method usable while a wider unification remains unresolved. A failure of use then reopens the implicated implementation, correspondence or premise; it does not identify the ontology as the unique cause.
-
-### Foundational.Reference:7.4 - Work a programme from a gripping problem
-
-A technician needs to decide whether changing the commanded force can keep a load in the gripper after the contact conditions change. The research team has a further job. It must use that answer to decide whether to investigate the contact, construct a new pad or change how future grips are designed. Start with the technician’s question in a simplified model. Two jaws hold a load of weight 8 N. Each jaw applies normal force F over contact area A. Assume equal forces, uniform contact pressure, quasistatic motion and Coulomb friction with coefficient mu. Let the allowable pressure be 0.5 N/mm² and the actuator permit up to 25 N per jaw. The model requires:
-
-- enough friction: 2 mu F >= 8 N;
-- acceptable pressure: F / A <= 0.5 N/mm²;
-- available actuation: F <= 25 N.
-
-With A = 20 mm² and mu = 0.5, the first two conditions give 8 N <= F <= 10 N. A command realizing F = 9 N is therefore admissible in this model. That is a conditional calculation. Its physical use requires the pressure distribution, friction and force realization to support the assumptions.
-
-Now suppose wet contact gives mu = 0.2. Holding the same load requires F >= 20 N, while the original contact area still permits only F <= 10 N. No force adjustment satisfies both constraints within this gripping model. Searching more controller parameters cannot remove that contradiction. Relevant continuations include a larger contact area, a different supported friction coefficient, a smaller load or another load-support mechanism.
-
-For one authorised redesign with known contact conditions, examine a change the design permits. If the force shortfall or the contact itself is in doubt and the answer would change the remedy, investigate that uncertainty. If the team is to supply future designs, compare a reusable construction with applying the inequalities to each order. Where priorities or permissions remain open, the force calculation can eliminate a setting while leaving the design choice to its owner. Suppose for this redesign the team can change pad area. At A = 50 mm², the pressure condition permits F <= 25 N. Choosing F = 22 N gives friction capacity 8.8 N and pressure 0.44 N/mm², within the stipulated limits. The calculation obtains a candidate region and design change; manufacturing a compatible pad and verifying its contact remain engineering contributions. A fixed force of 22 N already fits both stipulated friction cases with the new area. Developing an adaptive learner needs an additional benefit, such as a warranted reduction of damage or energy over a larger specified family.
-
-The distinctions in :7.1 now generate different investigations. Replacing the pad changes one robot. Retaining the dimensions, material specification and interpretation needed by a fabricator enables production of further pads. Developing a generator that chooses pad geometry and control settings changes the obtaining method. Compare that generator by the realized designs and their performance across the declared loads and contact conditions, including the cost of producing and trying them. The direct inequality calculation is a substantive alternative. Use :3.10.4 when evaluating a proposed learner or generator, preserving its initialization and inherited state.
-
-For an explanatory question, suppose wet trials fail and two accounts remain: lower friction or failure of the actuator to realize the commanded force. A slip record alone can fit both. Derive their predicted records when actual jaw force and load response are observed together. MMP.16 guides the design. Use paired observations of actual jaw force and load response with an uncertainty small enough to distinguish the predictions. An appropriate existing trace can answer the question. Obtain the missing measurement from a capable source when it matters. If adequate force is reached while the load slips, that result bears differently on the accounts than a force shortfall. A mixed result can require both contributions. The useful return is the implicated physical or realization condition, not merely a worse score.
-
-Repeated operation asks another question. A grip can work once while heating, wear or unavailable reset prevents the next lift. Specify the repetitions and disturbances the receiving use needs and include their effects in the model or trials. Retaining a successful trained state answers continuation from that state; reproducing performance from a new robot and fresh initialization requires the corresponding construction. These differences direct further inquiry while preserving the dry-contact calculation.
-
-### Foundational.Reference:7.5 - Carry a result back to the programme
-
-An obtained result should change a named question or continuation. A bound can eliminate a design family; an interpretation can make a formal construction applicable; a comparison can retain a simpler obtaining method; a failed prediction can expose a missing interaction. Preserve the conditions of that contribution and revisit only the uses that depend on what changed. This is how particular methods remain connected to the programme's reasons for using them.
-
-The wider programme remains open where its proposed explanation exceeds these results. A demonstrated engineering capability need not explain its biological origin. A model of changing organization need not establish a universal direction of evolution. Conversely, an unresolved broad explanation need not prevent a bounded construction supported by its own premises. Section :3.10.7 develops the engineering–mechanism distinction, and :8 supplies the return from a changed answer or condition.
-
-Place further work with the subject whose contribution is missing. A physical law, a mathematical operation and a theory of learning have different development needs. Engineering must obtain and support the resulting system; investigation of people or organizations must retain their practices and evidence. Their use of this Suite's models or notation does not make their full disciplines constituents of the Suite. The programme connects their results through explicit questions, interpretations and returns.
-
-
-
-## Foundational.Reference:8 - Using and revising an answer
-
-Before relying on a combination, ask what can change the answer:
-
-- Does each needed contribution exist and meet the next operation's conditions?
-- Do the observation, information timing, physical preparation and mathematical interpretation describe the same intended situation?
-- Does the simpler model preserve the consequence required here? Check whether it merges histories that give different answers, admits combinations the subject cannot realize, or excludes a case the promised answer must cover. Trace the subject, method and performed work only as far as that conclusion needs.
-- Can the result be obtained with the available means, or is a bound, reformulated question or different construction sufficient?
-- When a premise changes, which contribution must be revised and which can remain?
-
-These questions can be settled within the ordinary reasoning already needed for the work. Additional calculations, observations or records earn their place through the difference they can make; C.11.DUA helps when that trade-off is unresolved.
-
-The [Suite introduction](./) explains the composite discipline, its constituent DPFs and the available publications. Reconsider an entry when its supplying edition changes the relevant method, its source becomes unavailable, a use fails at a named connection, or a new contribution changes the useful choice. Historical publication versions remain accessible through the repository.
-
-Copyright © 2026 Anatoly Levenchuk. Licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), except separately attributed material; cited works retain their own licenses. Independent DPF and LPF authors choose their own licenses.
-
-**Citation:** Anatoly Levenchuk. *Foundational Thinking DPF Suite Architectural Reference*. [FPF Library repository](https://github.com/ailev/FPF). Include the date shown at the start of this file. Cite the supplying framework and PatternID when relying on its method.

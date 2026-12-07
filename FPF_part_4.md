@@ -1,3 +1,300 @@
+## IS.8 - Develop Recipients' Ability to Facilitate Further Practice Changes
+
+**Type:** Method pattern
+**Status:** Stable
+
+### IS.8:1 - Problem frame
+
+Use this Method to develop or assess the recipient’s ability to conduct a later practice change. Identify the contribution expected of the recipient. It might involve recognizing a difficulty, involving an affected party, obtaining help, interpreting a result or adapting the response. A person can perform such work, a team can divide it, and an organization can maintain the capacity to provide it.
+
+Begin with the facilitation work the recipient needs under the promised conditions. Establish what the intended holder can already do and which contribution still needs development. If the task requires a continuing specialist service, use IS.5 to arrange or assess it.
+
+### IS.8:2 - Problem
+
+A team can complete a change with an expert who recognizes the difficulty, asks the decisive question or obtains permission. Which operations can the team carry out next time? Handing over the slides or ending the contract leaves that question open. Establish which operations the recipients need to learn and which a qualified specialist can continue to supply.
+
+### IS.8:3 - Forces
+
+| Force | Practical consequence |
+| --- | --- |
+| Current service and developmental work | Protect the learning attempt and distinguish its performance conditions from ordinary provision. |
+| Local ownership and specialist contribution | Recipients can own a change while retaining expert work they do not need to learn. |
+| Observable performance and self-report | Confidence can identify a question for discussion. To assess the claimed ability, use evidence of the holder’s contribution under the relevant conditions. |
+| Immediate success and next challenge | Repeating an already solved case can hide inability to recognize a different difficulty. |
+
+### IS.8:4 - Solution
+
+#### IS.8:4.1 - Specify the subsequent facilitation work and its holder
+
+Identify the later work, its holder and the support that will remain available. A person might recognize and refer a problem. A team might divide the entire facilitation job, or an organization might keep a combination of specialists available. For a performance assessment, select evidence in which the holder makes the decisions the claim entrusts to them. If the team is to design support for later changes, give it the recipients’ needs and the available evidence while its choice of approach is still open. Establish what the team must decide together and which choices it can divide. Earlier work may already show this.
+
+Use [HCD.1](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd1--derive-human-capability-demand-from-representative-later-work) to identify the human capability required and [HCD.3](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd3--diagnose-whether-a-capability-misconception-or-behaviour-limits-work) when the cause of a present difficulty is unclear. Use [OCE.9](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) for the capability of an organization. Establish how that organization can keep the qualified people and other needed contributions available together. Reuse the capability already established. Specify any specialist judgement, AI assistance or tools included in the claim.
+
+#### IS.8:4.2 - Expose the facilitation decisions within joint work
+
+Identify the operations the capability claim concerns. Use IS.6 for bringing excluded knowledge into practice, IS.7 for the interaction of a practice, its participants and its setting, or A.3.1.MI to interpret introduction and later use. If the recipient needs to learn an operation, establish what to teach and how the learner can obtain any professional contribution it requires.
+
+When a joint episode will help the recipient learn a decision, make the reasoning available while it can inform the attempt. The experienced performer can explain the observation, a plausible alternative interpretation, the chosen action and the stopping condition. Give the recipient a relevant operation to perform, such as reconstructing a lost referral, identifying who can resolve an external constraint, protecting a participant’s account or explaining what an unsuccessful result establishes. Understanding the demonstration can prepare the recipient for that work. Evidence of performing it comes from the recipient’s contribution.
+
+Assign the choice at the scope the undertaking promises. If the lead is learning to design support, the expert may supply a warranted diagnosis. The lead can still decide whose work should change, what help the service will offer and how to tell whether it is usable. If independent diagnosis is also commissioned, give the lead the available evidence. The lead may establish the cause from it. When alternatives remain consequential, let the lead formulate or select explanations and decide what further check would distinguish them before receiving the mentor’s result. Note which decisions the lead made with the permitted help.
+
+#### IS.8:4.3 - Arrange practice, feedback and real receiving conditions
+
+For a person learning the operation, use [HCD.9](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd9---perform-deliberate-practice-with-feedback) to arrange practice and feedback. Use programme or provider Methods if the work requires them. Give the qualified feedback provider the attempt and the criteria that matter in the receiving work. A useful correction identifies an operation the learner can change, such as including a missing participant, explaining an adaptation, revising an infeasible demand or limiting a conclusion to the observation.
+
+Use [OCE.18](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce18---arrange-capability-development-and-receiving-work-in-an-organizational-transition) to secure practice time and real receiving work in an organizational transition and [OCE.11](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce11---coordinate-organization-change-work-with-continuing-service) to keep the service available alongside practice. Identify who can take over when an attempt exceeds its allowed risk. Obtain agreement if the fallback is still open. Preserve needed assistance and distinguish the recipient’s work from any operation a mentor takes over.
+
+Participants can learn different parts of the same undertaking. A local practitioner might investigate the episode, a colleague obtain authorization and an external specialist assess the technical adaptation. Establish the individual contribution for a personal claim and how the results reach one another for a claim about the combined arrangement.
+
+#### IS.8:4.4 - Qualify the promised scope before changing assistance
+
+Use [HCD.12](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd12--test-transfer-to-unfamiliar-work-or-learning-from-a-new-source) for a claim that the same person can transfer the operation to unfamiliar work. Use adequate existing evidence when it covers the claimed difference. If an additional attempt is needed, vary a condition that could affect the operation, such as the group affected, the authority for a rule, the target mechanism or the relation between the activity and its outcome.
+
+For an organizational claim, use a result from OCE.9:4.4–4.7 covering the intended configuration and subsequent use. Identify the participants or qualified substitutes, support retained, ways of handling failure and exceptions, observed limits and accepted consequences for service. Use existing observations. Exercise a changed connection if a consequential question about it remains and the exercise is warranted. Use HCD findings for the personal contributions and evidence of how the organization provides and combines them for the organizational claim.
+
+When an assessment needs a new attempt, have the recipient perform the promised operations under the intended support conditions. These may include recognizing the issue, choosing a response, obtaining a contribution and interpreting the result. If the mentor supplies the decisive diagnosis, report the joint performance and what this episode establishes about the recipient’s work. Use other relevant evidence to assess independent diagnosis. A recipient who recognizes the need for a specialist and obtains a usable answer may demonstrate the promised coordinating ability. Assess specialist judgement from evidence of that judgement.
+
+When deciding about future assistance, use the finding to keep it, make it conditional or change the contribution supplied. For a continuing dependence, identify where the recipient can obtain help with an exception. Use the contract’s terms and events to establish when it ended. Present performance under the agreed support can justify the next assignment. To establish acquisition, compare the holder’s earlier and later ability on the relevant work, taking differences in support into account. To attribute the change to the assistance, also examine other credible reasons for the change.
+
+#### IS.8:4.5 - Make further development possible in ordinary practice
+
+When further development is wanted, examine with the intended holder what the result makes possible and what difficulty remains. Include that holder in defining the next worthwhile problem. Use [FPF C.40.NP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40np---continue-from-a-result-to-new-attainable-problems) when a more demanding problem has become attainable, and [HCD.15](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd15--sustain-continuing-human-capability-development) for continuing human development. If the facilitation Method itself needs to change, use [FPF C.39](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39---find-and-develop-a-way-to-obtain-a-result) with the subject practice to develop it.
+
+For continuing development, keep the participants’ access to evidence, specialist help and occasions to improve practice available. Use [CB.7](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb7---prepare-and-sustain-distributed-organising) when preparing the next community organizer and [CB.14](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb14---develop-and-maintain-a-shared-repertoire-of-practice) when a community needs to maintain a shared repertoire.
+
+Report the capability supported by the evidence, its conditions and any unresolved question. The local holder may coordinate a change with continuing specialist help or may carry out a wider range of facilitation work. If the claim exceeds the evidence, revise it while protecting any useful current service.
+
+### IS.8:5 - Archetypal Grounding
+
+#### IS.8:5.1 - From a jointly solved case to a locally led change
+
+Suppose an external facilitator and a service team repair a referral process. The expert notices that the incomplete requests contain a field that only the receiving agency can fill. The team supplies examples. This case establishes a joint repair and identifies the expert’s diagnosis. It leaves open whether the team can diagnose a later problem independently.
+
+The parties agree that the local lead should reconstruct a failed referral, identify the missing contribution and obtain a response from whoever can supply it. The mentor demonstrates the earlier reasoning. In a new case the lead first interprets a need for clarification of an eligibility rule as an employee’s knowledge gap. Following feedback under HCD.9, the lead revises the inquiry and obtains an interpretable answer from the rule owner. A later unfamiliar case tests recognition without the mentor’s prompt. If the commission is to design help using a confirmed finding about a missing field, supply that finding. The lead can independently decide between changing the intake, providing access or arranging expert response and justify the choice to the agency. For independent diagnosis, look for the lead’s own use of sufficient evidence or their choice of a further inquiry when it was needed. For independent research design, establish which explanations and comparisons the lead developed before receiving an answer.
+
+If the lead performs that coordinating operation and a specialist must still assess a proposed technical adaptation, the service can retain specialist assessment. The lead’s performance supports the bounded coordination claim. A claim about a wider capability requires evidence about its other operations.
+
+#### IS.8:5.2 - Useful AI assistance and the holder's own contribution
+
+Suppose a facilitator uses an authorized AI service to compare de-identified episode accounts. The service proposes three explanations. If the facilitator is learning to judge them, observe the facilitator’s judgement and its consequences. If the undertaking promises AI-assisted facilitation, assess the combined work under its access, competence and protection conditions. Reassess an affected conclusion if the model changes or the service becomes unavailable. For a claim that the AI gained a capability, identify the changed system and conditions, whether the change involved training, configuration or altered provision, and evidence of the relevant performance.
+
+### IS.8:6 - Bias-Annotation
+
+An expert may infer mastery when recipients repeat a new vocabulary. Recipients can understate reliance on help to gain local responsibility or overstate it to avoid an unsafe commitment. Check the operation, conditions and evidence for the claim. Assess the mentor’s interest in the contract separately.
+
+### IS.8:7 - Conformance Checklist
+
+- The intended holder, subsequent work and retained assistance define the capability claim.
+- A proposed learning arrangement supplies the facilitation operation to be taught and its necessary professional prerequisites.
+- Needed acquisition has a development or provision Method appropriate to the holder. Where learning is intended, identify the learner's necessary contribution and available feedback or other support. A performance claim identifies what the recipient did and under what conditions.
+- The evidence identifies the recipient’s own work, any coordination undertaken, what specialists supplied and what a mentor took over.
+- A decision about future help uses the supported scope of performance. If development is to continue, the holder can help identify a worthwhile next problem.
+
+### IS.8:8 - Common Anti-Patterns and How to Avoid Them
+
+| Misuse | Repair |
+| --- | --- |
+| Count transferred materials or self-confidence as implementation capability. | Obtain or reuse evidence of the named holder's relevant operation under the intended conditions. |
+| Teach an operation whose professional basis is missing. | Use IS.6, IS.7 or the relevant subject practice to obtain the operation or prerequisite the learner needs. Then design practice for it. |
+| Equate local ownership with doing every specialty unaided. | State which operations the holder performs and which qualified contributions it obtains. |
+| End external help to prove independence. | First qualify the promised performance and arrange any remaining dependency through IS.5. |
+
+### IS.8:9 - Consequences
+
+The recipients can acquire a specified part of the work needed for later change, with remaining dependence visible. Practice and feedback consume time and may initially reduce throughput. A sufficient supplied service can therefore remain the better choice for an undertaking that does not promise acquisition.
+
+### IS.8:10 - Architectural Rationale
+
+HCD addresses human development, and OCE addresses organizational capability. Here the intended work is facilitation. An experienced performer can show how a decision was made. The recipient can practise the operation. Evidence about performance under the promised conditions supports a conclusion about ability and can inform a later decision about help.
+
+### IS.8:11 - SoTA-Echoing
+
+[Albers, Metz and Burke (2020)](https://link.springer.com/article/10.1186/s12913-020-05145-1) include developing recipients’ implementation capacity in the work of a helper. The [ISP Practice Guide](https://implementation.fpg.unc.edu/wp-content/uploads/ISP-Practice-Guide.pdf) connects this aim with work alongside recipients. Use HCD or OCE for the human or organizational capability in question. Use IS.5 when continuing specialist provision meets the undertaking.
+
+The [Implementation Support Competencies Assessment study (2024)](https://link.springer.com/article/10.1186/s13012-024-01390-8) developed a self-report instrument that can inform reflection and identify questions for development. A claim about this holder’s performance or service outcome requires evidence of the corresponding work or outcome. [The working-alliance study (2025)](https://link.springer.com/article/10.1186/s43058-025-00705-0) examines facilitator–recipient relationships in its studied setting. To attribute a learning result to this sequence, use evidence supporting that causal claim. Reconsider the arrangement when a relevant operation, support condition or finding about capability development changes.
+
+### IS.8:12 - Relations
+
+Use IS.5 when transferring, continuing or ending help, and IS.6 or IS.7 for the facilitation operations being learned. Sections 4.1–4.5 identify the contributions of HCD.1/3/9/12/15, OCE.9/11/18 and C.40.NP. CB.7 and CB.14 concern community organizing and shared repertoire. Use E.23.CDI to follow the intended holder and its work when assessing capability development.
+
+### IS.8:End
+
+# A Connected Implementation-Support Application
+
+## IS.Application:1 - From a workshop request to ordinary provision
+
+The Harbor Design case connects a support agreement, a diagnosis, a choice of help and later observations. It uses the assumptions given in the Methods. Start with an existing diagnosis or arrangement when it answers the question, and return to an earlier condition if later work exposes a gap.
+
+### IS.Application:1.1 - Change the promise before changing the people
+
+At Harbor Design, six analysts prepare technical release recommendations. A sponsor requests a workshop on comparing source editions. Using IS.1, the parties establish the work that needs help. A change in the evidence supporting a release recommendation must reach the technical lead while the lead can still act on it.
+
+The parties agree to cover the next two eligible packages. The source owner will make the editions available and the manager will protect time for review. A consequential difference must reach the technical lead for a response. The helper can arrange and examine the work. The lead judges the technical consequence, and the manager decides about the time.
+
+The contrasting episodes in IS.2:5.1 show an inaccessible source and an adverse response to a justified challenge. Those difficulties need work on access and on the organization’s treatment of challenges. Two analysts also need to learn the comparison operation. Restoring access lets them attempt that operation. Their need for practice has its own evidence.
+
+### IS.Application:1.2 - Choose the help and supply its conditions
+
+The parties extend the undertaking to eight checks in the first week and an initial learning attempt for two analysts. In the comparison in IS.3:5.1, the workshop needs 5.5 hours of a specialist whose available time is three hours. Targeted rehearsal needs 2.5 specialist hours. Expert execution needs 1.6 specialist hours for the checks and gives the analysts no personal attempt.
+
+The parties choose a plan in which the four analysts who already compare the editions will cover the eight ordinary checks. Two learners will receive targeted rehearsal, and both groups will use the repaired route to the sources. If a wider choice arises between sharing a specialist and providing one in each branch, use an existing applicable comparison or C.32.MWA.PP to compare the arrangements.
+
+The qualified learning provider supplies representative contrasts and feedback using HCD. The technical lead decides how the findings affect ordinary release work. Under the assumptions of the example, the two agreed rehearsal periods and preparation time make the first-week arrangement feasible. A claim about the learners’ acquired ability needs evidence about their own later performance.
+
+### IS.Application:1.3 - Use A.3.1.MI to separate what happened from what is claimed
+
+Suppose the team restores access and conducts the rehearsal. An analyst later detects a consequential change and reports it to the technical lead, who withholds the affected release recommendation pending clarification. In another case, the historical edition is unavailable and the comparison cannot start. One learner completes a contrast after the helper identifies the decisive passage.
+
+Use A.3.1.MI to interpret the three observations under the stated conditions.
+
+| What was established or attempted | Later observation | Supported continuation |
+| --- | --- | --- |
+| Source access and a route for a consequential challenge | One supported check reached the technical lead and changed that case’s continuation. | The route worked in this case. To rely on it for other packages, establish that their source and receiving conditions are covered. |
+| Local instructions that require two recoverable editions | The historical edition was unavailable in one case. | Report the limit on this comparison. If the comparison is still needed, establish whether the edition or a suitable alternative can be obtained from the source or subject practice. The learner had no opportunity to perform this comparison. |
+| Rehearsal intended to develop comparison | The helper supplied the decisive recognition in one contrast. | Report the learner’s performance with that help. To assess independent recognition, use evidence from an attempt in which the learner made that judgement. If development is still needed, continue or revise the HCD arrangement. |
+
+Establish access from the repaired route, rehearsal from the work performed, later use from the analyst’s report and the lead’s response, and capability from the learner’s relevant performance. The comparison Method can remain suitable while local access or help changes. If the question is what caused an improvement, use A.3.1.MI:4.5 to distinguish explanations and assess which an attainable inquiry could resolve.
+
+If the historical edition cannot be recovered, a Method that requires it may be unsuitable for this source family. If further comparison is needed, seek a suitable variant or an authorized change of use when either is feasible. If neither is available, state which comparison remains open and retain the findings that have independent support.
+
+### IS.Application:1.4 - Continue the practice without preserving every temporary service
+
+Suppose the temporary specialist is due to leave after further qualified use. The team uses IS.5 to establish that unusual cases still require specialist recovery and interpretation of sources. As in IS.5:5.1, it secures a successor’s contribution and verifies that the receiving team can obtain it. The two learners continue their own development. When a source is missing on a nonurgent case, the technical lead can exercise the agreed hold. To promise urgent interpretation to two teams, the coordinator must show how each can obtain and use it by its own deadline if requests coincide. If the same conclusion serves both, confirm its applicability to both. If each commissioned a new examination, allocate time to each. A single settled case can close its own transfer.
+
+The coordinator can arrange the transition and later organize ordinary programmes or service. Identify what that person actually did, the project or service role in which they did it, and whether the people and means available can cover the combination of commitments at the times each falls due.
+
+**Try this with a local commission first.** Take an actual request to decide whether to keep, change or stop the support for a practice. Use the request and the work records available to the person who must decide. Give that person your recommendation and enough grounds to act on it. Make your first attempt before consulting the worked comparison below. If you are to design the enquiry yourself, start with the recipient's decision while the method of assessment is still open. What differences in how the work was done could change the action that person takes? Use the work itself to choose who or what to follow, how far back to look and which observations would distinguish those alternatives. A division, a job and a dated obligation can have different histories. If every history still possible supports the same action, explain why the recipient can decide now. If the distinction matters and a useful check is available in time, propose it. When reviewing the attempt, credit the choices you made with the help available. If a supplied form already chose the unit, interval and evidence, its correct use can finish that order. For a separate assignment to design an enquiry, use a commission that leaves those choices to you.
+
+**A comparison to use after the attempt.** Six design offices were eligible in October and November. Each had release work on which to compare the old and new editions. In October, North documented a comparison in one release. East, South and West confirmed that they had made none. Hill and Port sent no return. In November, Hill and Port each documented a comparison. East, South and West again confirmed none. North sent no return. Each submitted return covers that office's work for the month. The director can retain the support desk if at least two offices used the comparison in November. She has also been asked whether any office began because another showed it how. Hill used Port's form. Its analyst's signed work notes show that the comparison rule came from Hill's earlier instruction. One recipient used Hill's alert at 16:00 for a decision due at 17:00. A second recipient had commissioned the same alert for a decision that closed at 15:00. This recipient first received it at 16:00.
+
+The director can retain the desk under the stated condition. Two or three offices used the comparison in November. North's missing return prevents an exact count. North, Hill and Port could have used the method in both months. The records leave open whether Hill or Port began using it in November and what prompted that decision. Hill received Port's form and used a rule already set out in Hill's instruction. An office can learn a procedure from a colleague, or a colleague's demonstration can prompt it to use a procedure it knew already. To establish transfer of the rule, trace a specific operation from the source into the recipient's work. For a claim about a first use, specify how far back it reaches. A November use after a documented October gap can be a return to a practice last used in September. To establish first use since the office opened, the grounds must exclude any earlier use in that history. A meeting record can establish the reason the office gave for starting. A claim that the office would have acted differently without the demonstration requires grounds for that causal comparison. The first recipient used the alert in time. This delivery missed the second recipient's deadline. Both judgements can stand while the effect of keeping the desk on future releases remains open. If the original commission only asks about keeping the desk under the two-office condition, the two November records of use suffice.
+
+If a later question exceeds the comparison Method’s scope, determine what would answer it. It may require research or development of a new subject Method. When the existing result still meets the need, continue ordinary provision if that service is wanted.
+
+## IS.Application:End
+
+# Implementation Facilitation Principles Framework Sources and Edition Notes
+
+## IS.Sources:1 - Keep source contribution and evidence reach visible
+
+The [Implementation Support Practitioner Competencies](https://implementationpractice.org/resources/implementation-support-practitioner-competencies/) resource page gives access to the [Practice Guide to Supporting Implementation](https://cippro.wpengine.com/wp-content/uploads/2022/10/ISP-Practice-Guide-v1-10.27.22.pdf), dated December 2020. Its account of helping informs IS.1–3 and IS.5. When using these contributions outside human services, assess their relevance to the intended practice and conditions.
+
+A.3.1.MI:11 identifies sources on implementation, adaptation, process evaluation and causal comparison. The Methods that draw on them state the questions they contribute and the limits of transfer. To assess a local strategy, use grounds for its feasibility in that organization and, when claiming an effect, for the causal relationship under the conditions in question.
+
+Harbor Design, the translator and the independent repairers are constructed cases. Use their assumptions to work through the operations and comparisons. For a report about real practice, identify the work and evidence that support the requested claim under its conditions. For example, a record may establish that help was supplied. Establish a local outcome or a causal effect from evidence relevant to that further claim.
+
+## IS.Sources:2 - Follow the current source questions
+
+IS.6–IS.8 develop three aspects of implementation support. Their SoTA sections identify the contributions of i-PARIHS (2016) and the ISP account (2020), and later work on facilitation planning, competencies, working relationships and the organization of support. Use each source within its studied scope. For a claim about effectiveness in another setting, assess the evidence for that use.
+
+Use the [Architectural Reference](#implementation-facilitation-principles-framework-architectural-reference) to connect a question about support with the Method or source that can answer it.
+
+Use the [supplier-availability account](#isreference11---supplier-availability-and-independent-changes) to identify which conclusions depend on an unavailable or changed source and which remain supported.
+
+## IS.Sources:End
+
+# Edition and use
+
+## IS.Edition:1 - Edition and citation
+
+**Implementation Facilitation — edition of 22 November 2026.** Framework reference code: `IS`. This revision builds on the edition of 21 November 2026.
+
+This edition includes seven Methods, a Readme, an Architectural Reference, the Harbor Design application and an account of the sources and related frameworks. Use it when helping a recipient establish, restore, adapt or continue a practice under its working conditions. A practitioner introducing a Method independently can use A.3.1.MI. When the undertaking calls for a result supplied by a service, use a qualified service that can deliver it. When it calls for the recipient to learn an operation, establish what the recipient can do under the promised conditions.
+
+Use the framework code IS and a pattern number to cite a Method, for example IS.2. Cite Implementation Facilitation, the edition and, when the wording matters, the particular revision.
+
+Five sections keep their identifiers under revised titles. Use [IS.1:4.4](https://fpf.tools/IS.1:4.4), [IS.2:4.1](https://fpf.tools/IS.2:4.1), [IS.5:4.3](https://fpf.tools/IS.5:4.3), [IS.6:4.1](https://fpf.tools/IS.6:4.1), [IS.7:4.1](https://fpf.tools/IS.7:4.1) for the current wording. The [21 November edition](https://github.com/ailev/FPF/blob/be3c008f1b4e86b522eaa02ed2718a45e40341b3/DPFs/IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md) retains the earlier headings and their bookmarks.
+
+## IS.Edition:2 - Product-series rule
+
+The **Implementation Facilitation Principles Framework** product series covers editions for those who help recipients make evidence-informed changes usable or develop the capacity to conduct later changes. Admission to the series requires an effective constitution and an admission decision. This edition belongs to the continuing IS series.
+
+Select editions that connect agreement about the help, diagnosis of the difficulty, provision and adaptation of help, interpretation of later use through the Core introduction Method, and continuation or ending of support. They must also cover how knowledge from other parties can affect a change, how facilitation fits its participants and context, and how recipients can learn to facilitate later changes. For admission, establish that the complete edition can be used independently and that its source limits and required suppliers have been qualified. Distinguish the recipient’s practice, the help and its provision. Preserve direct use of adequate services, support across independent participants and A.3.1.MI’s use by an independent implementer. Use the responsible practices for new subject knowledge, development of the whole, organization design and human learning.
+
+Later editions may refine, add, split or redistribute Methods while preserving the support practice, independent bounded use and the limits of each source and supplier. To admit an edition, establish its relation to the source edition (`EpistemeEditionRelation`), its conformance to these rules and the effective admission decision. Apply the same rule to forks, translations and other derivatives. Changing the governed practice or these identity conditions requires another series. A change of title, publication home, Suite membership or maintenance arrangement alone preserves that identity.
+
+When a necessary use is lost, source grounds fail or a required contribution no longer reaches its recipient, review the affected qualification and decide whether to repair the offering, correct the admission claim or retire it. During the life of the series an admitted edition remains a historical member, including after it is superseded, withdrawn or becomes unavailable. Explicit retirement ends the series and current membership, while its history remains. A later active series requires a new constitution. Establish any ongoing maintenance, responsible party, future edition or continued availability from evidence for that claim.
+
+## IS.Edition:3 - Attribution and use
+
+Original framework content: Anatoly Levenchuk, with AI-assisted development and review. Original content is offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party contributions retain their own terms and the qualifications stated at their source returns. Preserve applicable attribution and source boundaries when copying or adapting this publication.
+
+## IS.Edition:End
+
+
+# SOURCE_FILE: DPFs/Management DPF Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md
+---
+# Community Management Principles Framework
+
+**DocID:** `CB` within **FPF Library**.
+
+Edition: [Community Management — Participation and practice-support edition](#edition-and-use), 12 October 2026.
+
+# Table of Contents
+
+CB is this framework's reference code; its numeric local locators give CB.1–CB.16. The § column gives publication position. Choose a starting point by the contribution you need. Dependencies name contributions needed under the conditions stated in the bodies.
+
+| Unit | Reader use |
+| --- | --- |
+| [Community Management Readme](#community-management-readme) | Select a practical first entry. |
+| [Community Management Principles Framework Architectural Reference](#community-management-principles-framework-architectural-reference) | Understand and combine the methods. |
+| [CB.Reference:1](#cbreference1---useful-participation-and-its-wider-contributions) | Useful participation and its wider contributions |
+| [CB.Reference:2](#cbreference2---what-makes-the-choice-difficult) | What makes the choice difficult |
+| [CB.Reference:3](#cbreference3---connect-the-methods-through-the-contribution-needed-next) | Connect the methods through the contribution needed next |
+| [CB.Reference:4](#cbreference4---two-ways-to-carry-a-practice-and-why-the-distinction-matters) | Two ways to carry a practice, and why the distinction matters |
+| [CB.Reference:5](#cbreference5---the-work-being-performed-and-the-support-it-needs) | The work being performed, and the support it needs |
+| [CB.Reference:6](#cbreference6---recognise-the-problem-then-establish-the-result) | Recognise the problem, then establish the result |
+| [CB.Reference:7](#cbreference7---what-this-publication-preserves-and-where-to-return) | What this publication preserves and where to return |
+| [CB.Reference:8](#cbreference8---actual-supplier-returns) | Actual supplier returns |
+| [CB.Reference:9](#cbreference9---renew-the-affected-contribution) | Renew the affected contribution |
+| [CB.Sources:1](#cbsources1---source-use-and-limits) | Source use and limits |
+
+## Part A - Choose the contribution and make entry possible
+
+| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
+| :--- | :--- | :--- | :--- | :--- |
+| 1 | [CB.1 - Choose a Useful Cultural or Community Contribution](#cb1---choose-a-useful-cultural-or-community-contribution) | Stable | Who needs what? Community, resource, learning or service? | STR.5; C.36; learning provision when selected |
+| 2 | [CB.2 - Arrange the First Useful Exchanges](#cb2---arrange-the-first-useful-exchanges) | Stable | Joined, but no useful exchange; unanswered request | CB.1 when the offer remains uncertain |
+| 3 | [CB.3 - Make Entry and Changes of Participation Workable](#cb3---make-entry-and-changes-of-participation-workable) | Stable | First action; newcomer entry; return, reduce or leave | The actual participation opportunity and its support |
+
+## Part B - Make shared participation useful
+
+| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
+| :--- | :--- | :--- | :--- | :--- |
+| 4 | [CB.4 - Design a Space and Shared Activity for Its Purpose](#cb4---design-a-space-and-shared-activity-for-its-purpose) | Stable | Meeting, platform or shared space; activity and next use | The intended contribution; professional inputs when needed |
+| 5 | [CB.5 - Obtain and Return Useful Contributions from Participants](#cb5---obtain-and-return-useful-contributions-from-participants) | Stable | Case clinic, demonstration, joint work, project review | Prepared work and capable contributors; domain methods |
+| 6 | [CB.6 - Recognise a Contribution and Choose a Meaningful Response](#cb6---recognise-a-contribution-and-choose-a-meaningful-response) | Stable | Thanks, recognition, unwanted award; meaningful response | A contribution and what is known of its use |
+| 7 | [CB.7 - Prepare and Sustain Distributed Organising](#cb7---prepare-and-sustain-distributed-organising) | Stable | Founder overload; prepare hosts; shared attention; absence and backup | Willing performers, access and preparation |
+| 8 | [CB.8 - Make Participation Rules Usable and Resolve Incidents](#cb8---make-participation-rules-usable-and-resolve-incidents) | Stable | Rules, incident, reporting, correction and appeal | Actual authority; CB.13 when mandate is missing |
+
+## Part C - Provide, sustain and govern the arrangement
+
+| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
+| :--- | :--- | :--- | :--- | :--- |
+| 9 | [CB.9 - Provide for Community Work and Agree Its Terms](#cb9---provide-for-community-work-and-agree-its-terms) | Stable | Who does the work? Time, money, access and voluntary terms | OPS/MA for capacity or cost; the chosen promise |
+| 10 | [CB.10 - Understand the Value of Participation and Cultural Work](#cb10---understand-the-value-of-participation-and-cultural-work) | Stable | What value occurred? Stories, observations, failure and burden | Particular uses; C.28/RMP for stronger causal inquiry |
+| 11 | [CB.11 - Continue, Change, Transfer or End a Community Arrangement](#cb11---continue-change-transfer-or-end-a-community-arrangement) | Stable | Continue, reduce, transfer, split, pause or end | Receiving work, provision and a valid decision |
+| 12 | [CB.12 - Support a Useful Repeated Action of Participation](#cb12---support-a-useful-repeated-action-of-participation) | Stable | Useful repeat action; occasion, friction and return | A wanted action; HCD when capability is missing |
+| 13 | [CB.13 - Establish a Workable Mandate for Shared Decisions](#cb13---establish-a-workable-mandate-for-shared-decisions) | Stable | Who may decide? Common mandate, delegation and challenge | The affected people, common subject and permissions |
+
+## Part D - Develop practice and connect its contributions
+
+| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
+| :--- | :--- | :--- | :--- | :--- |
+| 14 | [CB.14 - Develop and Maintain a Shared Repertoire of Practice](#cb14---develop-and-maintain-a-shared-repertoire-of-practice) | Stable | Shared repertoire; documentation, benchmarking and renewal | Core Method-development patterns and RMP when the work requires method development |
+| 15 | [CB.15 - Connect Practices through a Useful Joint Contribution](#cb15---connect-practices-through-a-useful-joint-contribution) | Stable | Cross-community work; visits, translation and received use | Relevant practitioners, access and receiving conditions |
+| 16 | [CB.16 - Form and Carry a Collective Voice into a Decision](#cb16---form-and-carry-a-collective-voice-into-a-decision) | Stable | Joint response; collective voice, dissent and representation | CB.13 for mandate; the receiving decision |
+
+## Reference units
+
+| Unit | Reader use |
+| --- | --- |
+| [CB.Application - Applications](#applications) | Follow professional, voluntary, independent and customer uses. |
+| [Community Management Principles Framework Sources and Edition Notes](#community-management-principles-framework-sources-and-edition-notes) | Recover source limits, external contributions and changed-use returns. |
+| [CB.Edition - Edition and use](#edition-and-use) | Identify and cite this edition; find licensing terms. |
+
+# Community Management Readme
+
 ## Practical entries
 
 Use this framework when people need useful participation, relationships or joint contributions: help one another, take part in a valued activity, keep shared work feasible, or make their experience useful elsewhere. A community organiser, participant, practitioner, sponsor or assisting agent can enter at the difficulty already present. When the proposed community is meant to support a wider cultural purpose, CB.1 also helps decide whether that purpose needs a community contribution at all.
@@ -2335,7 +2632,7 @@ A walking group exists partly for companionship. Members describe feeling welcom
 
 #### CB.10:5.5 - Sufficient evidence for an ordinary decision
 
-A host needs a room for the next meeting. Confirmed attendance and the venue's capacity answer the booking question. The host uses them without starting a value investigation. If attendance remains high while people report that the meeting is unhelpful, that different decision reopens this pattern.
+To decide whether an available room seats the confirmed participants, the host can compare the headcount with the room’s capacity. If attendance remains high while people report that the meeting is unhelpful, ask what they wanted from it and what they obtained.
 
 ### CB.10:6 - Bias-Annotation
 
@@ -3579,7 +3876,7 @@ The first route account remains useful even if the larger project is deferred.
 
 #### CB.15:5.4 - An answer can finish the connection
 
-An organiser asks a neighbouring club how to make its registration instructions clearer. The club supplies a permitted example and explains the relevant choice. The organiser adapts it and returns the useful result. The small connection has met its purpose and ends there.
+In the archive visit in CB.15:5.2, one visitor needed the date in their own accession register. Once the visitor has that date and the hosts have received the agreed account of the visit, the groups can close the exchange. They can decide separately whether another collection needs help with its register.
 
 ### CB.15:6 - Bias-Annotation
 
@@ -4585,7 +4882,7 @@ Roll the forecast forward using actual receipts and payments. Explain material d
 
 ### FIN.2:5 - Archetypal Grounding
 
-A constructed order brings 1,200 on day 28 and requires payments of 440 on day 0 and 100 on day 7. The otherwise unchanged whole-business baseline has cash of 500 at each relevant date after all other flows. The operating account already establishes a favorable incremental contribution of 660 and feasible capacity.
+The operating account says that this order is worthwhile. Can the company make each payment when it falls due? Follow usable cash through the payment dates, starting with what the rest of the business leaves available. The constructed order brings 1,200 on day 28 and requires payments of 440 on day 0 and 100 on day 7. The otherwise unchanged whole-business baseline has cash of 500 at each relevant date after all other flows. The operating account already establishes a favorable incremental contribution of 660 and feasible capacity.
 
 | Event | Cash without financing |
 | --- | ---: |
@@ -4604,7 +4901,7 @@ While preparing this case's payment plan, an analyst solves d − 3 = 40, where 
 
 Raise the required reserve from zero to 10: the same funding operation now requires d − 3 = 50, giving 53. Correctly repeating the old equation would no longer perform the needed sizing. Conversely, someone who can subtract amounts but cannot translate a withheld fee into net proceeds lacks a constituent operation needed for this plan. They can obtain an explanation and practise that operation, or obtain a qualified calculation whose conditions they can use. More repetitions of an unexplained spreadsheet formula do not supply the missing connection.
 
-Solving for the draw and preparing the liquidity plan describe the analyst's work at different levels. When costing this work, count the time spent on the calculation once. The lender's transfer is a different occurrence whose availability the plan relies on. Sending the completed account to a decision maker is a subsequent use.
+In preparing this liquidity plan, the analyst performed the sizing calculation as part of that work. Its time counts once in the preparation cost. The plan relies on the lender being able to transfer the funds. A dated promise to pay can support that planning premise. The bank’s record of the completed transfer, identifying this payment, can establish that it occurred. Delivery of the account gives the decision maker access to the figures. To establish that they informed the financing choice, examine what the decision maker relied on.
 
 
 
@@ -5462,7 +5759,7 @@ Return the interest, value or range, significant assumptions and condition that 
 
 ### FIN.7:5 - Archetypal Grounding
 
-Suppose two years of FCFF are 10 each, the matching WACC is 10%, and continuing year-3 FCFF is sustainably 10 with zero growth. Terminal value at year 2 is 100. Operating enterprise value is 10/1.1 + (10+100)/1.1² = 100. If debt with a market value of 30 remains outstanding in the acquired company and the company includes excess cash of 10 that is freely transferable after closing, with no other claim adjustment, standalone equity value is 80. FIN.9 compares that interest's value with the price. A price of 100 for the equity is not made reasonable by calling the operating business worth 100.
+A buyer is pricing the equity. First value the operations from the cash available to all capital providers, then identify the claims and freely available assets that come with the shares. Suppose two years of FCFF are 10 each, the matching WACC is 10%, and continuing year-3 FCFF is sustainably 10 with zero growth. Terminal value at year 2 is 100. Operating enterprise value is 10/1.1 + (10+100)/1.1² = 100. If debt with a market value of 30 remains outstanding in the acquired company and the company includes excess cash of 10 that is freely transferable after closing, with no other claim adjustment, standalone equity value is 80. FIN.9 compares that interest's value with the price. A price of 100 for the equity is not made reasonable by calling the operating business worth 100.
 
 Now suppose a separately supported continuing forecast reaches year-3 after-tax operating profit 12. With a qualified supplied new-capital return of 15%, growth of 3% and stable existing productivity, reinvestment is 3%/15% = 20% of profit, or 2.4 in year 3; FCFF is 9.6. At terminal WACC 10%, year-2 continuing value is 9.6/(0.10−0.03) = 137.14. Retaining explicit-year FCFF of 10 and 10 and the 10% intervening return gives enterprise value 130.70 and equity value 110.70 with the same claims.
 
@@ -5641,7 +5938,7 @@ The practical conclusion can be to pay for flexibility, commit now, choose a che
 
 ### FIN.8:5 - Archetypal Grounding
 
-A constructed European call has exercise price 100. Its tradable underlying is worth 100 now and can be worth 120 or 80 in one period, with no interim payout. Risk-free growth is 1.05; the stated idealized model permits replication without transaction frictions. Payoffs are 20 and zero. The risk-neutral up weight is (1.05−0.8)/(1.2−0.8) = 0.625, so option value is 0.625×20/1.05 = 11.90. The weight is a pricing device under these assumptions, not a forecast that the up state occurs with probability 62.5%. To see the replication, buy 0.5 units of the underlying and borrow 40/1.05 = 38.10. The initial outlay is 50 − 38.10 = 11.90; at expiry the position pays 60 − 40 = 20 or 40 − 40 = 0. If those trades or terms are unavailable, this particular replication no longer establishes a price.
+What present price follows if the trader can reproduce the option’s two possible payments using the underlying and borrowing? A constructed European call has exercise price 100. Its tradable underlying is worth 100 now and can be worth 120 or 80 in one period, with no interim payout. Risk-free growth is 1.05; the stated idealized model permits replication without transaction frictions. Payoffs are 20 and zero. The two option payments differ by 20; one unit of the underlying differs by 120 − 80 = 40 between states. Buy 20/40 = 0.5 units. This pays 60 or 40, which is 40 too much in either state. Borrow 40/1.05 = 38.10 now and repay 40 at expiry. The replicating position pays 20 or zero and costs 50 − 38.10 = 11.90 today. The same price can be written using the risk-neutral up weight (1.05−0.8)/(1.2−0.8) = 0.625: option value is 0.625×20/1.05 = 11.90. No frequency of up states was needed. If those trades or terms are unavailable, this particular replication no longer establishes a price.
 
 For a different, nontraded expansion, suppose the decision date has two stated scenarios: an expansion costing 60 then produces value 90 in the favorable case and 40 in the adverse case. Exercising would net 30 in the favorable case and −20 in the adverse case. If the corporation can observe the state before choosing at that date, it can exercise in the favourable state and decline for zero in the adverse state. If the state becomes known later, the decision has to use the information available before exercise. A price today additionally needs the cost of preserving the choice and justified timing and risk grounds; the two scenario numbers alone do not establish it.
 
@@ -11050,7 +11347,7 @@ If the director hears the amendment but cannot interpret a material assumption, 
 
 ### CGOV.16:6 - Bias-Annotation
 
-An organizational hierarchy can suggest that reporting lines are levels of method composition. They are different relations. This pattern follows performed actions and their organizing conditions; it does not infer a Method vertical from seniority.
+An organizational hierarchy can suggest that a reporting line establishes which Method includes another. They are different relations. This pattern follows performed actions and their organizing conditions; it does not infer a Method vertical from seniority.
 
 The worked examples emphasize decisions because their participation and counting conditions reveal the connection clearly. Disclosure, control and the exercise of shareholder rights can raise the same kind of question, but identify which operations perform parts of the disclosure, control or exercise of the right in question.
 
@@ -11081,7 +11378,7 @@ The method adds explanation where isolated task descriptions fail. Its scope can
 
 ### CGOV.16:10 - Architectural Rationale
 
-The same work can enact methods at several levels of composition. Its constituent actions receive conditions from their encompassing use and make that use performable. Treating this only as a sequence of outputs misses what is being done through what at the chosen moment.
+The same work can enact Methods at several composition scales. Its constituent actions receive conditions from their encompassing use and make that use performable. Treating this only as a sequence of outputs misses what is being done through what at the chosen moment.
 
 Corporate rights, participation rules and conditions for an institutional act to take effect constrain the constituent/encompassing relation. Recovering that relation helps authorized participants perform or correct the corporate act.
 
@@ -12464,7 +12761,7 @@ A second qualified team receives the method, tooling, permitted examples and a s
 
 Now suppose the second team cannot distinguish a semantic error from a formatting error. When an authoritative and accessible code list determines the meaning, a qualified script can make that distinction during delivery. Where the same code still has two possible meanings, obtain the missing context or arrange timely expert help. If the customer commissioned the operator’s own judgement, establish what the operator can decide with the support offered.
 
-In a public literacy programme, repeatable delivery may require prepared facilitators, accessible devices, examples that participants can use and ongoing help. A shared slide deck alone is not the service.
+In a public literacy programme, ask what the second branch must be able to deliver. Suppose each participant is to read an unfamiliar notice aloud and receive individual feedback from a facilitator. Both branches have permission to use the same set of notices. Sending the slides supplies the reading material at both sites. Who will hear each participant and respond? One qualified facilitator can cover both groups if they meet at different times, the facilitator can hear them from both sites, and the sessions leave enough time for everyone. The same staffing cannot serve two simultaneous groups that each need the facilitator’s undivided attention for the whole session. Change the schedule or arrange another qualified facilitator before promising both sessions.
 
 ### CUST.6:6 - Bias-Annotation
 
@@ -14449,7 +14746,7 @@ The pattern's subject is the arrangement that performs asset management. Keeping
 
 For a recurring failure to produce a usable asset decision, identify the failed contribution, compare a bounded correction with retention and larger arrangement changes, and include their continuing burden. For operational adjustment within existing responsibilities, use the coordination in [OPS.11](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#ops11---coordinate-interacting-operating-structures) and the OPS.11.1 operating model. When the difficulty requires organizational realization, adapt the complete contribution and exception test in [OCE.9](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) (§§4.1–4.6) to the asset-appraisal work.
 
-An organization-wide maturity assessment can help when the weakness is not yet localized. GFMAM's Landscape, third edition (2024), pp.9–10, describes that broader assessment. It can reveal weaknesses outside the observed appraisal flow. For the known identifier mismatch, however, broader coverage does not resolve the mismatch or demonstrate that the repaired flow works. Test the correction in the appraisal flow to find out whether it repairs this failure.
+When the source of repeated failures is unclear, follow the affected decisions across teams. A broader assessment can reveal a missing responsibility or shared information problem beyond the first appraisal. If an agreement requires an asset-management maturity assessment, apply the named scheme to the organization and activities it covers and report its result on those terms. For the known identifier mismatch, test whether the corrected records now match in the appraisal flow. That answers the service question even if the organization's assessed class stays the same. GFMAM describes the scope of its assessment and the tailoring of its guidance. [GFMAM, *The Asset Management Landscape*, third edition (2024), pp. 9–10](https://gfmam.org/sites/default/files/2024-06/GFMAM_AM_Landscape_v3.0_English_2024.pdf#page=9)
 
 [OCE.9](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) supplies the realization operations and their result limits; the constructed office comparison estimates the work under its stated assumptions. If the recipient needs to know whether matching has improved, examine subsequent appraisals. The GFMAM assessment is retained for the wider question. Reopen this choice if failures extend beyond the selected flow, the correction leaves the problem unexplained, or a wider assessment reveals a common cause that changes the proposed arrangement.
 
@@ -19025,6 +19322,8 @@ Supply the required monetary basis to the receiving operating or financial metho
 
 #### MA.4:5.1 - One period with zero opening balances
 
+Follow one period’s production, sales and payments to see how operating work, reported profit and cash flows can give three different amounts for the same business.
+
 A constructed service-manufacturing account starts with zero inventory, receivables and payables and includes only the transactions described below. During the period it produces 100 units, spending 200 on materials and 300 on production-resource supply. All 500 is paid in the period. It sells 60 units at 10, recognizes revenue of 600 under the supplied policy and receives 400; the remaining 200 is receivable.
 
 Under the example's supplied full-production-cost policy, eligible cost is 500, or 5 per unit. Cost of the 60 units sold is 300, closing inventory is 200 and the reported result is **600 − 300 = 300**. The cash movement is **400 − 500 = −100**.
@@ -19207,7 +19506,7 @@ A target gap can initiate design work through MA.10. Preserve the outlook under 
 
 At the information cutoff, sixty booked units are due next month and are expected to remain due. In three comparable earlier months, customers requested another 35, 40 and 45 units for delivery in the respective month after the same cutoff. These requests came in addition to each month’s booked work. The historical units were delivered. Here the first question concerns the volume customers will request for next month.
 
-Assume unchanged demand conditions and no relevant trend or seasonality for this example. The average residual of (35 + 40 + 45) / 3 = **40** is a simple benchmark, so sixty booked plus forty further units gives **100 units requested for delivery**. A forecast already covering all such requests includes the sixty. These three observations illustrate the construction; they do not establish a calibrated distribution.
+Assume unchanged demand conditions and no relevant trend or seasonality for this example. Use the mean of the three earlier residuals, (35 + 40 + 45) / 3 = **40**, as the estimate for requests still to come. Added to the sixty booked units, it gives a **benchmark forecast of 100 units requested for delivery** next month. A forecast already covering all such requests includes the sixty. These three observations illustrate the construction; they do not establish a calibrated distribution.
 
 The account also considers two separate conditions. A channel interruption would remove twenty of the forty residual units, while a proposed campaign could bring twenty additional units beyond the benchmark. Neither changes the sixty booked units under the supplied premises. The interruption branch gives **80 units requested** and the campaign branch **120**. The campaign effect is additional to the normal residual population. These are alternative planning scenarios, not probabilities or effects to add simultaneously. In practice, obtain the channel and campaign evidence that makes their effects plausible. If the stable-demand premise fails and no replacement estimate is supported, retain conditional scenarios or obtain a better forecast.
 
@@ -20396,7 +20695,7 @@ The immediate entry may be a decision to obtain a calculation service, change an
 
 Use that receiving basis to work backward to the contribution needed now, and test the proposed local result forward into the next receiving work. A calculation can support a design decision; that decision can determine a construction whose qualified functioning permits the intended use. A financial operation can release a payment that makes a necessary supplier contribution available. Follow the requirements backward as well: what must the next participant receive, in which form, with which grounds, under what conditions and when? Use STM and STR.8 to expose a missing connection rather than assume that all activities in the same company contribute equally.
 
-Preserve the actual relations. A part goes into a product; an instrument is used to obtain or test it; knowledge informs a decision; practice can develop a person's ability; an organizational arrangement makes contributions obtainable together. If a diagram uses arrows for these relations, show which relation each arrow represents. Include branching dependencies, shared capacity and timing where they affect the decision. A useful test result may still leave acceptance impossible if the authorized specialist is unavailable.
+In the instrument case in Engineering.Reference:6.1, the maker specifies two modules as subsystems of the intended instrument. To establish which modules form part of the built instrument, identify the installed configuration. The specialist uses the laboratory rig to test their joint interface. If the rig remains available and suitable for the next configuration, the laboratory can use it again. A finding can inform the acceptance decision, practice can develop the specialist’s ability and an organizational arrangement can make these contributions available together. If a diagram uses arrows for these relations, show which relation each arrow represents. Include branching dependencies, shared capacity and timing where they affect the decision. If the next acceptance requires a specialist's decision, reserve the specialist's time as well as the test rig.
 
 Compare complete feasible ways of obtaining the needed contribution. An engineering bottleneck can be addressed by changing the product, obtaining a specialist service, changing equipment, preparing people or revising the proposed undertaking. MA.10 connects these choices to the economic requirement; OCE.7 preserves the distinction between product and organization changes. Compare the work each option requires, its actual resource demands and payment conditions, the consequences for receiving use and the obligations it displaces. Include retaining a sufficient present arrangement. An inexpensive local improvement that leaves the consequential constraint unchanged can be worse than an apparently indirect financial or organizational action that removes it.
 
@@ -22866,318 +23165,4 @@ In a constructed software-service arrangement, a reseller explains and sells a s
 
 The parties connect the reseller's accurate offer and acquisition work to the provider's activation result, the administrator's permission and named first-use support. They compare a conditional order with a later activation window and a supported preparation service. The customer chooses the conditional order; its confirmation states what remains to be obtained and what happens if it cannot be supplied.
 
-Repeated failed activations return evidence to MKT.2/4/11: change the prerequisites, preparation or arrangement that is failing. More paid orders would increase unresolved obligations. If activation is supplied but people still cannot perform their work, investigate the different use or capability question through MKT.6 and its competent suppliers.
-
-### MKT.11:6 - Bias-Annotation
-
-People can interpret willingness as capacity and the presence of an owner as evidence that the work is enabled. Marketing may also favour the broadest promise while Operations favours the easiest local service. Compare each position with the customer's receiving result and the full burden of the arrangement. Preserve a qualified refusal from a provider instead of translating it into a communication problem.
-
-### MKT.11:7 - Conformance Checklist
-
-- Do the terms, recipients and material implications of the promise follow from the intended use? For a claim about an actual use, what establishes the work and its outcome?
-- For a design, can the required contributions be obtained on the proposed terms? For a promise ready to make, are they effective where the customer will rely on them?
-- Capability, assignment, access, authority, timing and actual performance are distinguished where they affect the work.
-- Handover and simultaneous-demand conflicts are resolved or returned as explicit limits.
-- Has the person charged with designing, authorising or operating the arrangement supplied the result of that commission? For a claim about what changed in use, trace the change to the affected customer activity.
-- Where intermediaries participate, their exchanges and contributions support the final acquisition and use; observations retain the events and parties they concern.
-- Does the design give the customer a workable response to failure? For accepted orders, are the response and remaining obligations supported by those who owe them?
-- Dependent expressions and future starts change when the supported promise changes.
-
-### MKT.11:8 - Common Anti-Patterns and How to Avoid Them
-
-| Misuse | Repair |
-| --- | --- |
-| Name an owner and assume they can deliver. | Obtain the specific assignment, capability, access and resources the work requires. |
-| Add several locally feasible promises without checking their combination. | Compare their shared demand and receiving conditions. |
-| Send customer feedback with no one able to act on it. | Connect the evidence to the responsible decision and enabling contribution. |
-| Count only visible delivery in a new-service trial. | Include preparation, learning, support, recovery and continuing work. |
-| Keep a public promise after its provider contribution fails. | Restore supply or revise the promise and handle affected commitments. |
-
-### MKT.11:9 - Consequences
-
-Customers can receive a more coherent contribution, and missing supply becomes a concrete repair or a smaller honest promise. Cross-team work and maintained dependencies cost effort; existing adequate arrangements should be reused. The method can expose that no feasible combination supports the proposed offer, which is a useful result before additional commitments are made.
-
-### MKT.11:10 - Architectural Rationale
-
-An offer can depend on several separately governed contributions. Marketing connects their results to the promise, while their responsible practices establish the capability, authority and performance. This division makes a missing contribution actionable and prevents an attractive description from being treated as implementation.
-
-Customer evidence becomes practically useful when it informs a decision to retain or change the work. The connection may require a local remedy or changes to ordinary resources and assignments.
-
-### MKT.11:11 - SoTA-Echoing
-
-For carrying experience knowledge into work, **adapt** the organisational-learning question in [Customer experience orientation, 2024](https://link.springer.com/article/10.1007/s11747-024-01031-y). Its nine-case managerial account connects insight with discretion, resources and organisational support; outcome effects remain propositions requiring further testing. Section 4.4 uses that account to select the scale of change the particular customer issue warrants.
-
-For the conditions that enable contributors to do the work, **adopt** OCE.6's establishment of effective assignments and its separate checks of effective access and the performer's required capability. OCE.11 coordinates change with continuing service, and OPS.6 supplies an executable continuation. These developed constructions resolve the gap left by naming responsible departments or circulating feedback. C.32.MWA.PP supplies a needed comparison of incompatible work arrangements. A current sufficient result is cheaper to reuse; reopen only dependencies defeated by a changed promise, provider, customer condition or burden.
-
-For distribution, the working question is how to construct an arrangement that makes the promised contribution obtainable in the customer's situation. **Adapt** the intermediary-contribution distinctions in [OpenStax, Principles of Marketing, §17.1](https://openstax.org/books/principles-marketing/pages/17-1-the-use-and-value-of-marketing-channels). A serious alternative is to choose among channels by buyer requirements, coverage, product conditions and profitability, as in [§17.3](https://openstax.org/books/principles-marketing/pages/17-3-factors-influencing-channel-choice), then select, support, motivate and evaluate the partners as in [§17.4](https://openstax.org/books/principles-marketing/pages/17-4-managing-the-distribution-channel). This approach can settle the decision when an existing route already specifies and supplies the required availability, exchanges, information and support. Reuse that route and check the changed condition; reconstructing it would add work without improving the answer.
-
-When those relations remain unsettled, select the end-use, exchange and provider construction in §4.2.1. **Adopt** SYSE.8's offering/provider alternatives and ECO.3/5's constructions of exchange between different plans and terms for consequential information or effort. Use §§4.2–4.3 to join the contributions in the design and establish the commitments on which an operating promise depends. The additional result is a supported connection from the customer's required use to each party's offering, acceptance, provision, information and continuation. Channel-choice factors guide the alternatives, but do not supply an unanswered stock commitment, activation condition or agreement about support. A comparison using those factors can remain sufficient by consuming an already obtained answer to these questions.
-
-Compare the ways of obtaining that answer for the same receiving use, demand, deadline and available contributors. The fuller construction adds inquiry, engineering and economic judgement, negotiation, coordination and testing of the receiving connections. Include the customer's preparation and waiting, each provider's transition and continuing work, exception handling and recovery. Accept this extra burden when an unresolved connection can change the feasible promise or selected arrangement; otherwise prefer the adequate existing route or its smallest repair. The deliberate trade-off is more preparation for an inspectable, supportable arrangement, not a claim of lower total effort in every case.
-
-The stock and activation cases in §§5.3–5.4 show what this choice changes: the urgent offer depends on actual reserved supply and separate upstream/downstream terms, while a subscription needs an authorised activation and first-use support beyond payment. These are constructed consequences of the chosen method. OpenStax supplies a substantive instructional comparator, not evidence of effectiveness in a particular market; a promise to a customer requires evidence that its providers can and will supply the stated contributions. Reopen the comparison when a provider loses a required contribution, information no longer reaches its user, a change of terms rewards a different action, or the combined burden defeats the promised timing or volume.
-
-### MKT.11:12 - Relations
-
-MKT.2/3/5/6/9 supply promises and receiving uses and consume the resulting supply limits. MKT.4 makes the supported transition feasible; MKT.7 handles relationship recovery or ending; MKT.8 locates consequential connections; MKT.12 supplies qualified customer evidence. MKT.10 evaluates a claimed intervention effect, MKT.13 tests repeatability, and MKT.14 coordinates common and individual work with selected organisations.
-
-SYSE constructs the offering and provider arrangement; C.32.MWA.PP compares how methods are related and whether their performance creates conflicts; OCE establishes assignments and workable change; HCD guides the development of human capability when needed, and the operating provider performs the service. Their results retain their own conditions when used in a marketing promise.
-
-### MKT.11:End
-
-
-## MKT.12 - Investigate a Customer or Market Question for a Decision
-
-> **Type:** Marketing Method pattern
-> **Status:** Stable
-
-### MKT.12:1 - Problem frame
-
-Use this pattern when a decision about a product, offer or customer depends on understanding how work is done, how a choice is made, how an offering is used or what someone experienced. Customers might praise a service but stop using it, or a team might still be looking for a difficulty worth addressing. Start with the question the recipient needs answered. If the question or the alternatives needed for a choice have yet to take shape, examine a customer episode through §4.2–§4.3.
-
-Give the recipient an answer with its limits or identify the question that remains open for their decision. That can come from existing information, ordinary information gathering, or a deliberately designed inquiry. A new survey is not the default result.
-
-The intended reader understands the product or service and can arrange a competent conversation, observation and basic analysis. A specialised sampling, measurement or causal claim needs the corresponding expertise. This pattern supplies the marketing question and the connections between inquiry and action; it does not confer interviewing skill or access to private material.
-
-Use an existing sufficient answer directly. Repair an already established service error through the responsible operating practice. If the decision concerns the effect caused by an intervention, qualify that causal question separately; a customer's account of an experience can inform it without answering it.
-
-### MKT.12:2 - Problem
-
-An organisation can collect abundant feedback without learning what its next decision requires. A buyer's stated preference may concern acquisition rather than use. A score after delivery may omit a difficulty that appears later. A striking interview may reveal a possible explanation while leaving its prevalence unknown. Combining these observations into one customer metric loses the question each can answer.
-
-Construct the inquiry from the receiving decision and the available customer material. When the decision is still poorly understood, examining an actual attempt can first reveal the relevant difficulty and alternatives. When those are established, work backward to the answer needed, then forward from obtainable observations to a warranted answer. Distinguish who performed the work, who or what supplied each observation, and what you infer from it. Attribute a personal account to the person who gave it.
-
-### MKT.12:3 - Forces
-
-| Tension | Consequence for the inquiry |
-| --- | --- |
-| A decision needs an answer soon; the full situation may be extensive. | Seek the smallest answer that can distinguish the live actions or settle what the recipient can claim, and state what it leaves unresolved. |
-| People can describe their situations; memory, incentives and question wording affect their reports. | Keep an attributed report separate from an observed event and an inferred explanation. |
-| Common measures permit comparison; unlike meanings make the comparison misleading. | Establish a comparable activity, role, period and interpretation before aggregating. |
-| Broad coverage costs attention and access. | Include a contrasting or missing case when it can change the conclusion, rather than collecting everything available. |
-| The investigator may supply evidence for someone else’s decision or claim. | Identify the recipient and what they need to decide or substantiate. |
-
-### MKT.12:4 - Solution
-
-#### MKT.12:4.1 - Define the receiving question and try the existing answer
-
-Identify who needs an answer, for what use and by when. If the question itself is unclear, or the recipient needs to choose among alternatives that have yet to emerge, examine an accessible episode through §§4.2–4.3 or the matching observation route. Recover the intended result, the operations and conditions, and a relevant contrast. This can reveal a difficulty or an option. Limit this exploratory work to the material available, its likely contribution and the burden of participation. Use what it establishes to refine the question.
-
-For a choice among alternatives, identify which are still feasible and what would distinguish them. For a claim, identify what the recipient needs to establish. A team might have to choose between an easier acquisition route and a change to the service. It might instead need to establish whether the service reduced reporting time, even if it will continue the service either way. Use the available evidence first. Revise the question or stop collecting when no attainable answer could change the action or what the recipient can justifiably say.
-
-Inspect available service records, previous inquiries, current customer accounts and relevant external sources. Check their subject, period and conditions before reuse. An old answer about individual buyers may not answer a current question about organisations with a separate access authority. Conversely, age alone does not defeat an answer whose conditions still hold.
-
-Use sufficient information. When a missing fact can be obtained by a known suitable operation, obtain that fact and check its meaning. For a surviving non-routine knowledge question, take the question and existing grounds to [RMP.1](../RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md#rmp1--decide-whether-a-question-needs-research-and-when-to-stop). Its qualification can return an existing answer, adjacent work, a missing-input hold or a research brief. Calling an activity customer research does not determine which result is appropriate.
-
-#### MKT.12:4.2 - Identify the activity, participants and evidence needed
-
-For the episode or continuing activity, identify who does the work, chooses the solution, pays, permits access and bears the effects. Establish each role and the source that can answer your question about it. A purchasing unit can choose a supplier. The company can pay, and an ordering service can place the order under a delegated rule. The order log can show which rule ran. An employee who found the process frustrating can describe that experience.
-
-A customer can feel a bond with other users of a brand without meeting them. A profession or another group can also matter to the customer independently of the brand. A customer who associates the brand with that group may use it to express a sense of belonging. To investigate what the brand means to someone, ask which group they have in mind, when the connection mattered and what the brand expressed on that occasion. To study attachment, ask how the brand relates to their sense of self and how readily thoughts and feelings about it come to mind. [Carlson, Suter and Brown](https://www.sciencedirect.com/science/article/pii/S0148296307001774) · [Escalas and Bettman](https://people.duke.edu/~jrb12/bio/Jim/escalasbettman.pdf) · [Park and colleagues](https://journals.sagepub.com/doi/10.1509/jmkg.74.6.1)
-
-Choose the inquiry that can answer the recipient's question.
-
-| Question the recipient needs answered | Material and inquiry | Permitted first result |
-| --- | --- | --- |
-| Which results of an understood activity are poorly served? | Observe the work or inspect its records and establish the intended results. Where participants can explain a difficulty, ask about their experience. Compare the importance of each intended result and how well it is achieved where comparable measurement is possible. | Candidate improvements and differences between customers; use §4.3. |
-| What does a product or brand mean to a customer in relation to a group? | Ask the person to describe the group and an occasion when the product mattered in that relationship. | An account of the meaning the person attributes to the product. |
-| Why did the customer switch, decline or keep the existing alternative? | Reconstruct the decision, the alternatives available and the terms or preferences governing it. | A supported explanation or a specific uncertainty. An applicable procurement rule and the authorised record can establish why the organisation chose an option while leaving personal preference open. Use §4.4. |
-| What happens at a contact, during continued use or around a new possibility? | Select observation, conversation and measures over the appropriate interval, with a named recipient. | A bounded account of experience or a new possibility; use §4.5. |
-| How widespread is an established difference? | Define the population, unit, period and criterion. Use a complete register, a sufficient bound or a sampling design suited to the claim. | The number, threshold answer or estimate the grounds support, including uncertainty where relevant. |
-| Did our intervention produce the change? | Distinguish the intervention, outcome, comparison and competing explanations; obtain the causal design needed for that claim. | A bounded causal conclusion, or a descriptive result when attribution remains unsupported. |
-
-Use an account of brand meaning to identify what to investigate in a purchase. For a claim about why a particular purchase occurred, reconstruct who made the choice, which alternatives were available and what mattered under the conditions of that order (§4.4). To decide whether organizing a user group would strengthen attachment, compare what happens with a credible estimate of what would happen without that intervention (MKT.10). A one-time survey can find stronger attachment among active members even when people who already feel attached are more likely to participate. [Yu and Lin](https://journals.sagepub.com/doi/10.1177/21582440261425574)
-
-A technician calls a tool brand “ours” and explains that the workshop used it when training apprentices. For the current order the technician bought another brand. Of the two available, only that supplier offered the required warranty. Comparing the offers helps explain the purchase of the second.
-
-An investigation of a purchase may reveal that the customer was trying to accomplish a different activity. A comparison of outcomes can identify an experience worth exploring in a conversation. Follow the new question with evidence suited to the conclusion the recipient needs.
-
-#### MKT.12:4.3 - Investigate results of performing the work
-
-Identify who performs the activity and describe it independently of a preferred product. Follow a concrete attempt through its trigger, intended result, actions, difficulties and outcome. Where a practitioner can describe the attempt, ask them to walk through it. Observe the work or inspect its permitted traces to establish what occurred and check the account. Separate a requested feature from the result it is meant to improve.
-
-Use the attempt to sketch what must be accomplished for the activity to succeed. Start with its central work, then recover the preparation and completion it depends on. Ask what each part achieves and whether it is merely a feature of the present solution. "Open spreadsheet A" may serve "establish which source values are valid"; another way of performing the activity can obtain that result. A small map or list helps retain these relations. Keep the boundary tied to the decision instead of expanding into the performer’s other activities.
-
-Challenge the account where a material difference could change the answer. An interrupted attempt, a rule governing handover or an obligation absent from the first episode may expose an omitted part of the work. Establish what was omitted, repeated or repaired and why it matters to the outcome. If a proposed addition belongs to another activity, show its connection to the original decision or agree to change the inquiry.
-
-Turn a vague desire into a result that can be interpreted consistently. “Make reporting easy” might conceal time spent locating missing entries, risk of sending an incomplete report, or effort correcting discrepancies. State the direction of improvement, the thing affected and the relevant circumstances. Ask participants to explain the wording in their own situation; split an item when people are rating different things. A product-independent statement helps compare solutions, but it may still omit an important concern.
-
-Check coverage before ranking the surfaced results. For each relevant part of the activity, determine whether the inquiry has a usable account of success, an unresolved question or a reason it cannot affect this decision. Ask whether a plausible missing outcome could change the target group, proposed contribution, next inquiry or what the evidence supports about the activity. Seek the smallest observation worth obtaining for that difference. If the observation is unavailable, identify the choice or claim that the evidence leaves unresolved, or narrow the conclusion to what it supports. Stop at this scope when further inquiry could change neither the next move nor the conclusion the recipient needs. Existing sufficient material can supply this comparison without a new mapping exercise.
-
-Once meanings and coverage support the intended comparison, compare importance and present attainment for the participants and activity under consideration. Keep the two questions distinct. A result can be important and already adequately attained, or poorly attained but irrelevant to the current decision. Inspect combinations within and across cases before using an aggregate. A priority score is a decision aid under its assumptions; it does not prove demand, causal benefit or a stable segment.
-
-Return candidate target results, the activity and contrasting attempts they cover, the relevant differences between executors and their evidence. Identify any unresolved omission that can change the receiving decision or limit the warranted comparison and the smaller answer needed to settle it. [MKT.1](#mkt1---qualify-a-market-problem-and-differences-between-customers) uses this to qualify customer groups; [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) uses it to construct an offer. If the activity or meaning of a measure changes, revisit that part of the comparison before carrying forward its ranking.
-
-#### MKT.12:4.4 - Reconstruct a choice and the transition it involved
-
-Choose a real episode and reconstruct the earlier situation, what prompted reconsideration, the alternatives considered, the decision and what followed. Use permitted records for the steps they can establish. In an interview, ask when the respondent first considered a change, which alternatives were available then and what made a transition attractive or difficult. Preserve uncertainty about dates or reasons.
-
-Use concrete episodes and permitted documents to probe the account. “We chose it because it was modern” may lead to a more useful account of an upcoming deadline, a trusted colleague's advice, a procurement restriction or fear of losing a valued way of working. Functional, emotional and social considerations can coexist. Keep each attributed to the participant and supported at the strength available; do not diagnose motives that the inquiry cannot establish.
-
-Include a contrasting case when it can defeat the explanation: someone who stayed, delayed, chose another supplier or did not complete a transition. Compare the circumstances that differ, not only the words people use. A possible explanation of several episodes can guide an offer or acquisition change. Estimating how often it applies needs additional grounds.
-
-[MKT.4](#mkt4---make-choice-and-acquisition-meaningful-and-feasible) uses what the inquiry establishes about the transition difficulty. If the episode shows that the customer seeks a different result altogether, return to the problem and offer rather than treating every objection as a barrier to remove.
-
-#### MKT.12:4.5 - Match the observation window to the experience question
-
-For a specific transaction, collect information close enough to recover the relevant event and return the supported finding to the commissioned recipient within its permitted use. For a continuing relationship, observe use and changes over a period that can reveal the issue; a pleasant purchase does not settle later usefulness. For a new possibility, use a bounded exploration whose observations can change the proposed contribution. These are different choices of cadence and recipient, not obligatory successive phases.
-
-Select the combination of observation, conversation and measures from what each can expose. A log may show that an action stopped without showing why. A conversation may explain a perceived difficulty without measuring its frequency. A rating records a response under particular wording and conditions. State what each contributes before joining them.
-
-Schedule inquiry around the decision and the participant's burden. Combine requests when their meanings remain clear; stop repetitive questioning when it no longer changes the answer. If the assignment or an existing duty calls for urgent operational notice, alert the authorized recipient in time and disclose what that action requires.
-
-#### MKT.12:4.6 - Obtain and interpret enough evidence
-
-Choose evidence for the difference the decision depends on. A purposive set including relevant non-users can reveal a difficulty. To estimate a rate from a sample, define the population, selection process and measurement and explain the resulting uncertainty. A complete register can give the rate directly. With incomplete outcomes, a supported range can suffice for a threshold decision.
-
-Arrange permitted access, understandable participation and competent inquiry. Pilot consequential questions on a small attainable case to find ambiguity before wider collection. Keep the question wording, relevant context and source of observations recoverable in the ordinary working material. Retain only information needed for the stated use under the applicable conditions. Obtain specialist advice where access, rights or a statistical claim depends on it.
-
-During analysis, separate observed events, participant reports and your inferences. Compare cases and examine contrary observations. Ask whether a difference could come from the way information was obtained: selective response, changed wording, interviewer prompting, a different period or an incentive to give a favourable answer. A plausible explanation is useful as a hypothesis when it guides the next discriminating move; it need not be inflated into a general law.
-
-#### MKT.12:4.7 - Return an answer that changes the work
-
-Give the recipient the answer and its limits. Identify the activity, participants and conditions it covers, the sources for the conclusion, and what choice or claim the evidence supports. Name the next action or smaller question when one is needed. Make the grounds for a consequential inference available for examination. A concise note can suffice.
-
-The answer can support proceeding, changing the offer, repairing supply, retaining an existing choice or stopping. It can also establish what the recipient may report about the service. If the intended use lacks a recipient or required authority, resolve that gap before committing to further measurement. Reopen only the affected question when customer work, roles, circumstances, measurement meaning or the decision changes.
-
-### MKT.12:5 - Archetypal Grounding
-
-#### MKT.12:5.1 - Positive onboarding scores, little subsequent use
-
-Consider a stipulated supplier of a file-transfer service. The team wants to choose between simplifying its purchase form and changing the service. A support record already shows that one customer cannot obtain an access approval. Under the service agreement the support team can take that case to the party responsible for approval. The research comparison can use the permitted account of the failure without identifying the customer.
-
-For the remaining question, the investigator follows permitted reporting attempts with an operator and reconstructs two contrasting buying episodes. Operators in both cases want less repeated entry. One purchaser can approve a short trial; the other needs a purchasing window and is reluctant to replace a familiar review process. The first observation concerns execution, the second set concerns acquisition and transition. They do not support one undifferentiated “easy to use” score.
-
-The investigator also checks the work preceding entry against a month-end attempt with corrected source values. "Copy the spreadsheet" had hidden a preparation task: establish which values remain valid. The operator and the correction record confirm that a later revision can make an apparently complete report wrong. The additional desired result is reducing the chance of using a superseded value. It could change the service choice, so the inquiry adds that question rather than ranking duplicate-entry effort alone. The delivery owner must now establish whether the proposed operation can recognise a revised source or requires a separate customer check.
-
-The returned answer is bounded: retain reduced entry and valid source selection as offer hypotheses, provide a separate acquisition route for the purchasing window, and investigate whether the familiar review can be retained. It does not estimate the market proportions of these cases. MKT.1 can now keep the source-validation and purchasing conditions visible, MKT.2 can construct a trial around those unresolved contributions, and MKT.4 can make its next decision feasible.
-
-#### MKT.12:5.2 - Change the decision and the needed inquiry
-
-Suppose management will continue the service and needs to know whether it can tell the customer that the trial reduced total reporting time. The earlier accounts do not identify that causal effect: workload or another process change may have altered the result. Define the comparison and competing explanations before choosing an evaluation design. The earlier observations help frame that comparison. Until the cause is established, the team can report what was observed within the cases studied.
-
-In a learning service the employer may decide to enrol people and individual employees may use what they learn in a later job. To judge an employee’s readiness, establish which choices the job leaves to that person and what assistance will be available. Comparable earlier work can already answer that question. Credit learning or an effect of the course only when evidence connects the relevant change in capability to the period or intervention in question.
-
-#### MKT.12:5.3 - Find the missing question before comparing offers
-
-Suppose the same service team has only praise after onboarding and little subsequent use; it cannot yet formulate useful alternatives. With permission, it follows an operator's reporting attempt. Entry itself is quick, but the operator spends most of the attempt checking which source values have been superseded. A contrasting attempt uses already confirmed values and finishes without that repeated checking. These episodes reveal a candidate difficulty: obtaining valid inputs, rather than entering them faster.
-
-The team can now compare supplying source validation with retaining the existing validation arrangement, and ask which version information each requires. The observations justify that local question; they do not establish its market prevalence or the causal effect of a new service. If the relevant source history cannot be obtained, retain the discovered difficulty and leave the affected offer comparison unresolved. The specification or a demonstrated use of an existing validation service may already show which version information it requires; use that answer without another interview.
-
-### MKT.12:6 - Bias-Annotation
-
-Easy-to-reach customers, recent complaints and vivid successful transitions can dominate the account. Look for a missing case that could reverse the decision or narrow the conclusion. A supplier can also prefer the question its existing dashboard can answer. Begin with the decision before deciding which available measure to use.
-
-An investigator, including a service working with authorized material, can select a contrast, compare accounts and draw an inference. Keep the claims connected to the sources and inspect meaning, disagreement and omitted cases. A buyer’s account can support what that buyer experienced. If you need to credit the investigation, establish who selected the contrast, drew the inference or independently checked it.
-
-### MKT.12:7 - Conformance Checklist
-
-- The reader can identify the receiving decision or claim, any live alternatives, and what evidence could settle the question.
-- Existing sufficiency, ordinary information gathering and non-routine inquiry remain distinct possible outcomes.
-- The activity, participants, period and sources support the stated conclusion. For an outcome comparison, check which parts of the activity may have been missed and whether the answer is sufficient for its intended use or a material question remains open.
-- Result investigation, choice history, experience observation and causal evaluation are not silently substituted for each other.
-- Contrary evidence, relevant missing cases, participant burden and conditions of data use can change the inference or next action.
-- A named recipient receives the answer, its limits and an actionable continuation or stop.
-
-### MKT.12:8 - Common Anti-Patterns and How to Avoid Them
-
-| Misuse | Repair |
-| --- | --- |
-| Ask what features people want, then call the list their underlying work. | Recover the actual attempt and expected result before deciding which feature could contribute. |
-| Accept the first answer to “why?” as a complete account. | Reconstruct the choice and its circumstances. Use an applicable decision rule, the decision record or a contrasting episode according to what still needs explanation. |
-| Add more post-transaction ratings to explain long-term non-use. | Choose an observation window that includes use and the relevant outside conditions. |
-| Turn a few interviews into a market percentage or intervention effect. | Keep the explanatory hypothesis; obtain the distinct design required for the stronger conclusion. |
-
-### MKT.12:9 - Consequences
-
-The team can obtain a useful answer without automatically commissioning a study. When inquiry is needed, its effort goes toward a distinction that changes the decision or the conclusion the recipient can support. This can also reveal that no answer is presently obtainable within the access, competence or time available. Preserve that limit in the decision rather than reporting certainty because a questionnaire was completed.
-
-### MKT.12:10 - Architectural Rationale
-
-The decision-to-evidence-to-action connection belongs together because an otherwise competent data-collection operation can answer the wrong question. Different inquiry routes remain available because their units and warranted conclusions differ. They can be composed through explicit new questions without a universal sequence or a single meaning of “job”.
-
-A full research method, specialist measurement or causal design remains with its supplier. The local contribution is selecting and interpreting those results for a marketing decision, including the sufficient-answer stop and the return to a changed offer or service.
-
-### MKT.12:11 - SoTA-Echoing
-
-For choosing an inquiry, the selected line is question-specific construction with explicit limits. **Adapt** [Strategyn's public ODI account, steps 1–5](https://strategyn.com/outcome-driven-innovation/) for comparing results of an identified activity, and the [Christensen Institute's current JTBD account](https://www.christenseninstitute.org/theory/jobs-to-be-done/) for reconstructing choice in circumstances. They are useful rival entries for different questions, not interchangeable definitions. This changes §§4.2–4.4. The linked [needs explanation](https://strategyn.com/outcome-driven-innovation/understanding-customer-needs/) and [job-map construction](https://strategyn.com/jobs-to-be-done/customer-centered-innovation-map/) inform the coverage challenge in §4.3; stop when further evidence could no longer change the choice or the warranted conclusion at the intended scope. Supplier success claims, permanent outcome stability and population-wide causation are not adopted. Reopen the choice when the activity or explanation no longer fits the observed cases.
-
-For cadence and receiving action, **adapt** [Meyer and Schwager, 2007, pp. 6–11](https://zimmer.csufresno.edu/~sasanr/Teaching-Material/MIS/SIS/understanding-customer-experience.pdf): transaction, relationship and exploratory questions call for different arrangements. This historical construction remains useful in §4.5 because a uniform survey misses their different time spans. Keep the later [Becker and Jaakkola, 2020, premises 1, 2 and 4](https://pure.hanken.fi/ws/portalfiles/portal/42844202/2020_Becker_Jaakkola.pdf) distinction between provider conditions and a customer's response. The added design effort is worthwhile when distinguishing those conditions from the customer’s response could improve the decision or establish what the recipient may claim. Use ordinary information when it suffices. These sources do not establish the effectiveness of this combined method.
-
-### MKT.12:12 - Relations
-
-[MKT.1](#mkt1---qualify-a-market-problem-and-differences-between-customers) consumes role, circumstance and group differences. [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) consumes grounds for a proposed contribution and comparison. [MKT.4](#mkt4---make-choice-and-acquisition-meaningful-and-feasible) consumes the actual acquisition difficulty. Their failed assumptions can each reopen a bounded inquiry here.
-
-RMP.1 qualifies whether a non-routine research question remains. MKT.10 owns the marketing question about an intervention's contribution; MKT.13 owns the commercial repeatability decision. An experience observation can inform both while retaining its original evidence limits.
-
-### MKT.12:End
-
-
-## MKT.13 - Test Commercial Model Repeatability and Deployment Limits
-
-> **Type:** Marketing Method pattern
-> **Status:** Stable
-
-### MKT.13:1 - Problem frame
-
-Use this pattern when deciding which part of a commercial way of working can be repeated or expanded, and which part still needs discovery, repair or a bounded trial. Typical situations include a successful founder-led sale, a pilot dependent on unusual help, a new channel with uncertain purchasing behaviour, or a proposed expansion whose receipts arrive after the next acquisition payments.
-
-The result is a bounded deployment decision: what can be offered, to whom, through which means and at what volume under supported delivery and economic conditions. If a significant premise remains unresolved, identify what could settle it and whether to investigate, change the model or stop.
-
-The intended reader can describe the customer contribution and coordinate customer inquiry, delivery and economic analysis. An established arrangement continuing within unchanged supported limits need not repeat discovery. A small viable business need not seek rapid growth; repeatability is useful whenever recurring promises depend on ordinary provision, including deliberately limited volume.
-
-### MKT.13:2 - Problem
-
-A prototype, enthusiastic interview or exceptional sale may establish something useful while leaving most of the commercial arrangement untested. The founder may supply reputation, custom work or access that ordinary staff cannot reproduce. Increasing promotion can then multiply unresolved delivery problems rather than a viable service.
-
-Treat the model as connected claims about obtaining customers, supplying a useful result and sustaining that supply. Examine the consequential uncertain claim under conditions relevant to the intended deployment. Use the resulting evidence to retain, change or bound the arrangement, preserving ordinary work and existing commitments during the search.
-
-### MKT.13:3 - Forces
-
-| Tension | What the decision must preserve |
-| --- | --- |
-| Early work needs personal initiative and adaptation. | The difference between useful discovery and the conditions of ordinary repeated provision. |
-| Evidence is uneven across customers, channels and model components. | The scope of each supported claim instead of one overall label of validation. |
-| A larger deployment can reveal problems but also multiply obligations. | A useful bounded increment with a way to stop or recover. |
-| Search and current service need different decisions and support. | A workable organisation of both, including their shared scarce contributors. |
-| Future margin can be positive while present cash is insufficient. | Timing, capacity, continuing obligations and funds available when payments fall due. |
-
-### MKT.13:4 - Solution
-
-#### MKT.13:4.1 - Recover the whole commercial proposition and the intended deployment
-
-Explain the proposed customer contribution, alternatives available to the customer, audience, way of reaching and acquiring customers, customer work, provision, support and exchange. [MKT.1](#mkt1---qualify-a-market-problem-and-differences-between-customers) and [MKT.2](#mkt2---construct-and-test-an-offer-and-its-positioning) supply the qualified problem and offer. Include partners, specialised work and later obligations when they are needed for the result.
-
-State the deployment decision: repeat the present service next month, employ another team, enter another segment, use a new channel, or increase volume. Define the proposed period and service conditions. Without these, a model can be called repeatable while every repetition changes the essential offer or consumes exceptional help.
-
-Distinguish the claims and their present support. A working artifact may support technical feasibility; a customer conversation may clarify a problem; an actual choice may support willingness to obtain a specified contribution on particular terms. None alone establishes the full combination of acquisition, delivery, benefit and sustained economics. Keep uncertainties connected to their consequence rather than treating every box in a business-model diagram as equally urgent.
-
-Use [Relate Capabilities, Dependencies, Business Models and Initiatives (STR.8)](STRATEGY-PRINCIPLES-FRAMEWORK.md#str8---relate-capabilities-dependencies-business-models-and-initiatives) to explain how the contribution would be obtained and sustained. Its result exposes a missing method, capability, access, arrangement or funding condition at the right subject. A market problem need not be repaired with a product feature, nor an access gap with another interview.
-
-For a distribution arrangement, recover the exchanges and observations separately. A merchant's order can support an upstream purchasing claim while leaving downstream acquisition and use unknown. Include stock or reserved capacity, replenishment, returns, partner support and their cash timing where they determine repetition. Use the distribution arrangement established through MKT.11 to explain these dependencies. A growing upstream count can coexist with unsold stock or unresolved access, so choose the evidence needed for this deployment instead of treating all channel activity as final demand.
-
-#### MKT.13:4.2 - Select the uncertainty that can change the next commitment
-
-Ask which unsupported claim could defeat the proposed deployment and what alternative explanation fits the evidence. Customers may like the demonstration but lack a usable purchase route. The channel may reach interested users but no payer. A price may cover visible execution while omitting preparation and support. A pilot may work only because the founder silently completes customers' work.
-
-Choose the next inquiry or trial by its ability to distinguish the consequential possibilities at reasonable cost. State what would make the proposed commitment acceptable, smaller, different or unavailable. A fixed number of interviews, a minimum conversion percentage or a prototype milestone is useful only when justified for this decision.
-
-If the issue is the meaning of the customer's situation, use [MKT.12](#mkt12---investigate-a-customer-or-market-question-for-a-decision). If it is a concrete choice and transition, use MKT.4 with real conditions. If a decision or claim needs an estimate of an intervention’s effect, use [MKT.10](#mkt10---evaluate-the-contribution-and-cost-of-a-marketing-intervention). If the missing contribution is the service itself, request the relevant engineering result through MKT.9 and MKT.11. Keep these different questions distinct even when one trial informs several of them.
-
-Use the smallest adequate means of inquiry. A sample output, terms of a limited service or a manual trial may answer a purchasing or use question more directly than a finished product. Conversely, a simulation that conceals the crucial operational difficulty may be inadequate. Judge the artifact by the evidence it can supply for the question.
-
-#### MKT.13:4.3 - Make search possible alongside ordinary work
-
-For a trial, secure the performers, time, inputs, access, technical support and permissions its work requires. Explain what current service must continue and how failures or premature commitments will be handled. Use [Coordinate Change Work with Continuing Service (OCE.11)](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce11---coordinate-organization-change-work-with-continuing-service) to reconcile the whole burden, including learning, supervision, temporary duplication, exception handling and the eventual handover.
-
-Compare feasible ways to answer the selected question, such as a bounded effort within the current team, a separately supported team or a qualified external contributor. If the trial tests delivery, compare how each arrangement would provide the same useful customer result. Consider the effects on continuing work, access to scarce specialists and freedom to revise assumptions. Identify who will use the answer. A separate team can help when search and ordinary work make conflicting demands.
-
-Give those conducting the inquiry a way to report contrary evidence to whoever can revise or stop the proposal. A team measured only by immediate sales may conceal evidence that the offer is unsuitable. A search team rewarded only for prototypes may leave acquisition and ordinary delivery unexplored. Judge the inquiry by the question it must answer, its costs and commitments, and who is accountable for the resulting decision.
-
-Name the receiving work before the trial finishes. The operating team needs more than a favourable presentation: it needs a usable offer, performance conditions, remaining exceptions, training or access, and the support obligations it would inherit. The search can produce a useful negative answer or a smaller complete service; neither should be converted into a promise of the original scale.
-
-#### MKT.13:4.4 - Observe a complete attempt under relevant conditions
-
-For a claim about an actual attempt, trace it far enough to establish the result commissioned, from selection and terms through use or support where these matter. For a proposed repeatable service, identify what makes each required contribution available under the ordinary terms and variations. A binding restriction can already exclude the proposal, and an existing qualification can establish fitness under the conditions it covers. An expressly ordered new trial calls for that performance.
-
-Record material assistance and deviations. Ide
+Repeated failed activations return evidence to MKT.2/4/11: change the prerequisites, preparation or arrangement that is failing. More paid orders would increase unresolved o

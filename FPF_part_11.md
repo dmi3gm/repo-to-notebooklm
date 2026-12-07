@@ -1,4 +1,1131 @@
-tion.
+se they serve, which first-principles structures they foreground, what they deliberately coarsen, abstract, omit, or defer, and where the reader returns for subject-pattern detail.
+
+    Use `E.11.PFP` for the common publication-form structure. Preserve the product-declared compact opening, put the direct Readme/Architectural Reference route before the logical pattern index, and keep source paths, digests, machine identity blocks, candidate records, and build instructions outside reader front matter.
+13. For source-front, currentness, and refresh claims, use the direct source and currentness assertions under `G.2` and `G.11`. Publication units, forms, presentation carriers, and access routes contribute only their stated publication or access facts.
+14. For skill packs or MCP-backed access, expose edition identity, dependency boundary, and currentness or refusal conditions. Distinguish the exact skill-pack, index, or response carrier from the service or route that returns it.
+
+    Use `C.35` for generated candidate text intended for architecture use. Keep tool capability and Work claims separate, using the applicable tool pattern for the former and `A.15` plus the pattern for the exact Work for the latter. Use the applicable patterns for assurance, evidence, and decision-authority claims.
+
+Choose the pattern for your question:
+
+| Live question | Use |
+|---|---|
+| "What is the form of FPF, and how are publication units, forms, presentation carriers, and access routes separated from the framework edition?" | `E.4.FPF` |
+| "Which public title and edition cue, unit order, logical index, and practical Readme entry form should this FPF publication use?" | `E.11.PFP` |
+| "How is this all-in-one FPF edition candidate rebuilt from its selected sources without changing unselected predecessor content?" | `E.4.FPF`; use `E.4.PFIP` when accepted-source integration or predecessor continuity is claimed |
+| "Does this whole-FPF object realize the Pillars for a declared use?" | `E.2.DA` |
+| "How do FPF, a DPF, and a local framework depend on one another?" | `E.4`. State the dependency. Use `E.4.PFR` only for a named maintenance consumer |
+| "How do we author a domain or local framework grounded in FPF?" | `E.4.DPF` |
+| "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
+| "Is this individual pattern body good enough?" | `E.21` |
+| "How do new users find and read FPF?" | `E.11` and `E.17` |
+
+### E.4.FPF:5 - Archetypal Grounding
+
+**Edition revision.** A later FPF edition updates its public front, Readme, Architectural Reference, ToC, and several pattern bodies. The FPF edition rebuildability record names one scoped edition, lists its Core pattern set, publication units and forms, exact presentation carriers, and access routes, records which entry text is only a projection, and points to `E.2.DA` for whole-FPF adequacy. It records Readme and Architectural Reference as publication units. Naming a presentation carrier requires the `PublicationExpressionBearingRelation` to its expression. When that expression conforms to the selected form, it also witnesses `PublicationFormBearingRelation`.
+
+**Domain framework.** A domain principle framework for one practice depends on FPF Core and may cite architecture, representation, precision, and improvement patterns from FPF. Its publication units, forms, exact presentation carriers, and access routes belong to that DPF edition. Use `E.4.DPF.DA` to assess that package. FPF Core retains its transdisciplinary scope and its own amendment route.
+
+**Skill-pack access.** An FPF skill pack exposes pattern lookup, first-entry guidance, and short-use prompts. A versioned skill-pack bundle can supply an access-facing carrier when its independently identified actual state or realization yields the selected expression. The service, endpoint, or assistant integration that returns it is an access route. Their descriptions name the FPF edition they expose and its refresh condition. Authority claims return to the named subject pattern and edition.
+
+#### E.4.FPF:5.1 - Rebuild an edition and catch a boundary error
+
+A steward is preparing **Cedar 2**, a fictional FPF edition for engineers who start from a working question. **Cedar 1** is its frozen predecessor. The example follows three changed bodies inside the full edition; all other bodies must carry forward unchanged.
+
+The accepted complete sources are **DUA-2** for `C.11.DUA`, **PUR-2** for `E.11.PUR`, and **Ways-1** for `C.39`. DUA-2 replaces DUA-1 and includes continuing without optional advice. PUR-2 replaces PUR-1 and distinguishes applicability from recommendation. Ways-1 adds the method-development contribution between the existing `C.38` and `C.40` bodies.
+
+**Readme R2** adds their practical entry. **Architectural Reference P1** remains unchanged.
+
+The first useful result is rebuildability record **RC2**, which gives the assembler the following inputs and boundaries:
+
+| Record content | Filled value |
+|---|---|
+| Edition and scope | Cedar 2; transdisciplinary FPF Core for the same reader and use as Cedar 1 |
+| Predecessor | The complete Cedar 1 text, including Readme R1, Architectural Reference P1, index I1 and body collection K1 |
+| Selected complete sources | DUA-2 replaces the whole C.11.DUA body; PUR-2 replaces the whole E.11.PUR body; Ways-1 inserts the whole C.39 body after C.38 and before C.40 |
+| Publication units | Opening O2, Readme R2, unchanged Architectural Reference P1, derived index I2 and body collection K2 |
+| Publication forms | A book arrangement: compact opening, contents and index, Readme, Architectural Reference, then bodies; a standalone Readme arrangement using R2 |
+| Particular expressions and carriers | Cedar-2-book-expression, the ordered Unicode text of the assembled Markdown, borne by managed file object Cedar-2-book-a; Cedar-2-readme-expression, the ordered Unicode text of the rendered HTML source, borne by managed file object Cedar-2-readme-a |
+| Access carrier and route | None selected for this assembly |
+| Reader-facing scope account | O2 names engineers and their working questions; R2 offers starting examples and returns to the bodies; P1 explains the wider reasoning practice |
+| Source and adequacy results | Q-DUA-2, Q-PUR-2 and Q-Ways-1 cover the three accepted source editions. Cedar 1's whole-edition assessment A1 does not assess Cedar 2 |
+| Reconsideration condition | A selected source, predecessor span, declared form or receiving use changes |
+
+Each carrier's actual state yields its named expression. Each expression follows the corresponding reusable arrangement rules and expresses the selected content. Neither file is the edition itself. The standalone HTML expresses R2 without becoming another independently authored Readme. No access service has been selected.
+
+Assembly replaces the two bounded bodies, inserts Ways-1, and derives I2 from that same membership. I2 must contain one row each for C.11.DUA, E.11.PUR and C.39, with no duplicate C.39 row. C.39 is the only addition to the body inventory. All other membership and order stay as in Cedar 1.
+
+A first candidate has exact copies of DUA-2, PUR-2 and Ways-1 and the expected index, yet fails the predecessor comparison. The Readme replacement ended two sentences inside P1 instead of at its boundary. The lost predecessor text was: “Start from your working question. Stop when the answer is sufficient; the entry list is not a required sequence.” The candidate has lost useful stopping guidance although every selected body matches its source.
+
+The complete predecessor comparison exposes that unselected deletion. Stop the assembly at this failed preservation condition. Correct the Readme boundary and restore both sentences from frozen P1. Do not rewrite the accepted pattern bodies. Rebuild and repeat source correspondence, the full inventory and the complete publication comparison.
+
+In the repaired candidate, DUA-2, PUR-2 and Ways-1 match their selected sources, I2 and K2 agree, R2 appears in both selected carriers, and P1 and every other unselected predecessor span are unchanged. The remaining differences are the two declared body replacements, one insertion and index row, R2 and its opening references. That is a completed construction with a stated preservation result under `E.4.PFIP`. Acceptance, publication and whole-FPF adequacy require their own conclusions.
+
+### E.4.FPF:6 - Bias-Annotation
+
+**Scope:** This pattern covers the publication units and forms, assembly, exact presentation carriers, access routes, and whole-framework evaluation route of an FPF edition. Repository layout, assembly tool, carrier split, and publication service remain implementation choices. A one-sentence repair that leaves these FPF-level values unchanged uses its direct wording and source route.
+
+| Lens | Likely drift | Repair |
+|---|---|---|
+| Gov | A successful assembly or form check is read as acceptance, publication, availability, currentness, or adequacy. | Keep construction results separate from the decisions and relations that establish those claims. |
+| Arch | The current all-in-one layout, source tree, or helper is treated as the only possible FPF architecture. | Preserve edition, selected Core, publication-unit/form, presentation-carrier, access-route, index/body, and unchanged-content invariants while allowing another repository, tool, carrier split, or publication service. |
+| Onto-Epist | The edition, one publication unit, its particular expression, the form whose rules that expression follows, the presentation carrier bearing that expression, an access route, the rebuildability record, the assembly Method, and performed assembly Work collapse into one object. | Name them separately where the distinction changes the claim. The record describes reconstruction inputs and routes. The assembly Work is the construction occurrence. The edition contains the coordinated framework content. An independently identified physical or digital carrier bears the particular expression. |
+| Prag | Every small source edit is forced through FPF-level assembly paperwork, or exact source return is omitted to save effort. | Use this pattern only when FPF publication units, form, carriers, access routes, edition assembly, or whole-FPF evaluation are at issue. Keep the record minimal while retaining complete selected sources and unchanged-predecessor protection. |
+| Did | Build apparatus meets the reader before a working question, or a smooth front hides where authoritative pattern content resumes. | Apply `E.11.PFP` to the reader-facing opening and keep paths, commands, digests, and diagnostics in maintainer evidence or tool help. |
+
+### E.4.FPF:7 - Conformance checklist
+
+| Check | Passing condition |
+|---|---|
+| CC-FPF.1 Edition named | The scoped FPF edition or selected FPF object is named by value. |
+| CC-FPF.2 First-principles scope explicit | The text states that FPF is transdisciplinary first-principles material, including cross-domain problem-situation and solution-move architecture. Domain and local framework subjects use their own editions. |
+| CC-FPF.3 Core, units, forms, carriers, and routes separated | Core pattern set, publication units, publication expressions, reusable publication forms, exact physical or digital carrier entities, access routes, relation records, source and currentness records, and quality records remain distinct. |
+| CC-FPF.4 Dependency direction protected | DPFs and local frameworks may depend on FPF Core. A transdisciplinary contribution enters through a deliberate Core amendment whose content no longer depends on the DPF or local framework. |
+| CC-FPF.5 Quality route correct | Whole-FPF adequacy uses `E.2.DA`. Use `E.21` for individual patterns, `E.4.DPF.DA` for DPF packages and `E.9.DA` for DRRs. |
+| CC-FPF.6 Publication purpose and authority preserved | Readme, ToC and cards support entry. The Architectural Reference explains the whole and its connections. Each returns subject definitions and separately selectable Methods to their pattern owners. An independently identified carrier and an actual expression-bearing relation support each carrier claim. |
+| CC-FPF.7 Access carrier and route bounded | Each named access carrier is an independently identified physical or digital entity whose actual state or realization yields a particular access-facing expression; any selected reusable form constrains that expression separately. MCP services, retrieval and search routes, and assistant integrations are recorded separately and expose edition identity, currentness, and refusal conditions. Framework authority, runtime dependency, work permission, and actual access claims use their own direct predicates and evidence. |
+| CC-FPF.8 Refresh relation visible | Source-front, edition, entry-use, currentness, and evaluation changes identify the affected assertion and exact subject pattern, such as `G.2`, `G.11`, `E.2.DA`, or `E.21`. |
+| CC-FPF.9 Unit, form, and carrier boundary visible | Each Readme, Architectural Reference, ToC, or equivalent FPF publication unit states the reader and use, the first-principles route it foregrounds, what it coarsens or leaves out, and where subject-pattern detail resumes. The selected publication form constrains how an expression arranges those units; an independently identified all-in-one Markdown file or other carrier bears that expression without exposing build metadata as reader front matter. |
+| CC-FPF.10 Common form reused | The selected public form satisfies `E.11.PFP` for the compact product-declared opening, distinct exact title and Readme H1, Readme and Architectural Reference entries in the established ToC grammar, one logical index, practical entries, and any choice-relevant cue. This pattern retains FPF-specific sources, units, body order, carrier and route selection, and builder regressions for the established compact-front line shape and native ToC grammar. |
+| CC-FPF.11 One rebuildability record sufficient | One `FPFEditionRebuildabilityRecord` carries the exact selected source, publication-unit, publication-form, presentation-carrier, access-route, relation, projection, and refresh references. Add another manifest, field, or record only after showing which FPF value is missing. |
+| CC-FPF.12 Deterministic source assembly | The all-in-one edition candidate uses the exact predecessor, selected edition record, matching `FPFEditionRebuildabilityRecord`, selected complete pattern sources, and explicit replacement or insertion boundaries. Use one selection for the index and bodies, report source correspondence, and preserve every unselected predecessor span. Any identity, source, index/body, boundary, or preservation mismatch stops construction before an acceptance or publication claim. Repository filenames, commands, helper options, and template syntax remain in maintainer documentation or tool help rather than this reusable rule. |
+| CC-FPF.13 One practical-entry declaration | One current FPF declaration covers all selectable Readme examples, assigns each exactly one ordinary-entry or card form, and supplies the same calibrated 80-token mantra and 220-token compact-card whitespace guard to authoring, assembly, and validation. The Readme introduces the ordinary entries and cross-pattern cards selected by the declaration in §4, applies E.11:4.1 and :4.4.1 to what the reader can obtain by following a plausible entry and gives a finding aid for the work still needed, and applies E.11.PFP:4.3 to any coverage correction. Every card passes `E.11`'s mnemonic-gain test, remains linked by key to its guidance and optional expansion, and returns to its direct patterns. Authoring, assembly, and validation consume this declaration as the sole source for key, card, and coverage assignments. |
+
+### E.4.FPF:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | What fails | Repair |
+|---|---|---|
+| FPF as one DPF | FPF is treated as a domain package, so its first-principles and transdisciplinary burden disappears. | Use `E.4.FPF` for FPF form and `E.4.DPF` only for domain or local dependents. |
+| Unit, form, route, or carrier as FPF | A Readme, Architectural Reference, ToC, logical index, publication form, all-in-one file or site, split-file bundle, skill-pack bundle, or MCP route is treated as the framework edition itself—or a publication unit or access route is called a carrier without an independently identified carrier and actual expression-bearing relation. | Record units, forms, exact presentation carriers, and access routes in their separate `FPFEditionRebuildabilityRecord` fields; keep authoritative claims in the Core patterns and their edition relations. |
+| Rival FPF manifest | A DPF or LPF `FrameworkPackageManifest` or a duplicate unit, form, carrier, or route field is copied into FPF even though the rebuildability record already names the needed sources, publication units and forms, presentation carriers, access routes, projections, relations, and refresh route. | Use the `FPFEditionRebuildabilityRecord` fields and the assembly result. Reopen this decision only when you can show which FPF value is missing. |
+| Rival practical-entry declaration | Readme authoring, assembly, and validation keep separate ordinary-entry, card, scope, or limit lists, so the same key can change form or disappear without one reviewable change. | Consume the single current FPF declaration in `E.4.FPF`. Change it only after the `E.11` reader-use comparison and propagate that one change to the places that use it. |
+| Directly patched all-in-one carrier | Selected sources are correct, but the assembled carrier is edited outside the declared source assembly, so a mismatch or lost predecessor span can be hidden. | Assemble from the exact predecessor and complete selected sources with explicit replacement or insertion boundaries; stop on any source, index/body, boundary, or preservation mismatch. |
+| Repository recipe as framework law | One helper, path layout, template set, insertion syntax, or campaign identifier becomes part of the public FPF Method. | State the semantic assembly invariants here; keep the current implementation recipe and examples in maintainer documentation or tool help. |
+| Invisible FPF entry route | Readme or Architectural Reference helps adoption but never says what first-principles structures it foregrounds, what it leaves to the pattern bodies, or who it is written for. | Add a publication-unit structure account with the explanation needed for its reader's use, preserving subject-pattern authority and keeping form and carrier claims separate. |
+| Build apparatus as FPF front door | Generated-source comments, candidate records, digests, source paths, or machine identity fields appear before the reader can find a working question, or a new profile shifts an established compact ToC merely to display them. | Preserve the compact reader opening and direct Readme-first route; keep reproducibility and exact edition evidence in maintainer or package records, and project another cue only when its possible values change a named reader action. |
+| Whole-FPF quality by local score | Good `E.21` values or successful landing are treated as whole-FPF adequacy. | Run `E.2.DA` for the scoped FPF object and declared use; use local results only as evidence loci. |
+| DPF reverse dependency | A good DPF discovery is treated as a hidden Core dependency. | Propose a Core amendment that establishes the transdisciplinary contribution in Core, and update the affected Core patterns and edition relations while preserving dependency direction. |
+| Access route as authority | A skill, MCP endpoint, retrieval index, or assistant integration is read as source, decision, work, or currentness authority, or the route is silently treated as the carrier it returns. | Record an exact skill-pack, index, or response carrier only when one exists; keep the service or route separate and route generated text, tool work, evidence, assurance, and refresh claims to their subject patterns. |
+
+### E.4.FPF:9 - Consequences
+
+Authors can reproduce an FPF publication by building its Readme, Architectural Reference, ToC and pattern-body units, arranging them in all-in-one or split forms, and publishing them through identified files, sites, volumes or bundles. Skill, MCP, search or retrieval access can expose that publication while keeping edition, publication and access claims distinct. The same declaration keeps FPF's few direct and cross-pattern examples, their forms, and the two length limits aligned across authoring, assembly, and validation. The selected examples show how to use the pattern language, while the unmatched-question return keeps further discovery available.
+
+Stewards face an extra distinction: whole-FPF form differs from DPF authoring, package adequacy, individual pattern quality, and first-entry publication. The extra work is justified because those problems require different evidence and can fail in different ways.
+
+### E.4.FPF:10 - Rationale
+
+FPF carries transdisciplinary first-principles distinctions that can seed and discipline many domain and local frameworks. Those frameworks supply their domain or local subjects and practices.
+
+These cross-domain uses make FPF form an architecture concern. Separate publication units, forms, exact presentation carriers, access routes, and the framework edition so adoption work returns authority to the subject patterns. `E.4.DPF.DA` answers the DPF package question. Use `E.21` for individual patterns and `E.2.DA` for whole-FPF adequacy.
+
+### E.4.FPF:11 - SoTA-Echoing
+
+| Practice question | Best-known line | Serious alternative or default | Defect overcome and E.4.FPF mutation | Source roles and limits | Reopen condition |
+| --- | --- | --- | --- | --- | --- |
+| How can one authoritative framework-edition source produce several publication versions and access forms without identity drift or tool-specific framework law? | [RFC 9720, *RFC Formats and Versions*](https://www.rfc-editor.org/rfc/rfc9720.html) (2025), is the best-known-line candidate for this narrow publication-version question because one operating publication series distinguishes a definitive semantic version from rendered publication versions, seeks to preserve semantic content as fully as practicable while managing risk, and keeps controlled reissues and archives recoverable. | Independently editing split and all-in-one publications, or treating [Antora component-version](https://docs.antora.org/antora/latest/component-version/) and [Sphinx toctree](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#table-of-contents) configuration as the framework's identity and law. | Separate editing drifts content and order; tool-defined identity hides the edition, publication unit, form, carrier, and route distinctions. **Adapt:** `FPFEditionRebuildabilityRecord`, the ordinary assembly method, Grounding, and `CC-FPF.9–12` require exact source membership, one logical order, several forms, semantic-preservation checks, duplicate or mismatch stops, and recoverable prior versions. **Reject:** RFCXML, Antora component ontology, Sphinx `toctree`, repository conventions, and any production tool as universal FPF machinery. | RFC 9720 qualifies as a candidate because it distinguishes definitive and rendered versions and aims to preserve content while managing risk. RFC status alone would not supply that ground. The linked Antora and Sphinx documentation are popular tool comparators only. Their release or maintenance status supplies no SoTA rank. The selected transfer does not prove unchanged content or whole-FPF adequacy. | Reopen if a stronger current publication practice preserves exact source membership, index/body correspondence, semantic equivalence, and prior versions at lower reader or maintainer effort, or if an actual rebuild defeats this boundary. |
+
+The current practical-entry declaration and the internal FPF quality, dependency, carrier, and access-route rules are governed by the `Solution`, checks, and Relations. These internal rules do not supply external SoTA evidence about this pattern.
+
+### E.4.FPF:12 - Relations
+
+- **Specializes:** `E.4` for work on the form of FPF.
+- **Builds on:** `E.2` Pillars through `E.2.DA` for whole-FPF adequacy.
+- **Coordinates with:** `E.4.PFR` when a named maintenance consumer needs a reusable relation, edition, dependency, publication, access, deprecation, or supersession record. Otherwise state the relation.
+- **Coordinates with:** `E.4.DPF` and `E.4.DPF.DA` as sibling patterns for domain and local frameworks, not as FPF-level substitutes.
+- **Coordinates with:** `E.11.PFP` for the common framework publication form and with `E.11`, `E.17` for first entry, projection, and publication or access use.
+- **Coordinates with:** `G.2`, `G.11`, `C.33`, `C.34`, and `C.35` for source, currentness, structural preservation, and admission of generated or discovered results for architecture use.
+- **Coordinates with:** `E.21`, `E.22`, `E.23`, and `E.9.DA` when individual pattern quality, evaluation framing, improvement loops, or DRR adequacy provide evidence for FPF-level changes.
+
+### E.4.FPF:End
+
+## E.4.PFAD - Principle-Framework Architecture Decision
+
+> **Type:** Architectural (A)
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative.
+
+### E.4.PFAD:1 - Problem frame
+
+Use this pattern to recommend or decide whether a practitioner need calls for a new or revised principle framework, a contribution to an existing framework, another kind of product, a thinner publication or access route, or no new maintained product. The answer concerns an identity, edition, relation, intended use or publication choice on which later work depends.
+
+The decision may concern the public field and first use, framework edition, dependencies, initial pattern placement or relations, the kind and identity or change rule of a non-framework product, or the publication or access consequence. Use it when another author or reviewer will need the answer and its rationale to act.
+
+`E.4.DPF` may return this question before a public product name, PatternIDs, or pattern bodies exist. Open it when the preliminary contribution comparison leaves ownership unresolved, exposes a connected remainder, or identifies a material field, relation, source or refresh, publication, or access consequence that later work must use.
+
+Treat an incoming carrier or organizing cue—for example, a role account, MethodDescription, file, Card, mantra, shared topic, or missing authoring artefact—as evidence for that comparison. Decide from what each candidate contributes and the consequence on which later work depends.
+
+Here *product* has the Plain management meaning declared in `E.4:4.1`. It names no technical kind. When a non-framework product is selected, name the direct subject of each claim and its kind, and the identity, current-state, provision, publication, availability, or other relations used by the decision. Name a maintenance relation only when that stronger claim separately obtains and changes the answer. If a kind or relation that can change the answer is unresolved, state the unresolved decision question and do not invent `U.Product`.
+
+
+A proposed new or substantially revised DPF also needs an answer about its field boundary. That answer says who can first use the framework and for what, which connected problem families and useful results it covers, what the current FPF and admitted DPFs already provide, and what remains uncovered. It compares serious alternatives, tests one representative case that crosses problem families, states where the evidence runs out, and names the change that will require a refresh.
+
+The field account and comparison must support one independently usable pattern language. One pattern or a narrow authoring slice is not a DPF merely because it has a broad title or a coherent carrier.
+
+If a cheap search, curated reading route, useful contribution to an existing framework, suitable non-framework product, or stop answers the immediate need without settling such a boundary, use that result and stop. Reserve the framework-architecture DRR for a later-used boundary.
+
+When the architecture question is live, use `E.4.PFAD` to state the framework-specific content of one ordinary `E.9` DRR. The DRR records the answer and its grounds. Determine what the commission gives its recipient authority to do. An adviser can complete a reasoned recommendation and deliver it for a decision. A body empowered to select and adopt an answer can do both in one act.
+
+### E.4.PFAD:2 - Problem
+
+Framework authors repeatedly need to decide whether a recurring practitioner problem calls for a new framework, an existing framework contribution, another product such as a programme, service, or evidence package, a thinner access result, or no new maintained product now.
+
+When a framework is selected, later work needs its public field promise, first-edition boundary, problem-family coverage, first patterns and their material relations, representative use, important omissions, and publication or access consequence. Framework authors also need the selected FPF edition, the Core claims required for each receiving use, and any other framework-edition dependencies. Generic decision prose can hide those choices.
+
+
+Authors commonly mistake a small, coherent set under development for a field-scale pattern language because it already has a few patterns and an orderly structure.
+
+Source diagrams can also mislead authors. They may copy one list or hierarchy into the DPF although Methods, Work, subjects, descriptions, capabilities, providers, and cultural change may have different structures.
+
+A large framework-specific form creates the opposite problem by making proposal, acceptance, DRR, edition, authoring, quality review, and publication look like one extra decision object.
+
+The useful result is one readable answer that explains its consequences and limits for the framework. A second decision stage is unnecessary, and exploratory work can stop without a decision record.
+
+### E.4.PFAD:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Discoverability | Authors need to recognize the framework question. Giving it a locator must not create another decision object. |
+| Framework scale | A narrow pattern set can be useful, but a broad public framework needs connected problem-family coverage, a first use that does not depend on unpublished authoring context, and a stated reason for later refresh rather than a pattern count. |
+| Several structures | A decision needs one coherent practice-architecture answer, but Method, Work, subject, description, capability, provider, and cultural structures need not line up one-for-one. |
+| Decision memory | Later work needs rationale and consequences, but the DRR is not the accepted answer, performed authoring, or framework edition. |
+| Framework detail | Edition, dependency, pattern placement, relations, omissions, the sources that later authors must be able to revisit, and publication consequences matter. Add quality, naming, and package details only when the decision or a named use needs them. |
+| Cheap exit | A suitable non-framework product, small access result, or existing-framework contribution may solve the immediate problem without a framework decision. |
+| Relation precision | Initial pattern relations may shape the architecture, but a row or schema does not make those relations obtain. |
+| Evolution | The answer needs a reopen condition without turning every refresh concern into a mandatory field. |
+| Attainable benefit | A useful method can remain unusable because its audience cannot find, understand, learn or enact it; more explanation can also burden an already prepared reader. |
+| Whole cost and distribution | Repeated use can repay learning and authoring, while costs, gains and the ability to pay can fall on different participants. |
+| Sharing and independence | Shared methods can reduce duplicate work while accumulating exceptions and propagating changes into otherwise independent uses. |
+
+### E.4.PFAD:4 - Solution
+
+#### E.4.PFAD:4.1 - Decide whether the architecture question is open
+
+Ask whether choosing a framework, a non-framework product, a thinner route, an existing-framework contribution, or stop will settle at least one of the following matters for later authoring or review:
+
+
+- the public field promise, a first use that does not depend on unpublished authoring context, or the problem-family coverage of a proposed DPF;
+- an intended or existing framework edition;
+- a dependency on a selected FPF edition for named Core claims and a receiving use, or on another identified framework edition;
+- initial pattern placement or a material relation among those patterns that changes the architecture;
+- the direct subjects of the decision's claims and the identity or change rules for a continuing programme, an admitted service, or a separate editioned result, plus any maintenance relation when later work separately claims or uses it;
+
+- a publication or access consequence; or
+- for a proposed DPF Suite, the composite discipline, its constituent subdisciplines and whole-forming relations, the distribution of Methods between Core, constituent DPFs and external suppliers, and the framework assembly that describes those distinctions.
+
+
+When `E.4.DPF` supplies a preliminary contribution account, compare the contributions it identifies. If same-situation comparison shows that exact current FPF or admitted-DPF owners carry every action, first result, return, and source or refresh duty—or exact external results supply them—and no decision above remains, take the smallest useful result and close without PFAD.
+
+For connected Methods, establish the supplied whole use through E.4.CM:4.4 before treating the constituent suppliers as a complete answer.
+
+Keep the architecture question open when exact ownership remains unresolved, a coherent action-bearing remainder survives, or closure would erase a material relation or field or refresh responsibility that changes a later use. Use carrier form, role label, shared topic, names, PatternID status, and counts to locate candidate contributions. The four dispositions and later-used consequence determine whether to close or select an outcome.
+
+If none of these decisions and no receiving use are present, take the exploratory result as the answer. For a boundary that later work needs, compare the applicable alternatives and record the resulting answer and rationale in one `E.9` DRR. Give a commissioned recommendation to its recipient. To treat an answer as adopted, establish the governing decision under §4.4. The cheap exit and the architecture decision are alternative entry outcomes.
+
+Start a comparison of products from the work the recipient needs. Establish the direct subject of each alternative, such as a service arrangement, a Method, a framework or the carrier a person must receive. Hold the receiving question and conditions fixed. For each alternative, retain the distinctions needed to establish its result and the choices the recipient would still have to make. Where the alternatives concern different kinds of thing or composition scales, show how each bears on the same decision.
+
+Use a quality-management, service-management, publication, or content-management scheme to test a possible distinction. Use the FPF pattern for the direct subject to settle its kind. If an unresolved kind can change the selected answer, keep the product proposed and make that kind the next decision question.
+
+
+##### E.4.PFAD:4.1.1 - Choose a contribution through attainable use and its whole cost
+
+Use this construction when the architecture choice turns on who can benefit from the proposed content, how that benefit becomes available, or which uses must change together. Use the comparison as grounds for the answer in :4.2. The comparison adds no record and requires no study before a small repair. If one adequate route already answers the question without a consequential boundary choice, keep the :4.1 cheap exit.
+
+**Start with a useful occasion, not a catalogue of possible mistakes.** Describe a recurring or credibly anticipated situation, the result worth obtaining, the presently available way of obtaining it, and the consequential difficulty. Distinguish frequency of the occasion, frequency of failure conditional on that occasion, severity of its consequence, and the proposed remedy's effect.
+
+A frequently encountered task can justify assistance even when mistakes are rare. A rare severe failure can justify protection without being called frequent. Source occurrence is evidence that a method was described, not that the intended population needs another description.
+
+State which claims are observed, source-supported, estimated or still hypotheses. Use C.11.DUA to decide which uncertainty is worth investigating.
+
+**Describe the actual reader and performer arrangement.** Separate general and domain education, skill in the relevant work, familiarity with FPF/DPF distinctions, and the means available on this occasion. Preparation can differ for recognizing, performing, checking, adapting and teaching the same Method. Use only differences that could change the arrangement. Do not classify people or models by a single rank of intelligence.
+
+| Arrangement | Recover the preparation and means that change this use | Comparison that prevents a false gain |
+| --- | --- | --- |
+| A human | What the person already understands and can perform; framework familiarity; accessible explanation, practice, feedback and help; the time available | Compare with this person's repertoire, including a suitable existing guide or competent provider. More explanation can support learning while burdening a familiar application. |
+| A human using an AI tool | The relevant capabilities of each, who retrieves, interprets, chooses, performs and checks, how results pass between them, and tool access, waiting and human oversight | Compare the proposed division with the relevant human-only and AI-only alternatives where those alternatives are allowed. Assisted output does not establish the human's acquired capability, and assigning a check to a person does not supply the ability to check. |
+| An AI performer | What the selected system can recover and do under its actual context, retrieval, tools, permissions and computation budget; available retained state and any external checking | Compare with its existing performance and supplied context. A brief cue can restore use of an already available method; a longer pattern can supply missing distinctions. A model label establishes neither. |
+
+These are common arrangements, not an exhaustive role taxonomy or three mandatory editions. A learner can later need only a reminder. An experienced practitioner can need the full reasoning when conditions change.
+
+If the intended result is the person's independent judgement, keep that result in the comparison instead of substituting a good answer delivered by the tool. If the intended result is obtaining the answer from a provider, do not require every recipient to learn the provider's Method.
+
+Separately name the subject whose state, relations or capability the Method is intended to change, and any distinct recipient of its result. Changing a teacher from a human to an AI system can leave the human learner and intended result unchanged. Replacing that learner with a robot changes the targeted participant and may require a different domain Method.
+
+Use A.3.1:4.7–4.8 to decide what remains the same, and F.0.2.MA to retain a justified common construction and each action-changing domain contribution. A common interface or result label does not settle Method identity or discipline membership. Return the membership question to :4.2 and C.20.
+
+**Follow the route by which the benefit could occur.** Begin with the work question the user recognizes, without supplying a PatternID the user would have to discover. Follow discovery, recovery of the task-relevant distinctions and connections, selection of a suitable action, performance of the Method or obtaining the required result from a capable provider, and the receiving use of that result. E.11 and A.15.11 supply discovery and occasion; C.2.8 makes recovery relative to preparation, accessible material and effort.
+
+Find the first necessary contribution that the proposed arrangement cannot supply. It can be a missing method connection, inaccessible explanation, unacquired skill, unavailable assistance, or a result that does not serve the intended work. These require different repairs.
+
+If the contribution cannot be found or its necessary structure cannot be recovered in this arrangement, the promised benefit through that route is unavailable. Search and reading can still consume resources. This is a causal constraint on value, not a conversion of structural information into money. More extractable structure can also be irrelevant to the task. Distinguish an observed failed attempt, a reasoned walkthrough and an untested access assumption. Unknown performance is not a measured zero.
+
+**Construct serious alternatives for the same result.** Compare the available public method and no addition with the consequential alternatives: repairing discovery; a reminder or checklist for an already possessed capability; a developed pattern or composite; a pedagogical companion; external competent provision; or distinct variants with a small shared supplier.
+
+A checklist can prompt a judgement without teaching how to make it. A companion can supply explanation, practice and feedback without creating a different subject Method. E.8:4.2.1.1 assigns their respective content and tests whether teaching can be constructed without inventing the Method. A short route and a full explanation can belong to one architecture.
+
+For one composite Method or connected independently usable Methods, including alternatives, compare the whole receiving use and its necessary connections under E.4.CM:4.4, not only the available constituents.
+
+For an unprepared audience, include learning or external help in the comparison, with its costs and availability. An assumed expert reader hides those requirements. Conversely, do not force experts through elementary instruction that changes no relevant result. A result beyond the present capability and budget can warrant a different allocation, staged development or a use that remains unmet.
+
+**Compare the whole cost of obtaining and sustaining useful application.** Use a stated horizon and plausible number of users and occasions. Include only terms that can change the decision, but include them where they fall: developing and maintaining the contribution; finding and interpreting it; learning, practice and feedback; obtaining help; adapting and integrating it into work; recurring application, checking and recovery; and responding to consequential changes.
+
+For AI-supported work, computation and retrieval are costs alongside human prompting, checking, waiting and correction. Include displaced work and the cost of retaining a capability or dependence when those matter. Using a free document consumes resources, including the time to find, learn and apply its contents.
+
+C.11.CRC compares complete configurations rather than summing isolated pattern merits. C.11.DUA compares added work with attainable gain. C.19.2 limits how much decision apparatus is worth applying.
+
+A useful ordinary calculation is one-time acquisition and setup, plus recurring cost over the horizon, plus consequential change and retirement costs. Count shared development once at the chosen population boundary. State any allocation to individuals. Do not charge an author's investment in full to every reader, count the same correction both as expected loss and paid rework, or amortize over an invented infinite audience.
+
+Human time, compute, money, delay and serious non-compensable losses need not collapse into one score. Use ranges or break-even conditions when a point estimate would pretend to knowledge.
+
+Compare acceptable result quality and constraints together with these costs. Lower cost for a different or inadequate result is not a saving. Past learning is part of the available starting capability. Further learning can create benefits beyond this one application. State those future uses as supported expectations or hypotheses.
+
+Identify who pays and who benefits: an aggregate saving can leave the intended user unable to afford adoption. A rare but unacceptable hazard is handled under its governing obligation. A small average cost cannot justify trading it away.
+
+**Challenge sharing by an independent change.** Vary one premise that matters to one intended use or audience: for example, a domain criterion, teaching prerequisite, available tool, or required outcome. Determine which explanations, interfaces, dependent uses and release obligations would need to change.
+
+Common ideas, reused Method descriptions and a common running implementation create different dependencies. Separate files alone do not create independent change. A shared carrier alone does not prove shared semantics.
+
+Compare a shared supplier with a bounded interface, independent variants, and limited deliberate duplication. Retain sharing where it saves enough construction and maintenance while preserving useful independence. Split where accumulating exceptions, migration, compatibility or coordinated releases defeats that gain. Use the C.31 modularity and reuse characteristics that answer this question. Neither maximum reuse nor every coordinate is required. E.4.PFR handles edition dependence when that relation obtains.
+
+**Spend the next effort where it could change the choice.** Try the smallest consequential uncertainty: can the intended reader find the contribution; can the intended reader recover a necessary connection from the available public explanation; can a user complete a supported case; does a changed premise force unrelated variants to change?
+
+If the reader must invent a consequential connection, retain that construction as a proposed contribution and compare its useful effect and cost. The private invention does not establish that the public explanation supplies the connection. A prospective benefit is a hypothesis that can justify a bounded experiment, not a realized return.
+
+Separate a content-recovery probe from an effectiveness or learning trial. In a teaching claim, assisted performance and later independent performance can require different observations. Stop expanding the analysis when the available distinction already selects the next action, or when further inquiry costs more than the decision it could improve.
+
+Return the selected contribution and arrangement, the useful result, preparation and support on which it relies, material costs and uncertainty, the chosen sharing boundary, and the observation that could reverse the decision. Use these grounds in the :4.2 answer. No separate form is required.
+
+#### E.4.PFAD:4.2 - State the compact framework answer
+
+When the architecture question is open, the framework-specific part of the DRR states:
+
+1. the intended practitioner, public field name and promise, recurring problem, and bounded architecture question;
+2. the selected outcome: a new or revised framework edition, a contribution to an existing framework, a non-framework product, a thinner publication or access route, or no new maintained product now. For a non-framework product, also name the kind of each direct subject of the answer and the identity, current-state, provision, publication, availability, or maintenance relations used by the decision;
+3. its field boundary: who can first use it without unpublished authoring context and for what; the connected problem families and useful results; what the current FPF and admitted DPFs already provide and what remains uncovered; alternatives that can change this boundary; the limits of evidence; and what change will require a refresh;
+
+4. the selected problem-family pattern sets, first patterns and their material relations, representative cross-problem application, and important omissions;
+5. which structures of Methods, their use, support and development change the answer, and how the identified Methods, descriptions, patterns, direct subjects and managed result boundaries fit together. When those structures do not line up one-for-one, use a completed `C.32.MWA` synthesis; use `E.23.CDI` only when capability development for a named Work family changes the answer;
+6. the existing or intended framework-edition boundary; the selected FPF edition, the Core claims this framework relies on and the receiving use that requires each claim; and any other framework-edition dependencies required by this answer, under `E.4.PFR`;
+7. the sources to revisit for each important claim, whether the evidence supports, suggests, or only motivates it, the limits of that evidence, and the publication or access consequence; and
+8. material alternatives, accepted costs or losses, practical consequences, the first authoring action or stop, and the condition for reopening the decision. For each framework-edition dependency, distinguish a change of the relied-on edition from a material change to a relied-on claim, and identify the dependent use that each reopens.
+
+The field-boundary comparison considers applicable alternatives: retaining, splitting or merging existing and proposed frameworks; moving or extracting existing Methods into a new or revised DPF; and developing a Suite when C.20 establishes the fields as constituent subdisciplines of one composite discipline.
+
+Also consider using existing sources directly, contributing to one framework, composing exact contributions across several DPFs and FPF, selecting a programme, service or separate evidence-package episteme, and selecting no new maintained product now.
+
+For any opened question, record only candidate contributions that can change the outcome. For each, state whether an exact current FPF or admitted-DPF owner carries its action, first result, return, and source or refresh duty; an exact external result supplies it; an action-bearing remainder survives; or ownership remains unresolved. A shared topic or broad framework name can help find candidates. Assign a disposition only after comparing what each contributes to the same situation.
+
+Then settle any field or organization question that the comparison exposed. Finding a Method in an existing DPF establishes its availability, not that its present placement is the best boundary for the receiving practice.
+
+Reconstruct the candidate field from its characteristic problems, Methods and knowledge, material relations, intended practitioners and source/change responsibilities. C.20 supplies discipline-composition conditions when a discipline claim matters. A job title or conference is evidence about a field, not a substitute for its constructive account.
+
+Compare the present distribution with plausible regrouping, including the already described Methods. Explain what each choice changes in obtaining, learning, adapting and maintaining the whole. Retention needs the same substantive grounds as a split or new framework. Count migration costs, but avoiding a new name or file does not establish adequacy.
+
+A residual comparison can therefore return one missing operation, a new composition, a whole field or several fields. Conversely, an available field framework may already supply the required language, including its relations, so that a bounded extension or better entry is enough. Keep these outcomes open until the comparison settles them.
+
+A pattern whose internal sections address several separately usable problem/result families is a candidate for repartition, even if its old identifier is stable. Length alone establishes neither that defect nor the right split.
+
+When professional Method coverage can change point 5, the same compact framework answer projects five connected claim groups from points 1, 3, 4, 5, 7, and 8. Keep these claims in that answer and its one ordinary `E.9` DRR. Fill each group to the grain that changes first use, using a representation suited to the case, before DPF authoring:
+
+1. **Practice claims and first use:** identify every bounded practice claim or promised contribution by its subject and scope. Distinguish a claim about existing practice from a proposed practice, and state what is supported, refuted or unresolved. Name the practitioner, recurring or anticipated difficulty, sought result, first use, stop or wrong-turn return, qualification window, and receiving decision. Include only non-use boundaries admitted by `F.19`'s grounded-contribution test.
+2. **Project and Method positions:** name the direct project subjects, use and environment, materially different solution forms, and Methods under their actual operational, system-change, solution, Method-of-interest, or Method-development relations. Keep incumbent Work, development or trial Work, candidate-practice Work, and intended Work distinct.
+3. **Selected structures and correspondences:** include only the Method, Work, subject, transformation-flow, capability/provider, description, contribution, Method-development, and cultural structures whose correspondence, conflict, or non-isomorphism changes the answer.
+4. **Pressures and evidence:** keep constraints, conflicts, failures, environment or interest changes, and observed, source-supported, estimated, contradicted, and missing links distinct from causal history and temporal unfolding.
+5. **Contribution, subtraction, gaps, and reopen:** apply the four dispositions above, then name each receiving pattern and domain filling still needed, omissions and gaps, and the observation that reopens the architecture.
+
+Within an existing-framework contribution or another answer that selects no new framework, distinguish one existing DPF receiving a contribution from a use that composes exact contributions supplied by several DPFs and FPF. Record the latter as cross-DPF composition under the selected one of the five outcomes, optionally exposed through a role-centred view or access route. Decide Suite membership separately.
+
+One answer may contain several bounded practice claims with different subjects and support. Every selected question names the claims it consumes. A supported incumbent-practice claim can coexist with an unresolved claim about another existing practice and with a candidate-practice proposal.
+
+Independently obtaining A.13 agency claims and actual development or trial Work retain their own status. They establish candidate-practice coverage only when the required relation and evidence support it. Public coverage remains a separate claim, limited to the supported contribution and package evaluation.
+
+For an obtaining practice claim, name actual recurring difficulties and representative actual Work. A precise Agent-performer branch first supplies A.13's core: the exact admitted System, local agential system-role kind and criterion, classification, obtaining assignment, and needed scope, working situation, and window. Add the agency-characteristic profile only when a Grade, autonomy or profile claim, a criterion-dependent characteristic, or a named assurance use consumes it.
+
+A.15.1 then independently admits the Work from its performance history, Method, extent, and containment. Only after admission does F.6 supply any precise assignment-bound attribution through that same obtaining assignment. State evidence limits. A missing F.6 relation leaves admitted Work intact and only the attribution unresolved.
+
+For a proposed practice, recover intended use, any incumbent Work or Method and available problem evidence, candidate Methods and architecture, and realization conditions. State what the construction, sources, derivation or earlier validation support for that use and which material questions remain open.
+
+Plan a representative trial when a binding requirement demands it, or when needed evidence is missing and the attainable result justifies the trial's full burden. When a trial is warranted, name its acceptance, failure and reopen conditions. Otherwise retain the sufficient existing basis or state the exact unresolved claim.
+
+Incumbent-practice and actual trial-Work claims remain independently grounded; candidate-practice Work and Agents are asserted only when their own admission conditions obtain.
+
+For every selected question, name its receiving pattern and the exact bounded practice claim or claims whose values change first use. If a required group or claim-to-question binding is absent at that grain, return a bounded PFAD gap to the architecture decision for completion before DPF authoring. A completed `C.32.MWA` synthesis is used only when several selected structures do not line up one-for-one, and `E.23.CDI` only when capability development changes the answer.
+
+The answer is one identified claim-bearing episteme under C.2.1 and is recorded, with its rationale, in one ordinary E.9 DRR. Establish which decision under the governing terms made that answer effective. A choice by the authorized body may itself adopt it. If the choice was advisory, preserve the recommendation as such and identify the decision still due. Give E.4.DPF the exact accepted answer when development relies on it.
+
+Common practice questions include:
+
+| Practice question | Pattern that supplies or tests the answer |
+| --- | --- |
+| What contribution or effect is required? | `A.6.F`; use `C.30.ASV` only when a selected architecture view changes the answer. |
+| Which Methods construct a larger Method, and which interfaces matter? | `B.1.5`. Use `A.6.M` only for a real module, port, or implemented-interface claim. |
+| What changed, and how are the transformation-flow positions related? | `A.3.4`, `E.18`, and `C.30.TFS-REL`. |
+| What Work occurred, which Method did it enact, and who performed it? | `A.13` followed by independent `A.15.1` admission. Use `F.6` only afterward for precise assignment-bound attribution, with the A.13 profile branch only when consumed. |
+| Which System has the needed capability, and what did a provider contribute? | `A.2.2` plus the applicable Work, provision, or service pattern. |
+| What cultural generation, transmission, reconstruction, recognition, selection, retention, or loss matters? | `C.36`. |
+
+If another question changes the answer, name it and the pattern that handles it. A required contribution, transformation, performed Work, capability, provider contribution, or cultural change belongs to its own pattern. Use the complete relation predicate in `B.1.5` for Method parthood.
+
+For a DPF Suite answer, establish the composite discipline through C.20 before selecting its framework arrangement. State its subject, knowledge and reusable practices, constituent subdisciplines, direct part relations, whole-forming couplings, identity and substitution conditions, composition-grounded characteristic and possible larger assembly.
+
+Show what each constituent DPF explains and what the Suite must additionally teach. Distinguish external suppliers, specializations, publication support and gaps from constituent fields.
+
+Compare that arrangement with independent DPFs connected by use, a smaller DPF, a general Core contribution and another partition of the existing Methods. A Suite is warranted by the described disciplinary whole and a useful composite pattern language, not by the number of publications, a shared audience or one cross-DPF application.
+
+A broad field may be only partly represented. State the coverage boundary. Do not force genuine multiple parthood into a tree, but do not infer it from use either.
+
+For a disputed constituent relation, hold the required result and access to complete Methods constant while comparing direct membership, independent disciplinary use and any applicable specialization. In the use alternative, the same practitioner may learn, perform, combine, adapt and check the supplying Methods. An external discipline does not imply an additional performer or only a finished result.
+
+Identify whether the receiving whole needs one Method, a connected family or the discipline with its own subject, knowledge and responsibilities for change. Couplings that make the supplying field coherent establish grounds for that field's identity. Establish its relation to the receiving whole separately through C.20.
+
+Find the subject, integration or substitution condition of the receiving whole that a use-only or specialization account would fail to explain, with the same operative Methods and return paths available.
+
+Then apply the proposed ground to a nearby field whose contribution is also necessary but which the arrangement excludes. If the same ground includes that field, reconsider the whole's boundary or develop the missing distinction. Do not preserve the familiar roster by an unexplained exception.
+
+When several part relations are claimed, make this comparison for each receiving whole. Failure to establish one relation leaves that claim unsupported without erasing the supplying discipline or prohibiting a different, supported composite whole.
+
+Keep new Suite formation among the alternatives when no current Suite explains the supported field assembly. The answer may instead change the current partition through a split, merger or boundary revision.
+
+If only one constituent DPF is ready, compare a first incomplete Suite edition with an independent DPF. Choose the Suite when its common account supplies a needed explanation of the DPF's place, connections or limits within the established whole. State the available results and the gaps that prevent a broader combined use. Otherwise retain the independent DPF arrangement until the common assembly is useful.
+
+Selecting either architecture neither admits its edition nor establishes its publication.
+
+The E.9 DRR records the selected description and publication architecture, alternatives, practical consequences and reopen conditions. The decision selects what to build or revise. Disciplinary parthood requires its own grounds.
+
+Identify the Suite edition and constituent editions, an unambiguous home for each full Method, whole-level patterns and the route to external suppliers. Select the Suite's architectural-reference unit and its embedded or separate carrier. Identify whether it shares the framework's edition boundary or has an independently useful change rule under E.4:4.1.
+
+The Suite's Architectural Reference must explain the selected architecture and use-changing reasons without requiring the DRR. Publication, availability, maintenance and product-series continuity remain separate claims under E.4:4.2.
+
+For an existing-framework contribution, non-framework product, thinner route, or stop, state only the parts needed to explain that outcome and the later-used decision.
+
+For a selected product, name the direct subjects of the decision's claims and the relations it uses. For a proposed product, state any unresolved kind. The selected outcome determines which field-assessment or package content applies.
+
+
+When the architecture keeps, merges, removes, reuses, or omits a load-bearing contribution, record the `E.8:4.1.3` same-situation disposition and the action or result that changed. Preserve a difference when it changes action at comparable effort without adding an unsupported or needless burden. A narrower label or example alone is not that difference.
+
+When the answer treats a promised problem family as covered by a result supplied from outside the framework, name the exact external result, the specific content used, the kind of that result, its supplying product and exact edition or current state, receiving use, practical discovery route, and every currentness or availability condition that can change that use. State that the result remains external, and state maintenance only when it changes the receiving use.
+
+When the receiving use requires an availability or compatibility result, unambiguously identify both the result and its supporting basis. If those facts are absent, or the result does not answer the promised use, record a gap or omission rather than relabelling the result as framework content, a MethodDescription, or source evidence.
+
+When the selected keep, merge, removal, profile, external reliance, or omission materially changes the stable set for a promised problem family, obtain a current `E.4.DPF.DA` `D12DomainProblemFamilyCoverageAdequacy` result for the resulting exact DPF or LPF edition. Reuse a matching current result while that exact resulting edition and basis are unchanged. Do not require proof that a revisit occurred.
+
+
+Keep the ordinary `E.9` grounds, sources, affected loci, rationale, and consequences in the same DRR. Add naming, quality, admission, currentness, or package details only when they change the answer or a named later use requires them. Each added claim remains under the pattern that defines, constrains, or tests it and appears in PFAD for that named use.
+
+#### E.4.PFAD:4.3 - State initial pattern relations directly
+
+When an initial pattern relation changes the selected architecture, state the relation and its participants as an ordinary assertion. For example: `Pattern A frames the recurring problem; Patterns B and C specialize its reusable move for two stated situations.` Use the pattern that defines or constrains each relation function.
+
+In the architecture answer, state what relation holds between the named participants. Use the predicate that defines that relation. Add an optional `E.4.PFR` row when a named maintenance use needs that representation.
+
+#### E.4.PFAD:4.4 - Keep the answer, DRR, authoring, and publication distinct
+
+Keep the answer and rationale in the `E.9` DRR. A committee empowered to set the framework boundary can settle it by selecting the answer in a valid vote. Where its remit is to advise, delivery of the reasoned recommendation completes that commission. The body holding acceptance may then adopt, redirect or reject it. Later authoring follows the answer that has taken effect. Reopening a settled boundary requires the authority its governing terms prescribe.
+
+A framework edition is the pattern-language episteme assembled from accepted sources. Any maintenance relation obtains separately. Publish or project claims about these objects in the selected form—for example, an ADR-like document, site, or PDF—and identify its presentation carrier separately when needed.
+
+When the answer uses `C.32.MWA` or `E.23.CDI`, keep each proposed Method distinct from the pattern that describes it, the Work in which it is performed, the result of that Work, the framework answer, the DRR, and the resulting edition. Use a proposal or evidence locator to find the supporting material.
+
+Use `C.32.PAD` only when the question is a project architecture decision about a named composite project Work, and use `C.32.ADR` only to project that project decision.
+
+For an ordinary framework answer, a selected public use can justify publishing the decision episteme or a reader-specific projection through `E.17` and `E.24.PUB`.
+
+The framework's Architectural Reference carries the architectural reasons needed for use and adaptation whether or not the DRR itself is published. Publication of the decision record is not a mandatory stage of principle-framework authoring.
+
+### E.4.PFAD:5 - Archetypal Grounding
+
+
+
+#### E.4.PFAD:5.1 - Selecting a DPF for service launch and related work
+
+
+A systems-management group considers a public DPF for recurring problems in service launch, cross-team coordination, incident response, and feedback-based improvement. A broad FPF route covers several shared distinctions, and an admitted neighboring DPF covers one specialist branch, but neither gives this practitioner group a coherent first use across the four problem families.
+
+The field-boundary assessment compares a new DPF with direct FPF-and-source use, a guide, a contribution to the neighboring DPF, two existing DPF edition series, and no new maintained product now. In the proposed field, the way a service accepts an obligation constrains how it can later transfer work and restore service. Practitioners repeatedly have to design these relations together. The assessed alternatives leave that design to each practitioner. The proposed DPF explains the relations for the declared field and has an independent edition, change and refresh boundary. The service-launch case illustrates the need. If the claim of recurring use is still open, the architecture decision can remain provisional.
+
+
+The source accounts organize Methods, dated Work, service and equipment subjects, descriptions, provider capabilities, and cultural change differently. A completed `C.32.MWA` result makes those correspondences and conflicts readable. The selected problem families and relations supply the DPF structure.
+
+The `E.9` DRR records the public promise, selected problem-family sets and material relations, representative case, omitted procurement and certification questions, the sources to revisit, which claims the evidence supports, suggests, or only motivates, the publication consequence, first authoring action, and reopen condition. It also identifies the selected FPF edition and any other relied-on framework editions, their required claims and receiving uses.
+
+Capability development does not change this case, so `E.23.CDI` is absent. PFR rows and proposal locators serve their conditional representation and discovery uses.
+
+
+
+#### E.4.PFAD:5.2 - Exploratory access result
+
+
+Existing FPF and source material answer the immediate need through a curated route. The inquiry closes with that route because no later author or reviewer needs a settled framework boundary.
+
+
+
+#### E.4.PFAD:5.3 - Decision-level access result
+
+
+A team needs a settled choice among a DPF, an access route, and stop because later work depends on the rationale. With that architecture question open, the team selects the access route and no new framework edition. One `E.9` DRR records the selected access consequence, stop, and condition for reconsidering the answer.
+
+
+
+#### E.4.PFAD:5.4 - Non-framework programme product
+
+
+A cross-domain inquiry need recurs, but practitioners do not need another pattern language. The decision compares a DPF, an inquiry-programme product, a separate inquiry evidence-package episteme, a curated route, and no new maintained product now. It selects the programme because named users need continuing access to inquiry Methods, bounded-project intake, and result return.
+
+The answer records the admitted direct subject of the programme claim and its relations under the patterns that define them. Any maintenance relation is a separate claim.
+
+
+The programme's first usable version is a current programme-description episteme that names the users and questions, inquiry Methods, project intake, result return, access, change, and retirement rules. Name any provider System, maintenance relation, accepted commitment, or admitted service state when it independently obtains and changes the answer.
+
+Each bounded inquiry project requires independent A.15.1 admission as a separate Work occurrence, and each returned result is a separate episteme. A subject pattern may instead admit the programme itself as a System or another exact arrangement, in which case the answer names it.
+
+A bounded project may end while the managed programme continues and evolves. The inquiry evidence package remains its own editioned episteme.
+
+
+
+#### E.4.PFAD:5.5 - A composite engineering field and its Reference
+
+A framework author proposes to assemble geotechnical, structural and construction-engineering DPFs. Their use on the same building project is insufficient. The field account instead explains how ground models constrain foundation design, design consequences determine investigation needs, constructability constrains structural choices, and observations in construction and service revise the models and Methods.
+
+The field account identifies the field's continuing concern with realizable built works and the conditions under which alternative subdisciplinary contributions preserve that whole. These facts support the particular composite-field claim under C.20.
+
+The Suite describes that field assembly and develops any missing whole-level Method for reconciling those contributions. Its edition includes the constituent DPF descriptions with their usable cases and limits. Finance is an external supplier when a project needs investment analysis. Its entire discipline is not made part of the Suite by that use.
+
+The Suite's Architectural Reference explains that composition, the alternatives and the conditions that make the arrangement useful. A problem-led entry can direct a practitioner to the relevant engineering Methods and the external finance result. The account returns to their full explanations. Develop the integration operation in the Method whose result requires it. Give it a separate E.8 pattern when practitioners can recognize and use it as a Method in its own right.
+
+If the author has only a list of three publications and no supported whole construction, the useful first release is a reading route or a bounded DPF proposal. It is not yet a Suite. If the field is supported but one branch is not yet described, the Suite states its partial coverage rather than presenting the missing branch as available.
+
+#### E.4.PFAD:5.6 - Existing framework
+
+
+A local practice framework already has an accepted architecture answer and a source record. Reopen that answer when its selected edition boundary, dependencies, initial pattern architecture, or publication or access consequence changes.
+
+A change of a relied-on edition or a material change to a relied-on claim first reopens the affected use. Reconsider the architecture answer when that affects one of those architectural choices. An example or publication-carrier edit that leaves those choices intact follows the existing answer.
+
+
+
+#### E.4.PFAD:5.7 - Candidate recognition before product form
+
+
+Apply the same contribution comparison when an inquiry starts with a carrier, a role, or a count.
+
+| Incoming material | Preliminary comparison | Framework result |
+| --- | --- | --- |
+| A MethodDescription for composing recommendations covers a receiving question and authority, qualified supplier results, alternative formation, a declared comparison, a bounded recommendation, later-choice separation, and affected-premise refresh. | Compare those contributions with current framework content. Use the file, MethodDescription, and broad title to find candidate contributions. Planned or unavailable pattern content leaves the corresponding contribution unresolved. | Keep the architecture comparison open until exact current contributions support an outcome. Select an owner from those contributions. |
+| One long-mantra Card keeps several recurring problem–move–result contributions, material relations, representative cross-use, a plausible field, and a refresh boundary in attention. | Treat the Card and mantra as evidence and run the same exact subtraction as for a larger carrier set. | Apply the same field-scale test. The Card is one carrier for its evidence. |
+| A large application links learning design, shared-practice stewardship, work redesign and ongoing development, using many already described Methods. | Recover the different problem families and the whole joining them before treating the application as one Method. Compare their knowledge and change boundaries with the current DPF distribution. Test whether moving existing patterns improves the field account without losing their other uses. | A revised DPF, a new DPF with inherited contributions, or a Suite remains possible. Keep the current distribution only when it supplies the required field account and useful independence. Neither known constituents nor application form settles the answer. |
+| A practitioner working in one professional role combines contributions from several current DPFs and FPF. | Recover the role meaning and the exact contributions. Every action, result, return, and refresh duty is carried, and no coherent independent remainder or distinct field promise survives. | Reuse the cross-DPF composition, with a role-centred view when needed. No new DPF is warranted. |
+| One composite Method or local procedure has several ordered steps for one recurring problem/result family. | Keep the Method, MethodDescription, carrier, Work, and listed steps distinct. The contribution remains one recurring problem/result family at Method scale. | Return the smallest exact non-framework result or stop. Use the cheap exit when no later-used architecture consequence remains. |
+
+
+
+#### E.4.PFAD:5.8 - Same useful Method, different costs of access and learning
+
+
+A framework author must make a method for recurring case reviews available to a group. Participants must identify the case question, obtain reasons for proposed changes, and let the case author accept or reject those changes with reasons. The method's operative distinctions and conditions are already settled. The architecture question is how participants with different preparation can learn and keep using it.
+
+Alternative A puts a complete tutorial and the use instructions into one required reading route. Alternative B retains the complete method account for competent readers, supplies a beginner companion with practice and feedback, and exposes a short reminder for participants who already possess the capability.
+
+Both alternatives must achieve the same case-review result. B's shorter reminder alone would be an inadequate third alternative for beginners. Direct qualified facilitation and continuing with the existing method remain alternatives if their availability or cost changes the choice.
+
+For an illustrative cohort calculation, stipulate adequate results for A and B, 20 participants and 20 occasions per participant. All numbers below are assumed human minutes, not measured effects or a universal valuation of time.
+
+| Cost within this horizon | A: one required tutorial route | B: method, companion and reminder |
+| --- | ---: | ---: |
+| Shared authoring and maintenance | 600 | 1,800 |
+| Initial learning per participant | 90 | 120 |
+| Each recurring use per participant | 12 | 4 |
+| One change and recovery per participant | 45 | 15 |
+| Total for the cohort | 600 + 20 × (90 + 20 × 12 + 45) = 8,100 | 1,800 + 20 × (120 + 20 × 4 + 15) = 6,100 |
+
+B spends more on authoring and initial learning, but saves 2,000 minutes over this stipulated horizon. Its additional shared cost is 1,200 minutes and its per-participant saving is 160: it breaks even at 7.5 participants, so eight or more favor B on this cost alone.
+
+For five participants, A costs 2,475 and B 2,875. B then costs 400 more. Different performance, expected use or support availability can reverse either answer. The author first needs evidence about the recurring burden or likely audience, not another abstract declaration that reuse is desirable.
+
+Now a teaching example proves unsuitable for beginners. With B, revise that companion's example and the teaching result it supports. Retain the unchanged operative method and expert reminder.
+
+If the rule for deciding which reasons warrant a revision changes, inspect all dependent forms. A common publication may still need a release, but unchanged subject content need not acquire a pedagogical exception. This change probe explains the selected boundary. Separate file names alone would not explain it.
+
+An AI does not teach a participant to evaluate reasons merely by supplying a polished case answer. If this participant’s independent judgement is promised, preserve the decision for them and obtain their judgement. If developing that ability is part of the undertaking, provide the learning opportunity they need and establish what they can do under the intended conditions. If obtaining a competent case answer is the promised result, direct AI or human provision can instead be compared on that result and its costs.
+
+**Cheap exit.** A prepared participant repeatedly overlooks one already understood question, and an available checklist prompts it at the right occasion. Keep that route unless a consequential defect appears. No new pattern, companion, audience survey or cost table is needed.
+
+#### E.4.PFAD:5.9 - A new Suite with one available constituent DPF
+
+Consider an illustrative **Catchment Hydrology DPF Suite**, initially covering groundwater and its interaction with surface water. Its subject is the investigation of water storage and movement within catchments. Groundwater hydrology supplies knowledge and Methods for aquifer storage and flow. Surface-water hydrology supplies those for runoff, channels and surface storage. An estimate of recharge supplied by a surface-water account constrains an aquifer model. An estimate of groundwater discharge must agree with the receiving stream's water budget.
+
+Measurements test these exchanges and can require revision of either account. [USGS investigation of groundwater/surface-water interaction](https://www.usgs.gov/mission-areas/water-resources/science/groundwatersurface-water-interaction) provides a concrete basis for that coupling. The explained composition supports a mutually consistent and revisable account of catchment water movement. Models and measurement Methods can change while that coupling is preserved. The resulting account can contribute to wider Earth-system inquiry.
+
+Suppose only the groundwater DPF is ready. Surface-water hydrology is an existing constituent field. Its absent DPF is a publication gap. The first edition contains the groundwater patterns and an architectural account that makes their relation to the wider field explicit. It states that surface-water investigation and the complete construction of a coupled catchment model are outside its available Method coverage. A forecast requiring those missing Methods is therefore not offered as obtainable from this edition.
+
+The common account is useful now when a practitioner asks how aquifer pumping affects streamflow: it exposes why the available groundwater contribution is insufficient and which contribution must be obtained elsewhere or developed. In the published edition, an outside contributor can also use the stated composition and coverage to propose the missing framework or challenge the assembly.
+
+If readers can obtain the needed result from the standalone groundwater DPF and do not need the common account, retain that arrangement for now. Naming that file a 'Hydrology Suite' and promising later water and land frameworks supplies neither the constituent-whole grounds nor a useful present assembly.
+
+### E.4.PFAD:6 - Bias-Annotation
+
+**Scope.** This profile decides a later-used architecture boundary for an FPF-grounded framework, adjacent result or service, thinner route, existing-framework contribution, or stop. It does not provide a universal product ontology, a service-design Method, a publication taxonomy, or a mandatory decision form for exploration.
+
+A team can mistake form for a decision when it starts from a schema, row, ADR heading, or status field and assumes that filling it has settled the architecture. Start from the reader's problem, alternatives, later-used boundary, and practical consequence.
+
+Proposal, dependency, quality, naming, and publication material can appear before the reader knows whether a framework decision is needed. Include each item when a named use calls for it.
+
+A small set of patterns under development can receive a broad DPF name before its field promise, several problem families, representative first use, omissions, and refresh boundary have been tested. Treat the slice as a seed or existing-framework contribution until the field-boundary assessment supports a DPF.
+
+Authors can mistake source rows, levels, chapters, or diagrams for the product structure. Recover the Methods, Work, subjects, descriptions, capabilities, providers, cultural change, and their actual relations first. Use `C.32.MWA` when several structures must be reconciled.
+
+Authors can mistake a table row or reference list for the relation it records. State which relation holds. Add a representation only when a named maintenance or checking use needs it.
+
+| Lens | Declared bias and counter-check |
+| --- | --- |
+| **Gov** | Favors one later-used decision with explicit rationale, any responsibility or maintenance relation that changes the answer, and a reopen condition. Counter-risk: every exploration becomes an approval exercise. Keep the cheap exit and require a DRR only when later work needs the settled boundary. |
+| **Arch** | Favors comparison among framework, existing-framework contribution, adjacent result or service, thinner route, and stop. Counter-risk: every useful result becomes its own framework or product. Select the smallest independently useful boundary and keep carriers, frameworks, services, programmes, and evidence packages distinct. |
+| **Onto-Epist** | Favors direct subject kinds and actual identity, current-state, provision, maintenance, dependency, and publication relations. Counter-risk: the decision becomes an ontology inventory. Use *product* as Plain management wording, name only distinctions that change the answer, and return an unresolved-kind question rather than minting `U.Product`. |
+| **Prag** | Favors representative first use, serious alternatives, evidence limits, omissions, and one next action. Counter-risk: product-line, service-management, bibliographic, or content-management apparatus dominates a small decision. Reuse only the external distinctions that discriminate among the live alternatives. |
+| **Did** | Favors a recognizable working question and filled unlike cases before assurance detail. Counter-risk: compressed labels hide the object boundary, while formal precision hides the decision. State the ordinary alternative first, then explain the exact subject in one direct sentence. |
+
+### E.4.PFAD:7 - Conformance Checklist
+
+| Check | Passing condition |
+| --- | --- |
+| CC-PFAD.1 Opening discriminator | A later-use field promise, edition, dependency, pattern placement or material relation, non-framework direct subject or identity/change rule, separately claimed maintenance relation, or publication or access decision makes the architecture question live. |
+| CC-PFAD.1a Carrier-neutral opening | A live question may arrive before a product name, PatternIDs, or pattern bodies. Carrier, role, topic, cue, and count supply evidence for locating candidate contributions. Exact subtraction plus a later-used consequence opens PFAD. When every contribution is carried or supplied externally and no such consequence remains, the cheap result closes. |
+| CC-PFAD.2 Cheap exit | A suitable available non-framework result or service, route, existing-framework contribution, or stop that settles none of those decisions closes without PFAD or a DRR. |
+| CC-PFAD.3 One decision record | During decision Work, the decision-maker selects a new or revised framework, contribution to an existing framework, non-framework product, thinner publication or access route, or no new maintained product now. One ordinary `E.9` DRR records it. |
+| CC-PFAD.3a Field boundary | A selected new or substantially revised DPF has a reviewed field-boundary assessment. It names the practitioner and a first use that needs no unpublished authoring context, connected problem families and results, what the FPF and admitted DPFs already provide, what remains uncovered, serious alternatives, representative cross-problem use, evidence limits, the decision that uses the assessment, and the later observation that reopens it. |
+| CC-PFAD.3b Coverage, contributions, and omissions | The answer names selected problem-family pattern sets, first patterns and material relations, one representative cross-problem application, important omissions, and the sources to revisit for important claims. No count or authoring slice proves adequacy. For each load-bearing contribution that it keeps, merges, removes, reuses, profiles, supplies externally, or omits, it applies `E.8:4.1.3` and names the resulting action. An external return names the exact result, exact relied-on content, and direct kind, supplying product and exact edition or current state, receiving use, discovery route, and material currentness or availability conditions, and says that the result remains external. For any required availability or compatibility result, unambiguously identify both the result and its supporting basis. An insufficient return remains a gap or omission. After a material promised-family change, the answer obtains the current `E.4.DPF.DA` `D12DomainProblemFamilyCoverageAdequacy` result for the resulting exact DPF or LPF edition and reuses it only while the exact resulting edition and basis remain unchanged, without asking for evidence that someone revisited it. |
+| CC-PFAD.3c Professional-practice projection and several structures | When professional Method coverage changes the answer, the same compact answer projects five connected groups by value: claim-scoped practice truth and first use; project and Method positions; selected structures and correspondences; pressures and evidence; and contribution, subtraction, gaps, and reopen. One answer may carry several bounded practice claims about existing or proposed practice, with different supported, refuted or unresolved content, and every selected question names the claim or claims it consumes. Distinguish the answer, the ordinary E.9 DRR that records it and the act that gives it effect. An authorized selection may itself be the accepting act. Where acceptance is reserved to another body, establish its decision before authoring from the answer. A missing required group or claim-to-question binding returns a bounded PFAD gap before DPF authoring. `C.32.MWA` is used only when several selected structures do not line up one-for-one and `E.23.CDI` only when capability development changes the answer. `B.1.5`'s complete predicate supplies Method parthood. Realize the five claim groups by value in the one answer and ordinary DRR even when the source begins as a fixed view list, layout, or Method hierarchy. |
+| CC-PFAD.3d Direct-subject account | *Product* remains Plain management wording. A selected product names every direct subject and the identity, current-state, provision, publication, availability, or other relation used by the answer. It names a maintenance relation only when that claim separately obtains and changes the answer. A programme case also distinguishes any provider System, maintenance relation, accepted commitment, or admitted service state that independently obtains, together with bounded Work and evidence-package epistemes. An unresolved kind remains an explicit question, not `U.Product`. |
+| CC-PFAD.3e Exact subtraction and composition | Every outcome-changing candidate contribution is classified as carried by an exact current owner, supplied by an exact external result, an action-bearing remainder, or unresolved through same-situation action, first-result, return, and source-or-refresh comparison. A broad owner counts only when it carries those values. An existing-framework answer distinguishes one DPF receiving a contribution from cross-DPF composition. Record composition under one of the five outcomes and submit Suite membership to the Suite decision. |
+| CC-PFAD.4 Compact payload | The DRR carries the applicable content groups in `E.4.PFAD:4.2` and ordinary E.9 grounds and rationale. A framework answer names its selected FPF edition, the relied-on Core claims and receiving uses, and separately any other required framework-edition dependencies. The selected outcome determines the applicable content for a non-framework product, thinner route, or stop. |
+| CC-PFAD.5 Direct relation assertions | Relations among initial patterns are stated under the predicates for the relations that hold. A PFR row can represent them for a named maintenance use. |
+| CC-PFAD.6 Object boundaries | Answer, acceptance, DRR, authoring Work, Method results, edition, and publication remain distinct. Proposal locators serve discovery. For a programme answer, the exact persisting subjects, any provider System, maintenance relation, accepted commitment, or admitted service state that independently obtains, each bounded inquiry Work occurrence, and each evidence-package edition remain distinct. |
+| CC-PFAD.7 Conditional apparatus | Naming, quality, admission, currentness, and package details appear only when they change the answer or serve a named use. |
+| CC-PFAD.8 Reopen condition | The DRR states what change in field boundary, framework architecture, evidence, or receiving use requires reconsideration. For each framework-edition dependency, it distinguishes a change of the relied-on edition from a material change to a relied-on claim and names the dependent use to reopen. |
+| CC-PFAD.9 DPF Suite decision | A Suite answer establishes the C.20 composite discipline, its constituent subdisciplines and actual coverage before choosing the framework assembly. It separates part-of, specialization and external use; names constituent and whole-level Methods, their current homes and connections; compares independent frameworks and alternative partitions; and states useful consequences and reopen conditions. Suite edition, constituent editions, Reference, publication-series continuity, availability and maintenance remain separately supported claims. |
+
+
+When audience access, whole cost or shared change can alter the architecture answer, apply :4.1.1: keep the promised result fixed, identify relevant preparation and support, compare an adequate available alternative, and expose the decisive cost or change dependency. This is a conditional substantive comparison, not a required numerical score.
+
+### E.4.PFAD:8 - Common Anti-Patterns and How to Avoid Them
+
+| Anti-pattern | What fails | Repair |
+| --- | --- | --- |
+| Carrier-first closure or automatic escalation | Authors treat a role, file, Card, mantra, MethodDescription, count, missing PatternIDs, or broad owner as grounds either to dismiss a possible pattern language before comparison or to force every multipart carrier into PFAD. An action-bearing remainder or cheap exit disappears. | Recover candidate contributions through `E.4.DPF:4` and compare exact actions, first results, returns, and source or refresh duties. Stop when subtraction closes and no later-used consequence remains. Otherwise let the PFAD discriminator open the decision. Use the cue to locate candidates and select the outcome from their exact contributions. |
+| PFAD as a second decision | Authors reconcile an E.9 answer with another PFAD result. | Keep the decision-maker's one selected answer, recorded in one E.9 DRR. Use PFAD only as the framework-specific profile. |
+| Paperwork on the cheap exit | A curated route, suitable non-framework result or service, existing-framework contribution, or stop triggers a DRR without settling a later-used boundary. | Close the exploration without a DRR. |
+| Programme erased by a result-kind test | A continuing inquiry programme is called no product because it is not an episteme or publication package. | Keep the Plain programme-product boundary when it is useful. Name its admitted direct subject or current programme description and any provider System, maintenance relation, commitment, or admitted service state that independently obtains. Keep bounded Work and evidence-package epistemes separate. |
+| Product word used as the alternative's kind | A programme, service, guide, registry, System, or episteme is selected as a generic Product without identifying the direct subject. | Apply `E.4:4.1`; name the direct kind and relation, or keep the boundary proposed and return the unresolved question. |
+| External management scheme decides the FPF boundary | A QMS product category, full service-management system, bibliographic model, or content-management process is copied into every alternative. | Reuse only the distinction that changes this decision and use the pattern for each claim's direct subject. |
+| Authoring slice as framework | A few coherent current patterns receive a broad public field name. | Keep them as a seed or contribution until a field-boundary assessment, representative cross-problem use, omissions, and a credible edition, change, and refresh boundary support a DPF. |
+| Source layout as product architecture | Rows, chapters, levels, or diagrams are copied into pattern sets or DPF structure. | Recover the actual structures and relations. Use `C.32.MWA` when they do not line up one-for-one. |
+| Proposal locator as Method or edition | A proposal or evidence locator is treated as a Method, MethodDescription, accepted decision, or available FPF result. | Name the evidence, Method, description, decision, and edition separately. |
+| Mandatory relation row | A PFR row is required before relations among initial patterns can be understood. | State each relation directly and add a row only for a named maintenance use. |
+| ADR as decision | A publication projection is treated as the answer or acceptance. | Name the answer and acceptance separately. Use ADR only as a projection. |
+| Conditional detail made universal | Every decision must supply naming, quality, admission, currentness, and package records. | Include only details that change this answer or serve a named use. |
+| Hidden Core change | A domain or local framework decision silently changes FPF Core meaning. | State dependency direction and keep Core changes in their own accepted decision. |
+
+### E.4.PFAD:9 - Consequences
+
+Authors get a recognizable framework question, one cheap stop rule, one readable decision account, and one next action. Later authors can recover the public field promise, problem-family coverage, representative use, edition boundary, dependencies, initial pattern architecture, omissions, sources to revisit, publication or access consequence, rationale, and reopen condition without reconciling two decision objects.
+
+A new or substantially revised DPF carries more architecture work than a suitable non-framework product, thin route, or existing-framework contribution, and the PFAD profile adds one locator to maintain.
+
+That cost makes field-scale evidence explicit before a public pattern language is selected. Conditional naming, package, quality, and machine-readable detail stays out until a named use needs it.
+
+### E.4.PFAD:10 - Rationale
+
+The PFAD locator makes recurring framework-specific questions discoverable. One ordinary `E.9` DRR records the bounded answer, alternatives, rationale, consequences, action, and reopen condition.
+
+The field-boundary assessment reserves field-scale identity for a contribution with the practitioner coverage and independent use that justify it. The several-structure branch grounds the practice architecture in its actual Methods, Work, subjects, descriptions, capabilities, providers, and cultural relations. Direct assertions state each selected initial pattern relation under its own predicate. Optional representations serve their named uses.
+
+
+### E.4.PFAD:11 - SoTA-Echoing
+
+| Practice question | Best-known line | Alternative or default | Defect overcome and E.4.PFAD mutation | Source roles and limits | Reopen condition |
+| --- | --- | --- | --- | --- | --- |
+| How should an author decide whether a reusable framework family boundary is worth settling rather than recording one current slice or applying a full software product-line method? | Marchezan de Paula et al.'s 2022 systematic review is the best-known-line candidate for this bounded scoping question because it compares product, domain, asset, technical, organizational, and evaluation concerns across 41 approaches. | One-slice authoring, label or pattern-count specificity, and a complete software product-line process. | The first defaults hide promised-family coverage and its edition, change, and refresh boundary, plus any maintenance relation claimed; the full process adds software assets, features, roles, and mechanisms before the practical boundary is known. **Adapt:** `E.4.PFAD:4.1–4.2` uses a cheap exit, same-grain alternatives, practitioner problems, receiving use, evidence limits, direct subjects, edition/change/refresh boundaries, any obtaining maintenance relation, consequences, and reopen; a material family change routes to `E.4.DPF.DA`. **Reject:** software feature ontology and a mandatory generic scoping process. | Marchezan de Paula et al., [*Software product line scoping: A systematic literature review*](https://doi.org/10.1016/j.jss.2021.111189) (2022), is a systematic synthesis with context and evaluation limits. It does not decide an FPF or DPF boundary, prove reuse value, or supply the E.9 decision. Current `E.4`, `E.9`, and `E.4.DPF.DA` retain those responsibilities. | Reopen if stronger current scoping evidence changes the decision variables or a repeated case shows that the cheap-exit/full-decision split loses a necessary boundary. |
+| What evidence prevents a broad framework name or coherent pattern slice from masquerading as a validated domain contribution? | Riehle, Harutyunyan, and Barcomb's 2025 validation line, bounded by Chuprina et al.'s 2024 domain-specific proof of concept, is the best-known current comparison for explicit cases, evidence limits, and actual-use pressure without claiming one universal field grammar. | Pattern count, broad domain labels, and source-layout coherence. | These defaults make visible specificity substitute for action-changing contribution and warranted retention. **Adapt:** E.4.PFAD compares the same situation at comparable effort, names representative cases and limits, states what the external result supplies, and separates distinct contribution from package coverage. **Reject** a universal grammar and a research programme at the cheap exit. | Riehle, Harutyunyan, and Barcomb, [*Pattern Discovery and Validation Using Scientific Research Methods*](https://doi.org/10.1007/978-3-662-70810-1_6) (2025), supplies the validation branch. Chuprina et al., [*Towards an Approach to Pattern-based Domain-Specific Requirements Engineering*](https://arxiv.org/abs/2404.17338) (2024), supplies bounded proof-of-concept evidence. Transfer beyond its evaluated setting remains untested. | Reopen if stronger current pattern-validation or domain-pattern evidence changes the same-situation action test, the evidence limit, or the family-coverage trigger. |
+| How much explanation and teaching should different readers receive? | Preparation-sensitive support, with sufficient method content and optional fuller acquisition routes. | One fully expanded route for everyone, or one compressed instruction presumed sufficient for everyone. | **Adapt:** :4.1.1 compares task-specific preparation and the cost of acquisition and repeated use. E.8 assigns the method/companion boundary. | Tetzlaff et al., [expertise-reversal meta-analysis](https://doi.org/10.1016/j.learninstruc.2025.102142) (2025), supports different effects by prior knowledge across heterogeneous learning settings. It gives no universal text length or model ranking. | Reopen the selected support when actual users' recovery, learning or recurring burden contradicts its assumed benefit. |
+| When does human–AI cooperation supply the intended gain? | Compare relevant solo and combined arrangements, and distinguish aided task performance from acquired human capability. | Assume that adding AI improves the best available performance, or count a correct AI answer as human learning. | **Adapt:** :4.1.1 exposes allocation, handover, checking and learning costs and preserves the intended result. | Vaccaro et al., [meta-analysis](https://www.nature.com/articles/s41562-024-02024-1) (2024), finds heterogeneous combination effects in experiments from 2020–2023, not a universal AI frontier. Bastani et al., [mathematics learning experiment](https://doi.org/10.1073/pnas.2422633122) (2025), distinguishes assisted work from subsequent independent performance in its studied teaching setting. Neither validates FPF teaching or current model capabilities. | Reopen when the task, participants, AI system or division of work materially changes. |
+| What makes useful content attainable for a bounded reader? | Observer-relative recovery of structure under actual resources and access, followed by a separate relevance and use question. | Count available text, compression or model intelligence as delivered utility. | **Adapt:** :4.1.1 connects discovery and C.2.8 recovery to an attainable benefit. It does not equate epiplexity with economic value. | Finzi et al., [epiplexity](https://arxiv.org/html/2601.03220v2) (2026 preprint), supplies the bounded-observer structural-information line and distinguishes task relevance. Human readability and utility are not validated bit estimates. | Reopen if recovery under the selected budget fails or stronger measurement changes the inference. |
+| When is shared content worth the dependency it creates? | Compare consumer and producer costs, compatibility and independent change alongside reuse. | Maximize reuse, or assume duplication always restores modularity. | **Adapt:** :4.1.1 varies one use's premise and compares a common supplier, bounded interface and independent variants. | Badampudi, Usman and Chen, [Ericsson industrial case](https://arxiv.org/html/2309.15175v1) (2023), reports benefits and costs including understanding, compatibility, coordination and upgrades. Transfer from software implementation reuse to framework content is a stated architectural analogy, not an established effect size. | Reopen if an actual change reaches unrelated uses or the cost of separate variants defeats the expected independence. |
+| How much research or protection is justified before inclusion? | Treat prospective benefit as a testable hypothesis and spend decision effort where its result could change the choice. | Exhaustive prevention of conceivable mistakes or inclusion from novelty alone. | **Adapt:** :4.1.1 uses C.11.DUA/C.11.CRC and bounded inquiry rather than a universal admission survey. | Camuffo et al., [four entrepreneurial trials](https://doi.org/10.1002/smj.3580) (2024), supports disciplined hypothesis testing and termination with bounded transfer to framework investment. De Sabbata et al., [LLM metareasoning](https://arxiv.org/html/2410.05563v2) (2024), supplies a computation-allocation comparator, not evidence that shorter instructions always improve reasoning. | Reopen when a material cost, expected frequency or failure consequence changes the decision. |
+
+The external comparisons above supply bounded grounds for the selected construction. The whole-cost method is their methodological synthesis with C.11.DUA/C.11.CRC. The synthesis makes no claim that any source established an optimal library size or an audience-independent publication form.
+
+### E.4.PFAD:12 - Relations
+
+- **Uses:** `E.9` to record the one bounded answer selected by the decision-maker during decision Work.
+- **Uses:** `C.11.DUA`, `C.11.CRC` and `C.19.2` for worthwhile comparison and its burden, `C.2.8` for attainable structure, and `C.31` for the modularity and reuse questions that matter.
+- **Coordinates with:** `E.8:4.2.1.1`, `E.11` and `E.11.PFP` for method explanation, pedagogical companions and usable publication/access routes.
+- **Uses:** `E.4`, `E.4.DPF`, and `E.4.DPF.DA` for framework scale, authoring, field coverage, and package assurance; uses `E.4:4.2` when one decision selects a DPF Suite and `E.11.DSG` when that Suite has a problem-led DPF Suite Reference.
+
+- **Uses:** `C.32.MWA` when several practice structures need one readable synthesis. Use `E.23.CDI` only when capability development for a named Work family changes the answer.
+- **Uses:** `A.6.RCD`, `A.6.REL`, and the patterns that define those relations for material relation assertions among initial patterns.
+- **Coordinates with:** `A.22`, `C.30.STRAT`, `B.1.5`, `A.15.1`, `C.30.AD`, and `C.36` for selected structures and architecture distinctions.
+- **Coordinates with:** `E.4.PFR` for framework-edition dependency predicates and optional relation and edition maintenance representations.
+- **Coordinates with:** `C.32.PAD` for a project architecture decision about a named composite project Work, `C.32.ADR` for its ADR-like projection, and `E.17` with `E.24.PUB` for publication of an ordinary framework answer.
+- **Coordinates with:** `F.18`, `G.2`, `G.11`, `E.21`, `E.23`, and `E.19` only when naming, source synthesis, refresh, improvement, or admission is current for the selected answer.
+
+### E.4.PFAD:End
+
+## E.4.DPF - Domain and Local Principle Frameworks: Whether and How to Author and Publish
+
+> **Type:** Architectural (A)
+> **Status:** Stable
+> **Normativity:** Normative unless marked informative.
+
+### E.4.DPF:1 - Problem frame
+
+Use this pattern when a group needs to create a domain principle framework or local practice framework grounded in FPF: for example a hydroponic-cucumber framework, a neural-network architecture framework, or a Codex-process framework.
+
+This pattern explains how to author or revise an FPF-grounded framework. Start by writing one paragraph that names the intended reader, the domain or local situation, the first useful action, and the ordinary stop or wrong-turn return. Add a non-use boundary only when an independently grounded competing use is plausible for that reader and changes action. That paragraph is enough to enter the first-hour route before the framework architecture, durable names, or publication package are settled.
+
+Use this pattern when the work creates or revises the framework. Use `E.11` or `E.17` when an existing framework remains unchanged and the work only changes how readers or agents find or access it.
+
+### E.4.DPF:2 - Problem
+
+Domain and local framework authors often have strong source material and urgent local needs, yet three errors can undermine their use of FPF. They copy FPF terms without settling the domain ontology. They publish a framework carrier before deciding the framework architecture. Or they produce a useful checklist that is local process guidance but not yet an FPF-grounded pattern framework.
+
+A working framework needs more than a good table of contents. It needs source-grounded pattern selection, architecture decisions, direct assertions of material relations, names, worked cases, quality evaluation, and refresh conditions. Include the relation or edition records a current maintenance use requires, for example for dependency, compatibility, migration, deprecation or supersession.
+
+A DPF gives its intended users a source-grounded pattern language for recognizing typical problem situations in the domain, avoiding known failure modes, and applying SoTA solution moves with visible boundaries and refresh conditions. Its ontology and vocabulary support those moves. Known failure modes include beginner mistakes and experienced-practitioner failures caused by stale, local-only, or non-SoTA practice.
+
+### E.4.DPF:3 - Forces
+
+| Force | Tension |
+| --- | --- |
+| Domain urgency | The local team needs usable guidance soon, but premature durable names and pattern heads freeze poor ontology. |
+| Source richness | Domain traditions provide valuable methods and examples, but source summaries can hide rival traditions and lost evidence. |
+| Problem-solving primacy | A DPF may need terms and ontology, but those are supports for recognizing recurring domain problems and choosing SoTA solution moves, not the framework's payoff by themselves. |
+| FPF reuse | FPF Core gives strong authoring, relation, and quality patterns, but direct copying can mask domain-specific concerns. |
+| Publication need | A framework publication carrier helps readers, but it can hide relation, dependency, and currentness records. |
+| Evolution | Domain and local frameworks change and improve as sources, uses, relied-on framework editions, and the required Core claims change. |
+
+### E.4.DPF:4 - Solution
+
+Use the first-hour route to help a reader new to the framework decide whether authoring should begin. This route answers that question before asking for proposal, dependency, naming, quality or publication material.
+
+1. Name the intended reader, recurring working problem and useful result. Identify the user by the work they need the framework for. Follow E.8:4.2.3 when the distinction between doing the work and assisting with it changes whose decision or capability the result demonstrates. Ask what the performer agreed to deliver, who receives or accepts it, and what choices the practitioner must make. If an existing result meets that order, show how to obtain and use it. When the reader must devise the connection among methods, E.4.CM:4.1–4.3 starts with the decisions still open to them.
+2. Recover candidate contributions from that problem and its sources before fitting them to the current Library: recurring practitioner problems, reusable moves or Methods, first useful results, ordinary stops or wrong-turn returns, and source or refresh boundaries. When the use spans several problem families, recover their consequential connections and the practice field or fields they serve. A field can include known Methods as well as missing ones; novelty of elementary operations is not its identity test.
+3. Inspect what FPF Core, existing domain or local frameworks, and current sources provide.
+   - Treat a role or competence account, several independently reusable contributions, a Card or mantra spanning material relations, a plausible field and refresh boundary, a representative use across contributions, or visible action or result loss under one broad owner as a cue to compare, not as proof of a DPF.
+   - In one recognizable situation, compare each contribution with the exact current FPF or admitted-DPF action, first useful result, stop or wrong-turn return, and source or refresh obligation. Include a non-use boundary only when `F.19`'s grounded-contribution test admits it. Preserve whether it is carried by an exact current owner, supplied by an exact external result, an action-bearing remainder, or unresolved. A shared topic, role label, carrier form, missing product name, or missing PatternIDs cannot close the question.
+   - When the receiving use depends on connected Methods, establish what the intended reader receives as a whole under E.4.CM:4.4 before treating the constituent suppliers as a complete answer. A remainder can be a connection, a Method, a whole field or several fields. Keep the framework question open when exact ownership is unresolved or closure would erase a material relation, field or refresh responsibility.
+4. Distinguish content reuse from the architecture answer. Existing coverage establishes what can be retained; it does not freeze the boundaries of the frameworks carrying it. When the recovered families or changed uses put those boundaries in question, compare their current organization with a revised distribution of existing and new contributions under E.4.PFAD:4.2. A new or revised DPF can inherit or receive existing Methods. Several fields can warrant a Suite; one large pattern, an application or an umbrella title does not settle their organization.
+5. Test a cheaper search, curated reading route, access-only result or stop against the same receiving use. Take it when the comparison closes every contribution and no later-used field, edition, relation, direct-subject, publication or access decision remains. A sufficient narrow result needs no survey of unrelated fields.
+6. If a reusable problem-solution language still looks useful, state its field promise, connected problem families, material relations and representative first use. Compare new and revised frameworks with contribution to an existing one; use the field-scale test in :4.0. Retain a narrow useful result as a seed, contribution, guide, direct source use or another result whose kind fits its use when that test does not support a framework.
+7. Sketch provisional pattern candidates at the scale of the recovered problems. One to four can be enough to test a small proposal; neither that range nor the size of one carrier limits the number of Methods or fields to recognize. Keep independently reusable problem–move–result contributions and their whole-use relations visible before choosing their publication grouping.
+8. Consider five outcomes: a new or revised framework, a contribution to an existing framework, a non-framework product, a thinner publication or access route, or no new maintained product now. Would the choice settle an edition, dependency, initial pattern placement or relation, direct-subject identity or change rule, or publication or access decision that later work will use and whose rationale another author or reviewer needs?
+9. If no, take the useful contribution, thinner route, other result, or stop without a DRR. If yes, use `E.4.PFAD` to state which of the same five outcomes was selected and its framework-specific consequences in one `E.9` DRR.
+
+The five architecture outcomes are alternatives, not successive stages. A separate organization-design proposal is useful only when a named review use needs candidate organization claims. A separate dependency description is useful only when a named next authoring use needs a stable account of dependency availability and relevance. Neither is a prerequisite for recognizing or answering the architecture question.
+
+When a DPF answer is selected and authoring begins, grow the seed only as far as the next use requires: a source-pack stub; provisional public names; the first pattern candidates through `E.8`; ordinary assertions of the material relations among them; optional `E.4.PFR` rows for a named maintenance use; a publication or access consequence; and the first quality and currentness route. Add the effective ReferenceScheme, ClaimScope, qualification window, or a selected BoundedModelUseStructure only when those distinctions change interpretation for the receiving use.
+
+Stop when the result answers the commission. A direct answer can complete a request for guidance, and an inspectable seed can complete a request for a seed. Continue to usable patterns, assembly and the applicable evaluation when a usable DPF was commissioned. A rough DPF seed is inspectable when its reader, problem, useful move, source basis, provisional patterns and relations, edition/dependency boundary, publication or access consequence, and reopen condition are visible. Do not present it as a reliance-bearing DPF until the decision account is adequate for the intended authoring use, the pattern bodies are usable as normal FPF patterns, and the package is evaluated through `E.4.DPF.DA`.
+
+**Precision and object boundary after the first route.** The first-hour route is Plain application guidance for one run-independent framework-authoring `U.Method`. This E.4.DPF episteme is a `U.MethodDescription` only because its EntityOfConcern is that independently admitted Method and its claims substantively describe how to carry it out under A.3.2. E.8 does not grant that membership. The Method, this description episteme, any `U.WorkPlan`, every dated authoring `U.Work`, and every result remain different objects.
+
+If this account separately claims dated authoring or project `U.Work`, recover every precise performer's A.13 core and independently admit that Work through A.15.1. Cite F.6 only when the account also needs precise assignment-bound attribution through the same obtaining A.13 assignment. The complete tests remain in those patterns. The first-hour and complete authoring routes require neither a Work claim nor performer or assignment evidence.
+
+The Work may use this description through an identified A.6.1 application and bindings. Recover any local system-role classification, capability, authority, responsibility, maintenance, access, Method, Work, or result claim through the pattern that defines it.
+
+The first useful output closes the immediate question. It may be one of the following:
+
+- a cheap route or stop with no DRR
+- one `E.9` framework-architecture answer selecting one of the five outcomes in steps 8–9
+- an optional organization-design proposal whose candidate claims need separate review
+- a post-existence architecture-description use
+- an optional dependency description needed by a named next authoring use.
+
+These results are selected by their conditions, not by list order, and they do not form a mandatory lifecycle.
+
+Choose the source route from the current question and the result it needs.
+
+| Source situation | Authoring move | Boundary |
+| --- | --- | --- |
+| One identified source claim answers the question | Record direct source reliance and carry the claim, edition, Context, and limits into the subject pattern. | Do not open semantic synthesis or a SoTA pack merely to repeat one sufficient source. |
+| A maintained synthesis or guide already maps the field | Use it as the starting conceptual map. Recover each occurrence that can change the DPF decision, follow its cited sources where a load-bearing distinction depends on them, and inspect current rivals that could change the answer. | The maintained synthesis does not independently confirm the claims it integrates. |
+| Several source ontologies can change one pattern contribution | Use the light route `F.0.2 → F.0.1 → F.1 → F.0.2`. Return a provisional synthesis claim, contrast claim, or unresolved-inquiry claim before the later DPF content decision accepts, changes, rejects, or reopens it. | The reusable method is in FPF; the resulting domain claim stays in the DPF subject pattern. |
+| A `CG-Frame` needs broad, refreshable SoTA harvesting and G.3-G.5 handoffs | Use `G.2` to build the SoTA Synthesis Pack. A later F.0.2 comparison may consume identified claims, editions, alignment records, and provenance from that pack. | Pack conformance, coverage readings, and fusion records do not establish the receiving DPF claim. |
+| An earlier DPF supplies a useful pattern or claim | Reuse its current edition through an explicit dependency when its subject, Context, use, and limits fit. Otherwise keep the result local to the receiving DPF, or return a transdisciplinary improvement proposal through an FPF amendment decision. | An earlier DPF is precedent and source material, not ecosystem law. |
+| A search index, generated crosswalk, or other derived lookup proposes contributions | Resolve each useful result to the authoritative pattern or source body and edition. Report partial coverage and unresolved returns; widen the lookup when a known contribution is missing. | A derived hit aids discovery, and a miss does not show that the contribution is absent. |
+
+Choose the constructive route by the missing result. C.39 supplies general construction, connection, explanation and change of Methods for a receiving use. E.4.CM applies that way to the framework author's public account of one composite Method or several independently usable Methods. F.0.2 compares source ontologies for a semantic result.
+
+Developing the Method can expose a missing distinction, and comparing source ontologies can change the proposed action. The work need not follow a fixed sequence from a complete ontology to a complete methodology.
+
+#### E.4.DPF:4.0 - Establish framework scale before edition authoring
+
+Run the candidate-recognition move in `E.4.DPF:4` before a public product name, PatternID, pattern body, or pattern count is available. One Card, file, admitted MethodDescription, role account, or absent PatternIDs neither proves nor disproves framework scale; each can only supply evidence for the same semantic test below.
+
+Do not infer a new DPF or LPF edition from the current authoring slice. One useful pattern is usually a seed, candidate, or contribution, so `pattern_count = 1` is a strong diagnostic: ask whether the candidate supplies a connected pattern language rather than one useful result under a broad name. A few related patterns around one problem family may likewise form a useful selected problem-family pattern set inside an existing framework. In FPF, *pattern nest* remains the separate E.8 name for a publication and specialization placement grouping.
+
+Run the same semantic test at every pattern count. A new edition needs a pattern language broad enough for its declared field or practice: a coverage map, selected problem-family pattern sets and material relations, a representative application, an internally usable first-edition set, an account of what the edition omits and where to return to its sources, and a credible edition, change, and refresh boundary.
+
+Fail a candidate when those contributions are missing or do not work together for the named first use, not because its index has one row. Adding a second thin pattern does not cure that failure, while an unusually compact candidate still has to pass every part of the same test.
+
+Develop the account of the field that the selected pattern language must explain. From the intended work and the relevant subject treatments, recover the characteristic entities, relations and operations, the grounds on which claims about them hold, and how practitioners obtain or revise them. Where the declared practice includes constructing its descriptions, units or operations, explain that construction instead of assuming it has already been supplied in the task data. Explain how knowledge constrains the choice and construction of a way, and how its use can challenge that knowledge; use C.20 when the framework describes a discipline.
+
+Bring this account back to the proposed repertoire. Show why its grounds select, connect or change the contributions when a consequential condition changes. Use the result to retain or revise the problem families, pattern allocation and external reliance below. Publish the explanation through the account required by E.11.PFP:4.7 and its actual suppliers. It may be concise, distributed or interleaved with worked reasoning; it need not be one composite Method, a compulsory workflow or a separate ontology.
+
+A successful application of the selected patterns supplies its bounded evidence, not the unexplained field account. Reuse an adequate current account and qualified source comparison rather than reconstructing them merely for a new edition.
+
+For each promised family of work, follow the decision from the information available before the example chose its units, methods or model. A recurring department-level method and the record of one performance can use the same form. If the reader must choose the relevant wholes and model distinctions, show how to tell whether a change in the receiver's work calls for a different selection. Explain why the original choice still serves when the same range and distinctions suffice. A field rule can already supply the needed choice in a local practice. Its local adoption alone leaves the alternatives admitted by that rule unchanged.
+
+Before authoring a new edition, the `E.4.PFAD` architecture answer states:
+
+- what field or practice the public name promises to cover, the intended reader, the first use, and the ordinary stop or wrong-turn return;
+- the recurring problem families, characteristic failures, and useful result families that the first edition includes or deliberately leaves outside;
+- the candidate selected problem-family pattern sets and the material relations among their patterns;
+- one representative application that crosses the patterns and problem-family sets needed for the first use;
+- the selected first-edition patterns, every same-framework prerequisite needed for that use, and every relied-on external edition;
+- what the sources and evidence support, including whether each load-bearing claim is actual, proposed, or still untested, and what must be realized or tested before a stronger claim is made; and
+- where each contribution goes: into the new edition, back to an existing FPF or DPF, into an LPF or another available result, with its kind and supplying product identified, into direct source use, or into an explained decision to add no new maintained product now, together with the observation that would reopen the question.
+
+
+During source comparison, recover useful wholes and their consequential joins as well as constituent operations. Source-coverage evidence answers what the sources contributed; it does not by itself establish recurrence, audience need or worthwhile public inclusion. Carry a missing composite, a meaningful variant or an anticipated use as a contribution to compare, rather than removing it because its parts already exist or publishing every source construction.
+
+When audience preparation, the cost of learning and continued application, or a shared change boundary alters the framework answer, use E.4.PFAD:4.1.1. Its selected arrangement can include a method account for competent readers, pedagogical companions and short-use routes; E.8:4.2.1.1 keeps their content responsibilities distinct. An unwritten companion does not supply the learning it promises.
+
+Before placing a proposed narrower contribution, apply `E.8:4.1.3` to it and the broader available contribution in one recognizable situation. Keep or merge a warranted difference that changes the reader's action or result; omit or merge a true duplicate; repair or reject an unwarranted difference.
+
+If something else answers the question, distinguish an available result from a MethodDescription, direct-source evidence, and an unavailable result; state maintenance only when it changes that use. This decides one contribution, not whether the package covers its public promise.
+
+
+The first-edition set is internally usable only when it contains every selected pattern and every prerequisite from the same framework needed for the named first use. Keep relied-on results from an FPF, DPF, LPF, or separate non-framework product external when they are not members of this framework.
+
+For each external result, identify the result and the content relied on, and state the result's direct kind, supplying product, edition or current state, receiving use, discovery route, and any currentness or availability condition that can change the use; say that it remains external. When the receiving use also needs a separate availability or compatibility result, identify that result and the basis on which it applies. When an edition dependency obtains, also name its direction, reason, and refresh condition.
+
+If these facts are missing or the result does not answer the promised use, keep the family as a gap or omission; do not hide it behind the word *closed*.
+
+When a keep, merge, removal, profile move, or external reliance materially changes the stable set for a promised problem family, obtain a current `E.4.DPF.DA` `D12DomainProblemFamilyCoverageAdequacy` result for the resulting exact DPF or LPF edition. Reuse a matching current result when that edition and its basis are unchanged; authoring history is not part of the D12 result.
+
+Several sources may describe related Methods, their performance, support and development through structures that do not line up one-for-one—for example Method composition, Work order, model use, provider capability and cultural transmission. When those differences affect the framework architecture, use `C.32.MWA` to produce one readable synthesis for the `E.4.PFAD` answer; that synthesis does not choose whether to create a DPF or another result.
+
+Use `E.23.CDI` only when the selected architecture includes developing capability for a named Work family, and use its result instead of copying its action sequence here.
+
+When the DPF promises professional Method coverage, consume one exact accepted `E.4.PFAD` answer before treating a source list or pattern list as the authoring boundary. The five connected claim groups are a projection of that compact eight-part answer. E.4.DPF uses the projection without creating a second input record. Establish how the selected answer took effect under the governing terms. One authorized decision can both select and adopt the answer. If another body holds acceptance, use its decision before authoring on that basis. Distinguish the accepted content, the act that gave it effect, the E.9 DRR, the later edition and its publication carrier.
+
+The five groups remain recoverable by value, filled only to the grain that changes the declared first use:
+
+1. **Practice claims and first use:** every bounded practice claim or promised contribution names its subject and scope, distinguishes existing practice from a proposal, and states what is supported, refuted or unresolved. Recover the practitioner, difficulty, sought result, first use, stop or wrong-turn return, qualification window, and receiving decision. Include only non-use boundaries admitted by `F.19`'s grounded-contribution test. Qualify each claim separately.
+2. **Project and Method positions:** direct project subjects, use and environment, materially different solution forms, and Methods under their actual operational, system-change, solution, Method-of-interest, or Method-development relations. Incumbent Work, development or trial Work, candidate-practice Work, and intended Work keep different identities and truth status.
+3. **Selected structures and correspondences:** only the Method, Work, subject, transformation-flow, capability/provider, description, contribution, Method-development, and cultural structures whose correspondence, conflict, or non-isomorphism changes the answer.
+4. **Pressures and evidence:** constraints, conflicts, failures, environment or interest changes, and observed, source-supported, estimated, contradicted, and missing links remain distinct from causal history and temporal unfolding.
+5. **Contribution, subtraction, gaps, and reopen:** what current FPF and admitted DPFs already supply, each receiving pattern and domain filling still needed, exact external results, what is omitted or missing, and the observation that reopens the architecture.
+
+One accepted answer may carry supported incumbent-practice claims, unresolved or refuted claims about existing practice, and candidate-practice proposals. Every selected question and resulting authoring disposition points to the bounded claims it consumes.
+
+Independently obtaining A.13 agency claims and actual incumbent, development or trial Work keep their status; they support candidate-practice coverage only through the required relation and evidence. Public coverage is asserted separately at the scope supported by the exact edition and its evaluation.
+
+For an **obtaining practice claim**, name actual recurring difficulties and representative actual Work. When the claim relies on a precise Agent performer, recover the A.13 core: exact admitted System, local agential kind and criterion, classification, obtaining assignment, and needed scope, working situation, and window. Add an agency-characteristic profile only when a Grade, autonomy or profile claim, a criterion-dependent characteristic, or a named assurance use consumes it.
+
+A.15.1 then independently admits actual Work from its performance history, Method, extent, and containment; only after admission does F.6 add any precise assignment-bound attribution through that same assignment. A missing F.6 relation leaves Work membership intact and the attribution unresolved. State the evidence limits.
+
+For a **proposed practice**, recover intended use, any incumbent Work or Method and available problem evidence, candidate Methods and architecture, and realization conditions. Reuse construction, source, derivation or validation grounds that suffice for the claimed use. Where required support is missing, either obtain the needed domain result at justified cost or retain the exact unresolved claim; binding requirements still limit use.
+
+Plan a representative trial only when it is required or its attainable contribution justifies the full burden, retaining acceptance, failure and reopen conditions. A supported prospective design can be published as such; actual candidate-practice Work, Agents and practice coverage require their own grounds.
+
+Turn the accepted input into one bounded authoring disposition for every selected question. Name the receiving pattern, the exact bounded practice claim or claims consumed, and the domain Method, evidence, constraint, direct relation claim, obtaining case, or planned trial still needed; or return a seed, external result, gap, omission, or reopened architecture question.
+
+If the PFAD answer omits a required group or claim-to-question binding at the grain needed by first use, return that bounded PFAD gap instead of inventing the value. One clear question stays with its subject pattern. Use `C.32.MWA` only when correspondences or conflicts among several selected structures change the answer, and use its completed result rather than copying its action sequence.
+
+`E.4.DPF.DA` evaluates the resulting edition once. `D1DomainScopeAndUseAdequacy` preserves the reader, first use, stop or return, qualification window, truth boundary, and any locally warranted non-use boundary of every public practice contribution. `D4CoreDependencyAndDomainBoundaryAdequacy` tests FPF subtraction, domain filling, and exact external dependencies. `D5PackageFormLayeringAndRelationAdequacy` keeps answer, accepting decision, DRR, edition, package, publication, and carrier separate.
+
+`D7PracticeUtilityAndProblemResolutionAdequacy` uses the recognizable difficulty, practical move, and receiving result for each bounded claim without upgrading observed, planned, or missing evidence. `D8HeterogeneousCaseAndTransferAdequacy` examines what justifies the claimed transfer. A common rule can cover a class of uses. A claim about what practitioners actually did in another setting needs evidence of their work under the relevant conditions. `D11DomainSoTAAlignmentAdequacy` uses current domain sources, pressure evidence, limits, and reopen triggers.
+
+`D12DomainProblemFamilyCoverageAdequacy` alone integrates the exact edition's several bounded public promises while retaining their different truth status; it cannot turn a prospective contribution into current practice coverage or erase an obtaining incumbent contribution.
+
+The same case or source may support several coordinates, but each coordinate is judged once in the D1-D12 aggregate. Do not add a second project-Method architecture checklist, proof-of-revisit requirement, or second pass over the same evidence.
+
+The input can be compact prose and a few selected structures. It is not a universal record schema, fixed view set, mandatory diagram count, source-chapter destination map, project lifecycle, or proof that a Method works or transfers. If no accepted answer identifies which practice questions change first use, or a required domain filling is missing, keep the affected contribution as a seed, gap, or omission and return to the exact E.4.PFAD or domain-source question. Do not infer Method parthood from a required contribution, transformation, Work enactment, capability, provider contribution, or cultural change merely because a source lists them together.
+
+Keep the mapped objects distinct. A Method may be described by a MethodDescription, and a pattern may contain such a description only when `A.3.2` applies. Selected patterns and their material relations make up the pattern language; a framework edition contains one version of that language; an independently identified physical or digital carrier may yield a particular publication or access-facing expression under E.24.PUB, with any reusable form constraining that expression separately; and an access route may help a reader or System reach the edition or a named carrier. Publication, availability, and actual access remain separate claims.
+
+Semantic synthesis can support proposed claims and distinctions in the architecture. Methodological synthesis constructs the proposed ways of acting and their connections. Neither construction by itself establishes that a Method works or transfers.
+
+Use *product* here only as Plain management wording for a deliberately identified result or service boundary. It helps a team state intended use, identity or current state, access, later change and retirement rules, and any maintenance that obtains. It is not one FPF technical kind and it creates no `U.Product`.
+
+Before making a product-boundary claim, name the direct subject—the thing the claim is about—and the relation that carries its identity, edition, current state, provision, publication, availability, or maintenance.
+
+Constitution or publication establishes only the claims made by those acts; maintenance and future Work need their own evidence. If the direct kind or relation is not settled, keep the management boundary as a proposal and return that question instead of inventing a common object kind.
+
+A framework edition is an exact episteme. Treat its Readme, architectural reference, ToC, pattern bodies, coverage account, relation or edition note, and refresh route as named publication units in the same managed boundary when they share the edition's declared readers and use, edition boundary, access, and change rule. Being outside the pattern set or in another file does not by itself create another product or a maintenance claim.
+
+Make a separate adjacent product only when people need to change, cite, or use its direct subject independently. Look for an independently useful identity, edition or current state, named users and use, an intensional rule for what belongs, access, a later-review or retirement rule, or cross-framework reuse or reliance. A separately established maintenance relation may also matter, but product identity does not require it.
+
+A registry, guide, evidence package, companion, catalogue, tool reference, access service, programme, or another direct subject may justify that boundary; the label does not settle the subject kind.
+
+When the direct subject is independently used or changed, keep it separate and point from the framework to its exact edition or current state. An annex may carry a declared snapshot or projection, but it returns to the authoritative subject and does not fork it. When no independent boundary is useful and ordinary framework use needs the material, keep it as a named support publication unit of the framework edition.
+
+When *programme* is used, start with what continues. If a subject pattern admits the programme as a System or another exact arrangement, name it. Otherwise name the current programme-description episteme and any provider System, maintenance relation, accepted commitment, or service state that independently obtains.
+
+Bounded inquiry projects remain separate Work occurrences, and their results remain separate epistemes. A maintained inquiry evidence package is its own editioned episteme. The management boundary may coordinate these subjects and relations, but it does not turn them into one indefinitely continuing `U.Work` or one generic Product. If the persisting arrangement is still unclear, return that architecture question.
+
+A combined presentation carrier stays neutral. Each constituent keeps its identity, edition or state, form, access, later-change and retirement rules, and any separately established maintenance relation; the outer navigation names the exact constituents. Apply `E.11.PFP` only to FPF, DPF, or LPF constituents. An adjacent non-framework result uses the form and indexing discipline selected for its direct kind. DRRs, build manifests, quality runs, digests, logs, and campaign state remain process or maintainer evidence unless a selected reader use gives a direct subject its own product identity and publication or availability route.
+
+When recurring domain wording prevents reliable use of the DPF patterns, apply the shared restoration method in `E.10.ARCH` and keep the domain entry beside the patterns that use it. Identify a separate local profile only when several entries have a named maintained use. A filled table can express the profile. Its reusable layout rules supply the publication form. A DPF with no demonstrated recurring wording problem needs neither.
+
+Use `E.4.DPF` for the authoring route and its optional proposal or dependency branches, `E.4.PFAD` for framework-decision content, `E.8` to author patterns, and `E.4.PFR` only when a named maintenance use needs a relation or edition record. Use `E.11.PFP` for the common framework publication form, `E.24.PUB` for publication occurrence, form, carrier, audience, bounded use, availability, and access, `E.11` for practical entry, and `E.17` for a source-backed publication face. Use `E.4.DPF.DA` and `E.21` for package and pattern evaluation, `E.23` for improvement, and `G.11` for currentness. Each result or relation follows the predicate and evidence in its owning pattern.
+
+If one receiving use needs reusable conditional unfolding, select one exact `A.22.CGUS` `ConstraintGovernedUnfoldingStructure` separately from this MethodDescription. Recover its A.22 identity, separately identified constituents and obtaining relations, applied constraints, more than one admissible continuation, and explicit stops or returns; keep any demonstrative walkthrough as a separate C.2.1 episteme. Otherwise keep the route Plain.
+
+When separately admitted dated authoring Work first constitutes a framework episteme or a revised framework episteme, recover every precise performer's A.13 core and independently admit the Work under A.15.1; add F.6 only when precise assignment-bound attribution is also current. Recover the local inception claim separately through `A.15.PROD`.
+
+C.2.1 identifies each authored framework episteme by its ClaimGraph, EntityOfConcern, and effective `ReferenceScheme`. An obtaining `EpistemeEditionRelation`, the authoring change or inception claim, the package architecture, and any `EpistemePublicationRelation` remain separately revisable. Publication occurrence, publication form, presentation carrier, framework truth, edition continuity, and package membership use their direct predicates and evidence.
+
+The complete authoring account keeps the domain or local use frame, source basis, selected architecture, names, pattern drafts, direct assertions of material relations, publication or access, quality, improvement, and currentness returns recoverable. Keep any relation or edition records required by a named maintenance use recoverable too, without turning their order into another object.
+
+When the selected architecture answer is to create or revise a DPF and authoring begins, keep claim-bearing epistemes, particular expressions, reusable publication forms, presentation carriers, and access routes separate.
+
+Keep the accepted answer in a developer decision carrier written with the `E.9` decision-record method and checked by `E.9.DA`. It carries the source basis, selected architecture answer guided by `E.4.PFAD`, initial pattern split and direct assertions of the material relations among those patterns, publication or access consequence, alternatives, rationale, consequences, first action, and reopen condition.
+
+Publish the user-facing framework through a carrier named for the individual framework, as one assembled expression or as expressions of a split set of publication units. An exact access-facing artifact supplies the carrier only when its independently identified actual state or realization yields the selected expression; identify the service or route through which readers reach it separately.
+
+Keep a source pack, E.4.PFR record, quality result, package evaluation, access manifest, or service description separate when its independent use and change require that boundary. C.2.1 framework-episteme identity, EpistemeEditionRelation, package architecture, E.24.PUB publication occurrence, expression, form, presentation carrier, access route, and actual access or use remain distinct; process state remains outside the user carrier.
+
+A cheap route or stop remains outside this arrangement. Its result is the route or stop.
+
+Plain vocabulary for adoption:
+
+| Public phrase | Use it for |
+| --- | --- |
+| `principle framework` | The general public phrase for an FPF-grounded framework of patterns, decisions, direct relation assertions, source basis, publication, quality, and refresh. Add relation or edition records only when a named maintenance use requires them. |
+| `Domain Principle Framework` | A principle framework for a domain such as greenhouse cucumbers, neural-network architecture, or safety certification practice. |
+| `Local Practice Framework` | A principle framework for one bounded local practice setting—for example an organization, project, team, workflow, tool, practitioner position, or audience. Recover ambiguous *role* wording through `E.10.ROLE`; add a local system-role kind, a separate System-classification judgment, or an exact assignment occurrence only when the framework claim independently uses it. |
+| `domain or local use frame` (`bounded context` in ordinary domain language) | The Plain description of where and for whom the framework meanings are intended to hold. Recover the effective `ReferenceScheme`, A.2.6 `ClaimScope`, intended reader/use, qualification window, and optional independently selected `BoundedModelUseStructure` separately when those distinctions are current; the word `context` supplies none of them by itself. |
+| `framework edition` | One exact authored framework episteme at a selected edition boundary, with any obtaining C.2.1 `EpistemeEditionRelation`, E.4.PFR dependency/compatibility records, publication uses, quality result, and refresh route kept separately recoverable. A version label or package path alone establishes no edition continuity. |
+| `framework publication carrier` | An independently identified physical or digital entity, such as a managed all-in-one Markdown file, PDF volume, site snapshot, or split-file bundle, whose actual state or realization yields one particular framework publication expression under E.24.PUB. The selected reusable form may constrain the arrangement of a Readme, architectural reference, table of contents, pattern-body collection, support maps, relation records, and refresh route as publication units; those units are not carriers by label. The carrier is not the framework episteme, edition relation, package architecture, publication occurrence, expression, or publication form. |
+| `framework access-facing carrier` | An independently identified physical or digital entity, such as a versioned skill-pack bundle, retrieval-index file, or response document, whose actual state or realization yields a particular access-facing expression. Any selected reusable form constrains that expression separately. Bearing establishes neither actual access nor framework authority, currentness, or Work. |
+| `framework access route` | An identified service, endpoint, retrieval or search route, or assistant integration through which a reader or System may reach the edition or a named carrier. Returning a carrier does not establish that the route bears the expression. |
+| `local monolith` | Workspace and editorial shorthand for one all-in-one framework publication carrier. Do not use it as the public framework name, and do not treat it as the framework architecture. |
+
+The labels `SPF`, `TPF` and `xPF`, and the strings `FoundationalPrinciplePatternSet` and `ZPF`, remain source aliases until `F.18` settles a durable public name and any admissible short form. Use the full descriptive phrase "foundational principle pattern set" when that subject must be described before naming is settled. If an alias suggests a different framework identity, open the `F.18` naming question before public use.
+
+Keep the authoring apparatus proportional to the next receiving use. A first exploration may stop with a cheap route or no-framework answer and no decision record when it settles no later-used framework boundary.
+
+A compact reliance-bearing framework may keep its Readme, architectural reference, pattern bodies, relation rows, source-use account, and quality route in one carrier when the same readers and stewards maintain them together. Split source packs, decision records, relation records, pattern files, quality results, skills, or access services only when independent editioning, confidentiality, transfer, automation, delayed feedback, expensive reversal, or another named reliance makes their identity separately useful.
+
+Create an organization proposal only when candidate organization claims need separate review; create an authoring-dependency description only when a named next use needs stable dependency availability and relevance. More files or records do not make the framework more mature.
+
+Prompt-shaped starter for SoTA harvesting and first candidate generation:
+
+```text
+Help draft a first FPF-grounded principle-framework candidate.
+
+Domain or local situation and semantic boundary: effective ReferenceScheme, ClaimScope, qualification window, and optional selected BoundedModelUseStructure only when interpretation depends on it:
+Intended practitioner, working question and use. What will the practitioner have to explain, choose, perform or devise from the information available on entry? Work back from that result to the subject, relations and choices the DPF must teach. Follow them into the draft.
+Independently grounded non-use boundary, only when the full F.19:4 test warrants it: a plausible intended reading, changed truth, understanding, or use, and the smallest clear correction:
+Selected source basis and why it fits this question: direct source | maintained synthesis or guide | bounded F.1/F.0.2 route | existing G.2 pack | earlier DPF | derived lookup
+Source traditions to inspect:
+Rival traditions or schools not to lose:
+Local examples or internal sources:
+Earlier DPF pattern or claim reused, kept local, or proposed as an FPF improvement:
+Derived-lookup coverage, authoritative return, and unresolved source needs:
+Adopted source payload to carry into pattern solutions:
+Rejected source payload and why rejected:
+Recurring domain wording whose repeated misreading needs a local E.10.ARCH entry, if any:
+Recurring domain or local problem situations and forces:
+Reusable solution moves and consequences:
+Candidate first patterns, each with problem frame, positive solution, worked slice, and local anti-pattern:
+Field or practice promised by the public name, intended reader, first use, stop or wrong-turn return, qualification window, and any independently grounded non-use boundary:
+Recurring problem families, characteristic failures, useful result families, selected problem-family pattern sets, material relations, and what the framework omits:
+Representative application crossing the patterns and problem-family sets needed for first use:
+Professional Method coverage, when it changes the answer: the practice questions selected by `E.4.PFAD`, the pattern used for each, the domain content needed, and whether `C.32.MWA` is required because several structures do not line up one-for-one:
+Whether capability development for a named Work family makes `E.23.CDI` current:
+Patterns included in the first edition and same-framework prerequisites needed for first use:
+For a candidate framework, identify each external result it relies on and the content used. Say whether the result is that content or identifies it.
+Give the result's direct kind, supplying product, edition or current state, receiving use, discovery route and material currentness or availability conditions. State that the result remains external to the framework.
+For any separately required availability or compatibility result, identify that result, what must be available or which objects must be compatible for the receiving use, and the basis on which the result applies.
+Which load-bearing claims are actual, proposed, or untested, and what must be realized or tested before stronger use:
+Destination or source return for every contribution not selected into the framework edition or another named result:
+Candidate relation functions among the patterns:
+Current first result and selection condition: cheap route or stop with no DRR | one open architecture question answered by a new or revised framework, a contribution to an existing framework, a non-framework product, a thinner publication or access route, or no new maintained product now in an E.9 DRR | optional organization-design proposal | post-existence architecture-description use | optional authoring-dependency description
+
+State a framework-edition dependency under `E.4.PFR:3.4` only when the dependent edition's current content or result for the named use requires the relied-on content: removing it or changing it in a way relevant to the use would invalidate the dependent content/result or require that use to be reopened. Identify the dependent edition, relied-on FPF or domain-framework edition, direction, reason and refresh condition, referring to the relied-on content identified above. For an optional authoring-dependency description, use `E.4.DPF:4.5`:
+Publication form and exact presentation carrier for first use; access route if one is needed:
+Quality route: which first drafts should be evaluated and improved:
+Refresh triggers: source change, relied-on FPF or domain-framework edition change, material change to relied-on Core claims, local-use telemetry, or policy change:
+
+Return the result commissioned and the source, naming, pattern, relation, access, quality and currentness information its use requires. A sufficient direct answer can finish a request for guidance. For a seed, identify what it enables and what still needs developing. For a usable DPF, continue through authoring, assembly and the applicable evaluation. Give the reader the usable edition or identify the required result still unavailable. Keep the E.9 decision separate from the publication and its access route. Use E.21 and E.4.DPF.DA for the questions each evaluates.
+Do not present generated text as authoritative. Before relying on it, name the unresolved claims and the contribution still needed: direct source return; a relevance-based source cut through `F.1`; a bounded semantic-synthesis result through `F.0.2`; general construction, connection, explanation or change of Methods through `C.39`; their framework-authoring application through `E.4.CM`; an optional broad `G.2` pack; authoritative return and partial-failure handling for a derived lookup; identifying the generated or discovered result, establishing its kind and status, and determining admission for its intended architecture use through `C.35`; framework-decision profiling from `E.4.PFAD`; an optional relation or edition representation from `E.4.PFR`; local wording restoration through `E.10.ARCH`; naming from `F.18`; quality evaluation from `E.21`; or a currentness check from `G.11`.
+```
+
+1. **Domain or local use-frame declaration.** State the intended reader, first use, stop or wrong-turn return, effective ReferenceScheme, ClaimScope, qualification window, and any non-use boundary admitted by `F.19`'s grounded-contribution test. Select a BoundedModelUseStructure only when its exact organization changes interpretation for this receiving use. Record each of these values through its direct pattern and predicate.
+2. **Source basis and synthesis route.** Select the applicable branch above. Use direct source reliance when one claim is enough; `F.1` when source selection alone is current; `F.0.2` for one bounded comparison across source ontologies; and `G.2` only for the broad `CG-Frame` pack and its downstream handoffs. Resolve derived lookups to authoritative editions, treat non-return as partial coverage, and classify earlier-DPF material as direct reuse, a receiving-DPF claim, or a proposed FPF improvement. Record adopted and rejected source payload, examples, currentness, and reopen conditions in the DPF source-use account.
+3. **Cheap exit, optional proposal, or architecture answer.** First test whether current FPF and sources close the immediate use through a cheaper route or stop without settling a later-used framework boundary. If so, stop without a DRR. Create the C.2.1 organization-design proposal described in 4.2–4.4 only when a named review use needs candidate organization claims.
+
+    When a later-used boundary makes the architecture question current, use `E.4.PFAD` to profile one `E.9` DRR and select one of the five outcomes named in the first-hour route. If the answer selects a new or revised framework, state what field it promises to cover, its coverage map, representative application, first-edition set, external dependencies, omissions and returns, and which load-bearing claims are actual, proposed, or untested.
+
+    Treat a one-pattern candidate as a strong warning and run the same framework-scale test used at every count. If the candidate lacks connected problem-family coverage, material pattern relations, a representative application, an internally usable first use, or a credible edition, change, and refresh boundary, keep it as a seed or contribution; the count itself does not decide. Keep the selected answer, acceptance, DRR, package architecture, direct relation assertions, any relation or edition records required by a named maintenance use, edition dependencies, authoring, and any ADR-like publication distinct.
+4. **Name and wording preparation.** Use `E.10` for kind discipline and `F.18` for durable names before public pattern heads or abbreviations stabilize. When a recurring domain wording failure blocks use, apply `E.10.ARCH` to write a local entry beside the affected DPF patterns. Create a separate profile only for a named maintained multi-entry use. A table can present its entries in a reusable layout.
+5. **Architecture-use preparation.** Before relying on all-in-one carriers, tables of contents, relation graphs, source summaries, search outputs, transformed views, or generated candidates as architecture evidence, apply `C.33` to selected-structure recovery or `C.34` to structure-preservation comparison when that question is current. For an exact generated or discovered result intended to inform architecture work, use `C.35` to establish what kind of result it is, the organization concerned and the status of the actual or proposed claim, including any unresolved basis, next-use condition, and limit and return.
+6. **Pattern drafting.** Draft patterns with `E.8`: recognition text, positive solution, worked cases, boundary, local anti-patterns, SoTA-Echoing, conformance checks, and relations. E.8 supplies authoring and publication-form rules; it does not make every pattern episteme a `U.MethodDescription`. Apply A.3.2 only when the episteme has one independently admitted Method as its EntityOfConcern and substantively describes how that Method is carried out.
+
+    In a DPF, the pattern bodies render selected domain or local problem-situation architecture and solution-move architecture. When repeated first use benefits from an attentional aid, write a Plain local mantra by compressing that pattern's Solution without dropping the distinction that makes the move work or the stop, return, or redirect condition. Keep an established local name such as `mnemonic`, `watchword`, or `heuristic` when it explains the aid better.
+
+    Use `A.22.CGUS` only when an independently selected `ConstraintGovernedUnfoldingStructure` has exact constituents, obtaining relations, constraints, admissible continuations, and stops; keep its demonstration separate. A thin skeleton, prompt seed, compressed design note, or memorable slogan detached from the Solution remains a pattern seed until an `E.21` evaluation finds the pattern adequate for the declared DPF use.
+7. **Relation and edition discipline.** State each material relation directly with its defining predicate. Use `E.4.PFR` for a relation or edition record only when a named maintenance use needs that representation. When dependency, compatibility, migration, deprecation, or supersession is current, keep the corresponding record recoverable.
+8. **Quality cycle.** Use `E.22` to frame the evaluation purpose, quality floor, trade-off question, and expected improvement proposal when that frame is not already scoped. Use `E.4.DPF.DA` to evaluate the package as a DPF or local-framework package, `E.21` to evaluate individual pattern quality, `E.23` for repeated improvement, and `E.19` for selected admission or refresh questions, including affected-use replay under `E.19:4.3.3` when the candidate changes materially.
+
+    If an evaluation result needs a carrier, publish or refresh that carrier through the pattern that defines its publication or currentness relation rather than through `E.22`.
+9. **Admission review.** Use `E.19` when the local process asks whether a pattern or framework slice is ready for admission.
+10. **Support-unit and adjacent-product boundary.** Use *product* only as the Plain management umbrella defined in `E.4:4.1`. Group framework publication units only when they share the framework edition, declared readers and use, edition boundary, access, and change rule.
+
+    For every proposed adjacent result, name its direct subject and test independent use and change, identity or current state, an intensional rule for what belongs, access, any later-review or retirement rule that changes use, and cross-framework reliance. State maintenance separately when it obtains.
+
+    Keep ordinary framework material as a support publication unit; keep an independently useful subject separate and point to its exact edition or state. Treat shared use and a combined carrier only as boundary probes.
+11. **Framework publication-carrier assembly and access-route check.** Expose the selected framework episteme edition through exact publication and access relations. An independently identified physical or digital artifact supplies a publication- or access-facing carrier when its actual state or realization yields the selected expression; identify the service or route through which readers reach it separately and name any returned carrier.
+
+    When a Markdown carrier bears a publication containing the full `E.8` pattern bodies, use `E.11.PFP` for the common reader-facing title and edition cue, one logical index, and one practical-entry set with five-field ordinary entries and six-field selected cards. Show authorship, date, dependency, language, access, or a product-declared maintenance status, support window, or currentness window in the opening only when a product-specific publication rule names the reader decision or action they change.
+
+    Keep the FPF heading hierarchy in that publication: the framework title and major publication units or Parts are H1, each PatternID and pattern title is H2, each canonical `E.8` section is H3, and each nested section is exactly one level deeper. Navigation may surround a body, but it must not demote the body or merge two source heading levels.
+
+    Keep the publication functions recognizable: in English use `Table of Contents` for finding, `<framework name> Readme` for short practical entry, and `<framework name> Architectural Reference` for the full account of the language under `E.11.DSG` and `E.11.PFP:4.7`; translate them consistently in another publication language. Keep the account's declared section key separate from its displayed title. Do not create a parallel `Pattern Index` for the same ToC function or rename the Readme `Reader Guide`.
+
+    Generated-source comments, source paths, source-set digests, machine identity blocks, build commands, and `do not edit` markers remain builder, package, manifest, or maintainer evidence rather than reader front matter. A compact card or summary remains entry guidance, while a distinct index remains a finding aid. Each returns to the ToC or Readme that locates its full pattern body, or directly to that body; do not present it as that body.
+
+    After assembly and before calling the carrier released, current, or ready for its declared use, inspect the assembled carrier rather than only its sources: use the `E.11` practical-use carry-through check for the public entries and `E.4.DPF.DA` for package form, preservation of the published pattern bodies, and declared use. A successful build run shows that generation succeeded; it does not show that the published hierarchy, entry route, or pattern content survived. When the assembled publication claims accepted-source integration or continuity with its predecessor, use `E.4.PFIP` for that comparison.
+
+    Under E.24.PUB keep publication occurrence, selected episteme edition, audience declaration, bounded-use declaration, particular expression, any selected reusable publication form, and presentation carrier distinct; use the direct access pattern for actual access or use. Framework identity, package membership, truth, Work authority, and landing use their direct predicates and evidence. Domain or local frameworks publish through their own selected carriers.
+12. **Currentness route.** Use `G.11` for refresh plans, edition pins, source decay, deprecation, and supersession conditions.
+
+Localize each repair before returning to wider framework architecture. A changed source payload first reopens the direct source use, F.1 source cut, F.0.2 comparison or G.2 pack used for that payload. Then reopen only the dependent assertions, examples or relations. A change to a relied-on FPF or domain-framework edition, or a material change to the Core claims used, first reopens the affected `E.4.PFR` dependency, compatibility, and migration relations.
+
+Repeated misuse of one pattern first reopens that pattern's `E.21` result and its `E.23` improvement loop; a repeated domain wording failure may also reopen its local `E.10.ARCH` entry. A failed publication or access route first requires `E.11`, `E.17`, or the carrier relation that exposed it. A local mantra that no longer preserves its pattern Solution requires comparison with the exact Solution in that pattern body; `A.22.CGUS` becomes current only if the repaired aid must present a wider conditional unfolding.
+
+Use `E.4.PFAD` only when the evidence changes selected framework-family, pattern-split, relation-structure, publication-form, presentation-carrier or access-route architecture, or dependency-boundary decisions. Use `G.11` when edition currentness, source decay, telemetry, deprecation, or supersession must be orchestrated across those local repairs.
+
+For an all-in-one DPF publication carrier, assemble the content in a reproducible order. This order is a publication shape, not a new framework kind.
+
+In an all-in-one Markdown publication that contains the full pattern bodies, the framework title and major publication units or Parts use H1, pattern bodies begin at H2, and their canonical sections begin at H3. The framework name and publication language may vary with the domain and readers; `E.11.PFP`'s reader-facing sequence, pattern-row profile, publication-unit jobs, and the heading hierarchy do not. In English label those functions `Table of Contents`, `<framework name> Readme`, and `<framework name> Architectural Reference`; use one consistent translation in another language:
+
+1. Public framework title: use a domain- or practice-specific framework name such as `<DomainOrPractice> Principles Framework`; `Principles Framework` alone is only the head or kind phrase, not an individual framework name. Do not put `local monolith`, `draft`, process status, or file-layout slang in the public title.
+2. Short public edition line directly under the title: name the stable public edition designation and a public edition-record locator. Add a dependency, language, access, product-declared maintenance status, support window, currentness window, or other short cue there only when the product-specific publication rule names the reader decision or action it changes. Do not create a separate edition H1 or put a machine identity block, source digest, source path, or build marker before the ToC; keep detailed edition and relation records after the pattern bodies or in maintainer evidence.
+3. Table of contents: place one search-oriented overview before the body collection and use `E.11.PFP`'s five-position pattern-row profile. Every pattern row exposes its PatternID and title and gives at least one recognizable working-question cue in `Keywords & Search Queries`. State the DPF's declared reference code and local-locator form where a reader can disambiguate citations.
+
+    Keep the displayed `§` position separate from PatternID; the current row order may be non-ascending by PatternID but must match the body order. Use `Status` and `Dependencies` for values that can change the reader's choice; do not copy first move, result, and boundary into additional mini-method columns. Pattern bodies remain the main language of use; support maps and any relation or edition records required by current maintenance remain reachable without becoming a universal first inspection sequence or prescribed use order.
+4. Framework Readme: for the intended reader, present recognizable first-entry situations and practical questions, the first useful result or blocker, the direct pattern or small plausible set, the ordinary stop or wrong-turn return, and any non-use boundary admitted by `F.19`'s grounded-contribution test. State briefly which selected domain or local structures this carrier exposes.
+5. Framework Architectural Reference: the full public account required by `E.11.PFP:4.7` and `E.11.DSG`, embedded here in the all-in-one carrier. Explain the whole's purpose, constituent Methods and their connections, shared conditions, architectural reasons, source synthesis, serious alternatives, limits and worked use, including the structure families the carrier foregrounds, coarsens, defers or returns to sources and pattern bodies. Give this one account the qualified public title and the `Reference` section key defined by E.11.PFP:4.7.1. A separate preface or independently managed account is not required, and readers can enter a known pattern directly.
+6. Package carrier structure-account: intended reader and use, selected source-structure denominator, recurring problem-situation structures, reusable solution-move structures, captured structure, deliberately coarsened, abstracted, omitted, or lost structure, source-return condition, and quality or epiplexity route. Integrate this explanation into the architectural reference, with a short Readme cue where it changes first entry; it does not require a second account.
+7. Package boundary and subject-pattern routing: Core subject patterns reused, local terms bounded, and source, evidence, assurance, publication, and refresh exits named.
+8. Pattern bodies: each drafted through `E.8`, with its PatternID and title at H2, canonical sections at H3, and deeper sections retaining their relative levels; each carries recognition text, positive solution, worked cases, local anti-patterns, SoTA-Echoing, conformance checks, and relations, and each is evaluated or marked as a seed under `E.21` before the package is claimed for public, teaching, enterprise, or reliance-bearing use.
+9. Grounds for the claimed use and transfer. Establish which relations hold over the declared range, which choices the practitioner must make and how the pattern set supports them together. Use a contrasting application when it helps the reader recover or test a distinction the available account leaves unclear. A single argument can establish the full stated range.
+10. Support maps or appendices: detailed architecture-bridge, source-use, precision or package-name lookup material placed after pattern bodies unless a short first-entry trigger table is needed. Figures and tables needed to understand the architectural reference remain with that explanation.
+11. Source use and refresh map: source rows with adopted payload, rejected or bounded readings, the conditions that reopen a direct source use, F.1 source cut, F.0.2 comparison, or optional G.2 pack, and the conditions under which source currentness or refresh must be reconsidered with `G.11`.
+12. Conditional relation and edition records: add `E.4.PFR` rows only when a named maintenance use needs a stable representation of dependency, specialization, publication, source reuse, evaluation, generated-carrier, teaching publication-carrier, ethics, deprecation, supersession, or edition effects. Otherwise keep the direct assertion.
+13. Refresh dependencies: which source-use, pattern-quality, package-adequacy, edition-dependency, or publication-carrier claim must be reopened when sources, relied-on framework editions or Core claims, local use, telemetry, or evaluation change.
+
+Every DPF publication or access-facing carrier named here is independently identified under its domain identity rule and bears a particular expression; any selected reusable form constrains that expression separately; an access route may help a reader or System reach the edition or a named carrier, but the route alone establishes neither expression bearing nor availability or actual access.
+
+In an all-in-one publication carrier, the Readme gives the short practical entry and the architectural reference gives the full explanatory account, sometimes using a narrative rendering of the domain. Their representation relation remains inspectable when they say what they are telling, for whom, which structures they foreground, which structures are deliberately coarsened, abstracted, omitted, or left to source return, and where a reader returns for fuller pattern, source, evidence, or relation detail.
+
+The return can go beyond summarizing one text in another. Its source may be actual or possible holon structure, an architecture description, a view, a source pack, a model, a graph, or a pattern set. In architecture-mediated narrative-rendering use, read the return chain as `narrative rendering borne by an exact presentation carrier -> architecture description or view -> architecture as selected structures under its exact use frame -> wider source structures`. When no narrative rendering is present, read the first step as `selected publication expression borne by an exact presentation carrier -> selected source structures`.
+
+If entry begins at an access route, name the first expression-bearing carrier or response reached and follow the same chain. Each step states selected structure, captured structure, coarsening, abstraction, omission, loss, and return conditions. An architecture description is often already a coarsened representation of selected real, expected, candidate, or actual structures, so the DPF carrier keeps that second-step loss visible. This does not make every DPF a literary narrative or every carrier a narrative.
+
+When a sequential narrative rendering is load-bearing, use `A.6.3.NAR`; when the publication expression deliberately keeps only a narrower-use coarsened rendering, use `A.6.3.CSC`; for structure capture and loss, use `C.33`; for same-enough or preservation claims, use `C.34`; for practical-use publication and access, use `E.11`, `E.17`, and the direct publication or access pattern; for package adequacy, use `E.4.DPF.DA`.
+
+Keep process and build state out of the carrier. DRR text about the current version's development, handoff notes, ledger rows, review status, helper state, admission blockers, landing evidence, generated-source comments, source paths, source-set digests, and build instructions may shape or identify the package, but the publication carrier should contain only durable user-facing package content, source-use boundaries, relation records, quality routes, and refresh conditions.
+
+A short source-use or relation record may appear in the user carrier when it helps readers and maintainers use the DPF; a DRR argument about the current version's development, review transcript, quality proof, or build manifest does not.
+
+Publish durable architectural reasons that help readers understand, select, combine, or adapt the Methods and profiles, with the necessary explanation and source return, under `E.8:4.2.3`; retain the dated decision and its evidence in the development record.
+
+For access-facing carriers and routes, keep the same framework edition identity, direct relation assertions, and any relation or edition records required by current maintenance visible. An exact artifact supplies the carrier when its independently identified actual state or realization yields the selected access-facing expression. Distinguish a continuing file object, an immutable snapshot value and an individual copy under E.24.PUB's carrier-domain rule; a service address does not settle their continuity. A service or other access route names any returned carrier separately.
+
+When an implementation uses a skill pack, MCP service, endpoint, retrieval or search route, or assistant integration, classify it through those same predicates. If the route returns a generated or discovered result for architecture use, apply `C.35` to that result; if it performs Work or triggers tools, use `A.15` and the pattern that defines the local tool or Work relation; if it claims currentness, evidence, assurance, or decision authority, retain the direct rule and grounds for that claim.
+
+Use `G.11` for currentness, `A.10` for an implicit or required-replayable source-to-use account, `B.3` for a named assurance claim, and `E.9` for a decision that needs its rationale record. Take the DPF architecture from the accepted architecture answer and the framework episteme. Use `E.4.PFR` only when a named maintenance use needs a stable relation representation.
+
+Starter evaluation characteristics for a principle-framework improvement loop:
+
+| Characteristic question | Subject pattern to use |
+| --- | --- |
+| Discoverability | Can the intended reader find the first useful entry and subject pattern? Use `E.11`, then evaluate the pattern or projection through the applicable evaluation pattern. |
+| Source fidelity | Are adopted and rejected source payloads recoverable through the source route used and in the receiving solutions, boundaries, and examples? Return to that direct source use, `F.1` selection, `F.0.2` comparison, or `G.2` pack. Use `C.33` for a needed structure-recovery result and `C.34` for a needed preservation comparison, then use the results in the affected pattern-quality judgement. |
+| Ontology clarity | Are Core, domain, local, publication, source, decision, relation, quality, and refresh claims kept as different kinds? Use `E.10`, `F.18`, `F.19`, and the pattern that defines or constrains the claim. |
+| Relation typedness | Are pattern-use, specialization, dependency, publication, preservation, quality, and source-use relations separated? Use `E.4.PFR`. |
+| Compatibility impact | Can maintainers see which structures or claims break and which migrations become current when FPF, domain, or local editions, or the Core claims used, change? Use `E.4.PFR`, `E.5.3`, and `G.11`. |
+| Refreshability | Are source decay, edition pins, local-use telemetry, and supersession conditions actionable? Use `G.11`. |
+| Package navigability | Can the selected pattern set, direct relation assertions, any current relation or edition records, source packs, decision records, quality evidence, and practical-use publication or access-facing carrier and any access route be found without treating the package as runtime machinery? Use `E.11` to repair discovery of already adequate contents. Use `E.4.PFR` when the missing contribution is a relation or edition account, and `G.5` only when the use needs a registry, dispatch or selected-set result; return that result to the package use. |
+| Adoption telemetry | Are repeated reader errors, skipped records, stale sources, and local-use failures made an explicit refresh or improvement trigger? Use `G.11` and `E.23`. |
+| Didactic first use | Can a first-time domain or local author write the first useful output without prior FPF developer knowledge? Use `E.11`, `E.12`, `E.21`, and `E.23`. |
+
+These are evaluation characteristics for selecting and framing improvement Work. They are not measurement programs by themselves. If the pass needs a DPF package adequacy result, use the predicate defined in `E.4.DPF.DA`; if it needs individual pattern quality, use `E.21`. For DRR adequacy, FPF-level Pillar adequacy, measurement, or architecture-characteristic evaluation, state the exact subject assertion under `E.9.DA`, `E.2.DA`, `C.16`, or the relevant architecture-characteristic pattern.
+
+For evidence use, retain the relied-on claim, its independently established sources and support relations, and the conditions of bounded reliance. Use `A.10` when that source-to-use account remains implicit or must remain replayable; assess currentness when it can change the use. Keep each local result under the pattern that defines or tests it.
+
+This episteme's A.3.2 MethodDescription use and its result-and-use account are sufficient only when a reader can answer all eight questions.
+
+- Which framework episteme edition is being authored?
+- What problem-and-solution architecture does it render?
+- Which sources and decisions shaped it?
+- Which patterns and material direct relations were selected?
+- Which relation or edition records does a current maintenance use require?
+- Which publication occurrence, form, carrier or access relation exposes it?
+- How does its quality improve?
+- When does it return for refresh or repair?
+
+If the account also claims dated Work or a result relation, identify that claim through its direct pattern; E.4.DPF requires neither claim merely to describe the authoring Method.
+
+##### E.4.DPF:4.0.1 - Author a Suite from its composite discipline
+
+A DPF Suite is a larger DPF describing a composite discipline. Use the accepted E.4:4.2 and E.4.PFAD answer and C.20 to determine the constituent subdisciplines and their frameworks. Recover what those disciplines explain and make possible, and what must be understood or constructed at the encompassing scale. Develop the field account required by :4.0 for that composite subject. Explain the consequential relations among the constituents' knowledge and practices, including any shared distinctions, objects, operations or conditions that their separate accounts do not determine on their own.
+
+Obtain the needed joint construction and return it to the constituents. Show how a changed whole-level condition changes the selection, interpretation or combination of their contributions, and how a constituent result can revise the encompassing explanation. Retain the constituent DPFs' own problem families, grounds, sources, cases, limits and assurance. Explain where one constituent can be used directly and where the composite work needs more; not every application requires every constituent.
+
+Supply separately selectable missing Methods as complete E.8 patterns in their appropriate framework. The Suite account makes the composition understandable; its publication or a list of dependencies does not create that composition.
+
+Return a proposed change of field boundary, part relation or architecture to E.4.PFAD. Reuse, a common audience and a guide entry do not by themselves justify moving a whole DPF into the Suite. General transdisciplinary Methods may belong in Core; an independent supplier remains a direct dependency or use. A specialized contribution keeps the conditions that distinguish its field. Reconsider existing allocations when new synthesis changes these distinctions.
+
+The Suite edition identifies the constituent editions it describes and assembles. State what coverage is incomplete and which contributions are unavailable. Keep one unambiguous current home for each full Method; replace maintained links when that home changes. For a dependency or compatibility claim, name the editions, relied-on contribution, receiving use, conditions and reopen fact under E.4.PFR. Publication, availability, framework-series continuity and maintenance do not establish disciplinary parthood.
+
+##### E.4.DPF:4.0.2 - Select practical examples for the product
+
+Before shaping a DPF or LPF Readme, distinguish three jobs. A compact locator points to a direct pattern when retrieval is enough. An ordinary practical entry shows how one direct pattern or one bounded direct route can answer a comparatively simple difficulty without a mantra. A Practical-Use Card is selected only for a recurring complex difficulty when a repeatable formula materially helps the reader retain a useful path through several direct pattern contributions, checks, and returns.
+
+Apply the `E.11` comparison to the same truthful content with and without a mantra. If the reader can choose, obtain the first result or blocker, and return just as reliably without it, keep the locator or ordinary entry. Do not infer card form from pattern count, heading depth, phrase length, an inherited label, or a desired quota. Do not avoid the comparison by calling a rich cross-pattern example ordinary.
+
+Keep one declaration for the product. It assigns every selectable example key exactly one ordinary-entry or card form. When the product selects cards, the declaration gives one measurable rule for compactness plus mantra and compact-card maxima. Authors, builders, and validators use that same declaration and the shared visible grammar from `E.11.PFP`. A product may select no cards when locators, ordinary entries, or direct guide answers already support reliable choice and return; it then carries no card-form burden.
+
+Choose examples for the product’s readers and their recurring questions. Apply E.11:4.1 and its practical-use check to the Readme as people will read it. Show how to take the question they bring into a direct method, how to recognize the part a displayed example can answer, and where to find the method for the remaining work. A reader with a sufficient answer can stop there. Use F.19:4.4 to decide whether the reader also needs an explicit correction of a catalogue or coverage-boundary reading. When both simple direct use and extended cross-pattern use matter to adoption, show representative examples of both without turning every useful topic or pattern set into an entry.
+
+Do not copy the FPF key inventory, card count, whitespace-token limits, or optional `@FPFReadme` records, and do not create a rival local card grammar or second key registry.
+
+Keep a pattern-local mantra used to recall one pattern's `Solution`, a Readme card mantra used to retain a longer cross-pattern path, and an independently admitted CGUS demonstration distinct. Claims about a Method, performed Work, project result, or stronger relation use their direct patterns and evidence.
+
+##### E.4.DPF:4.0.3 - Keep pattern addresses stable while publication order changes
+
+Before public references accumulate, declare a short, stable code for the DPF and assign one local locator to each pattern. Together the DPF code and local locator form the PatternID. Within that DPF, each PatternID is unique. The code is only a short reference to that named DPF; it need not be globally unique and does not identify an edition. Settle a new durable public abbreviation through `F.18`.
+
+If the public DPF code later changes while the same DPF continues, preserve old references through an explicit `F.13`/`F.18` rename or alias relation and a reader return; otherwise say where old-code use stops. Do not silently rewrite old citations. Do not assign the old code to another framework where readers may encounter both sets of citations without the full framework name.
+
+A PatternID lets readers refer to a pattern carried forward across editions. The identifier does not prove that two bodies are the same pattern and does not define the pattern's claims. Keep it while the recurring problem, distinguishing working move, useful result, and ordinary conditions for use, stopping, or returning still describe the same practical answer. A title, wording, Part, publication position, or authoring work package may change while that answer continues.
+
+A `PlannedCatalogEntry` may reserve an unused locator, but it is not yet an addressable `PatternRef` or evidence that a continuing pattern exists. When a complete pattern is admitted and published, its author may adopt that locator as the pattern's PatternID. The publication may use it as a `PatternRef` only after the complete body exists and the continuity judgment has been made; the reservation alone establishes neither identity nor addressability.
+
+When the practical answer no longer continues, decide the split, merge, replacement, or retirement explicitly. Keep an earlier PatternID only for the answer that continues. Give each new pattern a new unused PatternID, and never reuse a retired PatternID for unrelated content.
+
+If readers still use an old public reference, publish one maintained migration assertion. It names the earlier PatternID, any current PatternID or PatternIDs, whether the practical answer continued, split, merged, was replaced, or was retired, the uses covered, and where readers continue or stop. Add a structured `E.4.PFR` row only when a named maintenance use needs it; otherwise the readable assertion is enough. If no migration assertion is maintained, say where use must stop.
+
+The local locator may use the numeric or mnemonic segments allowed by `E.8`. Prefer a numeric locator when it mainly needs to remain a durable address among many peers. Use a mnemonic segment only when it names an enduring distinction likely to outlast the title and publication position and materially helps recognition. A mnemonic is an address aid, not a compressed definition. Do not restyle established PatternIDs merely to make the set look uniform.
+
+Keep current publication order separate. The ToC and body collection use the same Parts and the same within-Part order, while a `§` or position field shows that order separately from PatternID. Non-ascending PatternIDs are valid. State dependencies, Method relations, use order, and replacement relations in their own claims; do not infer them from identifiers, adjacency, Parts, or authoring work packages.
+
+To refer to a pattern, retain its complete PatternID and enough context to identify the DPF. The full address may already identify that framework within the selected publication set; add a framework name only when needed. A citation intended to select the body published in one edition also names that framework edition.
+
+For a reference that must travel beyond its present context, apply `E.8` H-10 and `E.11.PFP:4.2`: preserve the complete PatternID or SectionRef and restore any identifying context that will be lost. Declaring the existing DPF code as a document qualifier does not change its PatternIDs or make that code globally unique.
+
+#### E.4.DPF:4.1 - Select the current first result
+
+Select the result whose condition is true now:
+
+1. **Cheap route or stop.** Existing FPF or source material closes the immediate use and no later author or reviewer needs a settled edition, dependency, initial pattern-placement or relation, or publication/access boundary. Use the route or stop without `E.4.PFAD` or an `E.9` DRR.
+2. **Framework-architecture answer.** A choice among the five outcomes in steps 8–9 must settle a later-used boundary. Use the `E.4.PFAD` profile and record the selected answer, including relations among initial patterns that change the architecture, in one `E.9` DRR. PFAD supplies no separate result or relation.
+3. **Organization-design proposal.** Candidate organization claims need their own review before an architecture answer is selected. Use the C.2.1 proposal episteme locally called `FrameworkOrganizationDesignProposal`. The proposal is optional and is not a prerequisite for the architecture question.
 4. **Architecture-description use.** The framework entity, architecture relation, and selected structures already exist, and the immediate question is how an architecture description may be used. Use `C.30.AD`; its `ArchitectureDescriptionUseCard@Project` name is retrieval-only. When project locality depends on a composite project `U.Work`, identify that Work under `A.15.6`, recover every precise performer's A.13 core, and use A.15.1 for independent Work admission. Add F.6 only when precise assignment-bound attribution is also current. Keep the description-use relation separate.
 5. **Authoring-dependency description.** A named next authoring use needs a stable account of dependency availability and relevance. Use the C.2.1 episteme locally called `FrameworkAuthoringDependencyDescription`. It may cite the accepted answer and its `E.9` DRR when that basis matters, but it is neither a prerequisite nor an automatic result of the architecture answer.
 
@@ -1690,8 +2817,8 @@ For the detailed rule behind each guard-rail, see **E.5.1 – E.5.4**.
 
 | Guard‑Rail | `U.System` example | `U.Episteme` example |
 |------------|-------------------|----------------------|
-| GR‑1 | Definition of `U.System` never cites file formats or build scripts. | Definition of `U.Episteme` avoids naming specific proof engines. |
-| GR‑2 | A meaning-preserving mapping between text and diagram retains the pump boundary invariant. | A meaning-preserving mapping between algebraic and graph expressions retains F‑G‑R semantics. |
+| GR‑1 | Test whether a description format belongs in the definition of a system. If the pump drawing is exported from CAD to PDF while the same assembled pump moves the water, the export has changed its representation. The working pump still meets the same physical recognition criteria. | Test whether a proof checker belongs in the definition of an episteme. A proof text can still state its claim when the checker is unavailable. Whether that proof was successfully checked by the named program is a further question about a particular check. |
+| GR‑2 | The assembly record for pump P17 lists impeller I4 as an installed component. Spare I5 is still in stores. For the installed-parts count, a diagram of P17 preserves the table's boundary if it gives the same membership for every item: I4 counts, I5 does not. | An inspection claim states that the gauge error on this block is at most 0.1 mm at 20 °C. In the formula and in the graph, find the error bound, the temperature condition and the cited calibration. If the graph drops the temperature, restore ‘at 20 °C’ from the calibration before using the graph to report the bound. For preservation of the whole F–G–R assessment, check its formality and warrant as well as its scope in each expression. |
 | GR‑3 | A sizing helper imports Core invariants. Core supplies their meaning independently of the helper. | A learning guide uses the Core definition of R‑score. A Core reader may follow a return link for an illustration and can interpret the definition without it. |
 | GR‑4 | The author limits “the earlier check settles acceptance” to the diameter criterion and the shaft state the measurement covers. A bound on one side can be combined with a check on the other. | The author establishes what the register’s date field records and limits the conclusion to that date until there are grounds for using it as the date of the event. |
 
@@ -2094,6 +3221,8 @@ The acyclicity rule applies within each family as well as across families. Befor
 
 ### E.5.3:5 - Archetypal Grounding (System / Episteme)
 
+Follow the pump boundary rule and the assurance score from their definitions to a checker and a tutorial. Which decisions can a reader still make if a tool disappears, and when does the particular exercise require its result?
+
 | Family | `U.System` illustration | `U.Episteme` illustration |
 |-------|------------------------|---------------------------|
 | Core | Definition of `U.System` and boundary invariant. | Definition of F‑G‑R assurance components. |
@@ -2310,7 +3439,31 @@ Every architectural pattern **SHALL** include a section headed **Archetypal Grou
 
 Choose a fitting passage, case, comparison, or usable boundary of the rule. Show what the practitioner starts with, what the rule enables them to explain or obtain and how. If they must devise the way of working, show how to make and justify the choices that a finished example would supply for them. When a passage changes the kind of holon, its scale of composition, or the level of abstraction of its model, identify the correspondence at the point the reader needs it. On returning to the commissioned question, use the part of the argument that survives this move. A demonstration can contain the entire general argument when its reasoning covers the permitted variations. A finding confined to one case carries that reach.
 
+When the rule teaches a way of thinking, let the reader hear its types doing work in a professional judgement. Give the object its familiar name and assign the general type or role to that very object in the inference. Use the local fact that warrants the conclusion. What would the practitioner look for, ask or decide differently if that fact changed? A heading can introduce a category. Its worked example must show where the practitioner used it. In an instruction to a colleague who already knows what matters, the shorter professional wording may suffice.
+
 When `U.System` and `U.Episteme` disclose different conditions of the rule, show the difference. Rules about methods, work, disciplines or relationships across kinds need grounding in those subjects. For a range, explain what holds at each relevant scale or level, what transfers between them, or what they support only together, according to the claim. C.39.SA helps to select the range. C.37.MM connects findings from several models. F.19 returns to C.39.QR when a clear passage answers a different question, and to C.39.GA when the reader needs the omitted general argument.
+
+#### E.7:4.1 - Show which things and relations instantiate the rule
+
+Start with a question the intended practitioner would still have to work out. What can this reader already do? Which part of the reasoning would let them proceed? When the lesson is to use a type, a single well-chosen utterance can show how to assign it. When the lesson is to reason with the type, try doing the work first. If an engineer can read the entire answer straight from the setup, cut the standalone example. State what each example you keep teaches and in which field it does so. “In this archival example we distinguish evidence from the claim it supports by tracing where two transcriptions got a disputed reading.” A project note can start from the other end, with what a colleague needs to know about this building, document or process. An informative heading can supply that introduction.
+
+Let the reader think with the practitioner while the answer is open. A modeller building a first account can start with what its recipient wants to do, try doing it, and follow the first question the present account leaves open. In the archive, the intended catalogue entry determines whether the editor needs to inspect a copy, reconstruct how the copy was made, or read the original. When borrowing a case, recover the question that led to it and the conclusion the author drew. Identify a new purpose explicitly if you use that case to teach something else.
+
+Attach each type or role to the professional object it helps the reader reason about. Name the participants in the relation and use what is known about them to make the inference. A disciplinary law or a local arrangement can supply a premise. The reader should be able to take the reasoning to another project and tell which of those premises to establish there.
+
+An archivist preparing a catalogue entry has two transcriptions, both giving the same surname. Can she cite them as independent witnesses to its spelling in the letter? Trace the **source of evidence for that particular reading**. The second transcriber copied the surname from the first transcription. The two readings therefore lead back to one reading of the handwriting. The archivist can report the surname as transcribed, identifying that source. When a legible photograph of the disputed line is identified as belonging to the original, she can read the spelling on the letter itself. If the commission asks only what a copy says, she can answer from that copy.
+
+Sometimes the working noun leaves the very object in doubt. To measure the length of a museum route between two doors, select the spatial course and measure along it. For a visitor using a wheelchair, the architect examines the built passage along that course. The automatic door, as a **subsystem of the entrance system**, moves its leaf to let the visitor through. The opening width, threshold and time available affect whether the visitor can pass. To reach the gallery the visitor must also traverse the physical stairs or an accessible alternative. The museum map can identify that alternative for visitors. Here the door is equipment, the stairs form part of the built passage, and the marked line depicts the course. For a claim about a holon, apply A.1:4.2 to the particular whole and its constituents. For a claim about what acts, use A.1:4.4. [A.1.STM:5.6](https://fpf.tools/A.1.STM:5.6) follows the architect’s decision.
+
+For instance, a report says that 18 of 30 excavated pottery fragments carry a maker’s stamp. Can the editor write that 60 percent of the vessels were stamped? The fragments are the **units counted** in the study. The proposed claim counts **distinct vessels**. Several stamped fragments can belong to one vessel, and an unstamped fragment can come from a stamped vessel. The calculation supports 60 percent of these fragments. To estimate the proportion for vessels we would need to know which pieces belong to which vessel and what the surviving pieces establish about its stamp. An editor reporting the count as a result can publish “18 of the 30 excavated fragments carried a stamp.”
+
+When a general claim is the lesson, say what makes it true here. Take the architectural claim that the controls determine which combinations of component actions the operator can choose. The greenhouse operator needs to energize the first heater while keeping the second off. Yesterday both heaters came on together. That can happen with either common or independent control. Trace the two heater branches to the switches and find which commands the control logic permits. One common contactor serving both fixed-output heaters with no local switching gives the operator just two combinations, both on or both off. Separate switches with a permitted first-on, second-off command can also supply the requested combination if the power feed can carry it. Here the physical connections and the available commands answer the question together.
+
+Suppose the general rule is “To infer a property of the whole from properties of its parts, establish their law of composition.” A worked explanation for a scheduling colleague might read: “The whole whose duration we need is today's two-stage inspection. Its constituent pieces of work are the dimensional check and the leak check. Our **law of composition for elapsed time** on this job is addition: the procedure requires the second check to start when the first finishes, and there is no intervening wait. Twenty minutes for the first and thirty for the second give fifty minutes from start to finish. If both may start together with separate equipment and operators, the law for the same two durations, **when both actually start together**, is to take the longer one. The whole then takes thirty minutes.” The names of the checks identify the parts. The start and finish conditions establish which composition law applies. For an actual inspection use its start and finish times.
+
+**Try the judgement in the author’s words.** Where did the general idea help the practitioner ask a question or choose a course of action? Which field facts supplied the answer? A reviewer can test the inference by varying one of those facts. Include that variation in the published explanation when comparing the cases teaches the distinction, or when the reader faces that choice. Keep warnings for mistakes with grounds in the intended practice. Use F.19:4.3 to remove an invented objection. When uncertainty matters, use C.11.DUA:4 to give the judgement already warranted and decide whether further inquiry is worth the effort. A sound conditional answer can finish the job.
+
+In a demonstration, supply the type assignment or subject-matter link the learner came to see. In a practice exercise they may have to choose it. For a lesson about typing, `aircraft :: transport system` makes the assignment visible. The engineer’s judgement can use it in ordinary speech: “We are testing this aircraft **as a transport system**. Carrying our required payload over the specified distance is the service we must test.” A short operational instruction can use the customary names. A.6.P:4.1–4.4 helps when the predicate or its participants remain in doubt.
 
 ### E.7:5 - Archetypal Grounding for E.7
 
@@ -2318,12 +3471,18 @@ An author explaining B.1 wants a practitioner to decide whether several constitu
 
 Now change the commission: the reader of A.15.1:5.1 must establish which executions constituted a particular completed work. The same team and plan are compatible with an operation performed during that work and with an operation performed earlier whose result the team used. The author therefore grounds the rule in what was actually performed and how that execution belonged to the work. The plan and prior result have a supporting role. This choice follows from the question about performed work and can be used in another organization with other performers and records.
 
+“We are testing this aircraft as a transport system, so we will test flight as its required function with the payload and over the range specified for this route.” The type tells the engineer to seek the intended service and its conditions. The operator specifies the required route and payload. To establish the conditions of the present test the engineer can ask the pilot, “What load are we carrying and how far?” Compare the actual flight with the requirement: an empty ferry flight over the required distance leaves the loaded service untested. The explanation lets another engineer reconstruct why those are the questions to ask in a new project.
+
+A different question brings two system scales into the same inference. “This fuel pump, as a subsystem of the engine, has to supply fuel at the required take-off rate. The engine, as a subsystem of this aircraft, has to deliver the thrust we need at take-off. The pump’s bench test establishes its measured outlet delivery at the tested duty. For an engine-inlet requirement I must account for the installed supply path and operating conditions. To claim take-off thrust I also need the engine’s response under those conditions. To claim the aircraft meets its take-off requirement I need the corresponding aircraft-performance grounds.” The two uses of *subsystem* assign the professional objects their roles relative to named wholes. For one pump’s serial number, a question about the aircraft would add no useful distinction.
+
+Before rating a worked example, set the rubric aside and try to make the judgement in the reader’s place. If a practitioner can act on an assumption the author overlooked, follow its consequences for the explanation and the rule that admitted it. A repeated example earns its place when the change in the work brings out a new use of the reasoning.
+
 ### E.7:6 - Conformance Checklist
 
 | ID | Requirement | Purpose |
 |----|-------------|---------|
 | **CC‑AG.1** | Every architectural pattern **SHALL** contain an *Archetypal Grounding* section under E.8's heading rules. | Readers can find the application beside its rule. |
-| **CC‑AG.2** | The grounding **MUST** show what allows the reader to answer the commissioned question for the kinds and relations it concerns. Use a contrast when it reveals an otherwise unresolved choice or limit. | A related, intelligible example can leave the main decision open. |
+| **CC‑AG.2** | The grounding **MUST** show what allows the reader to answer the commissioned question for the kinds and relations it concerns. Use a contrast when it reveals an otherwise unresolved choice or limit. | For a rule that teaches reasoning, use §4.1. A reader can point to the author’s words assigning each consequential object its role and each relation or law its local meaning, and can follow their use in the inference. |
 | **CC‑AG.3** | For a claim confined to particular conditions, identify what the operation requires. For a wider claim, give grounds that reach its stated uses. E.5.4's lenses can expose an assumption worth testing. | Readers can distinguish a boundary of the rule from the reach of evidence shown. |
 | **CC‑AG.4** | Admission of an architectural pattern requires a grounding section satisfying CC‑AG.1–3. | Keeps grounding a condition of acceptance. |
 
@@ -2689,9 +3848,9 @@ Do not add a second enumeration taxonomy or a per-member result form. `E.10` may
 
 ##### E.8:4.1.3 - Decide Whether a Narrower Contribution Changes Practice
 
-Use this when a broader available contribution and a proposed narrower contribution both appear to answer the same recognizable working situation. State the intended reader, use, and scope. Apply both contributions at comparable effort and find the first difference in what the reader notices or decides, does, needs or checks, obtains, or uses as a stop, return, or retry.
+Use this when deciding whether a proposed contribution deserves a separate treatment. Compare it with what the intended practitioner can already work out from their usual information and with an available method or reference that answers the same working question. State the intended reader, use, and scope. Apply both contributions at comparable effort and find the first difference in what the reader notices or decides, does, needs or checks, obtains, or uses as a stop, return, or retry.
 
-A narrower title, domain noun, paraphrase, or extra example is not enough by itself. If no action-changing difference remains, omit or merge the narrower text and point to what already answers the situation.
+Read the candidate from the situation in which its intended practitioner needs help. What can that person already settle without it? Work through the same difficulty with the nearest existing account. If the candidate supplies a consequential operation, show where it changes the reasoning. If the existing account already does the work, merge any useful remainder there and keep a usable reference. A term, notation or shared convention may belong in a reference entry. Apply the same comparison to a worked example before expanding it.
 
 If the two contributions address different situations, state that boundary before deciding their relation.
 
@@ -2716,11 +3875,9 @@ When reuse or a gap closes the reader's question, state which of these applies:
 3. **Use a direct source as evidence.** Name the source, the claim or decision it supports, the receiving use, its limits, and a usable locator. Source availability is not result production.
 4. **State a named unavailable result.** Name what is missing, the action or decision it blocks, the missing condition, and the observable condition for retry.
 
-For example, "feed the animals" may be true for both a mouse and a tiger yet fail to tell the feeder what food to give. Grain and meat change the action, so keep or link the animal-specific guidance when that difference is warranted for the declared use.
+Take an editor deciding whether to add a pattern about explaining correspondences. For two terms already agreed to be interchangeable within one catalogue, the catalogue entry lets the editor use either name. A worked case that just calls this a rename can be replaced by a reference to the entry. Now consider a teacher writing that returning to an unresolved question is like a path returning to its initial state. F.9 can establish the correspondence for the return. Does the analogy also let the learner conclude that the next steps must repeat? The teacher can use F.9.1:5.4 to explain the return already observed. To predict the path’s next step, inspect the successors allowed by the model. To predict what the speaker will do next, establish which continuations are open to the speaker and whether the correspondence covers them. For a comparison of the two observed returns, the editor can use the existing source descriptions. Investigating possible continuations is worth the effort when the intended inference concerns what happens next. Judge any other coverage promised by the publication in turn.
 
-By contrast, a pump-maintenance restatement of an available evidence-use contribution adds nothing if it changes only pump nouns and one example. Omit or merge the restatement, point to the maintained result that already answers the situation, and judge any promised maintenance-framework coverage separately.
 
-A tiger-feeding proposal may instead require manager approval and a laboratory certificate before every ordinary feeding. That proposal changes the feeder's action, but if no safety rule, evidence limit, law, or observed failure warrants the burden for the declared use, reject it or repair it to the smallest warranted check. Distinctness alone does not preserve it.
 
 A result maintained outside the receiving framework may answer the reader's use without becoming part of that framework. In a package-coverage account, count that external result only when the exact result and supplying product, receiving use, practical discovery route, and any material currentness or availability condition are explicit, and say that the result remains external. Otherwise keep the promised family as a gap or omission.
 
@@ -3024,6 +4181,12 @@ A case, sketch or attempted calculation can reveal a missing relation before the
 When the promised capability is to choose and connect ranges, recover the choice still open to the learner after they received the commission and any help available before they decided. The heading, diagram or table may already identify the holon kinds, the whole and constituents, the level of model abstraction or the link that settles the decision. Credit the reader for the choices their own work supports. Give them the commission and usable information with the promised choices open when testing independent construction. Explain positively how to make those choices and use their connections under C.37.MM:4.1.1. Vary the particular circumstances while keeping the author’s argument available, including a general derivation within a single illustration. Can the reader recover how to choose the ranges, connect them for the same decision and establish where that method works? Evidence of performance on that assignment can then be judged at the reach it actually covers.
 
 When the reader is learning to model a domain, say what the reader must do with the domain's own types. For a transdisciplinary principle, explain which distinction applies to those types, how to recognize the relation and what inference it warrants. For a domain principle, supply the field's own rule and its conditions. If the intended result is a way of working, explain how to select or construct the next operation, what it produces, and which dependent choices to revisit when its grounds change. A single publication may teach all of these. On unfamiliar material, ask the reader to select, relate or revise the local types and use them to reach a result in the recipient's terms. A worked case makes that reasoning inspectable. C.39.WA:4.3 distinguishes the relations used in such inferences.
+
+Read a worked passage aloud as the practitioner. Can they say which actual item they are treating as which kind of thing, and make the decision with it in the same argument? “I’m choosing the duty pump as a subsystem of our cooling station. The user needs 10 m³/h at the outlet. At this duty 2 m³/h returns through the bypass, and those are the only discharge branches. I therefore need a pump that supplies 12 m³/h at the required head and fits the station’s connections.” A pump’s serial number can answer a stores clerk. An explanation for an engineer learning the rule makes explicit why the system boundary changes what to ask. E.7:5 gives a worked change of register. If the argument also crosses composition scales, name the wholes involved and establish what carries from one to the other.
+
+If a sustained course of reading is meant to teach that judgement, return to it in the main explanations when the work changes. An early chapter can treat the pump as a candidate for a specified duty. A later chapter can ask whether a pump’s test can be used to accept delivery at a station outlet. Trace what the test measured and whether a bypass diverts any of the measured discharge before it reaches the outlet. The installation can change which measurement answers the question. Follow the judgement beyond the first worked example and into the conclusion it supports in the later chapter. When learners are also asked to make such a choice, distinguish what the text has demonstrated from what they decide on their own.
+
+Use E.7:4.1 for the inference at each explanatory turn. When the rule asks for a law of composition, identify the subject-matter rule in the argument and use it to obtain the needed result from these constituents. An engineer can then challenge the assumption that makes addition, taking the longer of two durations, or another rule appropriate. Follow that same correspondence into a later explanation in which it changes a choice. If the author names general categories in the introduction and uses only field examples thereafter, the middle of the guide still leaves that reasoning for the reader to construct. C.39.SA:4.3.1 works one decision across equipment, its test method and the work recorded.
 
 When an author uses a case to test an independent choice, identify the choice the prompt leaves open, the sources and help available at that point, and what the learner actually supplied. A problem statement in a brief can support a test of evaluating that formulation. To test formulating the problem, use work in which the learner still had to frame it. An earlier working record can supply that evidence. Apply the same test when the task is to construct a disciplinary model. Inspect which unit, identity criterion, correspondence or decision rule was already given. A worked answer can show how the learner applied it. For independent construction, establish which model choices the learner made and whether the resulting model serves the assigned use. When the learner must also justify those choices, examine the grounds they supplied. If a completed form could be copied, check the result itself and keep attribution open until there is evidence of the learner's work. E.23.CDI:4.2.1 guides the separate decision about how a holder can acquire and demonstrate a capability under its working conditions.
 
@@ -5683,7 +6846,7 @@ Rename a `…Standard` designation only when its head obscures the recovered sub
 | **Tech (authoritative)** | **Plain (didactic)**                        | **Notes and guards**                                                                           |
 | ------------------------ | ------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | `U.System`               | system, machine, team                        | Bare “service” is **never** a safe Plain twin for `U.System`. Apply L-SERV only when a relied-on use hides the concrete subject or next route, then use `A.6.P:4.11a`; quoted, historical, illustrative, and harmless ordinary wording stays outside. Avoid “service-instance”; after recovery use “system instance”, “service access point”, “service offering”, or another head phrase supplied by the pattern for the recovered claim. |
-| `U.Episteme`             | body of knowledge, document, dataset, model | The pair preserves the **Carrier and Content** distinction (A.7).                                              |
+| `U.Episteme`             | body of knowledge, document, dataset, model | Use these words when the claim concerns what is asserted about an identified subject. A bound paper volume may be called a document, but its mass belongs to the carrier. For the claim its pages express, identify the content and its interpretation (A.7).                                              |
 | `U.Method`               | how‑to, procedure (abstract)                | Do **not** call this “process” (L‑PROC).                                                     |
 | `U.MethodDescription`    | account of how one identified method is done | `recipe`, `SOP`, `playbook`, `code`, and `spec-text` are recognition cues, not automatic twins. Use this pair only after the claim-bearing episteme has one admitted `U.Method` as its EntityOfConcern and passes A.3.2's substantive-description threshold; call out **Spec** separately only after the E.10.D2 gate. |
 | `U.Work`                 | work (work kind)                           | This plain twin names the admitted kind only. A run, execution, activity, job, or case can name one Work individual only after A.15.1 grounds that occurrence; show an explicit occurrence name and the head **work occurrence** rather than reusing the kind twin. |
@@ -5788,7 +6951,7 @@ It is **not** a USM scope and carries **no** truth or validity semantics.
 #### E.10:7.4  - Global tests (apply after 7.2 and 7.3)
 **MG-DA-T1 (Reach of the designation).** For a `KernelToken`, check the grounds for the common meaning under MG-K1. For a local or discriminator token, check that the definition distinguishes its intended value under the relevant scheme. A contrast is useful when the alternative would change identification or use.
 
-**MG-DA‑T2 (Object‑of‑talk).** The head noun uniquely signals the subject area; avoid free-floating metaphors.
+**MG-DA‑T2 (Object‑of‑talk).** The head noun uniquely signals the subject area; avoid free-floating metaphors. Try the short form people will actually say. If it could prompt action on the drawing when the equipment must change, or suggest a vertical rank when the question concerns what a whole includes, choose the noun, verb and necessary qualifier together. F.18:4.3.1 gives the working comparison.
 
 **MG-DA‑T3 (Implementation-word recovery).** Do not relocate mechanism- or implementation-looking wording by lexical category. First recover the object and rule; remove accidental implementation wording from the candidate token only after that recovery. Use `U.Method`, qualifying `U.MethodDescription`, qualified holder-ability claim under A.2.2, `U.Mechanism`, a system or architecture object, A.19 `CharacteristicSpace`, A.2.5 `SystemRoleAssignmentStateRelation`, representation under its direct pattern, formal substrate, source wording, or another value only when its predicate is satisfied.
 
@@ -5796,7 +6959,7 @@ It is **not** a USM scope and carries **no** truth or validity semantics.
 
 **MG-DA-T5 (Collision and uniqueness).** Before merge, perform a **full-text search** over the corpus and the **Reserved-Names registry**. A candidate colliding with an existing token used in another FPF sense is not admitted; rename it or raise a DRR to deprecate the prior token.
 
-**MG-DA‑T6 (Teaching swap).** In the stated didactic use under §6.2, the term can be swapped in **without caveats**.
+**MG-DA‑T6 (Teaching swap).** In the stated didactic use under §6.2, the term can be swapped in **without caveats**. When the name is meant for transfer between a principle and practice, use it with a disciplinary subject in a complete inference. Say what remains valid at the adjacent, more general level and what an application in another case must supply (F.18:4.3.1).
 
 **MG-DA-T7 (EntityOfConcern ground).** The definition card states the EntityOfConcern-side kind criterion for membership; reviewers can check membership without consulting external narrative.
 
@@ -5838,7 +7001,10 @@ For all eight names, Plain wording that silently turns the token into a neighbor
 #### E.10:7.6 - Metaphor guidance (informative heuristics)
 
 Prefer **object‑anchored heads** to metaphors. If a metaphor is unavoidable, ensure it is (a) explicitly defined by a pattern here, and (b) unambiguous within the **NameClass**. Example families (use sparingly):
-* For *level*, *tier* or *ladder*, identify what is ordered and by which relation. A holon can have constituent and enclosing wholes. Models of the same question can admit different answers under B.5.MR. A functional control layer may group responsibilities. Use a gate or upgrade criterion when advancement is actually the relation in question.
+* For *level*, *degree*, *grade*, *rank*, *tier*, *hierarchy*, *ladder* or *rung*, ask what the comparison is about. An engineer can examine the pump or the station of which it is an installed component. The model of that same pump can change its *level of abstraction*. When both choices are live, an instruction such as “go up one level” leaves the next action open. A control-layer diagram can group functions for an analysis. A station design may prescribe that a pump controller use a setpoint from the station controller. To claim that dependency in the running station, establish which setpoint the pump controller actually uses. C.30.STRAT:4.2–4.3 helps interpret source vocabulary. E.10.ARCH:4 lists the applicable rules. To test “higher” or “at least”, establish the relation (C.29.PO:4.1–4.3). For an inference across scales, follow the connection that matters to the answer (C.39.SA:4.1). Pearl’s *ladder of causation* keeps its disciplinary sense (C.28).
+* When writing a passage that uses several orders, give each an intelligible local name and read the links across them as sentences. A functional layer can contain functions implemented in several devices; a drawing of those devices may be at one level of abstraction. For a method of naming the structure, a range, a position and what occupies it, use C.29.PO:4.3.1–4.3.2. For a peer explaining the reasoning, put the concrete subject and its more abstract role together. “This pump forms part of the engine. The engine is the whole relative to that pump and is itself a subsystem of the aircraft” lets the reader recover both relations. A short instruction to identify a unit in a store can use its ordinary name.
+
+* Keep the object of the verb audible. A technician can reconnect a pump. A drafter can correct a symbol or show the same verified asset on a second sheet. A designer can specify a second pump for a proposed installation. Use *branch* and *step* for traversing a stated representation or carrying out a specified procedure. For the equipment, say which system incorporates the part. A.22:4.3a explains how to read orientation in a representation.
 * **Separation metaphors** (*lane, track*): only where parallel, non‑interfering flows are enforced by rules.
 * **Grouping labels** (*family, class*): name the classified kind or grouping and use its governing membership rule. For a closed enumeration, state its value set and classification rule; a kind or family governed by another membership condition is not limited to an enumeration.
 
@@ -6230,7 +7396,7 @@ A text **passes** LEX if all answers are **Green**:
 
 #### E.10:9.6 - Worked micro‑examples (short, cross‑domain)
 
-**Factory.**
+**Factory.** The shift engineer wants to know which execution failed and which system performed the restart. A failure indication, an approval and a restart are three different observations. The controller’s stop log identifies the observed failure. The deployment bot’s issued command identifies who requested the restart. To attribute a completed restart, check the service’s subsequent start event. Read the names below against those work records before assigning the actions.
 ✗ “The **process** failed; the **service** restarted itself.”
 ✓ The compact strings `PLC_17#ObserverRole:PipelineOps`, `CAB_Chair#ApproverRole:ChangeControl`, and `OpsBot#DeployerRole:CD_Pipeline_v7` remain quoted source cues only. Start with `E.10.ROLE`; they are neither system-role-kind designations nor assignment occurrences.
 `PLC_17`, `ChangeControlBoardSystem`, and `OpsBot` are independently admitted systems. Use `ObserverSystemRole`, `ApproverSystemRole`, and `DeployerSystemRole` only where those classifications matter. For each precise dated Work occurrence, recover the actual performer through A.13 and let A.15.1 independently admit the occurrence. Add F.6 only when the example or receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 identifies neither assignment nor performer. A missing or failed attribution alone leaves independently admitted Work intact; recheck any A.13 or A.15.1 premise invalidated by the same finding under A.15.1:4.1. Omit only assignment identifiers that the receiving example does not use. Source suffixes and interpretation epistemes remain separate.
@@ -6628,7 +7794,7 @@ To credit a particular teaching Method with the change, examine the alternatives
 
 #### E.10.LRN:5.2 - GAN training
 
-A GAN training run is optimization Work over generator and discriminator parameters under a declared objective and data basis. The run, trained model editions, generated samples, benchmark results, and a deployed system's capability are separate. Calling all five “what the network learned” loses the decision-relevant boundaries.
+A print studio retrains its image generator and discriminator on its poster set. That run is optimization Work on the two sets of parameters under the training objective. The studio identifies the saved generator edition by its architecture, weights and preprocessing and notes which edition produced the prints. The reviewer can judge those prints. To report that the new edition gives better small lettering than the previous one, compare prints from the two editions on the same held-out lettering task and print settings. Record that benchmark result with its settings. The training loss tells the studio how the optimization run fared on its objective. For a live order, use the print comparison if the service reproduces its conditions. If the renderer has changed, a proof from the current setup lets the studio judge the lettering the customer will receive.
 
 #### E.10.LRN:5.3 - Variational inference
 
@@ -7738,7 +8904,7 @@ Use this reference table to select or author a shared recovery rule for the unre
 | Declarative representation and imperative-metaphor overread; primary recoverable use is a visible expression or artifact, direct object, claim, graph object, publication face, evidence relation, or pattern relation being treated as action, route, call, dispatch, permission, release, Work, evidence result, or direct relation obtaining | `C.2.P.DR` when no defining or testing rule already closes the claim; otherwise use that rule directly | graph path, `PathSlice`, flow valuation, state predicate, checklist predicate, SQL-like query, table, dashboard, publication face, evidence-path wording, pattern relation, representation, route, path, workflow, lifecycle, dispatch, exit, receiver, call, invoke, run, flow, send, move, or `EvidencePath` wording. | Visible expression or artifact; exact current object, claim, or relation; representation use or explicit correspondence, or `none`; defining or testing rule; retained use; and stop. Add further declaration, occurrence, designation, reference, publication, representation, or grounded non-use detail only when a named receiving use needs it. | `DeclarativeRepresentationRepair`; direct E.18, A.10, E.17, C.29, Method, MethodDescription, Work, gate, authority, or relation result; quote-only cue; grounded non-use disposition; or stop. |
 | Control and management wording; the field, participants, observation, decision right or influencing arrangement is unclear | `E.10:9.8` and `C.43:4.1.4`; use an already known subject rule directly | Control, management, regulation, governance, steering and contextual translations | Recover the subject, intended or maintained condition, information, means and actual influence. Retain organizational relations when they matter; use `C.30.LCA` for the resulting control-structure claim. | A clear ordinary claim and its applicable Method or rule; an identified missing fact; or retained wording when no consequential ambiguity remains. |
 | Architecture and structure; primary recoverable use is a selected structure, obtaining `ArchitectureRelation`, `ArchitectureClaim` episteme, architecture-description use, structural view, or named C.30 subcase | `C.30.P` | Architecture-heavy or structure-heavy wording whose EntityOfConcern, relation, claim, or current use is not yet recoverable. | A.22 selection criterion and selected structure; C.30 `ArchitectureRelation` and separate `ArchitectureClaim`; C.30.ASV structural-view and structure-kind discipline; named C.30 subpattern rules; C.30.AD when full architecture-description use is current. | Architecture-structure repair note; repaired wording; selected structure; obtaining `ArchitectureRelation`; separate `ArchitectureClaim`; structural-view or architecture-description result when current; architecture question; source-return condition; ordinary-prose demotion; or stop. |
-| Stratification and source labels; primary recoverable use is hidden behind `layer`, `level`, `tier`, `stack`, `ladder`, `rung`, `block`, `expert`, `cache`, `router`, `gate`, or close engineering source labels | `C.30.STRAT` while the governed object, claim, or its defining rule is hidden; otherwise use that rule directly | Engineering, mathematical, publication, project, control, module, neural-network, or architecture prose uses a source label as if it named the FPF kind directly. | Source label; literal source wording; candidate primary EntityOfConcern; recovered FPF kind; recovered relation and claim-use; source-relation disposition; defining or testing rule and pattern locator; reader use; and any adjacent rule needed by the current claim. | `StratificationSourceLabelRepairNote`; direct use of the recovered rule; ordinary-prose demotion; quote-only; grounded non-use disposition; or stop. |
+| An engineering term such as `layer`, `level`, `rank`, `degree`, `grade`, `tier`, `hierarchy`, `stack`, `ladder`, `rung`, `block`, `expert`, `cache`, `router` or `gate` leaves the claim unclear | `C.30.STRAT` to interpret the term, `C.29.PO` to establish an order, `C.39.SA:4.1` to explain a connection across scales, or `C.39.SA:4.2` to establish what the architecture covers. Apply a clear subject rule directly. | The author uses a familiar label for an object, relation or claim whose meaning matters here. | Quote the expression. Identify what it denotes, the applicable FPF kind and relation, what the claim allows the reader to conclude, and which rule supports that use. Where the source relates two things, say whether the recovered relation preserves what the source asserted. Cite any further rule that matters to this particular claim. | `StratificationSourceLabelRepairNote` when a note is needed. Otherwise use the subject rule, keep ordinary wording, retain the phrase as a quotation, explain why the wording cannot support the claim, or stop once the question is answered. |
 | Characteristic and scale; primary recoverable use is characteristic, scale, coordinate, score, comparison, indicator role, or characteristic-space construction | `C.16.P` | Characteristic, scale, coordinate, value, score, indicator, threshold, comparison, metric, axis, dimension, feature, property, level, strong, weak, robust, or benchmark wording whose construction is not yet recoverable. | `A.17` Characteristic, `A.18` CSLC, `C.16` measurement, unit, evidence stub, `A.19` `CharacteristicSpace`, `C.25` Q-bundle, `C.29` mathematical-lens boundary, and `E.21` pattern-quality coordinate discipline. | Characteristic-scale repair note; declared Characteristic, Scale, Coordinate, Value, and Score construction; use of the rule that defines or tests the recovered value; a grounded comparability, measurement, or gate boundary when it changes use; ordinary-prose demotion; or stop. |
 | Quality characterization and evaluative characterization; primary recoverable use is quality characterization, a single Characteristic, a structured Q-bundle, or pattern-quality coordinate use | `C.16.Q` | Quality or evaluative characterization wording when the hidden claim is not relation construction. | `C.16.P` where bearer or scale construction is hidden, `C.25` selection of one Characteristic or, only when several typed contributors jointly determine the claim or action, a structured Q-bundle, `E.21` pattern-quality coordinates, and characterization or relation rules named by value. | Quality-term repair note; single-Characteristic, structured quality-bundle or pattern-quality coordinate result; direct use of the recovered characterization or relation rule; relation or bridge split when current; a grounded scalar, gate, or release boundary when it changes use; ordinary-prose demotion; or stop. |
 | State-family hidden claim; primary recoverable use is an exact object with a state-like value or local finite field whose frame is hidden | `A.19.SPR`; for `readiness` or `ready`, use `E.10.MOVE` first unless the exact direct claim is already known | State, status, posture, stance, currentness, validity, stable, accepted, blocked, candidate, admissible, degraded, and readiness-like wording after E.10.MOVE has recovered a hidden bearer/state-frame case. | Exact object; claim or value; direct rule; and a predicate only when that rule defines or needs one. | Direct use of the recovered rule; A.19.SPR repair only while object or state frame remains hidden; quote-only cue; grounded non-use; ordinary-prose demotion; or stop. |
@@ -7807,7 +8973,7 @@ Read each wording with its stated use. Apply a route only while that FPF questio
 | Graph edge `Edge_17(Bearing_B, Pump_P)` presents that assertion. | The representation use is already clear, so preserve it without further restoration. Use C.29 only if a separate mathematical representation or transfer question remains. Keep `Edge_17` as a representation element with an explicit correspondence to the represented assertion or direct-relation claim; the edge establishes neither the asserted installation nor a separate parthood relation or occurrence identity. | The graph element, the represented assertion, and any separately established world-side relation occurrence. |
 | A reusable `RelationSignature` declares `ParticipantSlot`, and a row shows `Bearing_B_Ref`. | The declaration use is clear, so bypass E.10.ARCH to A.6.5. `ParticipantSlot` names one declaration-local `SlotKind` inside a complete `SlotSpec`. In a current assertion, `Bearing_B_Ref` may designate `Bearing_B` under its declared reference rule. The declaration and designation do not establish that the bearing participates in the claimed relation; test that predicate separately. | The declaration-local SlotKind, its SlotSpec, the designated bearing and the independently established participation claim. |
 | Another source calls something `input`, but its exact object or use remains hidden. | Recover the exact source sentence and what `input` refers to. Use only the applicable source, Method/Work, transformation, result, or representation branch in section 3.1; return to the direct defining or testing rule once the object and predicate are clear. The repaired sentence states the direct relation or representation correspondence established by that predicate. Use `A.6.P.WMR` only while the Method/Work boundary relation remains hidden, and return its exact reason-specific result when a claim cannot be established. | The source word, its referent, and the particular relation or representation use that must be recovered. |
-| "The architecture is the diagram." | Use `C.30.P` to recover whether the diagram is publication form, structure view, architecture description, source relation, or ordinary source-finding cue; then state a C.30 or C.30.ASV subject assertion only after the selected architecture or structural-view use is recovered. | The diagram's publication or representation use and the architecture claim about the holon and selected structure. |
+| "The architecture is the diagram." | Use `C.30.P` to recover whether the diagram is publication form, structure view, architecture description, source relation, or ordinary source-finding cue. A validated as-built drawing can support a claim about connections. A configuration model interpreted by a controller can itself participate in operation. Identify that use and the interpreter or operator, then state a C.30 or C.30.ASV subject assertion only after the selected architecture or structural-view use is recovered. | The diagram's publication or representation use and the architecture claim about the holon and selected structure. |
 | "For PlantOps use U, selected structure S1 organizes holon H in the declared way; C.30 records the obtaining `ArchitectureRelation` and a separate `ArchitectureClaim` about it." | Direct `C.30`; no `C.30.P` unless another selected structure, architecture-description use, structural-view use, source relation, model relation, diagram relation, graph relation, dashboard relation, or ordinary prose remains hidden. | An already explicit `ArchitectureRelation` and its separate `ArchitectureClaim`. |
 | "The model has three layers." | Use `C.30.STRAT` to treat `layers` as a source label until the recovered FPF kind, relation, claim-use, or source-relation disposition is clear: control-layer relation, neural-network block sequence, publication relation set, mathematical scale or coarse-graining relation, or ordinary source wording. Then state the recovered subject assertion under its defining or constraining rule. | The source label `layer` and the particular structural, publication, or mathematical claim it carries. |
 | "The query plan calls the next pattern." | `C.2.P.DR` recovers whether the query plan is a representation, a one-method description episteme, formal substrate, evidence or provenance relation, or ordinary source wording; if a pattern relation is current, state it declaratively rather than as a call. | A declarative pattern relation versus an actual invocation or work sequence. |
@@ -11798,6 +12964,8 @@ When the proxy has displaced the value, choose one or more of these repairs:
 | AI reward model | A model gets higher reward or judge score by exploiting the specification. | Treat the score as proxy; inspect unmeasured intended outcome and blocked value dimensions. |
 | Manufacturing throughput | Throughput rises while rework, fatigue, or latent defect risk rises. | Keep throughput as a measure; add protected qualities and a value slice for delivered usable output. |
 
+Suppose the press shop counts stamped blanks leaving the press, while its customer accepts sealed units that pass inspection by 16:00. Compare two complete shifts on that basis. The press count rises from 100 to 120. The dispatch records include the customer’s acknowledgements of receipt and acceptance by 16:00: 95 sealed units on the first day and 80 on the second. As the output of the stamping operation, the extra 20 blanks support a claim about that operation. Using the accepted dispatch count as the measure of the whole service, the customer received 15 fewer usable units by the deadline. To attribute the drop to stamping, rework or another operation, trace what happened to the units.
+
 ### E.13:6 - Bias-Annotation
 
 E.13 rules out two substitutions. In proxy-for-value bias, the visible measure, score, evidence volume, review result, release posture, or dashboard state is treated as the practical value itself.
@@ -11925,7 +13093,7 @@ Publish one human-facing Working-Model with its assurance available underneath.
    The Working-Model must accommodate revision; support must be updated or its limits exposed before a use that depends on it.
 
 3. **Parsimony vs. expressivity.**
-   The Working‑Model should **not proliferate relation types or ad‑hoc categories**; fine‑grained distinctions live in the Assurance layers and are shown **only when they materially change a decision**.
+   Keep the working relation vocabulary small enough for the decision. An inspection planner who has established that pump P17 is an installed component of skid S2 includes P17 when the commission covers all installed skid components. If acceptance also depends on the specified mounting, show the fastening and inspection evidence in the supporting assurance account. The fastening connects the equipment. The account gives the planner grounds for relying on that connection.
 
 4. **Downward grounding vs. upward contamination.**
    Present the readable claim before its needed Mapping, Logical, Constructive, or Empirical support. Assurance notation and record structure do not dictate the Working-Model's wording or layout. If support defeats or narrows the claim, revise that claim under its direct governing rule and make the change visible.
@@ -12769,7 +13937,7 @@ If no **ScaleLensPolicy** is declared, selection remains **neutral** with respec
 
 ### E.16:5 - Archetypal grounding (human-centric)
 
-**Show-A (enactment-bound mobile robot).**
+**Show-A (enactment-bound mobile robot).** Which warehouse navigation run must stop when its action budget runs out, and who may override it? Follow the budget on this robot’s current work and the separate authority to pause or resume that work.
 The autonomy claim names navigation Method `Navigate_v3`. Its enactment-bound budget names `NavigatorSystemRole` as the consumer kind, robot `Robot_R7` as holder, assignment `R7-NavigatorAssignment-2026`, and the current warehouse-navigation Work item. It also names the warehouse policy, ClaimScope and shift window, `FloorSupervisorSystemRole` as the override-authority kind, supervisor System `Mina`, her exact assignment, and the independently obtaining authority relation for pause and resume Work.
 
 The declared A.2.7 relation is `NavigatorSupervisorIncompatibility`; its predicate prohibits the same System from holding both assignments for the same navigation Work during overlapping windows. The gate resolves both A.2.1 assignments and their holders and admits the override path because the actual pair does not match that prohibited case and the independent authority relation is current. The budget then supplies `action_tokens=10 k steps/day`, `risk_bands={maxSpeed <= 1.2 m/s, minDist >= 0.5 m}`, and `resource_caps={battery >= 20%}`. Ledger entries decrement the action budget and record distance checks. Depletion stops autonomous movement.
@@ -13346,6 +14514,8 @@ In this pattern’s Plain wording, `published view` means an already recognized 
 
 Architecture episteme E concerns system T. Maintainability viewpoint episteme P concerns its selected viewpoint-convention structure and states the target-kind, concern, admitted-kind, coverage, and semantic-form rules. E satisfies those fixed rules, so `EpistemeViewpointConformanceRelation(E,P)` obtains and the same E is a `U.View`. No source episteme or A.6.3 viewing is required.
 
+For example, a maintenance team defines P for equipment on skid S2. P requires a keyed table linking every service isolator to the equipment it isolates. The team can use table M as a maintenance view of S2 because M uses the required isolator keys, covers every isolator in the specified scope and links each key to the equipment it isolates. A query that returns every valve name but omits the equipment links cannot answer which valve isolates pump P17. Conformance to P settles what the account shows. To rely on a particular connection on the delivered skid, use evidence for the installed configuration.
+
 #### E.17.0:5.2 - Query output that is not yet a view
 
 A query over source episteme X constructs episteme Y, and A.6.3 records the source-to-Y viewing relation. Y omits a concern component that viewpoint P requires. The construction relation obtains, but conformance does not; Y is not a `U.View` under P. A later repair may create Y2 with different claim content and a new C.2.1 identity.
@@ -13364,7 +14534,7 @@ View episteme E conforms to P. A web publication uses expression X1 following re
 
 #### E.17.0:5.6 - Cross-view correspondence
 
-A functional view names transformation F and a structural view names module M. A project claim says M realizes F. The shared system EntityOfConcern and aligned diagram positions do not establish realization. Identify F and M, apply the direct realization-relation pattern, then identify an assertion episteme about that occurrence if review needs it. A traceability matrix may represent the assertion and occurrence through an explicit correspondence; C.29 applies when that use requires a mathematical lens. Its cell is not the realization relation.
+A functional view of a temperature recorder requires conversion from Celsius to tenths of a degree, rounded to the nearest integer under the agreed tie rule. A structural view places module M opposite that step. To decide which component realizes the conversion, trace the configured data path and inspect the code of the installed edition. Suppose M takes the Celsius value, performs that conversion and writes the resulting integer to the output field. The engineer can attribute the conversion to M in this configuration. If M forwards the reading unchanged to a separate encoder that performs the conversion, attribute it to that encoder instead. The project can state the supported realization relation and record its grounds in an assertion episteme. A traceability matrix can represent that assertion and its subject through an explicit correspondence; use C.29 when the review needs a mathematical lens.
 
 #### E.17.0:5.7 - When a procedural view also describes a Method
 
@@ -13612,6 +14782,8 @@ In FPF, an author can instruct a project to use an already defined viewpoint fam
 
 **Governance account: hypothetical family shape.** A project could bind local references for risk, control, compliance, and operations viewpoints in one catalogue declaration. The labels alone are not references or P editions. This example becomes reusable only after that project supplies complete `<G_L, K_L, R_L>`, bindings, and one ordinary family designator.
 
+For example, the S2 maintenance catalogue fixes two editions, one viewpoint for identifying equipment and one for tracing its service connections. Its local declaration S2-Maintenance resolves each reference to its specified edition. A second writer can therefore import S2-Maintenance as the same viewpoint family when requesting a parts account and a connections account of the skid. A neighbouring plant uses the same two headings but its connections viewpoint covers electrical feeds only. Matching the headings would leave the service connections in the second request unspecified. Whether either supplied account conforms still depends on its actual content.
+
 ### E.17.1:6 - Bias-Annotation
 
 After a recurring family-level use is established, the pattern favours reusing the catalogue and discourages teams from silently recreating the same family under local labels. For a one-off selection, keep the references local. The catalogue cost is justified only when reuse, comparison, or maintenance changes a named practitioner action.
@@ -13790,6 +14962,8 @@ A project may likewise consider local variables `r_theory`, `r_experiment`, `r_i
 #### E.17.1:15.4 - Cross-family description relation positions
 
 A project may use one materialized local TEVB instance for its design family, another local governance family for program oversight, and another local publication-oriented family for publication faces and forms. `E.17.1` keeps these relation positions reviewable by preserving which catalogue and declaration each viewpoint came from and by preventing a final publication face or form from masquerading as the catalogue itself.
+
+Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. To find the specified order, follow the design view to its local catalogue and declaration. To find the rule cited for rescheduling, follow the governance view to its own catalogue. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
 
 ### E.17.1:16 - Authoring and Review Guidance
 
@@ -15275,11 +16449,13 @@ If explanation text carries a changed ClaimGraph, stop class review, identify th
 ### E.17.EFP:5 - Archetypal grounding
 
 #### E.17.EFP:5.1 - Source-pinned explanation across multiple faces
+Compare two ways of telling the same cooling-loop result. Check the loop, load condition, temperature claim and cited observations in both renderings to see whether the reader receives additional evidence or a different expression of the existing evidence.
+
 **Source claim slice.** `Claim D-14: Cooling loop CL-2 maintains the required temperature margin during standard load. Evidence pins: T-44, E-17.`
 
 **`PlainView` rendering.** `Cooling loop CL-2 keeps the required temperature margin during standard load. Source pins: T-44, E-17.`
 
-**`TechCard` rendering.** `D-14 stays source-pinned to T-44 and E-17; this rendering only shortens and reorders the claim.`
+**`TechCard` rendering.** `D-14 — CL-2, standard load: required temperature margin maintained. Evidence pins: T-44, E-17.`
 
 This stays within `SourcePinnedExplanation` because the rendering changes readability, not the semantic load.
 
@@ -15356,11 +16532,7 @@ That observation may frame an abductive prompt. If `B.5.2` produces hypothesis e
 
 #### E.17.EFP:5.4.a - Anti-example: explanation that quietly becomes a new claim
 
-**Source episteme claim.** `The reserve path remained available during the observed short overload interval.`
-
-**Overreaching text.** `The reserve-path design is robust against short overloads.`
-
-The second sentence has a different ClaimGraph. To retain it, constitute an exact target episteme under C.2.1, identify an obtaining source-to-target relation, and establish the wider design-robustness claim under its applicable pattern. Until that relation obtains and the wider claim is established, the sentence is unsupported and receives no EFP class. Reopening the source or calling the text face-local does not make the claim part of the source edition.
+Report the reserve path’s availability for the observed overload interval. E.17.EFP:5.2.a works through the further grounds an editor would need to publish a claim about the design across overloads.
 
 #### E.17.EFP:5.4.b - Anti-example: reader help that quietly becomes policy-bearing use
 **Source slice.** `The onboarding note explains, in simplified prose, that the reserve valve usually opens quickly enough to keep the local pressure condition inside the tolerated window.`
@@ -15907,10 +17079,9 @@ Keep the unit small enough for a reviewer to recover the shared review frame, th
 
 #### E.17.ID.CR:5.2 - Same service episode
 
-**Source slice.** Two pinned operating notes describe the same service episode from different operational responsibilities.
-One note has its source reference in the maintenance log, the other in the continuity dashboard for the same declared episode and the same `EntityOfConcernRef`.
+**Source slice.** Two pinned notes concern service episode S-17 and use the same clock. The maintenance log M-17 records a manual reset at 09:05 and a restart at 09:08. The continuity note C-17 records 12 queued items at 09:05 and 20 at 09:08. The reviewer asks which note dates the intervention and which establishes the recorded change in the queue over that interval.
 
-**Comparative review unit.** `Under the declared comparison criterion, the maintenance note foregrounds operator-induced variance, while the continuity note foregrounds buffer-sensitive drift; each view exposes a blind spot in the other without granting direct substitution.`
+**Comparative review unit.** `M-17 dates the reset. C-17 supplies both readings, so it supports an increase of eight queued items over those three minutes. Reading the two notes together puts the reset at the start of that interval.`
 
 **Why this stays here.**
 - source relation and source references are explicit;
@@ -15921,10 +17092,9 @@ One note has its source reference in the maintenance log, the other in the conti
 
 #### E.17.ID.CR:5.3 - Two analytic renderings
 
-**Source slice.** Two pinned analytic renderings over the same evidence set are already available for review.
-One rendering is a `SourceLinkedExplanationReconstruction` on a `TechCard` face; the other is a compact comparison sheet that preserves the same evidence set and the same described operational episode.
+**Source slice.** Two pinned renderings draw on the same records of episode S-17. The `SourceLinkedExplanationReconstruction` on the `TechCard` gives the recorded effort for two recovery actions: one operator spent four minutes on isolation, a second spent six on restoration. The comparison sheet records that the isolation check finished before restoration began. The reviewer needs the combined operator effort on the two actions and their recorded order.
 
-**Comparative review unit.** `For maintenance reviewers, the reconstruction foregrounds operator load more than the comparison sheet, while the comparison sheet foregrounds recovery sequencing more than the reconstruction; this difference is useful for review, but it is not yet a design recommendation or an action-selection claim.`
+**Comparative review unit.** `The TechCard gives ten operator-minutes across these two actions. The sheet establishes that isolation preceded restoration.`
 
 **Why this stays here.**
 - the base-case governing patterns remain identifiable;
@@ -15984,49 +17154,31 @@ Note A states: `Rollback uses the existing adapter, which must first be modified
 
 **Comparative review unit.** `For release review, A describes a rollback path conditional on modifying the adapter, while B leaves rollback unassessed. B supplies a two-engineer-day implementation estimate; A supplies no estimate. These source statements do not establish which option has lower total effort or risk. If the next decision needs that comparison, obtain the missing estimates and rollback assessment on a compatible basis.`
 
-**Working-boundary use.** The shared review frame, bounded contrast and boundary with outside work are all explicit. The comparison therefore remains primary.
 
-Why it stays here:
-- the same planned release remains the `EntityOfConcernRef`;
-- one bounded comparative lift is made explicit for a declared review task;
-- the unit helps design discussion without selecting an action or granting approval.
 
 ##### E.17.ID.CR:5.4.6 - Compliance and release-review comparison case
 
-**Source slice.** An internal control checklist and a vendor compliance bulletin are already available for the same release candidate and the same declared control scope.
+**Source slice.** The release reviewer needs two answers about the same candidate. Does it return the agreed status when the sender repeats a request? Can the previous release read the records this candidate wrote? The vendor bulletin quotes a test in which a repeated request returned that status. The internal checklist records a rehearsal in which the previous release read three records written by the candidate.
 
-**Comparative review unit.** `For release review, the vendor bulletin foregrounds protocol conformance more than rollback evidence, while the internal checklist foregrounds rollback evidence more than protocol conformance; this comparison helps frame the review, but it is not yet a release gate or equivalence claim.`
+**Comparative review unit.** For the repeat-request question, the reviewer can cite the bulletin’s test. For recovery of those three records, the checklist supplies an observation. If the agreement includes other record formats, check which of those the earlier release can read.
 
-**Working-boundary use.** Under release or compliance pressure the comparison unit remains stable. The review concerns its bounded contrast, with no need for local wording repair or `PublicationUnit` stabilization.
 
-Why it stays here:
-- the comparison criterion is explicit and bounded to one review task;
-- the source references remain visible and the same release candidate stays in view;
-- the review unit helps an engineer-manager see the difference in emphasis without giving the comparison authority over the release gate.
 
 ##### E.17.ID.CR:5.4.6.a - Research-review comparison case
 
-**Source slice.** Two already available research syntheses discuss the same measured phenomenon and the same declared evidence slice.
-One synthesis foregrounds variance decomposition limits more; the other foregrounds protocol repeatability more.
+**Source slice.** A researcher is preparing a replication of a study of musicians’ timing. Two syntheses discuss the same takes by the same players. The first reports a pooled spread in entry times and says its analysis did not separate differences between players from differences between takes by one player. The second gives the starting cue, tempo and rule for locating the first note on the common recording.
 
-**Comparative review unit.** `For method review, the first synthesis foregrounds variance decomposition limits more than the second, while the second foregrounds protocol repeatability more than the first; this asymmetry helps frame the discussion, but it is not yet a method choice or a claim that one synthesis is globally better.`
+**Comparative review unit.** The researcher can use the first figure for the spread across all entries and the second synthesis to locate entries in the new takes. To estimate how much the players differ from one another, keep the repeated takes grouped by player so that variation within one player can be estimated separately.
 
-Why it stays here:
-- the same measured phenomenon remains the `EntityOfConcernRef`;
-- the comparative lift is bounded to one review task;
-- the unit helps research discussion without selecting an action or reframing the ontology.
+
 
 ##### E.17.ID.CR:5.4.6.b - Program and cultural-review comparison case
 
-**Source slice.** Two already available programme briefs discuss the same continuing initiative and the same declared participation scope.
-One foregrounds continuity of community engagement more; the other foregrounds short-term event visibility more.
+**Source slice.** Partners of a four-concert series want to know how many returning residents opened the invitation on opening night. Both briefs cover the same 60 enrolled residents. The attendance brief records that 24 attended at least two concerts. The publicity brief records that 48 opened the invitation. The briefs give group totals only.
 
-**Comparative review unit.** `For programme review, the first brief foregrounds participation continuity more than the second, while the second foregrounds short-term visibility more than the first; this comparison helps frame the discussion, but it is not yet a funding, curation, or programme-direction decision.`
+**Comparative review unit.** At most 12 residents left the invitation unopened. Even if all 12 returned for another concert, at least 12 of the 24 returning residents opened it. As many as 24 could have opened it. The partners can already report that at least half of the returning group opened the invitation. An exact count would require matching the two groups.
 
-Why it stays here:
-- the same initiative remains the `EntityOfConcernRef`;
-- the comparison criterion is explicit for one declared review task;
-- the unit helps programme discussion without giving the comparison authority to decide.
+
 
 ##### E.17.ID.CR:5.4.6.c - Exogenous-change stop-and-reopen case
 
@@ -16055,9 +17207,9 @@ Why it still stays here:
 
 ##### E.17.ID.CR:5.4.6.e - Functional versus constructive-description comparison
 
-**Source slice.** A functional-description publication and a constructive publication or product-description publication describe the same pumping skid. The functional description foregrounds flow relation and method-selection relation; the constructive description foregrounds module composition and installed equipment.
+**Source slice.** A functional description of a pumping skid specifies filtered flow to the outlet while either cartridge is being cleaned. The construction description lists two installed filter housings and their isolation valves. It gives no pipe connections.
 
-**Comparative review unit.** `For design review, the functional description foregrounds what the skid is supposed to do in the declared flow relation, while the constructive description foregrounds what parts are present. This contrast helps the engineer keep function and construction separate, but it is not a module-equivalence claim, a performed-work record, or a gate decision.`
+**Comparative review unit.** For the maintenance review, take the required cleaning duty from the first document and the identities of the installed filters and valves from the second. Can the operator isolate one housing while water still flows through the other to the outlet? Trace the permitted valve settings and connected pipework on the applicable installation. Two filters in the equipment list are compatible with several connections. The review note can identify the missing flow path for the designer to establish.
 
 Why it stays here:
 - both source publications keep source references and remain inspectable;
@@ -16067,9 +17219,9 @@ Why it stays here:
 
 ##### E.17.ID.CR:5.4.6.f - Method-option comparison without method choice
 
-**Source slice.** Two method descriptions are already pinned for the same fabrication task. One foregrounds lower setup cost; the other foregrounds tighter result-measurement discipline.
+**Source slice.** The reviewer has two descriptions for the same bore-finishing task. M-1 quotes a setup cost of EUR 60 per lot. M-2 specifies a final measurement with a justified error bound of ±0.02 mm under the stated conditions. M-1 gives no final measurement rule and M-2 gives no setup price.
 
-**Comparative review unit.** `For method review, the description of method M-1 foregrounds lower setup cost more, while the description of method M-2 foregrounds tighter result-measurement discipline more. This comparison helps prepare method discussion; method choice, a work plan, and evidence that either method has been performed remain outside it.`
+**Comparative review unit.** To quote the setup cost, the estimator can use M-1’s figure for its stated lot. To check the dimensional requirement of 10.00 ±0.05 mm, the inspector can use M-2’s rule under its stated conditions. A reading of 10.00 mm then places the diameter in [9.98, 10.02] mm, wholly within tolerance. For a choice based on both cost and inspection, obtain M-2’s setup price and M-1’s way of establishing the finished diameter.
 
 Why it stays here:
 - the reviewed source epistemes are pinned;
@@ -17271,7 +18423,9 @@ Heavier declaration comes only after the ordinary declaration already holds and 
 
 E.18 helps a practitioner understand the organization of a situation in which a result is produced or used. Ask which independently identified things participate, which relations connect them in this case, which values the use in question assigns, and which dependent decisions must be reconsidered after a change. A TransformationFlowStructure is one selected A.22 structure under the flow-use conditions in this pattern. Its constituents and relations retain their own kinds and identity rules.
 
-**Use E.18 when** a decision needs that selected organization, several valuations of it, a revisitable internal portion, or a path, crossing or refresh scope whose connection to the real participants matters. Begin by naming the practical question and the actual source and receiving use. A readable note can be sufficient: “This check used the result of that measurement and this calibration; reconsider both dependent checks and their joint decision when the calibration changes.” Use A.6.1 to establish an actual operation binding and A.21 for a gate decision when those are the questions. A note need not first become a TFS or a complete record.
+For a method of batch production, say which submethods it includes and when each is called for (B.1.5). For a **creation flow**, name the systems whose work produced or changed the result. When the way of working matters, identify the methods they applied. A toolmaker finished a mandrel and a storekeeper accepted it into stock. The assembly order was cancelled before the mandrel was issued. The stores receipt can settle the question of transfer. To establish actual use, identify an operation that used the mandrel and what it did. A plan for a future job can specify where the mandrel could be used and what must be available then. Section 5.1 follows an actual transfer and use in a filling plant.
+
+**Use E.18 when** a decision needs that selected organization, several valuations of it, a revisitable internal portion, or a path, crossing or refresh scope whose connection to the real participants matters. Begin with the practical question about production, transfer or use and who needs the answer. For a claim of use, identify the actual source of the result and the operation that used it. A readable note can be sufficient: “Both checks used the value calculated from this sensor reading with calibration C. The corrected calibration changes the value. Reconsider each check against its own threshold, then the decision that uses both results.” Use A.6.1 to establish an actual operation binding and A.21 for a gate decision when those are the questions. A note need not first become a TFS or a complete record.
 
 **First useful structure result.** When the organization itself is needed, identify its constituents and obtaining relation occurrences, the constraints applied in selecting them, and the use question with its action and stop condition. Then locate the participant or connection the current question uses. Section 5.1 shows how to resolve the position. Add a valuation and path under 5.2 only when needed. The result lets the practitioner distinguish another view or valuation of the same organization from a changed selected occurrence or another independently identified structure.
 
@@ -17376,7 +18530,13 @@ This selection identifies an organization; it does not create its participants o
 
 An occurrence may itself be a constituent participating in another relation. An exact scope or budget contributes to S through C when it is an applied selection constraint; a record, diagram, selecting system or valuation is not an extra identity discriminator.
 
+The plant’s blend-preparation method includes a mass-dosing submethod for adding syrup to the mixing vessel. That is a relation between two methods and can be specified before a batch is run. In the creation flow, the record for Tuesday’s batch identifies the dosing unit that applied the submethod and delivered the measured syrup into the vessel. The mixer combined it with the other ingredient. The filler then used the resulting blend to fill bottles. The constitutive relation explains how to perform the preparation method. Delivery, mixing and filling explain what the participating systems actually did to the material and where the result went. The dosing unit can remain the same unit and retain its dosing capability after the transfer. To rely on it for a later lot, establish its condition, available time and supply for that lot.
+
 A.6.1:4.5 supplies actual application and declaration-local argument/result bindings. Use the subject's direct rules for physical transfer, Work, actual Transformation, production, causation, source use or other participation. A local compound claim can state what follows from established base relations without becoming an additional relation occurrence in R.
+
+**Follow the transformation the question concerns.** In a filling plant, metering, blending and filling can be grouped by what they contribute to the batch. To establish that one group supplied the next, trace which material or result passed between them. Two dosing pumps can supply the same blend without either waiting for the other. Where liquid recirculates, trace the return in the operating mode of interest. For the batch under investigation, follow the material through the connections actually used.
+
+The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. For that conclusion, name the controller that executed the diagram, the revision and input it used, the command that reached the valve and the resulting change to the batch. E.18.2 describes a selected flow mathematically when that is the result needed.
 
 If the required governor is absent, return missing-governor; if a deciding fact is unavailable, return missing-information; if sufficient facts fail the positive test, return factually unsupported. A negative conclusion requires its own applicable non-obtaining criterion. A proposed arrangement can remain useful as a description or model while the stronger selected-structure claim is unresolved.
 
@@ -18522,7 +19682,7 @@ Each slice shows only the P2W contribution: the carried distinction, current que
 | First-minute use | A practitioner has an accepted `ProblemCard@Context` and the sentence "the cooling fixture violates the heat-flow invariant." State the accepted card, carried claim, decision or use needing the answer, and next practical question in conversation. Add a compact note only when another person or later action must replay the path. Then name the pattern whose Solution answers the question and the result it must return, or state the stop. | Apply `C.29` to the preserved structure, lost structure, payoff, declared use, and stop condition. A later formal-substrate declaration under `A.6.0` is separate; neither continuation selects a method or writes evidence. |
 | Diagram and approval note in the same source publication or source-use record | The same source publication contains a diagram, a test photo, and a manager note saying "approved." Keep P2W focused on the claim carried from the accepted problem card. | Diagram cue, evidence-looking cue, and gate-looking cue are separated by relation recovery; conversational use or the compact note keeps only the carried claim and current direct relation. |
 | Principle story without accepted problem-side record | A source has an inspiring principle story but no accepted `ProblemCard@Context`. | P2W stops before it begins; the source remains a reduced-use cue until `C.22.2` or the problem-side pattern named by value accepts a problem-side record. |
-| Acceptance claim with and without a current acceptance rule | For `Fixture-42`, the project-local predicate-definition episteme `ThermalTestAcceptanceRelations` defines when a named fixture is accepted under a named criterion set for a named campaign. Its ClaimContent says that `Fixture-42` is accepted under `CriterionSet-T7` for `Campaign-T7`. `CriterionSet-T7` requires leak rate at most `0.5 mL/min` and mounting offset at most `0.2 mm`; current measurements are `0.3 mL/min` and `0.1 mm`, so the stated acceptance relation obtains and P2W carries the positive claim. In the earlier dashboard record, only a green `accepted` label exists, the offset was measured from the wrong reference plane, and no current rule defining acceptance can be recovered. | Apply that acceptance rule in the positive case. In the earlier case, return `A.6.RCD missing-governor` because no current pattern or project-local rule defines the claimed acceptance relation. Independently repair the measurement: if the correctly referenced measurement is unavailable, return `missing-information`; once current facts support applying the rule, carry its positive or negative result. The label establishes no acceptance, and `C.25` does not define a universal acceptance rule. Any ownership, maintenance, responsibility, or authority claim remains separate and needs its own obtaining relation. |
+| Acceptance claim with and without a current acceptance rule | For `Fixture-42`, the project-local predicate-definition episteme `ThermalTestAcceptanceRelations` defines when a named fixture is accepted under a named criterion set for a named campaign. Its ClaimContent says that `Fixture-42` is accepted under `CriterionSet-T7` for `Campaign-T7`. `CriterionSet-T7` requires a leak rate at most `0.5 mL/min` and a mounting offset of at most `0.2 mm` from the mounting face. The identified run on `Fixture-42` reports `0.3 mL/min` and an offset magnitude of `0.1 mm` from that face. Suppose the qualified setup warrants absolute errors of at most `0.05 mL/min` and `0.03 mm` for these readings under the test conditions. Even the upper bounds, `0.35 mL/min` and `0.13 mm`, meet the two requirements. P2W can carry this bounded acceptance claim for `Campaign-T7`. In the earlier dashboard record, only a green `accepted` label exists, the offset was measured from the wrong reference plane, and no current rule defining acceptance can be recovered. | Apply that acceptance rule in the positive case. In the earlier case, return `A.6.RCD missing-governor` because no current pattern or project-local rule defines the claimed acceptance relation. Independently repair the measurement: if the correctly referenced measurement is unavailable, return `missing-information`; once current facts support applying the rule, carry its positive or negative result. The label establishes no acceptance, and `C.25` does not define a universal acceptance rule. Any ownership, maintenance, responsibility, or authority claim remains separate and needs its own obtaining relation. |
 | Changed unit after source-currentness repair | Later source-currentness repair changes only the unit and reference plane used by the planning constraint. | P2W reopens all applications dependent on that unit or reference plane, including their dependent joins; the earlier dated `U.Work` occurrence is cited, not rewritten. |
 | Clinical differential carried into care planning | An accepted problem card distinguishes an adverse treatment effect from progression of the underlying condition. Diagnostic-method choice, care planning, performed clinical work, and outcome interpretation all depend on retaining that distinction. | The practitioner applies the clinical DPF and direct work, evidence, and measurement patterns. The problem-side claim does not grant permission to treat; a changed observation reopens the diagnostic continuation before any dependent plan, permission, or work-entry relation. |
 | Learning difficulty carried into teaching and assessment | An accepted problem card distinguishes missing recall from a wrong conceptual model. Teaching-method selection, session planning, performed teaching work, and later assessment depend on that distinction. | Use an applicable assessment to distinguish recall from a mistaken model. To credit the learner's choice, establish what the task, tutor or tool supplied and what the learner recognized and chose. Compare earlier and later observations of what the learner actually recognized and chose, taking account of the assistance available and used on each occasion. A difference across comparable tasks can support a claim of changed capability for the range of work and conditions those observations cover. An inquiry confined to today's performance can stop there. Reopen the affected problem or method if the assessment challenges the distinction. |
@@ -18719,6 +19879,8 @@ The Jiao article, QD survey, manufacturing digital-thread papers, historical Mod
 
 Use this pattern to describe exactly one selected subject mathematically. That subject is a transformation-flow structure or a network of such structures. The description may focus on an independently identified part of that subject. Section 4.2 distinguishes expression families by the structure and use they expose.
 
+A **graph representing selected creation relationships** can show who built a rig, who used it to equip an assembly cell, and where a report from that cell led to a later revision. Label what each edge represents. An edge recording use of a shared tool gives different information from a part–whole edge. A node for commissioning may expose only the calibrated output or open onto the operations producing it. Choose the detail needed for the inquiry and state what a collapsed node retains. A graph whose nodes name only creator systems can describe a selected structure of those systems under A.22 and C.29. Use E.18.2 when the graph maps positions and relations in one selected transformation flow or network of flows. E.18.NET:1 shows what makes the commissioning and assembly flows members of such a network.
+
 The primary EntityOfConcern of this pattern is the mathematical description `TransformationFlowMathematicalDescription@Context`: a `C.2.1 U.Episteme` specialization whose described ontic subject is exactly one selected `TransformationFlowStructure` under E.18 or one selected `TransformationFlowStructureNetwork@Context` under E.18.NET.
 
 The one-TFS and network reference branches are mutually exclusive; `CandidateMathObject`, `ExpressionKind`, `MappingMode`, `PreservedStructure`, `LostStructure`, and `DeclaredUse` are fields of the description record, while `PublicationFaceRef?` references a separate E.17 publication face.
@@ -18858,6 +20020,8 @@ If the claim publishes a graph, table, equation, diagram, card, or other face, u
 ```
 
 The same visible source may require several records, but each E.18.2 description chooses one described ontic subject branch.
+
+Ask what happens to the expression itself. A paper flowsheet on a wall can describe valve operations. A controller can also interpret an approved, machine-readable flowsheet to dispatch those operations. To change the drawing for a reader, edit its published representation. To change the running sequence, establish which revision the interpreter loads, what its instructions mean and which commands reach the actuators. A rendering can change while those instructions stay identical. An edited instruction can change the executed sequence when it reaches the running system. For an inquiry into that processing, the interpreted flowsheet is an input to another transformation; for an inquiry into what it describes, retain its correspondence with the equipment (E.18:5.1).
 
 A refrigerator principle scheme may include an E.17 publication face, a functional-architecture view, one selected E.18 TFS, a thermodynamic mechanism claim, and an E.18.2 graph or equation description. A network diagram may similarly publish an E.18.2 description of one already selected E.18.NET network.
 
@@ -19568,7 +20732,13 @@ A pattern ref only locates content, and a contribution-form label does not state
 
 Use this pattern when one engineering question depends on two or more independently identified transformation-flow structures, or on nested networks of them, and at least one obtaining relation connects positions across their boundaries. Typical situations include a toolchain that builds another tool, a production system related to the product it helps produce, or an operating flow whose observation returns to a separate development flow.
 
-Start from what the recipient needs to establish across the flows. Work back from the use of a result to the flow that supplies it and any other flow on which that use depends. At a nested boundary, ask whether the exposed result suffices or whether two internal arrangements with that same result could change the answer. Follow the difference only as far as the question requires. Use a shared constraint when it affects what several members can provide together. Then select among the three cases in step 1 and continue with steps 2–5 when the question requires a network.
+Begin with the **structure of the systems that build, equip or develop other systems** when the question is who made the means of production available. A tooling team built a calibration rig. The commissioning team used it to calibrate the two assembly cells, and both cells went on to build gearboxes. The rig returned to the toolroom. It helped equip the cells and entered neither shipped gearbox. A defect found in one cell’s output can lead the tooling team to revise the rig.
+
+When the question depends on a connection between independently identified flows, select a **network of transformation flows**. For example, the cell-commissioning and gearbox-assembly flows can be members. The rig is a participating system. The flow that built it can remain outside this network if the calibration range and availability exposed at its boundary settle the question. If the cell’s adjustment is in question, trace the work inside the commissioning flow. Include the rig-building flow when how the rig was made can change the answer and its connection to commissioning is established. If the rig was instead accepted into stores and commissioning was cancelled before use, the storekeeper’s receipt can establish the handover. If building and stocking are independently identified member flows, the actual handover can connect their positions. A plan to commission the cells gives a possible later use.
+
+In the case where both cells do use the rig, that shared use leaves their mutual order open. For a required precedence, establish what imposes it: one operation may need the other’s output, or a rule may reserve the rig for one cell first. For the actual order, dated work records can show which calibration occurred first even when either order was allowed. For a functional layer, state which contributions the grouping serves. To estimate a delay, find when a result was ready and when the receiving operation could use it. A change sent back for the next rig edition adds a return relation. These creation and use relations supply no absolute level for every creator.
+
+Start from what the recipient needs to establish across the flows. For a handover, trace which result from the supplying flow reached the recipient. For a claim of use, work back from the operation that used the result to the flow that supplied it and any other flow on which that use depended. At a nested boundary, ask whether the exposed result suffices or whether two internal arrangements with that same result could change the answer. Follow the difference only as far as the question requires. Use a shared constraint when it affects what several members can provide together. Then select among the three cases in step 1 and continue with steps 2–5 when the question requires a network.
 
 1. decide whether the case is several valuations of one flow structure, an internal portion of one flow structure, or a network of independent flow structures;
 2. identify each candidate member independently;
@@ -19687,7 +20857,9 @@ Changing only a name, reference designator, record edition, graph layout, mathem
 
 The selected direct-member nesting is acyclic. No direct or transitive member path from a network resolves back to that network, and every member path used by a reference is finite. The same network kind supports build-the-builder and supply-network recursion at any finite nesting depth.
 
-When functional layers are useful in a flow network, organize them by the contributions that the selected flows make to the stated result. In a build-the-builder case, one flow produces a system that performs work in another flow; recover the production, use and participation relations that connect them.
+An analyst can group selected flows into functional layers of a model to show how they contribute to the result under study. A production design can also allocate transformations to functional layers. To establish such an organization in operation, identify the participants performing those transformations and the results, handovers or uses on which the grouping depends. In a build-the-builder case, one flow produces a system that performs work in another flow; recover the production, use and participation relations that connect them.
+
+A roastery can group grinding and packing by the transformations they perform. The two groups alone leave the route open. One line packs whole beans directly; another packs grounds received from the grinder. For this batch, the order of supply follows the product and the receiving operation. A tool-building flow supplies a different kind of input when the next flow uses the resulting tool. State which of these relations the proposed layering preserves. If there are transfers in both directions between two groups, retain both wherever a single ordering would lose a return that the decision needs.
 
 Nesting one selected network inside another records member grouping for the current question. The depth of that nesting does not determine the functional layers or a modular hierarchy. Use C.30.STRAT:4.2 to keep functional layers distinct from levels in a module and interface structure.
 
@@ -20757,1505 +21929,4 @@ These risks can arise when reviewing any FPF pattern or cluster.
 | **Reader-fit leakage** | Pattern sections explain why the pattern was isolated, what landing form is safest, or why merge or freeze is premature. | Review accepts a package memo disguised as a user pattern. | Move current-version package-development reasoning to its companion or governing publication, integration, or release result. Keep the user's action and any warranted applicability boundary; cite the subject pattern only for an actual separate release, policy, assurance, gate, action-selection, or adjudication claim. |
 | **Quality-carrier leakage** | Pattern prose explains corpus projection, retrieval evidence, publication parity, integration evidence, `PatternQualityStatus`, all-`4`/all-`5` posture, or development correspondence about its own current version as if it were user guidance. | Review accepts quality proof or package evidence disguised as pattern content. | Move it to the governing E.21 result, E.19 findings, README/ToC/E.11, or projection, publication, integration, or release result; keep only the user-facing move or boundary justified by that evidence. |
 | **Apparatus overwrap** | A simple claim, relation, object, action, or placement is wrapped in role-word, carrier, locus, flow, state, status, text, package, or process language that adds no new kind or user-facing action. | Review accepts bureaucratic prose as precision, or replaces it with prettier prose that loses the FPF kind. | Use F.19's apparatus/content distinction, contribution test, and `KindPreservationCheck` comparison. Retain content-bearing apparatus under its defining pattern; otherwise remove the wrapper and preserve the same EntityOfConcern, head kind, relation or claim kind, admissible use, and established FPF term. |
-| **Companion material retained by inertia** | A companion note, profile, check sheet, companion row, or review harness remains attached to a pattern family after the pattern body already carries the usable guidance, but the text does not say what real breakage returns if that companion material is absent. | Companion material becomes permanent local folklore, hidden authority, or reader cost without a corresponding use gain. | State the companion-use question, governing source, companion-only use, real breakage if absent, and retention, accepted-source-material-only, or removal condition; otherwise fold the useful example into the pattern or keep it only in the accepted source material. |
-| **Pattern-quality result as project certificate** | An `E.19` pass is cited as proof that a project release, safety claim, compliance state, work result, publication, or gate has passed. | Collapses FPF pattern-quality review into project-world evidence or gate authority. | Keep `E.19` as pattern-quality review; open `A.10`, `B.3`, `A.20`, `A.21`, `A.15`, or the pattern that defines or constrains the project-side claim being made. |
-
-### E.19:9 - Consequences
-
-| Benefits                                                                         | Trade-offs and mitigations                                                                   |
-| -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| **Repeatable admission decisions** — reviewers share a common review language.     | More explicit editorial work; mitigated by a small baseline and risk-selected profiles.        |
-| **Higher trust in normative content** — CC becomes the enforceable conformance check set. | Authors must align prose and CC. Coherence checks help them do so.                  |
-| **Controlled evolution** — reviewers detect and repair conceptual drift.              | Maintenance workload; mitigated by prioritizing high-dependency and high-risk patterns first. |
-| **Less hidden drift** — terminology and cross-context reuse become explicit.     | Some drafts will be delayed; mitigated by early profile selection when the relevant risk is already visible.        |
-
-### E.19:10 - Rationale
-
-Patterns are both **teaching publications** and **normative guidance publications**. A specification that grows without explicit quality gates can become a patchwork: locally good, globally inconsistent. A profile-based gate combines a short common baseline with depth selected for the live risk and pattern kind.
-
-The baseline profile protects cross-pattern comparability and editorial sanity. Risk-selected profiles keep depth where it matters: norms, SoTA claims, cross-context reuse, terminology changes, staleness refresh, and reader fit. A pattern that is admissible in package terms but speaks to the wrong reader is still a review defect.
-
-### E.19:11 - SoTA-Echoing — problem-first comparison of review approaches
-
-**Working trade-off.** For one FPF pattern edition, detect semantic, ontological, practitioner-use, and source-currentness defects without making an ordinary review cost more than its likely harm warrants. **Design inference from the comparison.** Combine narrowly targeted tools, review by participants competent to judge contextual defects, subject reasoning for the range of a rule, practitioner evidence for transfer in use, and living-guidance methods for volatile claims. The table gives the contribution and limits of each source.
-
-**Evidence binding.** If a current SoTA Synthesis Pack answers this exact review or refresh trade-off, cite it and keep this section consistent with it. Otherwise, use the source contributions below for the named review question and decision; source identity alone does not establish the quality of that decision.
-
-| Current approach and source | Coverage and effort | E.19 decision | Where this changes E.19 |
-| --- | --- | --- | --- |
-| **Proportionate independent assurance.** UK Government Analysis Function, [*The AQuA Book*](https://www.gov.uk/guidance/the-aqua-book) (2025). | Scales assurance by consequence, complexity, novelty, reuse, longevity, and uncertainty; separates the analyst, independent assurer, and approver. Its validation questions address fitness for use as well as specification compliance; the required effort varies with the selected assurance depth. | **Adopt and adapt.** Use those factors to select depth and retain an independent-findings form. Do not import government roles, approval stages, or mandatory assurance records into an ordinary FPF review. | The depth rule in §4; the two-form choice in §4.1; risk-selected profiles in §4.3; result and decision separation in §4.4. |
-| **Lightweight change review with bounded automation.** Google's Engineering Practices, [Small CLs](https://google.github.io/eng-practices/review/developer/small-cls.html) and [Speed of Code Reviews](https://google.github.io/eng-practices/review/reviewer/speed.html); Sadowski et al. (2018), [Modern Code Review: A Case Study at Google](https://research.google/pubs/modern-code-review-a-case-study-at-google/), supplies bounded empirical evidence. | Current practitioner guidance favors self-contained reviewable changes and prompt feedback while preserving review quality. The study examines nine million reviewed code changes plus interviews and a survey. The evidence is code-specific; FPF's semantic replay remains a domain adaptation. | **Adapt, domain-bounded.** Keep one stable candidate, cheap mechanical checks, focused recheck, and a local-repair stop. Reject the code-review workflow and approval convention as FPF review semantics. | The local stop in §0.2; quick-pass automation in §4.2.1; stable-candidate and focused-recheck rules in §4.3.3. |
-| **Practitioner-facing pattern validation.** Riehle, Harutyunyan, and Barcomb (2025), [Pattern Discovery and Validation Using Scientific Research Methods](https://doi.org/10.1007/978-3-662-70810-1_6), with the [authors' 2021 preprint](https://arxiv.org/abs/2107.06065) for the method; Iba (2021), [How to Write Patterns](https://hillside.net/plop/2021/plopourri/PLoP21_PLOPOURRI_Iba_Methodology4.pdf), supplies bounded writing and critique guidance. | Qualitative surveys, action research, and case studies provide methods for testing recurring applicability and transfer beyond the rule-of-three heuristic. Practitioner participation and observation add work beyond desk replay. | **Adopt selectively.** Use practitioner participation when uncertainty concerns how people actually use the pattern in the settings claimed. For a general relation or calculation, select the subject evidence under §4.3.3. Keep Iba for recognition, examples, consequences, and critique; do not treat critique culture alone as validation proof. | The recognition cases in §0.2 and their subject-specific transfer in §5; evidence escalation in §4.3.3; the breadth test in `CC-E19-7`. |
-| **Living-guidance refresh.** Cheyne et al. (2023), [Methods for living guidelines: early guidance based on practical experience. Paper 1: Introduction](https://research-management.mq.edu.au/ws/portalfiles/portal/256300896/Publisher_version_open_access_.pdf). | Prioritises questions for living mode, varies surveillance frequency, updates the smallest recommendation affected by new evidence, and permits transition out of living mode. The approach improves currency but carries sustained cost and comes from clinical guidance. | **Adapt, domain-bounded.** Reopen the smallest affected FPF pattern or subset on a material trigger and stop continuous surveillance when its expected gain no longer justifies the effort. Keep the clinical governance and GRADE procedures outside the portable FPF method. | `PCP-REFRESH`; the bounded review object in §4.1; the reopen and stop rules. |
-| **Narrow structural, ontology-tool, and retrieval checks.** [ISO/IEC/IEEE 42010:2022](https://www.iso.org/standard/74393.html); Garijo, Corcho, and Poveda-Villalón (2021), [FOOPS!](https://ceur-ws.org/Vol-2980/paper321.pdf), with its [test catalogue](https://oeg-upm.github.io/fair_ontologies/doc/catalog.html); [RAGAS](https://aclweb.org/anthology/2024.eacl-demo.16.pdf) and [ARES](https://arxiv.org/abs/2311.09476) (2023–2024). | ISO 42010 supplies requirements for architecture-description structure and expression. FOOPS! tests selected FAIR-ontology properties. The retrieval evaluators distinguish context and answer relevance, faithfulness, and context adequacy. These are different properties and evidence relations; their outputs are not interchangeable pattern-quality scores. | **Retain only for the named property.** Use ISO 42010 as an architecture-description reference and FOOPS! only for an applicable machine-readable ontology. Select a retrieval evaluator against the required fixture properties; RAGAS/ARES illustrate that property split. A clean narrow check does not settle the remaining admission, usability, ontology, or source-currentness questions. | `PCP-BASE` structure checks; quick-pass automation in §4.2.1; `PCP-ENTRY-E4`; the no-project-certificate boundary. |
-
-**Selected current front.** Ordinary E.19 use combines a lightweight stable-candidate review with cheap bounded automation, then scales review depth by likely harm, novelty, reuse breadth, and source volatility. It retains independent findings as a review form, tests breadth with practitioner evidence only when the claim warrants it, and refreshes the smallest triggered unit. The selected trade-off avoids running questions for absent risks while selecting reviewers with the competence, access and independence the semantic, practical or source judgement requires. A claim about a person’s experience, or a decision reserved to that person, needs grounds for that person’s own contribution. Practitioner studies and continued surveillance add effort only when the claimed breadth or currentness warrants it.
-
-Reopen this choice when another approach demonstrates equal or better detection of those four defect families at lower comparable effort.
-
-When a receiving use requires a reusable E.19 result, it states the review claim for one FPF pattern edition or subset. Its EntityOfConcern, ClaimGraph, scope, applicable profiles, findings or aggregate cleared boundary, conclusion, and reopen condition state that pattern-quality claim.
-
-A project-side claim beyond the stated pattern-quality result needs its own grounds and any evidence, assurance or decision required by the relevant project rule. Review, repair, verification, result publication, admission or refresh decision, and project-side reuse remain separately recoverable.
-
-Reopen the affected result claim when a change to the reviewed text, accepted source, SoTA grounding, related pattern contribution, selected companion or projection function, profile trigger, review boundary, or claimed downstream use can change its conclusion or applicability.
-
-### E.19:12 - Relations
-
-* **Builds on:**
-
-  * `E.8` (authoring conventions; canonical section order; SoTA-Echoing authoring requirements)
-  * `F.19` (common whole-span precise-language repair, plausible-intended-reader guard test, coordination and list contribution, and local semantic reread after wording change)
-  * `E.10` (compact lexical cues and exact FPF routing)
-  * `E.10.ARCH` (deep-only ontological recovery architecture after `F.19` and `E.10` leave an unresolved FPF object or relation)
-  * `E.9` (design rationale records for changes that affect semantics)
-  * `E.9.DA` (content-first adequacy check for one exact DRR before pattern drafting or host amendment. An ordinary bounded check returns precise findings or repaired text; a full coordinate result and exact assessment identities are added only when explicitly requested or used by a named later reliance. An E.19 finding may expose an upstream DRR defect, but an E.19 pass, return, or absence is not E.9.DA evidence.)
-  * `E.22` (improvement-oriented quality-evaluation question framing; distinguishes floor blocker review, exceptional-improvement review, Pareto trade-off inspection, open-question discovery, and absorption impact before an E.19 review result is formed.)
-  * `E.23` (repeated quality-improvement method; an E.19 profile can supply questions and findings inside such a loop, but E.23 governs repeated absorption, object-under-improvement re-evaluation, method-family selection, and stop, continue, switch-method, open-new-frame, or hold decisions.)
-  * `E.15` (change between exact pattern editions; actual-delta classification, affected-reach repair, predecessor preservation, and proportionate verification)
-  * `A.6.5` (slot discipline; SlotKind/ValueKind/refMode invariants)
-  * `A.6.P` (direct relation and participant recovery when the claim remains unresolved)
-
-* **Coordinates with:**
-
-  * `A.13` and `A.15.1` (exact actual-performer recovery and independent review, repair, or verification Work); `A.2`, `A.2.1`, and `F.6` only when local classification or precise assignment-bound attribution is expressly consumed; `A.6.1` separately defines check applications and bindings
-  * `A.3.2` and `E.10.ROLE` (the full `U.MethodDescription` membership test and recovery of an ambiguous source *role* without forcing a system-role kind, assignment, participant, or representation position)
-  * `C.2.1` (finding, focused-verification, aggregate review-result, and optional record epistemes)
-  * `A.10` for an implicit or required-replayable source-to-use account; `B.3` for a selected assurance claim about an E.19 result
-  * `F.10` and `E.24.PUB` (status use/interpretation and publication occurrence/form/carrier; neither is review work or admission authority)
-  * `F.8` (mint vs reuse decisions)
-  * `F.18` (local-first naming when one durable reusable name is needed)
-  * `F.9` (cross-context alignment discipline)
-  * `F.15` (conceptual harness and regression framing)
-  * `E.17` (MVPK publication and face discipline; an MVPK face, projected publication form, projection/construction, publication occurrence, rendering, and carrier remain distinct)
-  * `E.17.0` (independent conformance required before the selected episteme has `U.View` membership; E.19 profile checks and no-new-claim/no-shadow-default compliance create no membership)
-  * `E.11` (pattern-entry discoverability discipline, for `PCP-ENTRY` only as a review hook, not as a semantic prerequisite)
-  * `E.13` (pragmatic utility and proxy-to-value alignment when a pattern-quality pass, score, coordinate value, checklist result, benchmark, projection signal, or release posture is being used as value evidence)
-  * `E.21` (scoped pattern-quality characteristic space, coordinate evidence discipline, `PatternQualityStatus`, and stop condition; E.19 findings may become evidence only through the exact E.21 assessment application. Final coordinate values and `PatternQualityStatus` belong to a separate E.21 result episteme, not the E.19 profile or result.)
-  * `A.6.7` (`MechSuiteDescription` suite-level semantics)
-  * `E.20` (mechanism-introduction and governing-definition changes when its trigger applies)
-  * `A.15.3` (`SlotFillingsPlanItem` P2W planned-baseline seam)
-  * `G.11` (refresh/decay orchestration principles, where applicable)
-
-### E.19:End
-
-## E.20 - Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms
-
-> **Type:** Architectural pattern
-> **Status:** Stable
-> **Normativity:** Normative
-
-### E.20:1 - Problem frame
-
-FPF is **open-ended** by design. Authors can add new `U.Mechanism` definitions, suite compositions and wiring modules informed by the best-known practice for the problem. Introducing or revising a mechanism often affects several subject patterns, specification sections and extension blocks across Parts A/E/F/G. They can drift apart in several ways:
-
-* semantics appear in the wrong governing locus (e.g., Part G wiring starts carrying mechanism meaning),
-* suites degrade into “meta‑mechanisms” or hidden gates,
-* planned baselines in exact `U.WorkPlan` content are conflated with dated performed Work,
-* token drift breaks public references, or
-* the corpus accumulates dangling references and non-normative drafting commitments without a governing definition.
-
-This protocol tells authors how to assign each change to its governing definition. Making those definitions and the extension points visible keeps repeated introductions consistent with the kernel.
-
-**Use this when.** Use E.20 when a proposed FPF change introduces or revises mechanism meaning, suite denotation, suite closure, suite obligations, suite pins, suite protocol semantics, planned-baseline pins, wiring semantics, governing-definition assignment, or what a citeable token denotes.
-
-**First useful move.** Classify the edit with MIP trigger triage: `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required`. If a manifest is required, name a single governing definition for each changed item before writing the pattern text.
-
-**When the change also involves a transformation flow.** Use `E.18` for transformation-flow structure, paths, valuations and crossings, `A.20` for internal step validity, `A.21` for a gate profile application and decision, and `E.20` to assign mechanism meaning to its definition. Open each of the other three only when its own claim is present.
-
-**After a wording or publication correction.** If E.20 rules out a misleading word, face, alias or source label, name the governing definition, canonical location, alias-docking relation or non-trigger stop that remains available to the author. Classifying the vocabulary or publication face alone leaves the authoring move unspecified.
-
-**Subject and relation separation.** Keep the selected transformation-flow structure, paths and crossings (`E.18`), its mathematical description (`E.18.2`), MVPK publication faces (`E.17`), internal CV status and witness (`A.20`), gate profile application and decision (`A.21`), evidence or provenance relation (`A.10`/`G.6`), work plan or work occurrence (`A.15`), and mechanism-definition assignment (`E.20`) distinct.
-
-An MVPK face, `DecisionLog`, evidence value, provenance reference, MIP manifest, or work witness does not supply another subject's project-side value unless an exact dependent-use assertion and its defining or constraining `ClaimGraph` establish that relation.
-
-**Smallest affected locus.** Start with the smallest affected `PathSlice` or crossing in `E.18`, CV step in `A.20`, profile application and bounded action decided in `A.21`, or governing mechanism definition in `E.20`. When that locus is sufficient, keep the change there, without widening it to the whole flow or unrelated claims, loci or EntitiesOfConcern.
-
-**Do not merge these pairs.** Keep `CV.Status` distinct from `GateDecision`, `E.18` `Check` locus distinct from `GateCheckKind`, MIP manifest distinct from `DecisionLog`, `ViewpointMap` distinct from graph semantics, `PathSlice` distinct from a work run, and `GateProfile=Lite` distinct from `PublishMode=Lite`.
-
-**What the manifest establishes.** A complete MIP-run manifest is not a substitute for the governed mechanism result. The cited `U.Mechanism` episteme must recover `<content, EntityOfConcernRef, effectiveReferenceScheme>` and the A.6.1 content needed by the receiving use. Realization, refinement, bridge, evaluation, evidence-use, and publication relations remain neighboring claims under the patterns that govern those relations.
-
-**What goes wrong if missed.** A suite can start defining mechanism meaning, declaration-local WorkPlan rows can start carrying enactment witnesses or gate decisions, a wiring module can carry kernel semantics, or a token rename can break citations while looking like harmless cleanup.
-
-**What this buys.** Assign the change to the right governing definition. This keeps mechanism, suite, planning, wiring and lexical continuity distinct.
-
-**Not this pattern when.** For a currentness, typo, reference or old-label cleanup, check whether it changes any semantics or citeable-token denotation. If it changes neither, record the current governing locus and stop. If the question concerns runtime gate passage, gate decision, approval, suite-as-mechanism, plan-as-enactment, or performed work, use the applicable gate, suite, planning, or Work pattern for that question. A MIP-run manifest is not a runtime gate, gate passage, approval packet, or binary pass/fail decision.
-
-### E.20:2 - Problem
-
-Without an explicit authoring protocol, introducing a mechanism or mechanism family can cause five problems:
-
-1. **Governing-definition ambiguity** causes partial changes: a suite enumerates a new `MechanismDefinitionRef`, but that designator has no resolvable A.6.1 `U.Mechanism` episteme or resolves only to a card-shaped placeholder without mechanism identity and content.
-2. **Boundary erosion** occurs: suite descriptions start to define mechanism semantics; method wiring starts to redefine kernel meaning; publication/telemetry becomes a hidden tail.
-3. **Plan/enactment confusion** appears: planned slot fillings start to carry launch values, witnesses, or gate decisions.
-4. **Terminology drift** breaks citations: renames happen silently; tokens fragment across registers; downstream references become unstable.
-5. **Review becomes non‑local**: reviewers must piece together each introduction across several patterns, making training, review, and refresh unreliable.
-
-### E.20:3 - Forces
-
-| Force | Tension |
-|---|---|
-| **Extensibility and kernel stability** | Authors need to add mechanisms while keeping kernel reference points minimal and citeable. |
-| **One governing definition vs cross-locus reach** | Each mechanism meaning, suite change, WorkPlan planned-baseline change, wiring module, or token migration needs one governing definition while a mechanism introduction often spans suites, plans, wiring, and lexicon. |
-| **Didactic usability vs inspectability** | Humans need clear recognition text and examples, while declarations, obligations, and pins must remain checkable at their governing loci. |
-| **SoTA evolution and semantic integrity** | Methods evolve quickly. Mechanism meaning SHALL NOT change silently through a wiring update. |
-| **Local naming freedom and global reference continuity** | Contexts need local labels. References must remain stable across editions and refactors. |
-
-### E.20:4 - Solution — the Mechanism Introduction Protocol (MIP)
-
-#### E.20:4.0 - Terminology note (disambiguation)
-
-MIP maps authoring changes to their governing definitions. Its manifest records the assignment and, when a correction changes use, what must not be inferred from suites, plans, wiring, aliases or gates. A manifest is not an approval packet, gate, runtime decision or pass/fail result.
-
-MIP governs **how changes are assigned to their governing definitions**, not how systems execute.
-
-**MIP trigger triage.** Classify the proposed edit before requiring a manifest:
-
-* **MIP not triggered:** currentness, reference, typo or old-label cleanup that changes no mechanism, suite, planned-baseline, wiring, governing-definition, or citeable-token semantics.
-* **Local wording or alias-docking only:** wording clarifies an already-governed mechanism relation, or `F.18` alias docking preserves citeability of an old token without changing what the token denotes.
-* **MIP-run manifest required:** the edit changes mechanism meaning, suite denotation, suite closure, suite obligations, suite pins, suite protocol semantics, planned-baseline pins, wiring semantics, governing-definition assignment, or what a citeable token denotes.
-
-Only the third outcome uses the manifest in `E.20:4.2`. For the first two, name the current governing locus or alias-docking relation when the text will be published. When the only result is no denotation change, the published content should not carry MIP-run vocabulary except as a short non-trigger note.
-
-##### E.20:4.0.1 - Mint vs reuse
-
-**Mints:**
-* **MIP** — Mechanism Introduction Protocol (this pattern).
-* **MIP-run** — an authoring event that applies this protocol to a change set, captured as a short manifest (recorded as a DRR-linked change record or an equivalent citeable change record).
-
-**Reuses:**
-* A.6.1 `U.Mechanism` epistemes, their `MechanismDefinitionRef` designators, non-mechanism reference-reservation stubs, suite descriptions (`MechSuiteDescription` and specializations), exact A.15.2 `U.WorkPlan` epistemes and their declaration-local A.15.3 planned-filling rows, alias docking (F.18), RSCR triggers (G.Core), and PQG profiles (E.19).
-
-#### E.20:4.1 - Step 1: Classify the introduction
-
-First establish what a user of the declaration or suite must be able to obtain after the proposed change. Trace that result through the operations and handovers it needs. Which current rule excludes a required use, admits a forbidden one, or leaves a decision to be made? A new binding can enable a use already covered by the operation laws. A promise about several operations together may require changing the suite protocol while all member declarations remain valid. If the user requested only a correction to an existing reference, its resolution can settle the matter.
-
-Classify each change by its governing definition:
-
-1. **New declared operation family or archetypal grounding.** The `EntityOfConcernRef` names an operation family not previously declared at the selected governing locus.
-2. **New mechanism declaration or semantic edition.** One A.6.1 `U.Mechanism` episteme receives new identity-bearing content or a new effective reference scheme.
-3. **Neighboring mechanism-relation change.** A realization, refinement, conservative extension, equivalence, bridge, evaluation, evidence-use, or publication relation changes while the mechanism content does not.
-4. **Suite change** (membership, obligations, spec pins, or suite protocols).
-5. **Planned-baseline change** (new or revised declaration-local planned-filling rows inside one `U.WorkPlan`, or changes to their pins).
-6. **Wiring change** (new or revised Part-G extension modules, SoTA method packs, or selectors).
-7. **Terminology migration** (renames, token splits or merges, or register changes).
-8. **Deprecation, supersession, or retirement** (status change, successor relation, and preserved citeability; apply E.20:4.9.1).
-
-**Mechanism-kind boundary.** `MechanismDefinitionRef` is a designator. Minting it neither creates a `U.Mechanism` episteme nor admits a new U-kind. A new U-kind claim requires E.24.UK; a new mechanism episteme must satisfy A.6.1 identity and content; a new transformation-flow structure requires E.18.
-
-**A.6.1 compatibility.** Mechanism identity is `<content, EntityOfConcernRef, effectiveReferenceScheme>`. Identity-bearing content comprises direct subject and range fields, `OperationAlgebra`, `LawSet`, `AdmissibilityConditions`, Applicability, and an optional `SignatureManifest` when dependency replay matters.
-
-An operation index may be derived from the declaration-local `operationDesignator` values; it is not another content group. Each operation's arguments and results remain A.6.1 `ArgumentDeclaration` and `ResultDeclaration` content. A.6.5 SlotSpecs remain exclusive to a `RelationSignature` for an already governed direct relation. Realization, refinement, extension, bridge, evaluation, evidence-use, and publication relations are governed separately.
-
-**New-declaration criterion.** Treat a change as a new declared operation family when `EntityOfConcernRef` changes. Treat changed mechanism content or effective reference scheme as a new semantic edition. A changed neighboring relation alone does not create a new mechanism identity. It may reopen reliance on the current declaration.
-
-One MIP-run MAY span several classes. The author SHALL assign each changed item to its governing definition below.
-
-#### E.20:4.2 - Step 2: Declare the governing-definition assignment map (mandatory)
-
-For every new or modified change item, the author SHALL name **exactly one governing definition** and make the change there. In FPF, that governing definition is a citeable, patchable `PatternId`, `PatternId:SectionPath`, `PatternScopeId = G.x:Ext.*`, or `DRRId` (E.9). The core MIP-run manifest in a citeable change record is limited to:
-
-* each changed item,
-* its governing definition,
-* its canonical location (expressed as `PatternId:SectionPath`, `PatternScopeId`, or `DRRId`, not as prose).
-
-Conditional manifest fields appear only when the corresponding claim is present:
-
-* a forbidden reading or move only when its independently grounded correction changes use under F.19,
-* the change class(es) from E.20:4.1 when needed to disambiguate the assignment,
-* new or changed citeable tokens, including a `MechanismDefinitionRef` or a public operation, argument, or result designator, when token denotation or citeability changes,
-* the actual-effect Delta-Class (`Δ-0` to `Δ-3`) and affected-reach estimate from E.15 when the run is plausibly `Δ-2` or `Δ-3`,
-* intended RSCR trigger types when a refresh or regression-wiring claim is present, and
-* the PQG (E.19) profile set when the run crosses an E.19-governed review boundary.
-
-**Part-G wiring.** If the canonical location is a Part‑G wiring module, it SHALL be cited as a `PatternScopeId` (`G.x:Ext.*`) and the module SHALL declare `GoverningPatternId`. The module supplies only bindings. Its cited pattern governs meaning.
-
-**Canonical governing-definition map (normative):**
-
-| Change kind | Governing definition | Canonical location | Forbidden move |
-|---|---|---|---|
-| `U.Mechanism` identity and content: exact `EntityOfConcernRef`, effective reference scheme, direct subject and range fields, operation algebra, laws, admissibility, Applicability, and optional dependency manifest | **Mechanism-subject pattern under A.6.1** | Designated mechanism-subject pattern | A suite, plan, wiring module, card layout, or MIP manifest does not supply mechanism semantics; neighboring relations stay with their direct patterns. |
-| Suite membership, obligations, spec pins, and suite protocols | **Suite-subject pattern** | `A.6.7` or `A.6.7.<FamilyKey>` | SHALL NOT carry mechanism semantics, acceptance thresholds, gate criteria, DecisionLogs, or publication tails into the suite. |
-| Planned baseline pins (planned slot fillings, material edition-pinned refs, and a time selector when applicability or selection depends on it) | **One `U.WorkPlan` and the planned-filling rows kept inside it** | `A.15.2` plus `A.15.3` rows that point to declaration members defined by their own patterns | SHALL NOT embed launch values, witnesses, or gate decisions in planning, or give a row independent identity. |
-| A SoTA pack of source-grounded method, comparator, or generator candidates and their synthesis | **SoTA-pack subject pattern** for the pack; the cited subject patterns for the definitions used | `G.2` for claims, family cards and handoffs; the cited CHR/CAL, method, provenance or evaluation definition for its semantics | SHALL NOT treat a candidate card or wiring module as an introduced definition, or rephrase a source update as kernel semantics. |
-| Wiring that binds SoTA packs into flows or tasks | **Extension module governing definition** | `G.x:Ext.*` (`GPatternExtension` with explicit `PatternScopeId`) | SHALL NOT mint new semantics; SHALL bind only. |
-| Token renames and drift management | **Lexical subject pattern** | `F.18` (alias docking) plus registers per E.10/F.17 | SHALL NOT silently rewrite tokens or break citations. |
-| Change-cause taxonomy and regression triggers | **RSCR subject pattern** | `G.Core` | SHALL NOT invent ad hoc “reason kinds” scattered in patterns. |
-| Project specializations of a mechanism | **Project specialization pattern** | `P.*` patterns (using `⊑/⊑⁺`) | SHALL NOT mutate kernel membership to express project variants. |
-
-**When a change has no named governing definition.** Any proposed change that cannot name a governing definition from the table above SHALL be treated as a non-normative drafting note or candidate intake and SHALL NOT be relied upon as an FPF architectural commitment. Such material may exist only in a source note marked non-normative until assigned to its governing definition.
-
-#### E.20:4.3 - Step 3: Resolve the designator before dependent use
-
-When a change introduces a `MechanismDefinitionRef`, create one resolvable target at the subject-pattern locus before another declaration cites it. Distinguish two target states:
-
-1. **Reference-reservation stub.** This is a draft authoring episteme, not `U.Mechanism`. It reserves the designator, names the intended operation-family EntityOfConcern, cites the subject pattern, and lists the missing A.6.1 identity or content needed for introduction. A publication may expose the stub as a candidate. A suite may cite it only in a position designated for candidates; the stub cannot satisfy admitted suite membership, closure, planned-baseline, wiring, gate, reuse, or import claims.
-2. **Introduced mechanism episteme.** `MechanismDefinitionRef` resolves to one A.6.1 `U.Mechanism` episteme with recoverable identity and sufficient content for the receiving use. Only this state can fill a position whose ValueKind is `U.Mechanism`.
-
-A card, table row, file, or register entry may publish either state. Its layout and publication identity do not determine which state obtains.
-
-#### E.20:4.4 - Step 4: Complete mechanism semantics
-
-An introduced mechanism has the A.6.1 identity tuple:
-
-```text
-<content, EntityOfConcernRef, effectiveReferenceScheme>
-```
-
-Its minimum semantic content for ordinary reuse names:
-
-* direct `SubjectKind` and `RangedValueKind`, with `ResultKind`, `SliceSet`, and `ExtentRule` only when current;
-* `OperationAlgebra` with one A.6.1 `OperationDeclaration` per reused operation and one declaration-local `ArgumentDeclaration` or `ResultDeclaration` for every typed argument or result position, including its meaning, exact ValueKind, binding designation rule, binding predicate, and any semantic cardinality;
-* `LawSet`;
-* `AdmissibilityConditions`;
-* Applicability through exact claim scope, selected time, reference plane when current, and mechanism-specific conditions;
-* `SignatureManifest` only when actual imported or provided declaration content must replay.
-
-An operation index may be derived from the declaration-local operation designators for retrieval; it is not another content group. Argument and result declarations remain inside their A.6.1 operation declaration and never become A.6.5 SlotSpecs.
-
-Refinement, conservative extension, equivalence, bridge use, mechanism realization, evaluation, evidence use, method use, dated work, description, representation, and publication remain neighboring objects or relation occurrences. A MIP-run names their subject patterns. It does not copy the neighboring objects or relations into the mechanism declaration.
-
-Create a new semantic edition when content, `EntityOfConcernRef`, or effective reference scheme changes. Keep the current edition when only a neighboring relation occurrence or publication changes. Use the current numbered A.6.1 conformance checklist. E.20 has no separate checklist-ID family.
-
-If a suite or family claims shared operation-member vocabulary across several mechanism declarations, apply E.20:4.5.
-
-#### E.20:4.5 - Step 5: Keep operation-member names consistent across a suite
-
-Use this step only when a suite or family claims that several mechanism declarations use a common vocabulary for operations, arguments or results by design. Repeated spelling by itself does not establish that claim.
-
-1. The suite-subject pattern SHALL name one citeable vocabulary locus and the member mechanism declarations to which the shared terms apply. That vocabulary coordinates names only; it creates no `OperationDeclaration`, `ArgumentDeclaration`, `ResultDeclaration`, ValueKind, binding predicate, or actual binding.
-
-2. Each member mechanism SHALL declare every current operation, argument, and result locally under A.6.1, including its exact meaning, ValueKind, designation rule, binding predicate, and cardinality. A cited shared term or equal spelling imports none of those semantics.
-3. When a public shared term is introduced, renamed, split, or merged, update the shared vocabulary locus and every affected declaration or alias route. When only one declaration changes meaning, keep the change local unless the intended shared denotation also changes. Apply E.20:4.9 whenever citeability changes.
-
-The shared vocabulary keeps the suite term consistent. Each A.6.1 operation member retains its declaration-local semantics. The vocabulary supplies neither an operation position nor an actual application binding.
-
-#### E.20:4.6 - Step 6: Suite integration (if the mechanism is a suite member)
-
-If the introduction changes a suite (`MechSuiteDescription` or specialization):
-
-1. **Membership set semantics (WF‑MS‑1).** `mechanisms` is a set: duplicates are nonconformant and list order carries no semantics.
-2. **Ordering is only in protocols.** Express any order that matters in `suite_protocols`.
-3. **Protocol closure (WF‑MS‑2).** Each `ProtocolStep` resolves to a selected member edition and a declaration-local operation. Alternatives listed as members must meet the suite's membership and edition rules. For a joint use, establish which operations and results must be compatible in the same configuration. Where one supplies another, use A.6.7 to check the handover. One feasible handover establishes a possible route. For a promise to handle every admissible output, determine who can select a branch, when the selection binds and what that participant can then distinguish. The selected branch must work for all outputs still possible on the information available at that point. A single receiving operation may already accept them all. Where branches join, follow their inputs back to the same permitted configuration. Two acceptable results belonging to different orders or editions can pass their local checks and still fail to provide the promised combined result. For a dated delivery check the actual handover. For an agreed risk allowance use its criterion.
-4. **No hidden tails.** Required stages (e.g., normalization/aggregation/Γ‑fold) are explicit protocol steps; do not hide them inside other steps.
-5. **Guard/gate separation.** Suites and mechanisms SHALL NOT publish `GateDecision`/`DecisionLog`. `AdmissibilityConditions` and tri‑state `GuardDecision` remain governed by the mechanism definition; `OperationalGate(profile)` acceptance thresholds and pass/fail criteria remain gate/acceptance concerns.
-6. **Suite is descriptive only (WF-MS-3/4).** A suite states membership, obligations, pins, and suite protocols. It does not restate `U.Mechanism` identity-bearing content. Any publication or telemetry continuation remains outside the suite protocol and requires its own exact publication or flow assertion and predicate.
-
-**Kernel stability rule (recommended).** When a change would add a required stage to a kernel suite, prefer a **suite variant** to changing kernel membership. If mutation is unavoidable, pair it with terminology continuity (E.20:4.9) and RSCR triggers (E.20:4.10).
-
-#### E.20:4.7 - Step 7: Planned baseline & P2W planning-to-work boundary (if planning changes)
-
-If the mechanism introduction changes what one `U.WorkPlan` pins, the WorkPlan edition is the identifiable planning object. Examples of pins that may change include selected comparator specifications, method descriptions, a time selector and guard pins.
-
-1. For a future use of an existing declaration member, introduce or revise `SlotFillingsPlanItem` rows as declaration-local ClaimGraph content inside that WorkPlan edition under A.15.3. Use ordinary A.15.2 plan content when only a method or suite choice is being stated.
-2. Give no row an independent kind, record identity, edition, specialization lineage, canonical target, or successor relation. Changing identity-bearing row content changes the WorkPlan's claim content and is handled as a WorkPlan-edition change under C.2.1 and A.15.2.
-3. Keep the declaration-local planned-filling content planning-only:
-   * positive intentions for planned values or designations, using the selected member's ValueKind, designation rule and semantic cardinality under A.15.3;
-   * no launch values;
-   * no `FinalizeLaunchValues` witnesses;
-   * no gate decisions or decision logs; and
-   * conditions, including time, only when they change applicability or value selection, as specified in A.15.3:4.2; retain material edition pins under A.15.3:4.6 rather than implicit “latest” or “current” resolution.
-4. Resolve each row through the declaration edition and member selected under A.15.3:4.1–4.4. For an operation argument or expected result, cite the A.6.1 mechanism edition, operation designator and `ArgumentDeclaration` or `ResultDeclaration`; no Description wrapper is required. If the member's meaning or actual-use rule is undefined, return `missing-governor`.
-5. When a receiver needs one row, cite it only through the WorkPlan edition and its stable local-content locator. The locator does not make the row independently resolvable.
-
-The WorkPlan states the planned fillers. Enactment supplies witnesses for the actual runs.
-
-#### E.20:4.8 - Step 8: Wiring & SoTA updates (keep method evolution out of kernel)
-
-For a method, comparator, selector or other SoTA-sensitive choice, retain the relevant source contributions and the editions used. A sufficient direct source reference can support the choice.
-
-1. Use a G.2 synthesis pack when the receiving synthesis or Part-G use needs that result. Its handoffs reach the subject definitions used for the choice: G.3 for CHR, G.4 for CAL and G.5 for registry/dispatch. The pack preserves grounds and references; those definitions and admission conditions remain applicable.
-2. If a WorkPlan changes, pin the chosen source or pack refs in that WorkPlan. Use declaration-local rows only for existing members under E.20:4.7; the executing System consumes the values fixed by the plan. Record a change to such a value under the applicable change rule.
-3. When flow/task binding or dispatch is current, put that logic in wiring modules (`GPatternExtension`) with an explicit `PatternScopeId` and declared subject pattern.
-4. A wiring rule can specify how to bind, select, dispatch or cite a method pack. The executing System can use a value fixed in the plan. When attribution matters, establish who made that choice or which binding rule settled it. The planner may have recorded a choice made by the requester. For a choice left open, identify the alternatives available at the time and which participant or participants selected the method. The wiring rule may not redefine the mechanism's identity-bearing A.6.1 content. When wiring names a bridge, realization, evaluation, evidence-use or publication claim, apply the pattern governing that relation.
-5. If a source update changes the mechanism's signature or laws, the author SHALL change the mechanism-subject pattern under the A.6.1 definition template and SHALL emit the affected RSCR triggers under E.20:4.10.
-
-#### E.20:4.9 - Step 9: Terminology continuity (alias docking)
-
-If the introduction renames any public token or changes canonical naming:
-
-1. Use lexical alias docking (F.18) so old tokens remain citeable.
-2. Update registers and twin labels per lexical discipline.
-3. To avoid silent rewrites, the MIP-run manifest SHALL state the alias relation and the successor relation.
-
-##### E.20:4.9.1 - Deprecation / supersession / retirement (preserve citeability)
-
-If the change class includes deprecation, supersession, or retirement (E.20:4.1 #8), the author SHALL preserve reference continuity and state the status change:
-
-1. **Preserve each identifiable target.** A deprecated `U.Mechanism` episteme, reference-reservation stub, suite description, exact WorkPlan edition, or wiring module SHALL remain resolvable at its canonical location. Deprecation MUST NOT remove it and break citations. A declaration-local planned-filling row is not another canonical target.
-2. **Keep the public token citeable.** A deprecated token such as a `MechanismDefinitionRef`, suite token, WorkPlan token, public local-content locator, or wiring token SHALL remain citeable. If a successor token or name is introduced, alias-dock the old token under F.18 (E.20:4.9). A local-content locator still resolves only through its WorkPlan edition and creates no independent row identity or edition.
-3. **Declare a successor or state that none is current.** Apply that obligation to the deprecated mechanism episteme, reference-reservation stub, suite description, WorkPlan edition, wiring module, public locator, or alias under its direct supersession or deprecation pattern. A changed planned-filling row contributes to changed WorkPlan claim content; it has no separate successor relation.
-4. **Update the definition that owns each change.** Make each needed change to suite denotation, closure, obligation, pin, protocol semantics, WorkPlan content, or wiring semantics at its definition locus in E.20:4.2. Prefer a suite variant to an unannounced change in kernel membership.
-5. **Emit RSCR triggers.** Deprecation or supersession SHALL emit typed RSCR triggers and extend the regression envelope (E.20:4.10), including checks for dangling references and alias coverage.
-
-#### E.20:4.10 - Step 10: RSCR triggers + regression envelope
-
-The author SHALL emit typed RSCR triggers through the RSCR subject pattern when a MIP-run changes any of the following:
-
-
-* mechanism signatures,
-* suite membership/protocols,
-* planned baseline pins,
-* shared operation-member vocabulary or declaration-local operation, argument, or result designators,
-* terminology/alias docking that changes citeable tokens,
-* or other reference loci
-
-The author SHALL extend the regression envelope over the affected uses:
-
-* reference resolution for changed citeable references;
-* membership set semantics and protocol closure when a suite changes, with compatible conditions and usable handovers for any promised joint use;
-* guard/gate separation when that boundary changes; and
-* the P2W planning-to-work boundary when planned-baseline content changes.
-
-**Trigger identifiers.** Trigger kind identifiers (e.g., `RSCRTriggerKindId`) SHALL be selected from the RSCR trigger catalogue governed by `G.Core`. Authors SHALL NOT create ad hoc trigger kinds (“reason kinds”) in individual patterns or modules.
-
-**Recommended manifest contents.** The MIP-run manifest SHOULD list emitted trigger types and changes to the regression envelope as checkable items.
-
-#### E.20:4.11 - Step 11: Apply PQG profiles (E.19) and close the run
-
-Every MIP-run SHALL be reviewed using PQG (E.19) with:
-
-* **PCP‑BASE** always, and
-* the triggered profiles implied by the change class (at least):
-  * **PCP‑SUITE** if any suite locus changed,
-  * **PCP‑P2W** if any planned-baseline locus changed,
-  * **PCP‑TERM** if any new terms/renames are introduced,
-  * **PCP‑SOTA** if SoTA packs are introduced/modified,
-  * **PCP‑NORM** if the run introduces/changes normative requirements or conformance items,
-  * **PCP‑DEONT** if RFC keyword clauses are introduced/modified (or if invariant/predicate vs deontic form is ambiguous),
-  * **PCP‑BRIDGE** if cross-context reuse, crossings, or bridges are introduced or changed,
-  * **PCP‑REFRESH** if refresh-sensitive claims (SoTA lists, “current practice”, enumerations) are touched,
-  * plus any applicable modularity / boundary / normativity profiles required by the delta.
-
-**MIP-run outcomes (normative set).**
-A reviewed MIP-run SHALL be closed as one of:
-
-1. **Proceed (single change set).**
-2. **Proceed via governing-definition split** (mandatory when semantics were placed under the wrong governing definition; split the change so that each edit is made at its governing definition).
-3. **Proceed via suite variant** (preferred when kernel stability is threatened by adding new required stages).
-4. **Block with explicit missing condition** (the mechanism semantics are insufficient, a reservation stub exists, and a DRR tracks the condition for completing the mechanism declaration).
-5. **Reject** (violates invariants such as suite-as-gate, plan-as-enactment, or governing-definition ambiguity).
-
-### E.20:5 - Archetypal Grounding
-
-**Optional citation, no suite or mechanism change.** A suite description adds only an optional citation of an already-introduced `U.Mechanism` episteme by its `MechanismDefinitionRef`. Its admitted membership, denotation, closure, obligations, pins, protocol semantics, and relied-on neighboring relations remain unchanged. Name the suite-governing locus and stop. This citation opens neither a new mechanism declaration target nor a MIP-run manifest. A membership addition instead uses the suite-change branch.
-
-|  | Working rule | Add a mechanism to an existing suite *variant* | Introduce a new mechanism family + suite |
-|---|---|---|---|
-| **Scene** | Mechanisms evolve: new stages appear, methods mature, and planning records need to remain citeable. | A team wants an additional “stage” in a characterization pipeline, but does not want to mutate the kernel suite. | A new domain needs a mechanism family or species not yet present in any existing mechanism-profile cluster (for characterization: `A.19.*`), plus a suite that composes several distinct mechanisms with a P2W hook. |
-| **Definition-locus assignment** | Each changed item has one governing definition. Make the change there. | 1) Add the introduced `U.Mechanism` episteme under the mechanism-subject pattern. 2) Add a suite variant under the suite-subject pattern. 3) Pin the variant in one WorkPlan. 4) Wire the variant through a `GPatternExtension`. | 1) Add the new operation-family declaration and archetypal grounding under the subject pattern. 2) Add `A.6.7.<FamilyKey>` describing the suite. 3) State suite-specific planned values inside one WorkPlan. 4) Add SoTA packs and wiring modules. |
-| **Resolvable target first** | No suite treats a dangling designator or reservation stub as an introduced mechanism. | Create the reservation stub or introduced mechanism target first; add only an introduced mechanism to admitted suite membership. | Create each mechanism target first; then publish suite membership by designator. |
-| **Suite discipline** | Suites are descriptive: membership, obligations, pins, protocols; not mechanisms and not gates. | The variant’s `suite_protocols` names the new stage; publish/telemetry remains outside the suite. | The new suite defines shared obligations and allowed pipelines without embedding mechanism semantics. |
-| **P2W planning-to-work boundary** | One exact WorkPlan is the planning record; §4.7 governs its declaration-local rows, while enactment witnesses actual runs. | The WorkPlan pins the chosen suite variant and any method or specification references; use declaration-local rows only for existing members under A.15.3. No row carries launch values or decision logs. | Declaration-local rows for existing members under A.15.3 state planned fillers and pins that downstream flows cite through the exact WorkPlan edition. |
-| **SoTA updates** | Methods change faster than kernel meaning; wiring is where choices are governed. | The plan fixes the scoring method by an edition-pinned reference. The `GPatternExtension` binds that method for execution. The kernel definition still applies. | The family ships method packs and wiring modules; the identity-bearing content of each introduced `U.Mechanism` remains at its mechanism-subject pattern. |
-
-### E.20:6 - Bias-Annotation
-
-This protocol emphasizes stable definitions and recoverable dependencies. Select its detail by the change: an optional citation can stop at its governing locus, while changed membership, laws or admissibility require their own subject repair.
-
-### E.20:7 - Conformance Checklist (normative)
-
-**Conformance use.** This checklist tests the governing-definition assignment guidance already stated in the Solution. It is not the first entry text for ordinary use or a mandatory full-corpus check; an item is applied only when its corresponding trigger triage, manifest, declaration target, suite, planning, wiring, lexical, RSCR, PQG, or deprecation move is present. Before applying an item, name the Solution guidance it tests. When that use is absent, treat the item as orientation only or as inapplicable.
-
-**Conformance groups.** Ordinary E.20 use starts with trigger triage and stops at the current governing locus when no denotation or mechanism-meaning change is present. Manifest-core items apply only when a MIP-run is triggered. Publication and assurance items apply only when citeability, reference-reservation stubs, alias docking, RSCR, PQG, or deprecation continuity is part of the current claim. When a claim concerns crossing, launch or work enactment, use the gate, planning, or work loci and keep E.20 to governing-definition assignment.
-
-| ID | Requirement | Purpose |
-|---|---|---|
-| **CC-E20-0 (MIP trigger triage).** | Every proposed mechanism, suite, planned-baseline, wiring, governing-definition, or citeable-token edit is classified as `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required` before E.20 is cited to start a MIP-run. | Prevents pure currentness cleanup from becoming a false runtime gate or expanded authoring event. |
-| **CC-E20-1 (Governing-definition assignment declared).** | Every MIP-run **SHALL** provide a MIP-run manifest that lists each changed item, exactly one governing definition, and the canonical location; each changed item **SHALL** be written in that canonical location. | Prevents “floating commitments” and semantic placement errors. |
-| **CC-E20-2 (Resolvable mechanism target).** | Every `MechanismDefinitionRef` resolves either to an explicitly non-mechanism reservation stub or to an introduced A.6.1 `U.Mechanism` episteme. Only the latter fills admitted mechanism positions. | Eliminates dangling references and card-form semio-bias. |
-| **CC‑E20‑3 (Suite discipline preserved).** | An edited suite **SHALL** preserve membership set semantics and protocol closure, expose the required steps, and keep gate decisions, logs and publication records with their owners. For a promised joint use, apply §4.6 to the shared configuration, any required transfers and the information and authority available when the protocol requires a choice. | Resolves each operation and makes a claimed handover usable without assigning approval to the suite. |
-| **CC-E20-4 (Shared operation-member vocabulary preserves declaration locality).** | If a suite or family claims shared operation, argument, or result vocabulary, one citeable shared locus **SHALL** name its exact member declarations, and every member **SHALL** define its own A.6.1 operation members and binding semantics. Equal spelling or a shared-term citation imports no declaration member or actual binding. | Prevents vocabulary drift without collapsing declaration-local semantics into a suite lexicon. |
-| **CC-E20-5 (P2W planning-to-work boundary preserved).** | If a planned baseline uses `SlotFillingsPlanItem` rows, they **SHALL** remain declaration-local content inside one exact `U.WorkPlan`, state planned values or designations for existing declaration members under A.15.3, and include time only when it affects applicability or selection. They **SHALL NOT** assert actual applications or bindings, or contain enactment witnesses, launch values, or gate decisions. No row has an independent identity or edition. | Keeps planning and enactment distinct and replayable. |
-| **CC‑E20‑6 (Kernel stability handled).** | If a kernel suite would gain a new required stage, the change **SHOULD** be expressed as a suite variant; if mutation occurs, it **SHALL** include continuity measures (alias docking and explicit delta). | Minimizes E.15 impact radius of kernel edits. |
-| **CC‑E20‑7 (Source-supported choice and semantic owner).** | Retain the sources and editions supporting a method/comparator choice. Use SoTA packs, WorkPlan pins and wiring modules when their receiving synthesis, planning or binding/dispatch use requires them. A mechanism-meaning change belongs in the mechanism-subject pattern under A.6.1. | Preserves source support and prevents silent semantic shifts through wiring. |
-| **CC‑E20‑8 (Terminology continuity).** | Any rename changing citeable tokens **SHALL** use alias docking and register updates; silent rewrites are non‑conformant. | Preserves reference stability. |
-| **CC‑E20‑9 (RSCR triggers + regressions).** | A triggered MIP-run that changes semantics or citeable references **SHALL** emit RSCR triggers and extend the regression envelope over its affected reference, suite, guard/gate, or planned-baseline uses under E.20:4.10. | Makes changed loci and regression obligations explicit and testable. |
-| **CC‑E20‑10 (PQG coverage).** | Every MIP-run **SHALL** be reviewed under PQG (E.19) with PCP‑BASE and the triggered profiles implied by the change. | Normalizes review and refresh. |
-| **CC‑E20‑11 (Deprecation preserves citeability).** | Any deprecation, supersession, or retirement action **SHALL** preserve citeability of the deprecated token. Affected mechanism epistemes, reservation stubs, suite descriptions, WorkPlan editions, wiring modules, and public locators or aliases remain independently resolvable where applicable and state the direct successor relation or its absence under E.20:4.9.1. A planned-filling row has no independent resolvability, edition, or successor obligation; its local-content locator resolves only through the exact WorkPlan edition. | Prevents broken citations and orphaned semantics without reifying WorkPlan-local content. |
-
-### E.20:8 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Symptom | Why it fails | Repair |
-|---|---|---|---|
-| **Wiring carries semantics** | Part G extensions start redefining what a mechanism “means”. | Meaning becomes edition-fragile and non-local. | Move semantics back to the mechanism-subject pattern; keep extensions as binding only. |
-| **Suite becomes a meta-mechanism** | Suite text defines ops/laws or embeds thresholds/decisions. | Collapses suite, mechanism, and gate kinds; creates hidden gate behavior. | Restore suite as description-only; push thresholds to acceptance/gate kind. |
-| **Plan becomes enactment** | Declaration-local planned-filling rows contain launch values, witnesses, or decisions. | This destroys the P2W planning-to-work boundary and prevents replay of what was planned versus what occurred. | Keep those rows inside the exact WorkPlan with planned values or designations and only the conditions required by A.15.3; actual application, Work and gate claims retain their separate grounds. |
-| **Kernel churn by convenience** | New required stage is added directly to kernel suite membership. | Expands the E.15 impact radius; destabilizes citations. | Prefer suite variant; if not possible, pair with alias docking and explicit deltas. |
-| **Token drift by silent rename** | “Just rename UNM to ...” without aliasing. | Breaks citations and downstream reasoning. | Use F.18 alias docking; update the registers. |
-| **MIP as gate surrogate** | A MIP-run manifest is treated as a runtime pass/fail result or gate passage. | Governing-definition assignment is being mistaken for project execution or gate decision. | Keep MIP as authoring-side governing-definition assignment; use `A.21` for gate decisions and `A.15` for work or enactment claims. |
-| **Governing-definition ambiguity** | “We’ll put it somewhere later.” | Leaves incompleteness and drift invisible. | Name the governing definition up front; otherwise treat as non-normative. |
-
-### E.20:9 - Consequences
-
-**Benefits**
-* Mechanism introductions become **trainable and reviewable** because authors can apply the same rule to assign each changed item to its definition.
-* Assigning each mechanism meaning to one subject pattern reduces drift. Its semantics stay with that definition.
-* Keeps suites descriptive and the P2W planning-to-work boundary inspectable.
-* Supports SoTA evolution without destabilizing kernel meaning.
-
-**Costs**
-* Introductions use more explicit assignment records (governing-definition map, PQG coverage).
-* Some changes will be split into multiple governed edits, which takes additional authoring work.
-* Kernel stability discipline can feel “slow” when a team wants a quick mutation.
-
-### E.20:10 - Rationale
-
-Mechanism declarations are high-leverage epistemes: a small change can affect suites, planned baselines, wiring modules, evaluations, and evidence uses. Without a protocol, the corpus tends toward semantic duplication across governing loci, so a reader cannot recover which declaration or neighboring relation changed.
-
-Authors can follow the protocol without tooling. The stable mapping from each change to its governing definition supports later review and refresh.
-
-### E.20:11 - SoTA-Echoing
-
-| SoTA source idea | FPF invariant | Reader use | Rejected shortcut |
-| --- | --- | --- | --- |
-| Mechanism semantics in A.6.1, effects-handler practice, and refinement-style declaration discipline require an explicit operation, law, admission, and applicability locus. | `U.Mechanism` identity is `<content, EntityOfConcernRef, effectiveReferenceScheme>`; direct subject and range fields, operation algebra, laws, admission conditions, Applicability, and an optional dependency manifest are identity-bearing content. Each reused operation carries declaration-local argument and result declarations; an operation index may be derived from operation designators, while A.6.5 SlotSpecs remain `RelationSignature` content and realization, bridge, evaluation, evidence-use, and publication relations remain neighboring. | When a mechanism is introduced or changed, make the A.6.1 declaration target resolvable before suites, plans, or wiring cite it; state each operation member in its exact operation declaration and handle every neighboring claim under its direct pattern. | Treating suite vocabulary, wiring prose, a card layout, or a MIP manifest as mechanism semantics. |
-| Source-informed method evolution needs recoverable grounds and a stable owner for mechanism meaning. | Use G.2, G.10 and G.11 when synthesis, release or refresh is current. A source reference can suffice for a bounded choice; a selected pack retains its own requirements. For example, SLSA v1.2 illustrates provenance and attestation, RO-Crate 1.2 illustrates research-package publication, and the 2024 QDax paper illustrates QD-library practice. A domain claim may need a different source, such as a survey of that domain. Use the source and edition on which the claim depends. | Retain the source or pack contribution and apply the affected refresh or shipping rule. Edit the mechanism-subject definition when its meaning changes. | Hiding a semantic change in wiring or requiring unused packs and plans for a sufficient definition repair. |
-| Open-ended and set-valued method evolution may return candidate sets, archives, or selector outputs. | C.18, C.19, and G.5 preserve set-return and selection boundaries; MIP must not force one approved mechanism too early. | Keep candidate mechanisms, selected sets, abstain/reject states, and archive semantics in their receiving loci until a mechanism-governing definition is selected for introduction. | Collapsing open-ended exploration or selector output into one prematurely approved mechanism. |
-| Mechanism-related refresh uses explicit pins and trigger kinds rather than restating method semantics. | G.11-style refresh uses edition pins, policy pins, `PathSliceId`, and RSCR trigger kinds; refresh wiring enables comparable reruns but does not redefine the method. | When a mechanism change affects refresh, name the pins and RSCR trigger kinds and keep method semantics in the mechanism or SoTA-pack locus. | Letting refresh wiring become a second method definition. |
-| Stable identifiers and modular vocabularies preserve reference continuity. | Names, aliases, lexicons, and stable identifiers preserve citeability; they do not establish mechanism law, admissibility, evidence, or gate fit. Mechanism meaning and admissibility belong in definitions, signature, law, and admissibility patterns, suite boundaries, SoTA packs, and wiring modules according to their exact use named by value. | Use alias docking and lexicon updates to preserve references, then return mechanism meaning to the definition that supplies it. | Treating ontology or vocabulary modularity as sufficient mechanism introduction. |
-
-### E.20:12 - Relations
-
-**Builds on:**
-* **E.8** (pattern structure and normative authoring discipline)
-* **E.10 / F.17–F.18** (lexical registers, twin labels, alias docking)
-* **E.19** (PQG/PCP profile-based review)
-* **E.15** (change between exact pattern editions, actual-delta classification, affected reach, and edition continuity)
-
-**Coordinates with:**
-* **A.6.1** (`U.Mechanism` definition template governance)
-* **A.6.7** (`MechSuiteDescription` integrity)
-* **A.15.2/A.15.3** (exact `U.WorkPlan` identity and declaration-local planned-filling content)
-* **E.18** (`TransformationFlowStructure` values that cite planned baselines)
-* **G.Core** (RSCR trigger catalogue)
-* **G.2** (SoTA synthesis packs)
-* **G.x:Ext.\*** (wiring modules via `GPatternExtension`)
-
-**Constrains:**
-* Any change set that introduces or revises mechanisms, suites, planned baselines, or wiring in a way that changes citeable loci.
-
-### E.20:End
-
-## E.21 - FPF Pattern-Quality Evaluation CharacteristicSpace
-
-> **Type:** Pattern
-> **Status:** Stable
-
-### E.21:1 - Problem frame
-
-Use E.21 to evaluate the quality of an authored FPF pattern edition or bounded version for a named use. Its result can guide ordinary practitioner use or supply input to authoring, landing, release, external review, high-assurance reuse, canonization or another stated pattern-quality use. E.21 declares the characteristic space, evaluation specification and result rules. The evaluator applies the questions to that edition or version under the required `ClaimScope`.
-
-If the pattern fails the required use, the result episteme states `repairBeforeUse`, `holdForArchitectureDecision` or `refreshNeeded`. A different use needs its own evaluation frame and cannot rescue the original result.
-
-Not this pattern when the evaluated object is one `DRR`, an FPF-level corpus object, a single wording repair, a source-use decision, or a project-side evidence, assurance, gate, release, safety, compliance, work, or decision claim. Use `E.9.DA` for a DRR, `E.2.DA` for an FPF-level corpus object, `F.19` for a wording repair, and the pattern governing a source-use or project-side claim for that claim. Open `E.10` or a named precision-restoration neighbor for an unresolved FPF-specific meaning.
-
-**First useful move.** Recover the work expected of the pattern's reader from the governing request. What will the reader receive, what must they choose or construct, and for whom? Name the edition, required use, scope and qualification window. Follow that work from the working situation to the result a reader can obtain with the guidance. Use this comparison when assigning each coordinate its evidence-based value and adjacent-value rationale, then form the aggregate result episteme.
-
-`floorEvaluation` changes only the declared floor and expected cost of obtaining evidence. An E.21 result retains the required `ClaimScope`, full coordinate set, rationales, and `PrecisionRestorationProfile`. Evaluate fragmentary, ill-formed or weak pattern text under the required scope. For an established weakness, record low coordinate values, repair status, an architecture hold or refresh, as applicable.
-
-**What goes wrong if missed.** Reviewers can mistake taste, checklist closure, source count, review or landing state, or text length for pattern quality. Short patterns can pass while missing mature content; long patterns can pass while hiding the first user-facing action; semio material can take over a non-semio pattern.
-
-**What this pattern provides.** The result makes one scoped, non-arithmetic `PatternQualityQBundle` claim about one exact pattern edition. It gives the complete coordinate set, evidence basis, adjacent-value rationales and a visible stop, repair, hold or refresh status.
-
-**What the evaluation is about.** Its primary EntityOfConcern is one exact authored FPF pattern edition or bounded version checked under one declared quality scope and qualification window. Keep the quality questions, evaluator, coordinate claims, aggregate result, evidence use, any admission decision, and later repair distinct. Use the dated-Work account in E.21:4 and `CC-E21-0` only when a later claim needs a dated assessment-Work account.
-
-### E.21:2 - Problem
-
-FPF patterns need an evaluation that goes beyond a style checklist while requiring less work than a project assurance audit. Earlier review habits produced two opposite failures:
-
-1. **Too weak.** A reviewer marks a pattern "ready" because no blocker is obvious, because it landed, or because headings exist.
-2. **Too heavy.** A reviewer adds more warnings, evidence cards, source rows, boundary notes, and process residues until the pattern becomes harder to use.
-
-`E.21` addresses both failures by evaluating the quality of the pattern on every required coordinate. The coordinates ask whether the pattern is usable, coherent, current, precise, affordable, mature enough for its claim, and safe from proxy improvement.
-
-### E.21:3 - Forces
-
-| Force | Tension |
-|---|---|
-| Comparability vs false precision | Pattern versions must be comparable, but ordinal qualities cannot be averaged. |
-| Completeness vs affordability | Evaluate every coordinate. Its rationale and evidence can be brief. |
-| Maturity vs length | A short pattern is mature only when selected mature-pattern ingredients are present in the body or neighboring pattern governing the claims. |
-| Ontology vs usability | Names and kinds must be precise enough for the governed use without burying the first user-facing action. |
-| Semio precision vs semio-bias | Episteme and publication distinctions matter, but non-semio patterns lead with their own `EntityOfConcern`. |
-| Open-ended improvement vs stop | Improvement can continue forever, while one version needs a scoped stop condition. |
-
-### E.21:4 - Solution
-
-`E.21` declares the FPF pattern-quality `U.CharacteristicSpace`, its object-specific `A.19.ECS` evaluation specification, ordinal scale, complete result-shape rules, the local non-arithmetic `PatternQualityQBundle` result payload, and local result-status meanings.
-
-An evaluator applies these questions to the pattern and assigns its coordinate values. Evidence use, assurance, admission, and later repair have their own objects and relations below.
-
-Apply the evaluation in six steps:
-
-1. configure the checked pattern edition, scope, use, reader, window, characteristic space and specification, and evidence basis; include the exact semantic evaluation Method only when its identity or actual assessment Work is asserted;
-2. let the evaluator apply the specification; add the dated-Work account below only when the result deliberately asserts assessment Work, and add an `A.6.1` application only when the conditional rule below is independently satisfied;
-3. constitute every coordinate-result claim with `ShortRationale` and the aggregate result episteme;
-4. assert the local `PatternQualityStatus` in that result;
-5. state its stop, repair, architecture-hold, or refresh condition; and
-6. when improvement is requested, return distinct finding or proposal claims without changing the coordinate result into a work plan.
-
-For one pattern-quality evaluation, keep each object and relation asserted in the selected ordinary or Work-bearing form independently recoverable:
-
-1. one exact authored FPF pattern edition or bounded version as the checked object;
-2. the declared `ClaimScope`, working reader, intended receiving use, qualification window, evidence basis, and evaluation configuration;
-3. the selected `U.CharacteristicSpace`, this E.21 evaluation-specification episteme, every coordinate/scale binding, and the local result-form and status-value rules;
-4. when exact Method identity or actual assessment Work is asserted, one separately identified semantic evaluation `U.Method`;
-5. for an actual dated assessment `U.Work`, establish the A.13 basis of the System or Systems to which the work is attributed. A.15.1 independently admits that work at the stated scale from its history, enacted Method, temporal extent and obtaining relation to its containing System. A board can make an assessment even if the member who first found a defect remains unknown. For a claim of personal judgement, independence or performance under an assignment, establish that participant’s contribution and conditions. Apply F.6 to the particular attributed work and the obtaining assignment that covers it when that exact attribution is needed.
-6. every coordinate-result claim, their same-bearer non-arithmetic `PatternQualityQBundle` ClaimGraph payload, and one C.2.1 aggregate pattern-quality-result episteme when a durable result is needed;
-7. witnesses, comparator/source/case refs and actual support for the coordinate claims; A.10 source-to-use relations and bounded reliance results when the account is implicit or must remain replayable; and any B.3 result for an actual named assurance claim;
-8. an optional evaluation-record episteme that packages those refs;
-9. the local `PatternQualityStatus` value and any separate F.10 status use/interpretation, E.19 admission or refresh decision, project gate or authority decision, publication, and currentness relation; and
-10. later E.23 improvement or other repair work and its changed pattern edition.
-
-`A.6.1` enters only when a separately admitted `U.Mechanism` declares the exact operation that was used and the receiving claim needs that application occurrence or its bindings. Identify the mechanism and operation. The account must include that operation's `ApplicationPredicate`, `ApplicationIdentityRule`, `ApplicationExtentRule`, argument and result declarations, declaration-local binding predicates, exact application occurrence, and actual declaration-local bindings.
-
-Treat the checked pattern, configuration, coordinate results, and aggregate result as application inputs or results only when the operation declares those exact meanings and the corresponding bindings obtain. Otherwise omit `PatternQualityEvaluationApplicationRef`; the dated-Work and result accounts remain complete without it.
-
-Any local evaluator system-role kind and independently obtaining System-classification judgment are optional separate claims. Route unresolved source *role* through `E.10.ROLE`.
-
-Each coordinate-result claim is one quality ascription about the exact checked pattern edition. It keeps recoverable the bearer, effective ReferenceScheme, characteristic, scale value, evaluation rule or probe, comparison or calibration frame when used, `U.ClaimScope`, intended use, qualification window, ordinary assessing action or exact declared-operation application when separately asserted, short rationale, and evidence locus.
-
-The complete same-bearer coordinate set forms the non-arithmetic `PatternQualityQBundle` payload carried by the aggregate result episteme. The evaluator system, evaluator viewpoint episteme if any, witness set, optional record, and receiving status or admission use remain separate.
-
-If a pattern lacks frame, first move, source basis, mature comparison, or naming clarity, lower the relevant coordinates in the one E.21 result.
-
-A bounded lexical, checklist, or automated smell screen may identify suspect loci and reduce search cost. Record the checked edition, covered defect family, and observed limits in `EvaluationEvidenceBasis`; the screen neither assigns a coordinate value nor establishes semantic completeness, practical use, or the aggregate result.
-
-When candidate editions are compared, keep the declared use, reader, probes, and evidence conditions common where possible and expose missing or underrepresented evidence. These conditions let another evaluator replay the comparison. They do not turn ordinal coordinates into one score or establish agreement between evaluators without a study of that agreement.
-
-An E.21 result evaluates one exact edition for one declared use. It does not validate the pattern universally. A stronger validation claim needs separately declared expert checks, observed applications or cases, or other fit-for-purpose research evidence. Missing actual-use evidence therefore caps only the coordinates whose stronger values require it.
-
-#### E.21:4.1 - Local names and kind settlement
-
-| Local name | Kind and function |
-|---|---|
-| `PatternQualityEvaluation` | Compatibility compound label for the configured evaluation package. Any use resolves to the exact characteristic space/specification, configuration, ordinary assessment or separately asserted dated Work, result episteme, witnesses/evidence-use relations, optional record, and exact declared-operation application only when the compact A.6.1 condition holds. |
-| `PatternQualityCharacteristicSpaceRef` | Reference to the exact A.19 `U.CharacteristicSpace` whose slots are the required E.21 coordinates and whose bindings use the E.21 ordinal scale. |
-| `PatternQualityEvaluationSpecRef` | Reference to this object-specific A.19.ECS evaluation-specification episteme: applicability, coordinate and scale meanings, evidence/missingness rules, calibration, result shape, local status meanings, and reopen conditions. |
-| `PatternOfConcernRef` | Authored FPF pattern edition or bounded version named by value as the checked object, with its host path or monolith section and edition, commit, hash, or other pinned version basis recoverable. `PatternOfConcern` is relation-relative: the same pattern can also be the concern in another use, review, or evaluation flow. The evaluated pattern also has its own primary `EntityOfConcern`: the subject that its Problem, Solution, or guidance is about. FPF patterns are applied to situations, claims, texts, or work objects. Say that a pattern defines, constrains, tests, or supplies a repair for a claim, relation, or boundary only where its content supplies that definition, constraint, test or repair; use `related pattern` for a looser pattern relation and `relation` only for the relation itself. |
-| `ClaimScope` | Cases in which the quality claims about the checked edition may be used. Recover the coverage required by the evaluation question, including any reader conditions, conditions of use or limits on the evidence that bound those claims. `IntendedUse` says what decision the evaluation will inform. |
-| `WorkingReaderScope` | Working-reader family, viewpoint, and first-use situation the pattern must serve. |
-| `IntendedUse` | Action that may use the result: continue drafting, admit for declared use, repair, refresh, or compare candidates. |
-| `QualificationWindow` | Edition, SoTA, related-pattern, release, time, or comparison window in which the evaluation is current. |
-| `EvaluationEvidenceBasis` | Checked evidence loci named by value for the evaluation: pattern body version, host or monolith section, README scenario, ToC row, `E.11` entry-distribution locus, including a worked comparison when corpus-facing, card or retrieval cue when claimed, the best-known-line comparison and source-role loci when SoTA is valued, source-identity/currentness traces when replayability or the qualification window needs them, mature comparator set when maturity is valued, and worked case or absence of worked case when case coverage is valued. Inclusion here is neither a witness claim nor an evidence-use relation. |
-| `QualityEvaluationQuestionFrameRef` | `E.22` frame when purpose, floor, trade-offs, absorption, or proposal expectation needs to be declared. |
-| `PatternQualityEvaluationConfiguration` | Local input tuple binding the exact checked pattern, scope, use, reader, and window, characteristic space and specification, question frame when used, and evidence basis, plus the semantic evaluation Method only when its identity or actual assessment Work is asserted. |
-| `SemanticPatternQualityEvaluationMethodRef` | Reference to the exact semantic `U.Method` when Method identity or actual assessment Work is asserted. The assessment Work enacts that Method; the E.21 specification and coordinate table supply its evaluation questions. |
-| `PatternQualityAssessmentWorkRef` | Used only when the evaluation asserts exact dated A.15.1 `U.Work`. Then the dated-Work account in E.21:4 applies. Add an application ref only when the separately admitted mechanism-operation condition is also satisfied. |
-| `PatternQualityEvaluationApplicationRef` | Reference to one exact A.6.1 application occurrence admitted under one exact operation declared by a separately admitted `U.Mechanism`, together with its actual declaration-local bindings. It is present only when the compact conditional rule in E.21:4 holds. |
-| `CoordinateValueRationales` | One result claim for every required coordinate: `Coordinate`, `Value`, `ShortRationale`. |
-| `CoordinateEvidenceRefs` | Per-coordinate text, case, relation, SoTA, mature comparator, projection, or review refs where the short rationale depends on evidence outside the pattern body row being discussed. A reference alone does not establish a coordinate value. |
-| `PrecisionRestorationProfile` | Compact quality summary of the `F.19` whole-span reading: `overallEffect`, `checkedLoci`, and `affectedCoordinates`. The optional diagnostic fields in E.21:4.3a include cold-reader recoverability. The profile summarizes their strongest quality effect and the affected existing coordinates. A finding names the restoration locus or concrete pattern contribution needed; a clean result names its checked absence scope once. |
-| `PatternQualityQBundle` | E.21-local non-arithmetic bundle-shaped ClaimGraph payload for one exact pattern edition, effective ReferenceScheme, `ClaimScope`, intended use, and qualification window. It contains the complete coordinate-result claims and rationales, `PrecisionRestorationProfile`, local `PatternQualityStatus`, stop or repair condition, reopen condition, and an optional grounded non-use boundary when a named competing use or plausible confusion makes that boundary material. The aggregate C.2.1 result episteme carries this payload; a general C.25 engineering `Q-Bundle` or another evaluation object remains separate. |
-| `DominanceSet` | Coordinates used to compare already evaluated candidate versions. It never changes the required coordinate set. |
-| `PatternQualityResultRef` | One C.2.1 result episteme whose EntityOfConcern is the exact checked pattern edition and whose ClaimGraph carries the same-bearer `PatternQualityQBundle`: declared use and window, every coordinate-result claim, `PrecisionRestorationProfile`, local status, stop or repair, reopen, and any grounded non-use boundary. Assessment work, witnesses, records, admission, and authority remain separate objects or relations. |
-| `PatternQualityWitnessRefs` | Exact pattern loci, cases, comparators, sources, traces, or projection loci cited by result claims; witness presence is neither a value nor evidence use. |
-| `PatternQualityEvidenceUseRefs` | Exact A.10 evidence-use/provenance relations supporting reliance on result claims. |
-| `PatternQualityEvaluationRecordRef` | Optional C.2.1 record episteme packaging the current configuration, work or application, result, witness or evidence, reopen refs, and any grounded non-use boundary. Its function is reference packaging; status, admission, assurance, and authority use their direct relations. |
-| `PatternQualityStatus` | Local admissible-use value asserted by the aggregate E.21 result episteme. It is not an E.19 admission or refresh decision; any F.10 status use or interpretation by a receiver is a separate relation. |
-| `StopCondition` | Why improvement may stop, continue, refresh, or hold. |
-| `ReopenCondition` | Change in evidence, use, source, or other stated premise that requires reconsidering the result. |
-| `BoundedNonUse` | Optional non-use boundary, included only when an independently grounded competing use or plausible confusion changes the result's use. |
-
-Names are local to pattern-quality evaluation unless `F.18` promotes a durable name. Each has only the direct function stated above; any later receiving use requires its own relation.
-
-#### E.21:4.2 - Evaluation configuration, application, result, and optional record
-
-```text
-PatternQualityEvaluationConfiguration:
-  PatternOfConcernRef: <exact authored FPF pattern edition or bounded version>
-  ClaimScope: <conditions under which the quality claims about this edition apply>
-  WorkingReaderScope: <reader and first-use situation>
-  IntendedUse: <what may consume the result>
-  QualificationWindow: <edition, source, neighbour, release, or comparison window>
-  PatternQualityCharacteristicSpaceRef: <exact A.19 characteristic space>
-  PatternQualityEvaluationSpecRef: <this E.21 specification edition>
-  SemanticPatternQualityEvaluationMethodRef: <exact U.Method when its identity or actual assessment Work is asserted; otherwise omitted>
-  QualityEvaluationQuestionFrameRef: <E.22 frame when used>
-  EvaluationEvidenceBasis: <checked pattern, corpus, source, comparator, case, and projection loci; missing or unchecked loci named explicitly when they affect values>
-
-When dated assessment Work is asserted:
-  AssessmentWorkRef: <PatternQualityAssessmentWorkRef: the dated assessment U.Work independently admitted under A.15.1>
-  EvaluatorSystemRefs: <the System or Systems credited with this work at the stated scale>
-  EvaluatorA13CoreBasisRefs: <for each performance attributed to a System, its work or contribution,
-    local agential kind and criterion, classification, obtaining assignment, extent and grounds;
-    a characteristic profile only when the receiving claim uses one>
-  AssessmentTemporalExtent: <exact extent of W>
-  WorkToSystemRelationBasis: <name one locally declared Work-to-System predicate and its
-    obtaining relation for AssessmentWorkRef, the exact containing U.System, system boundary,
-    and qualification window>
-  EnactedMethodRef: <the exact A.3.1 U.Method enacted by AssessmentWorkRef>
-  PreciseAssignmentAttributionRefs?: <for each exact assignment-bound attribution the claim needs,
-    identify the System, the specific dated Work or separately established constituent Work,
-    and its extent. Cite this performer's obtaining assignment, its species, participants and
-    interval covering that Work, the grounds that the Work was performed under it and its F.6 link.
-    Distinct contributors to one assessment can have different assignments.>
-  EvaluationConfigurationRef:
-When an exact declared-operation application is also asserted:
-  ApplicationAndBindingAccount: <the separately admitted mechanism, exact declared operation and application occurrence, and actual declaration-local bindings required by the compact A.6.1 rule in E.21:4>
-PatternQualityResultEpisteme:
-  EntityOfConcern: <same PatternOfConcernRef>
-  EffectiveReferenceScheme:
-  ClaimGraph:
-    PatternQualityQBundle:
-      ClaimScope:
-      WorkingReaderScope:
-      IntendedUse:
-      QualificationWindow:
-      PrecisionRestorationProfile: <E.21:4.3a compact quality summary; issue-bearing detail only when needed>
-      CoordinateValueRationales: <all required coordinates, values, short rationales>
-      CoordinateEvidenceRefs:
-      PatternQualityStatus: <local result value>
-      StopCondition: <local stop, first repair, hold, or refresh>
-      ReopenCondition: <change that requires reconsidering this result>
-      BoundedNonUse?: <only when an independently grounded competing use or plausible confusion changes the result's use>
-  AssessmentApplicationRef: <PatternQualityEvaluationApplicationRef: exact A.6.1 occurrence ref only when the declared-operation condition holds; otherwise omitted>
-  PatternQualityWitnessRefs:
-  PatternQualityEvidenceUseRefs?: <A.10 account when implicit or required to remain replayable>
-PatternQualityEvaluationRecord: <optional packaging of configuration, application or work, result, witness or evidence, reopen refs, and any grounded non-use boundary>
-```
-
-An unfinished table, prose summary, or record with missing coordinate claims remains assessment material. A complete E.21 result places every required coordinate claim in the result episteme; the objects named in E.21:4.1 retain their stated functions.
-
-#### E.21:4.3 - Ordinal scale, result row, and adjacent-value rationale
-
-| Value | Label | Meaning |
-|---:|---|---|
-| 0 | `absent` | The characteristic is not expressed for the declared scope. |
-| 1 | `namedOnly` | It is named or implied but not usable as quality evidence. |
-| 2 | `partiallyExpressedForDeclaredUse` | It is present but incomplete, fragile, or insufficient for the declared use. |
-| 3 | `sufficientlyExpressedForDeclaredUse` | It is usable for the declared scope, with limits visible. |
-| 4 | `wellExpressedForDeclaredUse` | It is clear, evidenced, and bounded for the declared scope. |
-| 5 | `exceptionallyExpressedForDeclaredUse` | It is exceptional for the declared use across reinforcing loci and cases, without hidden cost or neighbour loss. |
-
-The values express ordinal judgements about pattern content. A C.16 measurement, average, percentage, maturity-ladder step, review vote or landing status answers a different question.
-
-The result-bearing coordinate row has exactly this shape:
-
-| Coordinate | Value | ShortRationale |
-|---|---:|---|
-| `<E.21 coordinate>` | `<0..5>` | `<assigned-value basis and the applicable adjacent-value rationale below>` |
-
-For values `1..4`, explain why the lower adjacent value would understate the evidence and the higher adjacent value would overstate it. For `0`, explain why `1` would overstate the evidence and what would raise the value or reopen it. For `5`, explain why `4` would understate the evidence and what would lower the value or reopen it.
-
-A two-column coordinate-and-value table, a narrative paragraph, a table whose comment lacks adjacent-value comparison, or a result whose value depends on unchecked external loci is not an `E.21` result. Keep it as draft evaluation material until every coordinate has a `ShortRationale` row and the result names the `EvaluationEvidenceBasis` used for values that depend on source, comparator, corpus, projection, or worked-case evidence.
-
-A `ShortRationale` can be brief. It must give its evidence. When the value depends on a source-currentness row, mature comparator, README scenario, ToC row, `E.11` entry-distribution locus, including a worked comparison, card, retrieval cue, monolith section, worked slice, near-miss, or anti-case, the rationale names that locus by value or says that the locus was missing or unchecked.
-
-"By value" means a recoverable section, row, case, checklist item, relation, source row, projection row, comparator id plus selected ingredient, or specific absent locus; a category list such as "entry, first move, boundaries, SoTA, checklist, relations" is insufficient.
-
-An established absence of required content or support lowers the affected value under its declared anchor. An unperformed check or unavailable basis leaves the dependent value unestablished: name the missing judgement and retain the complete evaluation as draft material under the preceding rule. Preserve independently supported coordinate values. This evidence gap supplies neither a low property value nor an admissible-use result.
-
-For `SoTABindingAndCurrentness`, source identity and currentness support traceability only. One completed canonical `E.8:11` comparison supplies the required comparison basis; the evaluator assigns the value from that substantive comparison and its binding into the checked pattern.
-
-Clear early wording, named neighbour relations or a well-formed set of fields alone do not justify a `5`. To assign `5`, establish exceptional expression for the declared use: reinforcing loci, a worked or otherwise replayable slice where the coordinate demands one, and no hidden cost or neighbour loss. When the evaluator cannot say why `4` would understate the evidence, assign `4` or lower.
-
-When a coordinate's `5` meaning names a filled case, replayable slice, near-miss, anti-case, worked comparison, projection evidence, currentness basis, or selected-neighbour replay, absence of that evidence caps that coordinate at `4` even if the prose is otherwise strong. Do not hide the same absence only in `CaseCountercaseAndTransferCoverage`; lower every coordinate whose own `5` meaning needs that missing evidence. A `5` rationale names the reinforcing evidence loci that make `4` too weak.
-
-For `MaturePatternParityAndSelectedContentSufficiency`, the rationale names a mature-pattern comparison set and the selected mature ingredients being claimed. For non-epistemic patterns, include at least one mature non-epistemic comparator when one exists—for example, a mature pattern about Work, Method, a system-role kind, a system-role assignment, direct-relation participation, a System, control, architecture, selection, engineering action, or another primary `EntityOfConcern` that is neither an episteme nor a publication. Route an unresolved source *role* through `E.10.ROLE` rather than treating the word as one pattern family.
-
-Value `4` requires that the rationale locate the selected ingredients in the body or neighboring pattern that defines or constrains the claims; comparator IDs plus a generic "main ingredients are present" sentence are only value `3`. The comparison is not a length target and not permission to copy semio apparatus.
-
-For a `4` or `5` on `MaturePatternParityAndSelectedContentSufficiency`, include a compact maturity-discharge payload in the rationale or `CoordinateEvidenceRefs`: `comparator=<pattern id>; selectedIngredient=<ingredient name>; currentLocus=<section, row, case, checklist item, relation, or neighboring pattern governing the claim>; missingOrLowering=<absent or weak ingredient, if any>`. A category list such as "frame, first move, neighbour relations, CC, SoTA, relations" without current loci warrants only `3`, even when the listed categories are plausible mature ingredients.
-
-Use the question-to-ground and result-acceptance operation in `E.22:4.3` within this evaluation.
-
-#### E.21:4.3a - Precision-restoration profile
-
-Before assigning the coordinate table, apply the whole-span precise-language reading in `F.19` and record one `PrecisionRestorationProfile` summarizing its quality effect. F.19 governs the reading, repair and local revalidation. E.21 uses their result to judge its existing coordinates. The reading asks which governed object, claim, relation, and reader use the sentence, table, section, or repeated content family serves in the pattern of concern.
-
-Use F.19's evidence-selection and coverage conditions for recoverability. Name the kind of basis and its material reading conditions in `EvaluationEvidenceBasis`; use `checkedLoci` for the text and relations it covers. A `clean` profile retains those qualifications. If F.19 requires an actual reading that is missing, the dependent recovery claim lacks the required evidence. Apply E.21:4.3's missing-evidence rule to the affected coordinates and identify the missing judgement. Distinguish this evidence gap from a wording defect established by reading the text.
-
-Use this compact shape:
-
-```text
-PrecisionRestorationProfile:
-  overallEffect: <clean | boundedLocal | lowersCoordinates | repairBeforeUse>
-  checkedLoci: <sections, rows, cases, and relations checked>
-  affectedCoordinates: <coordinates lowered or protected>
-  repairProposal?: <actual repair or blocker and its locus>
-  kindRestorationCheck?: <when a changed FPF-governed expression can alter meaning: pre-repair and proposed post-repair object, kind, relation, current ontic slot, relation position, use relation, claim kind, admissible use, and scope; preserved | split | intentionally changed by accepted decision | blocker>
-```
-
-The diagnostic fields below are optional. Retain a field when its finding, restoration choice, or bounded evidence changes the quality result. A clean result needs no separate clean entry for each field. Fuller profiles use the same field meanings. When a receiving form needs an explicit untriggered `kindRestorationCheck` disposition, it may use `not triggered`, `ordinary prose`, or `no FPF-governed phrase changed` with the checked locus; E.21 leaves this detail optional.
-
-| Field | Diagnostic value |
-| --- | --- |
-| `wordHeadUsePrecision` | `clean`; `E.10`, `E.10.ARCH`, `F.18`, or a concrete pattern contribution needed; or lowers coordinates. |
-| `mgdaColdReaderRecoverability` | `clean`; broad replacement; hidden specialization; defining, constraining, or checking pattern content missing; or lowers coordinates. |
-| `phraseApparatus` | `clean`; bounded local apparatus repair; or lowers coordinates. |
-| `repetitionAndNegativeDistribution` | `clean`; bounded-local; or lowers coordinates. |
-| `onticAndSlotRelationClarity` | `clean`; hidden candidate ontic or slot-relation drift; or lowers coordinates. |
-| `descriptionPublicationSourceBoundary` | `clean`; description-publication-source boundary leakage; or lowers coordinates. |
-| `patternApplicationOntology` | `clean`; application relation unclear; or lowers coordinates. |
-
-The overall effect is the strongest quality effect that any layer requires: clean, bounded local repair, coordinate lowering, or repair-before-use. Classify a new symptom under the relevant diagnostic layer or restoration locus and apply its effect to existing E.21 coordinates.
-
-`F.19` settles ordinary whole-span language questions. Open `E.10`, `E.10.ARCH`, or `F.18` for an unresolved word, head, or name problem; for hidden candidate ontics and ontic-vs-description-vs-publication boundaries, use `E.24.CD`, `E.24.PUB`, or the concrete pattern content that defines or constrains the disputed object; claim, relation, evidence, Work, decision, assurance, publication, or pattern-application problems return to the pattern content that defines, constrains, or tests the disputed item. A pattern reference locates the content whose concrete contribution the evaluation uses. Exact predicates and `ClaimGraph` identity are required only when the evaluated claim or named reliance needs them.
-
-`E.21` consumes only the result: which coordinates fall, which stay protected, and what repair would make the quality claim true.
-
-The `mgdaColdReaderRecoverability` layer asks whether a reader without the `DRR`, campaign notes, or evaluator memory can recover the object, kind or ordinary status, relation or claim position, admissible use, next exact assertion when one is needed, and next concrete defining, constraining, or checking contribution. If a repair replaces a specific phrase with `object`, `item`, `value`, `relation`, `record`, `condition`, `basis`, `material`, or unqualified `specialization` and the reader cannot recover what specializes what, which relation is live, or which assertion or concrete pattern contribution is required, this layer is not clean.
-
-When the recovery check finds a hidden candidate ontic or publication-form confusion, the E.21 result records only the quality effect and affected coordinates. Candidate detection, ontic placement, slot-relation design, and publication-boundary repair remain with `E.24.CD`, `E.24.PUB`, or the concrete pattern whose content defines or constrains the affected object.
-
-The `kindRestorationCheck` is required when a changed FPF-governed expression can alter the meaning-bearing object, kind, relation, current ontic slot, relation position, use relation, claim kind, admissible use, or scope. It records those live values before and after the proposed repair, then names the concrete contribution when another pattern defines, constrains, or tests the affected kind, relation, claim, or position (`A.6.0`, `A.6.5`, `A.6.P`, `C.29`, `A.15`, `E.24.CD`, `E.24.PUB`, `E.10.ARCH`, or another relevant pattern). Every value that can drift receives an explicit `preserved`, `split`, `intentionally changed by accepted decision`, or `blocker` disposition. When no such risk is present, F.19's ordinary local revalidation is sufficient and the profile omits this field.
-
-The underlying slot, ontic, publication-form, and mathematical-lens rules remain with their subject patterns. A lexical replacement is not a repair when it only removes a trigger word, substitutes one umbrella for another, narrows a graph or method into a work sequence, widens a work occurrence into a method, turns a publication form or evidence source into the object itself, or otherwise changes kind, current ontic slot, relation position, use relation, or claim kind without an accepted decision.
-
-If the kind, current ontic slot, relation position, use relation, or claim kind cannot be recovered, the profile is at least `lowersCoordinates`; if the proposed repair would change one of them and no accepted DRR or concrete defining, constraining, or checking pattern content justifies that change, the result is `repairBeforeUse` or `holdForArchitectureDecision`.
-
-When the profile is not clean, lower every affected coordinate named by the profile. Do not confine a precision-restoration issue to `EntityOfConcernPrimacyAndSemioBiasResistance`, and do not raise the result through related-pattern-boundary praise, projection evidence, or "correct but true" guards when those materials compete with the pattern's own `EntityOfConcern`, first useful move, practitioner action, practical delta, or next useful action.
-
-#### E.21:4.4 - RequiredPatternQualityCoordinates
-
-For every conforming E.21 result, an evaluator applies the evaluation specification to every coordinate, and the result episteme states every coordinate value and rationale.
-
-| Coordinate | What it evaluates |
-|---|---|
-| `WorkingSituationAndUseBoundaryRecognizability` | Whether the reader recognises the situation, intended use, practical gain or harm, first move, and action boundary early, plus any grounded non-use distinction that a plausible intended reader needs here. |
-| `EntityOfConcernAndClaimScopeStability` | Whether the primary `EntityOfConcern` and quality-claim scope stay stable across title, Problem frame, Solution, cases, checklist, relations, and status. |
-| `PatternApplicationGuidance` | Whether the Solution gives usable pattern-application guidance after the first move is recovered. |
-| `ClosureAndBoundedNonUseRecoverability` | Whether stop, repair, return, and reopen conditions are recoverable, together with any concrete defining, constraining, testing, or restoration contribution assigned to another pattern and any locally grounded non-use boundary. |
-| `SemanticKindAndNameRecoverability` | Whether names, kinds, relations, qualifiers, and claim boundaries recover the same FPF interpretation. |
-| `NeighborAuthorityAndBoundedUseFit` | Whether evidence, assurance, measurement, naming, work, gate, decision, publication, release, and project claims use the pattern content that defines or constrains each claim, relation, or boundary. Each outside claim names the concrete contribution used from that pattern and stays within the declared receiving use. |
-| `EntityOfConcernPrimacyAndSemioBiasResistance` | Whether the pattern leads with its own `EntityOfConcern`, first useful move, practitioner action, and practical delta instead of letting auxiliary description, source, evaluation, projection, or reference apparatus take over. The `PrecisionRestorationProfile` supplies the collapsed diagnosis across its diagnostic layers. Lower the value when that apparatus competes with the pattern's positive subject and action guidance; semio-bias is the special case in which publication or representation material displaces them. |
-| `PracticalUseDeltaAndHarmPrevention` | Whether the pattern changes a real reader use, prevents a named misuse, reduces a named cost, or preserves a named boundary. |
-| `UseAffordabilityAndApparatusProportionality` | Whether ordinary first use stays affordable and heavier apparatus appears only when it buys admissible use. |
-| `RepairLocalityAndChangeImpactPredictability` | Whether repairs have the smallest locus and predictable downstream impact. |
-| `ProxyForValueSubstitutionResistance` | Whether the assessment question and coordinate-result rationale state what became worse when visible quality coordinates improved, and keep any use of a visible quality value, metric, review result, or release cue as practical value under an exact `E.13` application/result. |
-| `ClaimJustificationTraceabilityCurrentnessAndReplayability` | Whether the claim is replayable from pinned text, scope, evidence, currentness basis, limitations, status, and stop reason. |
-| `CaseCountercaseAndTransferCoverage` | Whether the explicit correspondences between the common account and its positive cases, contrasts, limits and transfer cases make the material variation of the claimed use recoverable. Needed diversity follows the subject and scope rather than a fixed count. |
-| `MaturePatternParityAndSelectedContentSufficiency` | Whether selected mature-pattern ingredients are present in the body or related patterns for this `EntityOfConcern` and use. |
-| `SoTABindingAndCurrentness` | Whether the pattern's positive SoTA claim satisfies the canonical definition and comparison contract in `E.8:11` and binds that selected answer into exact pattern loci. Source identity/currentness, officiality, prevalence, and praise are supporting context and cannot raise this coordinate; an official source can win on the merits of its answer. |
-| `FormalClaimAdmissibilityAndLensFit` | Whether measurement, scale, comparison, formal model, simulation, causal, mathematical, QL, or learned-lens claims are admissible for their stated use, connected to the pattern content that defines, constrains, or tests their admissibility at the precision the claim needs, or correctly absent. |
-| `FalsifiabilityAndLoweringCondition` | Whether coordinate values, status, and stop claims say what would raise, lower, or reopen the evaluation. |
-| `CorpusEntryProjectionAndEcologyFit` | Whether README scenarios, ToC query cues, Architectural Reference cues, `E.11` entry-distribution loci, including worked comparisons, cards, summaries, retrieval snippets, durable names, relations, and corpus ecology preserve the scoped quality result without becoming authority-bearing publication faces, stale echoes, or pattern content. Corpus-entry and projection evidence belongs in the `E.21` result, `E.19` run record, README, ToC, `E.11`, retrieval or card publication locus, or other quality evaluation locus unless the pattern of concern's own `EntityOfConcern` and user-facing action are that projection or evaluation work. |
-| `EvolutionFrontAndRefreshDiscipline` | Whether variants, fronts, archives, refresh windows, and smallest-reopen rules preserve open-ended evolution without endless polishing. |
-
-Constraint, harm, safety, security, compliance, deontic, self-application, recursion, and high-assurance questions do not add a second coordinate family. Evaluate them through the applicable coordinate for that content: related-pattern authority, traceability, formal-claim admissibility, falsifiability, affordability, corpus ecology, evolution, or refresh.
-
-**Coupled-flow unity and separation for pattern quality.** Use this account when the declared quality use needs the relation between development, use, evaluation, and repair flows. Dated E.21 assessment work evaluates one exact `PatternOfConcernRef` inside a development, refresh, or admission flow. Another flow may make the same pattern a pattern of concern for a different use relation, for example a practitioner selecting and using it, a reviewer applying it to another text, or subsequent assessment work reopening it.
-
-One `TransformationFlowStructure` may join pattern development, pattern use, use-found evaluation, and repair or refresh flows through transfer, feedback, return, edition-change, or projection relations only when every included valuation or internal portion resolves to that same TFS and structural boundary. Independently identified TFS values and relations across their boundaries use `E.18.NET`.
-
-Keep three positions distinct in each sentence: the pattern as concern of the current flow, the intended reader addressed by the pattern, and the pattern's own primary `EntityOfConcern` inside its Problem, Solution, or guidance.
-
-E.21 and E.19 are specifications; dated assessment and review work are the checking operations; handoffs, ledgers, README, ToC, `E.11`, retrieval outputs, and landing evidence are distinct records, publications, or evidence loci in the development/evaluation flow. Those objects may support edits to the pattern, but they are not automatically user-facing content for the reader addressed by it.
-
-`DesignRunTag` stays on the subject-context, claim, work, trace, publication-form relation, or source relation inside the transformation-flow structure; recover currentness, obsolescence, development, and use from their own relations. In pattern development, use quality-loop evidence to guide separately performed repairs and keep that evidence in the evaluation record.
-
-#### E.21:4.4a - Frequent value-3, value-4, and value-5 calibration points
-
-These rows calibrate common disagreements. They do not replace the coordinate definitions above.
-
-| Coordinate family | 3 is typical when | 4 is typical when | 5 is typical when |
-|---|---|---|---|
-| `WorkingSituationAndUseBoundaryRecognizability` | The situation is recoverable but late, abstract, or missing its practical gain, harm, first move, or action boundary. | The situation, intended use, first move, practical consequence, and stop or return are early and clear; any non-use distinction has a locally grounded plausible reading. | A worked or replayable first use shows how the available cues lead to an admissible entry or justified stop, including a grounded alternative when it changes the choice. To report observed independent recognition, establish which choice this reader made before receiving any cue that supplied it. |
-| `EntityOfConcernAndClaimScopeStability` | The primary object is named but related record, evidence, lens, project or example-domain claims keep pulling the scope. | The primary `EntityOfConcern` and claim scope stay stable, with bounded related-pattern material. A Method, its depicted performance and the material used in that performance remain distinguishable where their confusion would change the explanation; the cases connect back to the governing subject and its grounds. | Reinforcing connections across title, recognition text, Solution, worked or replayable cases, checklist, relations and grounded boundaries make the same scope particularly easy to recover through difficult contrasts or combinations of Methods. |
-| `PatternApplicationGuidance` | The reader can complete the declared use, although some guidance for the continuation is hard to recover. | The reader can carry out the required choices from the available starting material and obtain the result in the pattern's own subject terms. If they must design a whole, they can choose and connect the contributions its intended use requires. | A worked application or equivalent replayable evidence makes a difficult part of the declared use particularly easy to carry out. If the reader must design the arrangement, it shows how to make a consequential choice. If the arrangement is given, it can show how to apply it under the relevant conditions. |
-| `ClosureAndBoundedNonUseRecoverability` | Stop, repair, return, or related-pattern contribution is present but does not yet select the next action. | Stop, repair, return, reopen, and concrete defining, constraining, testing, or restoration contributions are recoverable for the declared use; any non-use boundary has an independent local ground. | A worked stop, overturn, return, or grounded non-use case shows how closure changes status or the next applicable pattern relation. |
-| `NeighborAuthorityAndBoundedUseFit` | Related patterns are named but their contribution remains generic, future-pattern-like, ambiguous, hidden behind an unresolved *role* nickname, or too early in the Solution; or a separately asserted authority relation lacks its own basis. | Related patterns are named by value with limited declarative relations and the concrete definition, constraint, test, or repair contribution used here; use of each contribution stays within its stated scope, and related-pattern content does not replace the pattern's own content. | Those contributions and their limits remain replayable across cases, relations, and grounded boundary cases, with pattern application and any independently asserted authority relation explicit. |
-| `EntityOfConcernPrimacyAndSemioBiasResistance` | The pattern is about its object but one or more precision-restoration layers lead or leak into it as development, review, or evaluation apparatus. | The pattern leads with its own object and application guidance; auxiliary material is compact, declarative, and late; role-word, slot, publication-form, source, locus, flow, and status expressions are used only when they add a real kind, relation, evidence value, or user-facing action; quality or projection evidence about the pattern stays outside the pattern. | The primary object and application guidance are first recoverable across recognition text, Solution, cases, and checks even when auxiliary material is present, and any precision-restoration, quality, or projection material is in its proper evaluation, projection, or publication locus rather than in the pattern. |
-| `PracticalUseDeltaAndHarmPrevention` | The practical gain or prevented harm is named but not demonstrated. | The pattern changes a recoverable use through a named practical gain or prevention of plausible harm or misuse for the declared use. | A worked or near-miss case traces the gain from using the pattern and the cost of missing it. For harm prevention, show how the changed decision can avert the harm. A claim about a reduction observed in practice needs evidence of that effect under the stated conditions. |
-| `UseAffordabilityAndApparatusProportionality` | The first move exists but apparatus is heavy for ordinary readers. | Ordinary first use is affordable and heavier apparatus opens only when useful. | A minimal first-use example shows the thin ordinary use works before heavy apparatus. |
-| `RepairLocalityAndChangeImpactPredictability` | Repair conditions or related-pattern relations are named but downstream impact is not shown. | Repairs have local loci and predictable impact for declared use. | A worked repair or downstream-impact slice shows the smallest locus and changed related-pattern relation. |
-| `ProxyForValueSubstitutionResistance` | Proxy risks are named but "what got worse" is not applied. | The pattern blocks visible proxy substitutions and asks what worsened. | A proxy-failure case shows a visible improvement damaging intended value, and the pattern prevents that proxy substitution. |
-| `ClaimJustificationTraceabilityCurrentnessAndReplayability` | Fields or sources exist but replayability and currentness basis are incomplete. | The claim can be replayed from pinned text, evidence, currentness basis, status, and stop reason. | A filled evidence and currentness slice shows how the claim is replayed and when it reopens. |
-| `CaseCountercaseAndTransferCoverage` | Case names or worked instances leave an important correspondence, contrast or variation of the declared use unexplained. | The common account and its worked correspondences explain what carries across the variation the promised use allows. One derivation in a case can cover a whole range. Different situations are needed where the reader would otherwise have to invent the correspondence or grounds. | Beyond that sufficient coverage, a discriminating comparison resolves a difficult confusion or makes the same breadth easier to reconstruct and apply. For observed transfer, identify the new task, the reader's own choices and the help available. |
-| `MaturePatternParityAndSelectedContentSufficiency` | Mature comparators are named or implied, but selected mature ingredients are not discharged by value. | Mature comparators are named and selected ingredients are discharged by value in the body or related patterns named by value. | Mature parity is shown across reinforcing body sections, related patterns, omissions, cases, and lowering conditions without copying irrelevant apparatus. |
-| `SoTABindingAndCurrentness` | A source set or currentness account is relevant, but the positive claim does not yet satisfy the `E.8:11` comparison; identity/currentness alone remains below the ordinary floor. | One complete `E.8:11` comparison is present by value, its selected line defeats or bounds a serious alternative at comparable effort, and the decision changes exact governed pattern loci. | A replayable comparison across reinforcing loci shows why `4` understates the binding; a longer, newer, more official, or more popular bibliography supplies no increase. |
-| `FormalClaimAdmissibilityAndLensFit` | Formal, scale, lens, or measurement terms are bounded but not exercised. | Formal, lens, and measurement claims are admissible for their stated use, bounded, and connected to the concrete pattern content that defines, constrains, or tests their admissibility when the evaluated pattern makes such claims. Exact predicates are required only when the claim or named reliance needs them. | A worked formal, lens, or scale comparison shows what is preserved, lost, admissible, and not proved. |
-| `FalsifiabilityAndLoweringCondition` | A closure or limitation is stated, but lowering and reopen triggers for the main claims are mostly implicit. | The pattern states lowering and reopen triggers for its main claims; named fields alone do not reach `4` unless they say what evidence change lowers, overturns, rejects, or reopens the claim. | Worked lowering or overturn cases show how values, status, or use change. |
-| `CorpusEntryProjectionAndEcologyFit` | Host text is coherent, but README, ToC, `E.11`, card, retrieval, monolith, or projection evidence is absent for a corpus-facing claim, or that evidence is placed anywhere in the pattern as method, note, appendix, relation, rationale, or quality-status content about the pattern. | Corpus-facing entry or projection loci are named and aligned enough for the declared use, and their evidence stays in the evaluation, result, or projection locus rather than entering the pattern. | Retrieval, stale-projection, cold-reader, or projection-update evidence shows corpus ecology stays aligned after change without leaking into the pattern. |
-| `EvolutionFrontAndRefreshDiscipline` | Reopen is delegated to related patterns or implied by source-return. | The smallest reopen locus, source or currentness trigger, or variant or front condition is explicit. | Variant, front, archive, or ongoing refresh discipline is replayable for the declared use. |
-
-For `EntityOfConcernPrimacyAndSemioBiasResistance`, do not compensate a bad `PrecisionRestorationProfile` with `NeighborAuthorityAndBoundedUseFit` or `CorpusEntryProjectionAndEcologyFit`. Ask which governed object, claim, relation, and reader use the sentence serves. Material about developing, reviewing, projecting, landing, evaluating, or proving this pattern's quality belongs in the evaluation, projection, release, or publication locus that carries that work. Related-pattern statements can be true and still damage the pattern when they precede its own `EntityOfConcern` and application guidance.
-
-If the opening Problem frame or Solution starts with precision-restoration material before the subject and move, this coordinate is at most `2`; if the reader must traverse that material across sections to find the action, it is at most `3`.
-
-Put compact concrete contributions in `Relations` or a late boundary row. Add local guard prose only when it passes F.19:4's full independent-ground, plausible-reader, contribution, and smallest-clear-correction test and the subject pattern does not already settle the needed distinction. Also lower `PatternApplicationGuidance`, `WorkingSituationAndUseBoundaryRecognizability`, `PracticalUseDeltaAndHarmPrevention`, and `UseAffordabilityAndApparatusProportionality` when the profile shows that auxiliary material displaces first use.
-
-If the declared use is `Stable`, landing-input, release-input, external-review-ready, or another corpus-facing use, assessment work must inspect the applicable corpus-entry and projection evidence and the result's `EvaluationEvidenceBasis` must name it. A host-only assessment can produce values about the pattern body, but it cannot silently turn missing README, ToC, `E.11`, card, retrieval, monolith, or projection evidence into a high `CorpusEntryProjectionAndEcologyFit` value.
-
-#### E.21:4.5 - Status and stop condition
-
-| Status | Meaning |
-|---|---|
-| `admissibleForDeclaredUse` | Every coordinate meets the declared floor for the scoped use, and the result states the usable next action, stop or repair, and reopen condition. |
-| `repairBeforeUse` | One or more coordinate floors fail for the declared use. |
-| `holdForArchitectureDecision` | Repair requires a decision about `EntityOfConcern`, the scope of contributing pattern content, split, merge, or placement. |
-| `refreshNeeded` | A SoTA, neighbour, terminology, retrieval, telemetry, use-scope, or corpus change invalidates a previous evaluation. |
-
-Default floor is `4 wellExpressedForDeclaredUse` on every coordinate for ordinary practitioner use, authoring-input use, landing-input use, `Stable`, external-review-ready, release-input, canonization-input, stop-improving claims, and ordinary improvement-loop use.
-
-Every result presented as an E.21 result contains every coordinate and its rationale, including a diagnostic or exploratory E.21 result. A bounded diagnostic may borrow selected E.21 questions; it reports only their findings and makes neither an E.21-result nor an admissible-use claim.
-
-If the request asks for corpus-facing, landing-input, `Stable`, release, or external-review use, the evaluator measures that required use and returns `repairBeforeUse`, `holdForArchitectureDecision`, or `refreshNeeded` when the floor is missed.
-
-An all-`5` result is a local exceptional result under the declared scope and qualification window. Development may continue. `E.23` can reopen improvement when use, source, comparison set, front, affordability, or payoff changes.
-
-##### E.21:4.5.1 - Consume Pattern-Edition Use-Value Evidence Noncompensatorily
-
-When an `E.19:4.3.3` replay is current, use the applicable stable-candidate replay as evidence for the E.21 assessment. During assessment, keep materially affected predecessor and candidate-only uses distinguishable whenever their action, result, boundary, necessity, or consequence can differ; do not copy clean per-use dispositions into the E.21 result.
-
-The declared assessment returns one supported result for each required coordinate. When the commission requires two independent judgements or a fresh assessment, obtain them and resolve any disagreement as the applicable terms prescribe. Preserve unresolved disagreement if those terms leave it open. The result names the replay loci in `EvaluationEvidenceBasis` and carries only distinctions, failures, or improvements that change a coordinate rationale or `PatternQualityStatus`; it does not replace the coordinate set with one use-value score, average replay results, or infer a coordinate value from an E.19 outcome.
-
-Apply these consequences:
-
-| Use-review condition | Mandatory E.21 consequence |
-| --- | --- |
-| A required prior-edition use probe is `regressed` | Set status to `repairBeforeUse`. Every affected coordinate is at most `2 partiallyExpressedForDeclaredUse`. Include at least `PatternApplicationGuidance` and `PracticalUseDeltaAndHarmPrevention` when action or result was lost; also include each of `ClosureAndBoundedNonUseRecoverability`, `NeighborAuthorityAndBoundedUseFit`, `UseAffordabilityAndApparatusProportionality`, and `ClaimJustificationTraceabilityCurrentnessAndReplayability` when that coordinate's claim depended on the use. |
-| A completed required new intended-use check establishes **insufficient support for the candidate-only use** | Set status to `repairBeforeUse`. Every affected coordinate is at most `2`. Include at least `PatternApplicationGuidance` and `PracticalUseDeltaAndHarmPrevention`. Additionally cap each of `EntityOfConcernPrimacyAndSemioBiasResistance`, `ClosureAndBoundedNonUseRecoverability`, `NeighborAuthorityAndBoundedUseFit`, `UseAffordabilityAndApparatusProportionality`, `CaseCountercaseAndTransferCoverage`, and `ClaimJustificationTraceabilityCurrentnessAndReplayability` only when the established insufficiency affects that coordinate's claim. |
-| A required new intended-use check is **unperformed or its basis is unavailable** | Leave the dependent values unestablished and the complete evaluation in draft form under §4.3. Name the missing check and withhold the admissible-use conclusion; preserve supported values elsewhere. A missing check does not establish that the candidate cannot perform the use. |
-| An optional new intended-use check is **absent or insufficient for the candidate-only use** | Do not create a status blocker merely from absent optional breadth. The missing case cannot support a breadth, transfer, or value-`5` claim. Reflect the absence in `CaseCountercaseAndTransferCoverage` and every coordinate whose declared scope includes that use. |
-| A new intended-use check is **adequate for the candidate-only use** | No blocker follows from that check. Its evidence may support affected existing coordinates but establishes neither their values nor status by itself. |
-| The pattern's subject, problem, action, and result are not stated in usable positive terms: its own `EntityOfConcern`, first useful move, practitioner action, practical delta, or next useful action cannot be recovered | Set status to `repairBeforeUse`. `PatternApplicationGuidance`, `EntityOfConcernPrimacyAndSemioBiasResistance`, `PracticalUseDeltaAndHarmPrevention`, and `UseAffordabilityAndApparatusProportionality` are each at most `2`. |
-| A required enumeration has an unresolved hidden kind, alien member, hidden proposition, false closure claim, or series whose form contributes nothing to the receiving use | Set status to `repairBeforeUse`. `SemanticKindAndNameRecoverability` is at most `2`; each of `EntityOfConcernAndClaimScopeStability`, `NeighborAuthorityAndBoundedUseFit`, `FormalClaimAdmissibilityAndLensFit`, and `PatternApplicationGuidance` is also at most `2` when the unresolved or needless series affects that coordinate's claim. |
-| A required prior-edition use is discoverably `transferred` | No regression blocker follows. The handoff evidence may support `NeighborAuthorityAndBoundedUseFit`, `PatternApplicationGuidance`, and `ClosureAndBoundedNonUseRecoverability` but establishes none of their values by itself. |
-| A harmful or false prior-edition use is `intentionally retired` with a positive corrected action or boundary | No regression blocker follows. Evaluate the corrected use and harm prevention on their own evidence. |
-| The material-change trigger is false | Apply no new use-review cap. The ordinary complete coordinate, rationale, and result requirements apply whenever an E.21 result claim is requested. |
-
-The cap is `2`, not `3`, because `3 sufficientlyExpressedForDeclaredUse` already means usable for the declared scope while the required action or semantic member here is unusable.
-
-Unrelated strengths, source count, formal cleanliness, or corpus projection cannot compensate for the failed required use. Conversely, `preserved`, `improved`, `transferred`, `intentionally retired`, or adequate candidate-only evidence can support only the existing coordinates whose claims it tests; it cannot raise unrelated coordinates or determine status by label.
-
-#### E.21:4.6 - Compact result form
-
-An `E.21` result uses this result-bearing form:
-
-```text
-E.21 result:
-  Pattern of concern: <PatternOfConcernRef>
-  Declared scope, use, reader, and window: <ClaimScope, IntendedUse, WorkingReaderScope, QualificationWindow>
-  Evidence basis checked: <EvaluationEvidenceBasis>
-  Status: <PatternQualityStatus>
-```
-
-Include one `PrecisionRestorationProfile` under E.21:4.3a: `overallEffect`, `checkedLoci`, and `affectedCoordinates`, plus issue-bearing detail only when it changes the quality result.
-
-**Coordinate values.**
-
-| Coordinate | Value | ShortRationale |
-|---|---:|---|
-| `<all RequiredPatternQualityCoordinates rows>` | `<0..5>` | `<assigned-value basis and the value-appropriate adjacent comparison in E.21:4.3>` |
-
-When `SoTABindingAndCurrentness` is `4` or `5`, the result also includes one completed instance of the canonical `E.8:11` comparison contract in the rationale or immediately after the coordinate table. Record that comparison using the E.8:11 fields below:
-
-```text
-E.8:11 SoTA comparison:
-  practiceQuestion: <exact practice question>
-  bestKnownLine: <selected best-known current answer>
-  seriousAlternativeOrDefault: <rival or default compared>
-  defectOvercome: <action-changing defect or trade-off>
-  patternMutation: <exact Solution, boundary, case, check, relation, evidence, stop, or reopen locus>
-  sourceRolesAndLimits: <best-known candidate, rival, failure evidence, explicit comparator, and what each does not establish>
-  reopenCondition: <smallest evidence, rival, failure, or use change that reopens the judgement>
-```
-
-Source identity, publication status, currentness, and maintenance evidence may support `ClaimJustificationTraceabilityCurrentnessAndReplayability` and the qualification window. They cannot fill `bestKnownLine`, raise this coordinate, or replace the comparison payload.
-
-
-```text
-First repair or stop: <repair | hold | local stop>
-Reopen if: <ReopenCondition: smallest changed locus or condition>
-BoundedNonUse?: <only an independently grounded boundary that changes the result's use>
-```
-
-The header, compact `PrecisionRestorationProfile`, complete coordinate table with `ShortRationale`, required evidence basis, and stop and reopen conditions constitute the E.21 result. Incomplete material supports further assessment. The result asserts local `PatternQualityStatus`.
-
-Separate E.19 review work and result, plus the authority-bearing release or admission work or decision named by value, govern gate-specific carry-through, projection, monolith, packaging, authority, and receiving-use boundaries.
-
-#### E.21:4.7 - Finding and proposal rows
-
-```text
-E.21 finding:
-  Pattern of concern: <PatternOfConcernRef>
-  Coordinate or status affected: <all coordinates affected by this repair, and status or stop when affected>
-  Pattern locus: <section, row, example, relation, source row, projection>
-  Value or status effect: <value, status, floor, or stop impact>
-  Correction direction: <what should change>
-  Closure test: <what changed pattern text would show>
-```
-
-When `E.22`, `E.23`, returned-finding absorption, or `exceptionalImprovementEvaluation` asks for improvements, cover every below-floor coordinate with a finding and add proposal rows only for substantive non-dominated improvement opportunities inside the declared scope.
-
-Record one finding for one independently repairable defect; its `Coordinate or status affected` field names all affected coordinates, while each coordinate keeps its own value and rationale. A receiving E.22 typed proposal retains its one-coordinate interface; coordinate-specific proposals may share one correction description and closure test.
-
-Do not treat every value below `5` as a defect. For above-floor coordinates, the evaluator searches by value when exceptional improvement is requested, but the proposal must name a content improvement such as stronger positive action guidance, a worked slice, case or countercase, source-currentness carry-through, mature-content discharge, relation cleanup, deletion of displaced apparatus, split of overloaded content, or another content gain.
-
-When ending improvement at the current values, give one aggregate no-proposal or stop disposition showing why further substantive change is dominated, unavailable, or outside scope. Cite the checked loci and relevant coordinate rationales; keep independently different reasons recoverable within that disposition.
-
-### E.21:5 - Archetypal Grounding - worked slices
-
-#### E.21:5.0 - Complete compact evaluation
-
-**Exact example edition `EX.1@source-pin-1`.** The quotation gives the entire edition evaluated here. Campaign notes and unstated appendices are outside it.
-
-> **EX.1 - Pin a reused rule to its source edition.**
->
-> Use this when a team relies on a rule from a source that can change.
->
-> First move: beside the decision, record the source title, exact edition or date, the exact rule used, and what that rule changes in the decision.
->
-> If the edition or rule cannot be recovered, stop that reuse and retrieve it.
->
-> Not this pattern when the source is background reading and no claim or decision relies on it.
->
-> The pin lets a reader recover which source rule changed the decision.
->
-> Example: a team records `Cooling Guide, edition 3, rule 7` beside the chosen inspection interval and notes that rule 7 sets the maximum interval; a mention of the guide in a reading list is outside this use.
->
-> Reopen the decision whenever the source publishes any new edition.
-
-
-The final sentence is deliberately defective: an unrelated editorial revision would trigger the same reopen as a change to rule 7. The evaluation below uses that text with the defect in place.
-
-**Configuration and evidence basis.**
-
-- `PatternOfConcernRef`: the complete quoted `EX.1@source-pin-1` edition.
-- `ClaimScope`: first use of the quoted instruction to pin a source rule to one decision and determine whether a new edition requires reopening it. The instructor sets a floor of `3 sufficientlyExpressedForDeclaredUse` for judging that use in this exercise.
-- `WorkingReaderScope`: the evaluator has E.21 and the quoted text. The person using EX.1 has the inspection decision and the cited edition of the rule.
-- `IntendedUse`: decide whether a person relying on rule 7 could follow EX.1 through a change of edition. The instructor gives the quotation with its defect intact so a new evaluator can learn how to locate and justify a repair.
-- `QualificationWindow`: until the quoted edition, E.21 scale, or named comparison evidence changes.
-- `EvaluationEvidenceBasis`: all seven sentences of the quoted edition; its filled `Cooling Guide` case; its background-reading non-use boundary; the absent material-change test in the last sentence; E.2.DA's pinned source-use discipline and G.11's bounded currentness contribution as mature comparators; no README, ToC, retrieval, external SoTA, observed-use, or corpus-projection evidence.
-- Ordinary path only: the evaluator reads and judges the text; this diagnostic use needs no additional reliance-bearing identity or receiving decision.
-
-```text
-PrecisionRestorationProfile:
-  overallEffect: clean
-  checkedLoci: all seven quoted sentences, the filled case, the grounded background-reading boundary, the pin's traceability use, and the last-sentence reopen rule
-  affectedCoordinates: none — the overbroad refresh rule is evaluated in the coordinate table and finding, not through a precision-restoration layer
-```
-
-| Coordinate | Value | ShortRationale |
-|---|---:|---|
-| `WorkingSituationAndUseBoundaryRecognizability` | `3` | The edition states the rule-reuse situation, first move, stop, and grounded background-reading boundary, so `2` understates recognition; `4` would require the missed harm and practical payoff to be early and explicit rather than inferred from the later case. |
-| `EntityOfConcernAndClaimScopeStability` | `4` | Every sentence stays on a source rule reused by one decision, so `3` understates stability; `5` would overstate one simple case that does not exercise a changed or competing source. |
-| `PatternApplicationGuidance` | `2` | The reader can pin the edition and recover rule 7, so `1` would miss a usable operation. When an editorial update leaves rule 7 untouched, the final instruction still reopens the schedule. Following it cannot yield the required choice in that case, which rules out `3`. |
-| `ClosureAndBoundedNonUseRecoverability` | `3` | Stop, return, the grounded background-reading boundary, and reopen are explicit, so `2` is too low; `4` would hide that the reopen condition is materially overbroad. |
-| `SemanticKindAndNameRecoverability` | `4` | Source, edition, rule, decision, and pin remain distinct, so `3` understates the text; `5` lacks a hard ambiguity countercase. |
-| `NeighborAuthorityAndBoundedUseFit` | `4` | The pin supplies a recoverable source return for the relying decision; the text asks the reader to record reliance and keeps the decision itself separate, so `3` understates the boundary; `5` lacks a replay of these boundaries when the relied-on edition or rule changes. |
-| `EntityOfConcernPrimacyAndSemioBiasResistance` | `4` | The pattern opens with the working rule-reuse problem and action, not source apparatus, so `3` is too low; `5` would overstate primacy shown in one simple case without a competing source or publication claim. |
-| `PracticalUseDeltaAndHarmPrevention` | `4` | The case shows how a decision stays traceable to rule 7 and the stop prevents unsupported reuse, so `3` understates the gain; `5` lacks a worked change showing how recovering the used rule changes the relying decision. |
-| `UseAffordabilityAndApparatusProportionality` | `4` | First use asks for four nearby facts and opens no optional apparatus, so `3` understates affordability; `5` would overstate affordability demonstrated only for an already available citation, without exercising recovery of a missing edition or detection of a material change. |
-| `RepairLocalityAndChangeImpactPredictability` | `4` | The last sentence gives a clear repair location and a single relying decision, enough to predict the effect. The quoted edition has yet to show how the repaired instruction handles an editorial change that leaves the interval valid and a change to rule 7 that makes the chosen interval invalid. Such a comparison could justify `5` for this dependency. |
-| `ProxyForValueSubstitutionResistance` | `3` | The source pin has a stated traceability use, so `2` understates proxy resistance; `4` would require a near-miss where a visible pin is wrongly treated as approval. |
-| `ClaimJustificationTraceabilityCurrentnessAndReplayability` | `4` | Title, edition, rule, effect, decision, and stop are recoverable, so `3` understates replayability; `5` lacks a worked replay across two source editions. |
-| `CaseCountercaseAndTransferCoverage` | `3` | The schedule and background-reading contrast make a genuine boundary of source reuse recoverable, so `2` would miss what the cases explain. For `4` they would also need to distinguish between changes that affect the pinned decision and those that leave it justified. The examples do not supply that correspondence. |
-| `MaturePatternParityAndSelectedContentSufficiency` | `3` | `comparator=E.2.DA and G.11; selectedIngredient=pinned source use plus bounded currentness; currentLocus=sentences 2-3 and 7; missingOrLowering=sentence 7 lacks a material-change test`; this makes `2` too low, while the missing selected ingredient prevents `4`. |
-| `SoTABindingAndCurrentness` | `3` | The edition makes no positive SoTA claim and supplies no `E.8:11` comparison, so its source pin and currentness rule cannot raise this coordinate; `2` would understate the explicit source-use scope, while `4` requires one complete comparison result that this diagnostic example expressly lacks. |
-| `FormalClaimAdmissibilityAndLensFit` | `4` | The edition makes no measurement, scalar, causal, or formal-model claim and assigns the pin only its traceability use, so `3` understates the fit; `5` lacks a formal near-miss. |
-| `FalsifiabilityAndLoweringCondition` | `3` | Edition publication is an observable reopen trigger, so `2` is too low; `4` would overstate a trigger that does not distinguish material from irrelevant change. |
-| `CorpusEntryProjectionAndEcologyFit` | `4` | The whole quoted edition is the entry for this diagnostic rehearsal, and the evaluation keeps its source and neighboring-pattern grounds outside the checked text. These inspected conditions support a clear bounded fit, so `3` understates it. Only this supplied expression is examined; no reinforcing in-scope projection or changed-edition case supports `5`. A later corpus-facing use needs its own evidence. |
-| `EvolutionFrontAndRefreshDiscipline` | `2` | The edition states a refresh trigger, so `1` understates it; any new edition triggers refresh without testing whether the used rule changed, so `3` would overstate usable evolution discipline. |
-
-The profile, complete table, status, stop and reopen condition, together with the quotation’s background-reading boundary, constitute the non-arithmetic `PatternQualityQBundle`. The same final sentence compromises two distinct uses: making the correct decision on a changed edition and maintaining an appropriate refresh rule. Both judgements fall below the rehearsal floor for identifiable reasons.
-
-```text
-E.21 result:
-  Pattern of concern: EX.1@source-pin-1, exactly as quoted
-  Declared scope, use, reader, and window: follow a pinned rule into the decision about reopening one inspection schedule. A new evaluator judges that use from the quoted edition at the rehearsal floor of 3. Reassess if the edition, scale or evidence changes.
-  Evidence basis checked: seven quoted sentences, filled case, background-reading near-miss, absent material-change test, E.2.DA and G.11 comparators, and the explicitly absent corpus, observed-use, and external-source evidence
-  Status: repairBeforeUse
-
-First repair for operational use: narrow the final sentence to a change in the used rule, its applicability or a stated limitation that could affect the relying decision.
-Receiving use: the instructor can use the original quotation and this finding for the diagnostic exercise. Repair the quoted instruction before relying on it for a schedule. Admission or publication of an edition calls for its own decision.
-Reopen if: EX.1's exact text, E.21's scale, the stated floor, or any named evidence locus changes.
-BoundedNonUse: EX.1's evaluated use excludes background reading on which no claim or decision relies.
-```
-
-```text
-E.21 finding:
-  Pattern of concern: EX.1@source-pin-1
-  Coordinate or status affected: PatternApplicationGuidance and EvolutionFrontAndRefreshDiscipline, repairBeforeUse for the operational instruction
-  Pattern locus: final sentence
-  Value or status effect: both coordinates are 2 at a declared floor of 3
-  Correction direction: check whether a change in the used rule, its applicability or its stated limits can affect the chosen inspection interval
-  Closure test: an editorial amendment or a change confined to a different class of equipment leaves this schedule justified. Shortening the applicable maximum below the scheduled interval reopens it.
-```
-
-The worked evaluation establishes what must change before someone follows EX.1 to decide whether to reopen an inspection schedule. Its deliberate defect serves the instructor’s exercise. To find out what a new evaluator has learned, examine that evaluator’s own judgement on the assigned material.
-
-**Precise names without a first move.** A pattern has precise Tech names and current source rows but no first user-facing action. `WorkingSituation...`, `PatternApplicationGuidance` and `PracticalUseDelta...` fall. Current source rows cannot establish ordinary usability.
-
-**Short architecture pattern.** A compact triage form can serve as a local expert reference. If no comparison with a mature pattern was made, that comparison cannot support an exceptional `MaturePatternParity...` judgement. For `CaseCountercase...` inspect the form itself. It may show which change of conditions calls for a different decision, or it may leave the reader to invent that distinction. The evidence for that coordinate comes from the choices its explanation covers.
-
-**Precision-restoration profile in a non-semio pattern.** A pattern tries to introduce a non-semio `EntityOfConcern` through a catalog of other claim kinds or objects outside its own subject. Its membership rule—outside this pattern's subject—does not explain which distinctions the reader needs. If copied boundary doctrine leads the Problem frame or Solution, `EntityOfConcernPrimacyAndSemioBiasResistance` falls to `2` or `3` even when every individual boundary is true.
-
-Lead with this pattern's own subject, first useful move, practitioner action, practical delta, and positive guidance. Add one local explanation, stop, or non-use boundary only when it passes F.19:4's full independent-ground, plausible-reader, contribution, and smallest-clear-correction test. Replace other copied doctrine with the relevant pattern ID and its concrete contribution. If the doctrine is distributed across sections, repair that distribution rather than only its sentences.
-
-**Reference apparatus before Solution content.** A pattern's first Solution paragraph assigns other patterns or related-pattern mappings before it unfolds the ontology, method, norm, worked action, or other positive solution for the pattern of concern's own `EntityOfConcern`. Even if the related pattern id is correct, `PatternApplicationGuidance`, `EntityOfConcernPrimacyAndSemioBiasResistance`, `PracticalUseDeltaAndHarmPrevention`, and sometimes `NeighborAuthorityAndBoundedUseFit` fall.
-
-Move discoverability to README, ToC, `E.11`, or retrieval loci; put compact pattern references and their concrete contributions in `Relations` or a late boundary row; put architecture-placement rationale in a `DRR` or architecture document; and make the Solution answer “what do I do with this pattern's EoC?” first.
-
-**Overformalized precision.** A pattern uses correct FPF kinds, slots, references, and cross-pattern pointers so densely that the working reader cannot recover the first useful move, practical delta, or generalizing insight without auditing the text themselves. Lower `UseAffordabilityAndApparatusProportionality`, `WorkingSituationAndUseBoundaryRecognizability`, and sometimes `PatternApplicationGuidance`.
-
-Repair by keeping the ontology named by value only where it carries a current FPF-governed claim, moving restoration evidence to the evaluation result or DRR, and adding a short worked slice or plain recognition sentence that preserves the same kind without extra apparatus.
-
-**QualityEvidenceLeakage in the pattern.** The pattern says that corpus projection, README, ToC, `E.11` alignment, retrieval or cold-reader evidence, monolith parity, external-review readiness, landing evidence, `PatternQualityStatus`, all-`4` or all-`5` result framing, or another quality-result locus is what the user should do with the pattern's `EntityOfConcern`, or records developer, reviewer, or executor correspondence as if it were pattern content.
-
-The defect is not limited to `Problem frame`, `Solution`, examples, or checklist; notes, appendices, `Relations`, `Rationale`, `SoTA-Echoing`, tables, and conformance rows are also parts of the pattern in hosts and the monolith.
-
-That evidence may be required for `E.21`, `E.19`, landing, or retrieval loci, but it is not automatically a user action in the pattern of concern. Lower `EntityOfConcernPrimacyAndSemioBiasResistance`, `PatternApplicationGuidance`, `UseAffordabilityAndApparatusProportionality`, and `CorpusEntryProjectionAndEcologyFit` when this evidence enters the pattern.
-
-Repair by moving the evidence to the `E.21` result, `E.19` run record, README, ToC, `E.11`, card, retrieval, projection, or release or landing evidence locus, and keeping in the pattern only the user-facing move or boundary that follows from that evidence.
-
-
-**Quality table without rationale.** A result gives values but no adjacent-value rationale. Recover or perform the judgement and supply `ShortRationale` under §4.3. Keep the evaluation in draft until the dependent value is established. Retain independently supported coordinate values. Lower the affected value only for an established weakness under its declared anchor; lowering an unsupported number does not supply the missing judgement.
-
-**Goodharted improvement.** A rewrite improves source refs and proof sketches but becomes hard to use, or treats every non-`5` coordinate as a defect to be fixed with more apparatus. Re-evaluate affordability, repair locality, proxy-for-value, and corpus ecology before stopping. When exceptional improvement is requested, look for a substantive improvement to the pattern. Additional proof alone does not provide it. The aggregate no-proposal disposition in E.21:4.7 needs loci showing that further content change is dominated, unavailable, or outside scope.
-
-### E.21:5.1 - Bias-Annotation
-
-`E.21` resists Goodhart-style quality substitution: a high value is not produced by length, source count, approval state, checklist closure, or elegant phrasing when the required coordinate evidence is absent. It also blocks semio-bias by checking whether the evaluated pattern leads with its own `EntityOfConcern` and user-facing action rather than with description, publication, source, review, or repair apparatus.
-
-### E.21:6 - Conformance checklist
-
-| Check | Requirement |
-|---|---|
-| `CC-E21-0` | Keep the exact checked pattern edition, characteristic space and specification, evaluation configuration, evaluator and ordinary assessing action, coordinate-result claims, aggregate result episteme, and any admission or refresh decision distinct. Do not invent a system-role kind, assignment, Method, Work, or A.6.1 application for the ordinary form. When actual assessment `U.Work` is asserted, the dated-Work account in E.21:4 **MUST** hold: the A.13 basis of each System to which performance is attributed holds at the claimed scale, and A.15.1 independently admits the Work from its performance history, enacted Method, extent, and containing-System relation under the exact boundary and qualification window. F.6 **MUST** be added only when the evaluation account also needs precise assignment-bound attribution. A compact account may omit an unused identifier only when every consumed relation remains recoverable. The Work assertion alone establishes neither an application nor a result. Keep the Work, any returned value or direct evaluation-result relation, and the C.2.1 result episteme separate; connect them only through an exact A.6.1 result binding or a separately declared direct evaluation-result relation that obtains. When an exact application is asserted, the compact A.6.1 rule in E.21:4 **MUST** hold and its required application-and-binding account **MUST** be recoverable. Keep witnesses or evidence use, optional record, status use, assurance, publication, currentness, and later repair separately recoverable when claimed. |
-| `CC-E21-0a` | Constitute each coordinate value as a quality ascription about the same exact checked pattern edition with recoverable ReferenceScheme, characteristic, scale value, evaluation rule or probe, scope, use, and window, ordinary assessing action or exact assessment application when asserted, rationale, and evidence locus. Keep all required coordinate claims in one non-arithmetic `PatternQualityQBundle` payload carried by a separate C.2.1 aggregate result episteme; evaluator identity, viewpoint, witness presence, record placement, or bundle membership supplies neither value nor grounding by itself. |
-| `CC-E21-1` | Recover `ClaimScope` from the governing evaluation question: the current request, an `E.22` frame, an accepted decision or content source named by value, a landing or release check, a review request, or another request to use the quality evaluation. For independent assessment, verify the question against the original commission and intended use under E.22:4.0. A proposed rubric can be retained when it covers that use. Then name `PatternOfConcernRef`, `ClaimScope`, `WorkingReaderScope`, `IntendedUse`, `QualificationWindow`, and `EvaluationEvidenceBasis`. |
-| `CC-E21-2` | Evaluate the full `RequiredPatternQualityCoordinates` set. |
-| `CC-E21-2a` | Before assigning coordinate values, apply `F.19` and record one `PrecisionRestorationProfile` under E.21:4.3a with `overallEffect`, `checkedLoci`, and `affectedCoordinates`. Add issue-bearing detail when it changes the result; ordinary repairs use F.19's local revalidation, and a risk of changed FPF-governed meaning opens `kindRestorationCheck`. |
-| `CC-E21-3` | Use the result-bearing three-column table: coordinate, value, and `ShortRationale`; a two-column coordinate-and-value table is not an `E.21` result. |
-| `CC-E21-4` | Let `floorEvaluation` change floor and evidence cost only, not the coordinate set. |
-| `CC-E21-5` | Assign values from checked pattern content and named content evidence, not review, landing, popularity, praise, or absence of prior use. |
-| `CC-E21-6` | For corpus-facing values, name the checked README, ToC, `E.11`, card, retrieval, monolith, or projection loci. Lower a value for an established absence under its anchor; leave it unestablished when the necessary check or basis is unavailable, following §4.3. |
-| `CC-E21-6a` | Keep corpus-projection; README, ToC, `E.11` alignment; retrieval or cold-reader evidence; monolith-parity; `PatternQualityStatus`; developer, reviewer, and executor correspondence; and other quality evidence out of the pattern unless the pattern's own `EntityOfConcern` and user-facing action are that evaluation or projection work. Part E patterns may define or guide FPF-pattern authoring, review, evaluation, entry, or publication as their subject matter; that does not license rationale or instructions about developing the same pattern version. Judge the sentence by what it tells its reader or asks the reader to do. A listed word alone does not show that quality evidence has entered the pattern. If such material appears anywhere in the pattern, including notes, appendices, `Relations`, `Rationale`, `SoTA-Echoing`, examples, tables, conformance rows, or any other host or monolith pattern section, as development, review, projection, or quality-status content about the pattern, lower `CorpusEntryProjectionAndEcologyFit`, `EntityOfConcernPrimacyAndSemioBiasResistance`, and the affected action or usability coordinates. |
-| `CC-E21-7` | For any `5`, name the reinforcing evidence loci required by that coordinate's `5` meaning; otherwise lower the coordinate to `4` or below. |
-| `CC-E21-8` | For `MaturePatternParityAndSelectedContentSufficiency = 4` or `5`, include a compact maturity-discharge payload: comparator id, selected ingredient, current locus, and missing or lowering item if any; category lists without loci cap the coordinate at `3`. |
-| `CC-E21-9` | Invoke the canonical definition and positive comparison contract in `E.8:11` for every positive SoTA judgement; use `F.1` only to inspect whether its source cut can support that comparison. For `SoTABindingAndCurrentness = 4` or `5`, include one complete `E.8:11` comparison payload by value. A relevance/currentness table plus adopt/adapt/reject labels is below the ordinary floor when that comparison is absent. |
-| `CC-E21-9a` | Treat source identity and currentness as supporting traceability only. Official, popular, maintained, canonical, highly cited, recent, or academically praised status supplies zero positive evidence for `bestKnownLine`; a registry or publisher check cannot raise `SoTABindingAndCurrentness`. An official or widespread source can fill `bestKnownLine` when its substantive answer independently wins the required comparison. An original FPF or DPF construction can also be selected under E.8:11; own authorship neither raises nor lowers its value, and a prior external publication with the same answer is not required. A value `5` additionally names the replayable comparison and reinforcing loci that make `4` too weak rather than adding bibliography, prevalence, or freshness. |
-| `CC-E21-10` | Keep measurement, score, scale, formal, causal, mathematical, QL, simulation, representation, or learned-lens claims under `C.16`, `A.17`, `A.18`, `A.19`, or the pattern that defines, constrains, or tests the claim when the evaluated pattern makes those claims. |
-| `CC-E21-11` | State floor satisfaction, next usable action, stop or repair, and lowering or reopen conditions. Add a non-use boundary only for an independently grounded reading that a plausible intended reader could make here. |
-| `CC-E21-12` | Keep coordinate rationale separate from improvement proposal rows. |
-| `CC-E21-13` | Keep quality results within their declared receiving use; any further evidence, assurance, gate, work, safety, compliance, release, or publication claim requires its direct relation. |
-| `CC-E21-14` | Do not raise a pattern with a bad `PrecisionRestorationProfile` through related-pattern-boundary, projection, or quality-result praise. When the profile shows defects before the pattern of concern's primary subject action is recoverable, or enough volume to compete with the Solution, lower `EntityOfConcernPrimacyAndSemioBiasResistance` and the affected action and usability coordinates; do not offset that loss with generic related-pattern-boundary praise or correct corpus projection evidence. |
-| `CC-E21-15` | Keep ordinal values as ordinal content-evaluation result claims, not repair targets. Below-floor values require findings or repair. Values at or above the floor receive proposal rows only for concrete non-dominated content opportunities when improvement is requested; a non-`5` value is not automatically a defect. No proposal may raise a value by adding quality proof, guards, relation catalogues, or process evidence that worsens use, affordability, locality, ecology, or the pattern's own subject kind and positive action guidance. The aggregate no-proposal or stop disposition in E.21:4.7 must name checked loci and why no substantive content improvement remains. |
-| `CC-E21-16` | When `E.19:4.3.3` use-value replay evidence is current, return a supported value for each coordinate in the declared scope, account for any independently commissioned assessment and keep only materially affected uses whose outcomes can differ distinguishable during assessment. Carry into the durable result only replay distinctions that affect a coordinate rationale, cap, or status; do not create a second clean-use ledger. Apply the required-failure caps and `repairBeforeUse` effects in `E.21:4.5.1`; keep optional absence non-blocking by itself while denying unsupported breadth, transfer, or value-`5` claims. Do not average outcomes, substitute an E.19 label for an ordinal value or status, compensate a failed required use with unrelated strengths, or infer values from a successful label alone. |
-
-### E.21:7 - Common Anti-Patterns and How to Avoid Them
-
-| Anti-pattern | Repair |
-|---|---|
-| **Subject/action guidance reified or operationalized.** Plain first-use guidance is turned into a `SubjectActionSpine`, structural field, method, CGUS, or performed work; or `PrecisionRestorationProfile`, process proof, or guard catalogues substitute for judgment of the pattern's actual content. | Keep subject and action guidance Plain unless an exact admitted method or A.22.CGUS is current and cited by value; require dated `U.Work` independently when performance is claimed; judge the pattern's own `EntityOfConcern`, first useful move, practitioner action, practical delta, and next useful action, adding a guard only when a plausible intended reader has an independently grounded reason for that reading. |
-| **Score illusion.** `Pattern quality = 87 out of 100`. | Use ordinal coordinate values; no arithmetic aggregation. |
-| **Two-column table.** Coordinate-and-value table has no rationale. | Supply grounded `ShortRationale` for every coordinate under §4.3; an unperformed judgement leaves its dependent value unestablished and the evaluation draft. |
-| **Floor as omission.** A floor evaluation omits maturity, SoTA, formal, corpus, or evolution coordinates. | Keep floor low if needed; evaluate all coordinates. |
-| **Scope laundering.** A landing-input, corpus-facing, `Stable`, release, or external-review request is reported under an easier use, local-only use, diagnostic pass, or evaluator-selected use. | Re-evaluate under the governing scope; if it fails, return `repairBeforeUse`, `holdForArchitectureDecision`, or `refreshNeeded` with the missed coordinates and repairs. |
-| **Administrative proxy.** "4 because landed" or "3 because not externally reviewed". | Evaluate pattern content. |
-| **Currentness laundering.** A registry entry, official publication date, maintained status, latest release, citation count, or fresh preprint is verified and then used to raise `SoTABindingAndCurrentness`. | Keep that evidence under traceability and the qualification window. Require one completed `E.8:11` comparison and cap a currentness-only result below the ordinary floor. |
-| **Comparator-free or locus-free maturity.** `MaturePatternParity... = 4` by impression, comparator IDs only, or category list such as "frame, first move, checklist, SoTA, relations". | Name mature comparison patterns and use the maturity-discharge payload: comparator, selected ingredient, current locus, and missing or lowering item. Without that payload, cap at `3`. |
-| **Omission account as maturity.** A note explaining absence raises the value. | Add content to the body or neighboring pattern governing the claim, lower value, or mark the current request `repairBeforeUse`. |
-| **Semio-biased maturity.** Non-semio pattern is judged by episteme or publication exemplars only. | Include non-epistemic mature comparators and score action on the primary `EntityOfConcern`. |
-| **Quality-evidence leakage.** Corpus projection, retrieval evidence, README, ToC, `E.11` alignment, monolith parity, `PatternQualityStatus`, developer, reviewer, or executor correspondence, or other quality evidence is written anywhere in the pattern as method, problem, note, appendix, relation, rationale, or status content about the pattern. | Move the evidence to the `E.21` result, `E.19` run record, README, ToC, `E.11`, card, retrieval, projection, or release or landing evidence locus; keep only the user-facing action or boundary that the evidence justifies. |
-| **Apparatus overwrap.** A simple FPF claim is wrapped in extra role-word, publication-form, locus, flow, state, status, text-state, package, or process expressions, such as `current pattern text`, `current object`, `active record`, `field used in the current pass`, or route-like pattern talk where no real state or use relation is named, so the reader sees a bureaucratic apparatus instead of the object, relation, action, or boundary. | Apply `F.19`; record the overall effect in `PrecisionRestorationProfile`, then lower the affected coordinates or name the completed repair. |
-| **Apparatus maximalism.** Every pattern gets evidence cards, telemetry, archives, and companions. | Keep evidence compact unless it changes value, status, stop, or candidate comparison. |
-| **Quality veto theatre.** "Not ready" has no E.21 coordinate named by value, evidence, status effect, and repair. | Rewrite as an `E.21` finding or remove the veto. |
-
-### E.21:8 - Consequences
-
-| Benefit | Trade-off or mitigation |
-|---|---|
-| Pattern quality becomes inspectable without a fake score. | The evaluator establishes the applicable scope and justifies every required coordinate value. An author conducting a self-assessment can report that result for its stated use. |
-| Compact evidence remains possible. | The coordinate table must cover every coordinate. |
-| Maturity claims become harder to fake. | Mature-pattern comparison adds cost where maturity or corpus-facing use is claimed. |
-| Semio-bias becomes visible. | Semio distinctions remain auxiliary unless they are the pattern's own `EntityOfConcern`. |
-| Stop decisions become less taste-based. | Open-ended improvement remains possible through `E.23` when a stronger aim is requested. |
-
-### E.21:9 - Rationale
-
-`E.21` keeps the declared measurement structure simple: one checked-object class, one ordinal scale, one required coordinate set, one non-arithmetic `PatternQualityQBundle` result payload, one local status set, and one stop-condition form. All coordinates remain active. The evaluator applies them all, and the result episteme states what value the exact checked pattern edition and named evidence basis support under the declared use.
-
-The mature-pattern parity coordinate tests whether formally clean wording also carries the worked slices, source carry-through, lowering conditions, and transfer coverage selected from mature FPF patterns for the declared use. Carry those selected ingredients in the body or the neighboring pattern that governs the claim; length alone establishes none of them.
-
-### E.21:10 - SoTA-Echoing
-
-The comparison follows `E.8:11`. Its practice question is how one complete, use-scoped pattern evaluation can expose semantic and practical defects, preserve distinct quality dimensions, and stop without turning a checklist or visible score into the value being sought. The selected answer is an FPF-local synthesis of four best-known branches.
-
-No cited source validates E.21's coordinate set or demonstrates inter-evaluator agreement; the comparison below states the exact transfers and limits instead of converting publication status, prevalence, freshness, or academic praise into rank. An official source would be admissible here if its answer won the same substantive comparison, not because it was official.
-
-| Practice question | Best-known line | Serious alternative or default | Defect overcome and E.21 mutation | Source roles and limits | Reopen condition |
-| --- | --- | --- | --- | --- | --- |
-| What evidence distinguishes pattern validation from a favorable review? | Riehle, Harutyunyan, and Barcomb's 2025 handbook method is the best-known-line candidate for explicit pattern discovery and validation through research questions, cases, observed applications, and evidence limits. | Expert approval, the rule of three, and one favorable quality review are the serious defaults. | The defaults hide what was tested and overread small positive histories. **Adapt:** E.21 evaluates one exact edition for one use and caps only claims that need absent actual-use evidence; **reject** calling one E.21 result universal validation or requiring a full research programme for every diagnostic use. | Riehle, Harutyunyan, and Barcomb, [*Pattern Discovery and Validation Using Scientific Research Methods*](https://doi.org/10.1007/978-3-662-70810-1_6) (2025), supplies the validation branch but does not validate E.21. E.19 replay and E.21 assessment remain different results. | Reopen if stronger current pattern-validation practice changes the evidence needed for a declared validation or ordinary-use claim. |
-| How can a multi-quality evaluation expose gaps and trade-offs without a hidden scalar score? | HELM is the best-known-line candidate for the bounded standardized-scenario and multi-metric comparison branch because it keeps scenarios, metrics, coverage gaps, and raw evidence inspectable together. | A single headline score, a convenient checklist subset, or a leaderboard is the serious default. | The default hides missing dimensions and compensation. **Adapt:** E.21 fixes scope and use first, keeps every required coordinate visible, names missing evidence, and forbids arithmetic aggregation; **reject** HELM's language-model taxonomy and any claim that standardization proves evaluator agreement. | Bommasani et al., [*Holistic Evaluation of Language Models*](https://doi.org/10.1111/nyas.15007) (2023), concerns language models, not pattern texts. It supports coverage and replay discipline only; mature-pattern comparison and pattern-use evidence remain FPF-specific. | Reopen if current evaluation research supplies a lower-cost comparison with equal coverage, missingness, trade-off, and replay visibility. |
-| What can cheap automated defect detection contribute without replacing semantic review? | Veizaga, Shin, and Briand's 2024 requirements-smell work is the best-known-line candidate for the bounded automated suspect-locus branch because it couples detection with inspectable defect classes and recommendations. | Treating a lint, smell detector, or checklist pass as the quality result is the serious default. | The default confuses search assistance with semantic and use judgement. **Adapt:** a bounded screen may seed `EvaluationEvidenceBasis`; **reject** using it as a coordinate value, practitioner-use test, completeness proof, or substitute for the complete table and profile. | Veizaga, Shin, and Briand, [*Automated Smell Detection and Recommendation in Natural Language Requirements*](https://doi.org/10.1109/TSE.2024.3361033) (2024), reports natural-language requirements, Rimay patterns, and one industrial domain; it does not evaluate FPF patterns. | Reopen if a cross-domain method demonstrates broader semantic and use-defect coverage with declared limits at comparable effort. |
-| What prevents optimization of visible quality values from replacing pattern value? | The best-known line for this narrow question treats visible indicators as defeasible proxies and keeps the intended values and trade-offs in the decision even when the indicator improves. | Targeting all `5`s, discharge counts, proof volume, or green checks is the serious default. | The default rewards apparatus and can worsen affordability, locality, or practitioner use. **Adapt:** `ProxyForValueSubstitutionResistance`, protected-quality questions, adjacent-value rationales, and the stop rule ask what became worse; **reject** transferring one reinforcement-learning mechanism as a universal causal model. | Karwowski et al., [*Goodhart's Law in Reinforcement Learning*](https://proceedings.iclr.cc/paper_files/paper/2024/hash/6ad68a54eaa8f9bf6ac698b02ec05048-Abstract-Conference.html) (2024), supplies current failure and counterexample evidence for proxy optimization, not a validation of E.21, a complete cross-domain theory, or a numeric quality model. | Reopen if a material proxy failure escapes the current checks or stronger proxy-risk evidence changes the protected-value and early-stop rule. |
-
-Screening narrows where to look. The complete, use-scoped evaluation constitutes the E.21 result. Stronger validation claims require actual evidence suited to those claims. Currentness evidence keeps the comparison replayable and serves no stronger evidential role here. More current citations cannot compensate for a missing serious alternative, defect, or pattern mutation.
-
-### E.21:11 - Relations
-
-| Neighbour | Relation |
-|---|---|
-| `A.19`, `A.19.ECS`, `A.17`, `A.18`, `C.16`, and `C.16.Q` | Govern the characteristic space, object-specific evaluation specification, characteristics, scale/value bindings, measurement boundary, coordinate-result quality ascriptions, and precision of those ascriptions. E.21 supplies the pattern-quality coordinates, calibration, non-arithmetic `PatternQualityQBundle` result payload named by C.16.Q, aggregate result shape, and local status meanings. |
-| `E.8.ECSPF` | Guides an author in carrying an accepted evaluation characteristic-space specification into practitioner-facing FPF pattern content. It keeps the specification, its `CharacteristicSpace`, the authored pattern, a later evaluation, and its result distinct. |
-| `F.19` | Governs whole-span precise-language reading, repair, and local revalidation. E.21 consumes its compact quality effect through `PrecisionRestorationProfile` and lowers the affected existing coordinates. `E.10` supplies cues and unresolved word or kind routes. |
-| `E.8` | Governs authoring of the pattern body whose exact edition E.21 assessment work evaluates and owns the canonical SoTA definition and positive comparison contract. E.21 consumes one completed `E.8:11` comparison when it assigns `SoTABindingAndCurrentness = 4` or `5`; it does not redefine that contract. |
-| `A.13`, `A.15.1`, `A.3.1`, `F.6`, `A.2`, and `A.2.1` | Define or constrain the dated-assessment-Work account in E.21:4. A.13 supplies the performer basis at the scale of each attribution and, when relevant to F.6, the obtaining assignment of that performer for the particular Work; A.15.1 independently admits the Work from its performance history, temporal extent, enacted Method, and obtaining containing-System relation under the exact boundary and qualification window; F.6 adds only a current precise assignment-bound attribution. A compact account may omit an unused identifier only when every consumed relation remains recoverable. The Work, any returned value or direct evaluation-result relation, and the C.2.1 result episteme stay distinct. An E.21 claim connects them only through an exact A.6.1 result binding or a separately declared direct evaluation-result relation that obtains. An evaluator may ordinarily apply the questions without asserting dated Work. Route unresolved source *role* through `E.10.ROLE`. |
-| `A.6.1` | Constrains only the exact declared-operation application admitted under the compact conditional rule in E.21:4. |
-| `C.2.1` | Governs the constitution of the checked pattern episteme/version reference, per-coordinate result claims, aggregate pattern-quality-result episteme, and optional evaluation-record episteme independently. |
-| `A.10` and `B.3` | A.10 supplies an implicit or required-replayable source-to-use account for reliance on the result; B.3 governs an actual named assurance claim about it. Witness presence and a favorable value create neither relation. |
-| `F.10` and `G.11` | Govern downstream status use/interpretation and currentness. The local `PatternQualityStatus` value neither admits a pattern nor authorizes downstream use by itself. |
-| `E.24.PUB` and `C.29` | E.24.PUB governs publication occurrence/form/carrier; C.29 supplies a mathematical representation or transfer analysis when that question remains unresolved for a result or record; the coordinate claims and their justification remain in the E.21 result. |
-| `E.19` | Declares admission and refresh review profiles and result boundaries. Dated E.19 review work may request or consume a current E.21 result, but its review work, findings/result, and authority-bearing admission or refresh decision remain separate from E.21 assessment work and coordinate results. |
-| `E.22` | Frames purpose, floor, trade-offs, and proposal expectation before an evaluation. |
-| `E.23` | Governs repeated improvement and repair work using the existing E.21 values and stop meanings for pattern versions. |
-| `E.13` | Governs pragmatic utility and proxy-to-value alignment when quality values, visible measures, review results, all-`5` result framing, or release cues are used as practical value, target, incentive, gate, or improvement proof. |
-| `E.9.DA` | Declares the DRR decision-adequacy characteristic space and result rules. Dated E.9.DA assessment work evaluates one exact upstream DRR episteme when pattern-quality defects trace to decisions; its checked object, work, and result are not E.21 objects. |
-| `F.18`, `E.10`, `A.6.P`, `C.2.P`, `C.16.P`, and `C.16.Q` | Govern naming and wording-use precision when quality defects are lexical or ontological. |
-| `A.20`, `A.21`, and `A.15` | A.20 governs internal-constraint validity for its stated transformation-flow subjects and cases; A.21 governs gate decisions; A.15 governs system-role–Method–Work alignment. Authority claims retain their separate direct relations. An E.21 result may be cited only through the exact receiving relation and supplies none of these by itself. |
-| `E.11` | Governs entry-distribution and expanded entry-disambiguation cues; E.21 supplies only the scoped quality result. |
-
-### E.21:End
-
-## E.22 - Improvement-Oriented Quality Evaluation Question Framing
-
-Status: Stable.
-
-### E.22:1 - Problem frame
-
-Use `E.22` when a request such as “review this” leaves it unclear what the recipient needs to learn about an object version. A floor check, a search for further improvement and a check of applied findings can require different answers about the same object.
-
-First useful move: state what the recipient will use the answer for, identify the object version and choose the judgement that is still missing. Then name the criterion, the grounds the evaluator must examine and the answer to return. Section 4.0 develops this short construction; section 5 gives a filled request.
-
-When those bindings are already settled and one direct evaluation is enough, run that evaluation. Rewriting its question as a separate frame adds no answer. Use `E.23` when repeated improvement across passes is needed.
-
-**What can go wrong.** A reviewer can answer a different question, count closed findings without judging the changed object, or propose improvements that damage a quality the recipient needs.
-
-**Practical gain.** The recipient can see which judgement the evaluation will support and whose decision sets its terms. A floor question can stay small. A request for alternatives can name the additional trade-offs and proposals it needs.
-
-Framing yields a question about the selected object version. The evaluator supplies the quality judgement. The recipient may use it or pass it to the deciding party. If a decision is needed, establish who may make it under the applicable terms. The evaluator may also hold that authority.
-
-
-### E.22:2 - Problem
-
-An evaluator can answer a precise question and still leave the judgement the recipient needs open. Recover the purpose and terms from the original request or governing practice before choosing the criteria. The same object can be checked for floor adequacy, evaluated for possible improvement toward exceptional expression, compared across trade-offs, examined for open questions, or evaluated after finding absorption. Those purposes produce different findings.
-
-When a question is left unframed, the evaluator must guess which object is under improvement, which evaluation supplies its values and what kind of result that evaluation may return.
-
-### E.22:3 - Forces
-
-| Force | Tension |
-|---|---|
-| Cheap readiness vs ambitious improvement | A floor evaluation should be short; exceptional improvement needs richer proposals. |
-| Explicit purpose vs reviewer discovery | The request names the purpose, while the reviewer can report important unasked questions. |
-| Evaluation vs follow-up action | A useful evaluation may suggest a follow-up, but the suggestion remains a hypothesis until someone applies the pattern that defines or constrains the claim, relation or boundary. |
-| Multi-coordinate gain vs Goodhart risk | Raising one visible value can damage usability, affordability, locality, source preservation, or corpus ecology; use `E.13` when the visible value or metric is being treated as the intended value. |
-| Proposal portfolio vs selected result | Several candidate improvements may be useful without becoming a selected set, pool policy, front insertion, parity, or refresh result. |
-
-### E.22:4 - Solution
-
-E.22 gives requester and evaluator a compact way to declare the quality question that will guide improvement. The evaluator answers the question. A decision or work product beyond the authority of that evaluation must be obtained separately.
-
-#### E.22:4.0 - Form a usable first request
-
-Start from the result the recipient needs. The recipient may need a document to explain an operation, the operation to obtain a result, and the result to inform a further decision. Select the object and judgement needed now. A candidate's narrower description cannot establish that the larger receiving need has been satisfied.
-
-**Where does the evaluation question come from?** Identify who requested the evaluation, whose work or decision will use it, and who may set or change its terms. A producer asking for a diagnostic can choose a narrow question. For a judgement of fitness for a wider commission, read the initiating request, its authorized changes and the applicable subject requirements. Derive the needed judgement from that material independently of the producer’s selection. Use C.39.QR:4.1 if a restatement has changed the work. A title or public promise may already expose a change of subject. Obtain the missing terms if they affect the verdict.
-
-Test the rubric against that use. Could a work which answers a different question earn the same marks on every criterion while omitting a consequence its recipient needs? Compare what the criteria cover with the promised kinds of things, ranges of part–whole composition and levels of model abstraction where they matter. Retain the criteria that distinguish the promised result, whoever wrote them. Add or revise a question when the reviewer is empowered to do so. If the terms prescribe the test, report its finding and identify the further judgement the recipient needs. When an interested party can control the questions, access to sources or communication of findings, apply B.3:4.1 to the independence needed for that judgement.
-
-1. **Choose the object and its extent from the intended use.** Say who needs the answer and what work or decision it will inform. Which part, whole or connection could make the difference under evaluation? Follow that relation until you can identify the version to examine and the conditions a judgement about it must distinguish. An instruction, the Method it describes and the result of performing it can call for different evaluations. If the requested use is unclear, recover it with the recipient or the applicable problem-formulation method.
-2. **Choose the question and criterion.** Say whether the recipient needs floor adequacy, further improvement, a comparison of trade-offs or the effect of applied findings. Use the characteristic space and predicate or comparator supplied by an adequate evaluation. State the floor or improvement aim and the qualities a proposed repair must preserve.
-3. **Connect the criterion to attainable grounds.** Identify the content, observations or reasoning needed to answer it. Tracing a source contribution into an instruction can establish a coherent construction. Trying the instruction on material can reveal a missing action. An observed application can support a performance claim under the conditions observed. State which answer is required, what the intended reader or performer can supply, and what the candidate must supply. If indispensable grounds are absent, ask for the exact unresolved condition rather than an unsupported pass.
-4. **Specify the useful return.** Name the evaluation's result form and the conclusion it can support. A floor answer identifies sufficiency or the first needed repair; an improvement answer also describes the proposed change, expected gain, protected trade-offs and closure test. State evaluator conditions only when they change the question or admissibility of the answer.
-
-When several contributions are needed, retain what their available evaluations establish and ask about the necessary connection still unanswered. A good explanation, a supported source claim and a correct constituent operation can all remain valid while their combined use is unestablished. Evaluate that connection for its own object and use. Combining unlike scores cannot establish quality for the whole.
-
-Read the request in the words the evaluator will receive. If the requester supplies the criterion, a model or the relation between two contributions, what can the assigned work establish about using it? If the judgement concerns the practitioner's ability to choose or construct it, identify where the practitioner made that choice under the conditions being evaluated. An observation, the design itself or an earlier record can already establish it. Ask for the reasoning when the judgement requires it and the available work leaves it open. Where a narrower assessment supplies a premise, keep the wider evaluation question with whoever is responsible for its conclusion.
-
-Write the request in ordinary language with these bindings recoverable, as in section 5. The local names and schemas below specify their exact meanings when the question is represented as a `QualityEvaluationQuestionFrame` and `QualityEvaluationUseDeclaration`. Reuse the selected evaluation's adequate descriptions and defaults. Add an intended evaluator's identity or a dated-Work account only when the receiving question requires it.
-
-Stop framing when the question and expected answer are sufficiently determined for the intended evaluation. If an existing request already supplies them, perform the direct evaluation and inspect whether its grounds support the consuming conclusion. A separate frame is useful when it resolves a missing or disputed binding. Restating settled bindings adds no answer.
-
-#### E.22:4.1 - Local names and kind settlement
-
-E.22 frames the question. The evaluator judges the object. `evaluationPatternLocator` identifies the FPF pattern description containing the evaluation predicate or constraint; an optional `semanticEvaluationMethodRef` names the separately identified `U.Method` used for that evaluation.
-
-A characteristic-space specification, Q-Bundle description, rubric description, review-profile description, evidence-basis description, and result-form description constrain or describe that evaluation. The subject assertion and any semantic Method retain their independent bases.
-
-For example, `E.21`, `E.9.DA`, or `E.2.DA` may supply the predicate for evaluating one FPF object, while `A.19.ECS` and `C.25` supply supporting quality-model descriptions. `E.19` supplies admission or refresh review questions and findings. Apply E.19 when that review is the requested result. When its findings support a quality evaluation, `evaluationPatternLocator` names the pattern that defines that evaluation, and the quality result cites the relied-on review findings as evidence.
-
-A below-floor value, finding, improvement aim, or need for evaluation is not by itself an actual Problem. If the consuming use relies on an actual Problem, cite one current C.22.PFR `ProblematicForRelation` occurrence with its direct participants and temporal identity. The frame, evaluation, result and evidence may support a claim about that occurrence. None creates or splits it.
-
-
-The framing episteme, evaluation method, descriptions used by that method, any question-changing evaluator condition, dated evaluation Work, actual operation application, evidence use, and result have distinct functions. `QualityEvaluationUseDeclaration` collects the applicable evaluation bindings. A plan, declaration or named candidate does not establish a current performer or occurrence.
-
-The local support names ending in `@Context` serve only compatibility and retrieval. The suffix supplies no context entity, scope, participant, relation, or identity component. Every episteme follows C.2.1 identity, every set is identified by its stated extensional rule, and every neighboring Work, decision, evidence, viewpoint, grounding, or result relation remains under its direct governor.
-
-| Local name | Kind and use in this pattern |
-|---|---|
-| `QualityEvaluationQuestionFrame` | `U.Episteme` whose EntityOfConcern is the exact object version under evaluation; its ClaimGraph carries the requested quality-evaluation question about that version and its exact use bindings. |
-| `QualityEvaluationUseDeclaration` | `U.Episteme` whose EntityOfConcern is the same object version. It describes how evaluation of that version is intended to be performed and interpreted, referring separately to the evaluation pattern, optional semantic Method, selected characteristic space, predicate and any comparator, ClaimScope, quality-model descriptions, expected evidence basis, result form, and qualification window. It may state an eligibility, independence, capability or planned condition for the evaluator when that condition changes the question or admissibility of the result. It may name a particular evaluator, or specify distinct contributors and their relationship, when the question depends on their identity or independence. It contains no actual performer, assignment, or Work occurrence. |
-| `ObjectVersionUnderQualityEvaluation` | Exact `U.Entity` version being evaluated, paired with its exact `U.Kind`. |
-| `EvaluationCharacteristicSpaceSelection` | One exact `U.CharacteristicSpace` selected for this evaluation use. The episteme that specifies the space has its own identity. |
-| `EvaluationCriterionSelection` | The exact by-value `CharacteristicSpacePredicate`, exact admitted `ComparatorSpecRef`, or both, required by the governing evaluation pattern and, when declared, its separately identified semantic evaluation Method. At least one is present. |
-| `EvaluationClaimScope` | One exact set-valued `U.ClaimScope` governing the evaluation claim. It is not a context label, selected structure, window, or evidence set. |
-| `QualityEvaluationResultConsumingUse` | The specific intended-work, dated-work or decision object expected to use the result, under the rule that directly governs that object, paired with its exact kind and use description. Naming it neither authorizes nor performs that use. |
-| `QualityEvaluationPurposeSelection` | Requested evaluation purpose or distinguishable combination of purposes. |
-| `DeclaredQualityFloor` | Minimum acceptable coordinate or status floor when the frame declares a floor claim. |
-| `DesiredImprovementAim` | Requested substantive change beyond the floor when improvement beyond the floor is requested. |
-| `ExpectedEvaluationEvidenceBasis@Context` | `U.Episteme` whose EntityOfConcern is the exact object version under evaluation. It describes expected evidence-use positions and the missingness rule for the exact method, space, criterion, scope, and qualification window. It can be identified before a use declaration cites it. The description and the evidence values later found are distinct. |
-| `TradeoffProtectionSet@Context` | A mathematical set of references to protected characteristics or coordinates, each paired with its kind. The declaration specifies the permitted elements. The question-frame edition determines which pairs are admissible for this use. Its members identify the set extensionally. |
-| `EvaluationQualificationWindow` | Edition, source-currentness, comparison-set, time, or declared-use window in which the requested result is intended to be current. The actual evaluation application later binds its exact point or interval. |
-| `ExpectedQualityEvaluationResultFormDescription` | `U.Episteme` describing the result-row form declared by the governing evaluation pattern. It is not an actual result. |
-| `QualityReviewFindingRow` | Actionable evaluation finding that identifies the observed issue, affected evaluation property, correction direction, and closure test. |
-| `CandidateImprovementProposalRow@Context` | E.22 proposal episteme with an exact correction target, expected substantive evaluation effect, trade-offs, kind-restoration disposition, outside-claim return when needed, and closure test. |
-| `CandidateImprovementOutsideClaimReference@Context` | Bounded local ClaimGraph node form inside one proposal row. It identifies the outside governed value, relation signature, or boundary description and the exact FPF pattern identity that governs the return. It belongs to its proposal row and cannot be referenced independently. It is neither an episteme nor a relation. |
-| `KindRestorationCheck` | Conditionally present check when a changed FPF-governed expression can alter the object, kind, relation, slot or use position, claim kind, admissible use, or scope. |
-| `CandidateImprovementProposalPortfolio@Context` | A mathematical set whose local element range consists of `CandidateImprovementProposalRow@Context` epistemes addressing one question frame. Resolve each proposal under C.2.1 and the proposal conditions in 4.4. The frame determines which proposals may belong and how the set may be used. The set is identified by its members. |
-| `ImprovementFollowUpHypothesis@Context` | `U.Episteme` whose EntityOfConcern is the exact object version expected to change. It claims that one named next operation or method application is expected to address one finding and produce a stated evaluation effect under a stated test condition. A stop disposition, return, selected plan, performed Work, or actual Transformation is not such a hypothesis. |
-
-In each filled episteme form below, `claimGraph` carries its complete interpreted claims and semantic relations by value, in the C.2.1:4.1.2 range `NonemptyClaimContent`. `referenceScheme` carries the effective rule collection by value in `EpistemeInterpretationScheme`; those rules must interpret the form's designations, predicates and qualifications. The remaining fields state the claims of that episteme. Range membership alone establishes neither their truth nor a completed evaluation.
-
-```text
-QualityEvaluationUseDeclaration <: U.Episteme:
-  entityOfConcernRef: U.EntityRef, referencing the exact object version under evaluation
-  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that object version
-  claimGraph: NonemptyClaimContent by value
-  referenceScheme: EpistemeInterpretationScheme by value
-  editionId
-  evaluatorConditionRef?: U.EpistemeRef, referencing an eligibility, independence, capability, or planned condition including a required combination of evaluators, their distinct contributions and terms of independence, when this changes the question or result admissibility
-  intendedEvaluatorSystemRef?: U.EntityRef, referencing one admitted U.System when that identity is part of the question. For several required evaluators use evaluatorConditionRef to specify them and their respective contributions. Neither reference asserts performance
-  evaluationPatternLocator: U.EntityRef, locating the exact FPF pattern description that contains the defining or constraining ClaimGraph
-  semanticEvaluationMethodRef?: U.MethodRef, referencing the separately identified U.Method used for the evaluation
-  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing one exact U.CharacteristicSpace
-  selectedEvaluationPredicate?: CharacteristicSpacePredicate by value
-  selectedComparatorSpecRef?: ComparatorSpecRef
-  evaluationClaimScopeRef: U.EntityRef, referencing one exact U.ClaimScope
-  evaluationQualificationWindowDescriptionRef: U.EpistemeRef, referencing one EvaluationQualificationWindow description
-  evaluationCharacteristicSpaceSpecDescriptionRef?: U.EpistemeRef, referencing one A.19.ECS specification description
-  evaluationQBundleDescriptionRef?: U.EpistemeRef, referencing one C.25 Q-Bundle description
-  evaluationRubricDescriptionRef?: U.EpistemeRef, referencing one evaluation-rubric description
-  evaluationReviewProfileDescriptionRef?: U.EpistemeRef, referencing one evaluation-review-profile description
-  expectedEvaluationEvidenceBasisRef: U.EpistemeRef, referencing one ExpectedEvaluationEvidenceBasis@Context
-  expectedEvaluationResultFormDescriptionRef: U.EpistemeRef, referencing one ExpectedQualityEvaluationResultFormDescription
-
-ExpectedEvaluationEvidenceBasis@Context <: U.Episteme:
-  entityOfConcernRef: U.EntityRef, referencing the exact object version whose evaluation needs the expected evidence
-  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that object version
-  claimGraph: NonemptyClaimContent by value
-  referenceScheme: EpistemeInterpretationScheme by value
-  editionId
-  evaluationPatternLocator: U.EntityRef, locating the same FPF evaluation pattern description
-  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing the same U.CharacteristicSpace
-  selectedEvaluationPredicate?: CharacteristicSpacePredicate by value
-  selectedComparatorSpecRef?: ComparatorSpecRef
-  evaluationClaimScopeRef: U.EntityRef, referencing the same U.ClaimScope
-  expectedEvidencePositionDescriptionRefs[1..*]: U.EpistemeRef, each referencing one evidence-position description
-  expectedEvidenceRelationKindRefs[1..*]: U.KindRef, each referencing one expected evidence-relation kind
-  missingEvidenceDispositionRuleRef: U.EpistemeRef, referencing one exact episteme that states the missing-evidence disposition rule under its subject pattern
-  qualificationWindowDescriptionRef: U.EpistemeRef, referencing one EvaluationQualificationWindow description
-```
-
-Every field above with a `*Ref` suffix stores the stated A.6.5 `RefKind`; resolving it yields the referent kind named after `referencing`. The use declaration and expected evidence basis carry the same object version, governing evaluation pattern, selected characteristic space, criterion binding, ClaimScope, and qualification window.
-
-Construct the expected basis from those values, the expected evidence positions and relation kinds, and the missingness rule. Then construct the declaration with a reference to the completed basis. The expected basis has no back-reference to the declaration. This keeps the construction acyclic.
-
-At least one of `selectedEvaluationPredicate` and `selectedComparatorSpecRef` is present. Both may be present. A label such as *review*, *quality*, or *current context* supplies neither. A.19 defines the predicate by value. For comparator admission, use A.19.CPM or the rule of the consumer that directly admits the comparator. Identify any actual comparison application separately. Selecting the predicate or comparator does not by itself establish the evaluation scope, evidence, time, Work, or result.
-
-`evaluatorConditionRef` states only a condition that changes the evaluation question or admissibility of its result. `intendedEvaluatorSystemRef` is present only when the declared question depends on that exact intended System. An evaluation requiring separate personal judgements can specify each participant and the required relationship in `evaluatorConditionRef`. An evaluation assigned to a board can call for one joint conclusion. Neither field establishes that an assignment or performance occurred.
-
-Establish actual performance at the claimed scale in the evaluation application or result account. Identify a particular participant or obtaining assignment where that attribution matters. A board’s verdict by itself leaves open which member found a defect. Keep any local evaluator system-role classification separate and route unresolved *role* wording through `E.10.ROLE`.
-
-`evaluationPatternLocator` locates the pattern that defines or constrains the evaluation; it is not the Method, performer, Work, or result. Claim Method or MethodDescription identity only after A.3.1 and A.3.2 admit it. Characteristic-space, Q-Bundle, rubric, profile, evidence-basis, and result-form references identify separate descriptions.
-
-None of these declaration fields is dated evaluation Work or an evaluation result. A pre-evaluation frame does not assert that the future assessment has occurred. It may reference independently obtaining Work as the checked object, consumer or prior basis, retaining that Work’s admission and temporal conditions. An ordinary result that asserts no actual Work needs no Work identifier.
-
-If a compact projection does assert dated evaluation Work, establish the A.13 basis of each System to which work is attributed at the stated scale and follow A.15.1 for independent Work admission. The performer, Method, time, containing System, Work identity, and the result relation remain recoverable. Add assignment and F.6 refs only when the projection or receiving use expressly represents precise assignment-bound attribution. Missing or failed F.6 alone leaves independently admitted Work intact. Recheck any admission premise invalidated by the same finding and its dependent conclusions under A.15.1.
-
-Keep any durable result episteme, evidence use, provenance, currentness, viewpoint, grounding, and Work-to-result or decision-use relation under their own patterns. A frame, declaration, description, assignment, dashboard, or carrier establishes none of them.
-
-Two carriers may publish the same edition of either episteme. A `QualityEvaluationUseDeclaration` changes edition when its object version, claim graph, reference scheme, question-changing evaluator condition or intended-evaluator identity, evaluation pattern, semantic Method, selected characteristic space, predicate and comparator, ClaimScope, qualification window, quality-model descriptions, expected evidence-basis edition, or result-form description changes. Replacing one qualified actual evaluator with another does not change the declaration unless the declared condition or claim changes.
-
-An `ExpectedEvaluationEvidenceBasis@Context` changes edition when its object version, claim graph, reference scheme, evaluation pattern, selected space, predicate and comparator, ClaimScope, expected evidence positions or relation kinds, missingness rule, or qualification window changes. Carrier, context label, viewpoint, grounding record, or support serialization alone changes neither episteme.
-
-The two local set names above require only their declared element ranges and ordinary extensional equality. Permuting a list or repeating an entry leaves its represented set unchanged. A changed question-frame edition changes the admissibility or use question, not the set identity when its members remain the same. A changed proposal episteme contributes a different member under C.2.1, even if its short label is retained. An episteme may describe or publish a set. Its record and carrier have their own identities. These set-valued uses require no additional public set kind.
-
-#### E.22:4.2 - Quality evaluation purposes
-
-| Purpose value | Use when | Expected result |
-|---|---|---|
-| `floorEvaluation` | The question is whether the object reaches a declared floor. | Values below floor, first repair, architecture hold, refresh, new-frame assignment, or admissible stop. |
-| `exceptionalImprovementEvaluation` | The floor is reached and the requester wants non-dominated improvement toward exceptional expression. | Per-coordinate proposal or no-candidate disposition. |
-| `paretoTradeoffEvaluation` | A candidate change may improve some values while worsening protected qualities. | Trade-off account and non-dominated comparison. |
-| `candidateImprovementProposalEvaluation` | The requester needs candidate-change proposals before changing the object or generating variants. | Proposal row or bounded proposal portfolio with an expected effect on the later evaluation result. |
-| `openQuestionDiscoveryEvaluation` | The requester wants important unasked questions surfaced. | Question classified as existing-coordinate issue, candidate future coordinate, or outside-evaluation issue. |
-| `absorptionEvaluation` | Returned findings or suggestions have been applied or rejected. | Quality-impact account over the changed object. |
-
-A request can combine purposes. The result distinguishes the answer to each one. A floor result does not answer exceptional improvement. Absorption count does not establish a changed evaluation result. A proposal is not a selected work item.
-
-#### E.22:4.3 - Question frame
-
-Use the construction in section 4.0 to settle the requested judgement before expressing these bindings. The schema preserves that question for its declared use.
-
-
-An improvement aim is not a command to make every coordinate exceptional. Only the named evaluation can assign a `5`, after the changed object earns it.
-
-The frame may ask for substantive non-dominated proposals that could move named coordinates toward exceptional expression, while admitting `no proposal` or `stay at current value` when every plausible change would add apparatus, proof prose, boundary catalogues, or process evidence while damaging protected qualities. Support that no-proposal result with the review locations checked and references to its evidence basis.
-
-```text
-QualityEvaluationQuestionFrame <: U.Episteme:
-  entityOfConcernRef: U.EntityRef, referencing the exact object version under evaluation
-  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that object version
-  claimGraph: NonemptyClaimContent by value
-  referenceScheme: EpistemeInterpretationScheme by value
-  editionId
-  qualityEvaluationUseDeclarationRef: U.EpistemeRef, referencing one QualityEvaluationUseDeclaration about the same object version
-  selectedEvaluationCharacteristicSpaceRef: U.EntityRef, referencing the same U.CharacteristicSpace
-  selectedEvaluationPredicate?: CharacteristicSpacePredicate by value
-  selectedComparatorSpecRef?: ComparatorSpecRef
-  evaluationClaimScopeRef: U.EntityRef, referencing the same U.ClaimScope
-  resultConsumingUseRef: U.EntityRef, referencing one exact directly governed intended-work, dated-work, or decision object
-  resultConsumingUseKindRef: U.KindRef, referencing its exact kind
-  resultConsumingUseDescriptionRef: U.EpistemeRef, describing how that work or decision will use the evaluation result
-  evaluationPurposeSelection: QualityEvaluationPurposeSelectionValue
-  declaredQualityFloorDescriptionRef?: U.EpistemeRef, referencing one declared-quality-floor description
-  desiredImprovementAimDescriptionRef?: U.EpistemeRef, referencing one desired-improvement-aim description
-  tradeoffProtectionSet: TradeoffProtectionSet@Context by value
-  evaluationQualificationWindowDescriptionRef: U.EpistemeRef, referencing one EvaluationQualificationWindow description
-  nonUseBoundaryDescriptionRef?: U.EpistemeRef, referencing a non-use-boundary description only when the grounded condition in CC-E22-6 holds
-```
-
-The frame's exact object version, characteristic space, predicate/comparator binding, ClaimScope, and qualification window equal those of its use declaration and expected evidence basis. These bindings let another evaluator replay the question. The space, predicate, comparator, scope, method and consuming object retain their own identities. A changed binding creates a changed frame edition. Use an existing result to the extent its evidence and scope answer the changed question. Obtain the missing judgement and perform a new assessment when one is commissioned.
-
-`resultConsumingUseRef` is not a generic *use* placeholder. Before the intended work or decision occurs, the reference may resolve to one A.15.2 `U.WorkPlan` that names the intended Work, or to the decision question or decision-governing object under its directly governing pattern. It may resolve to `U.Work` only when that dated Work already obtains under A.15.1. The frame neither creates the consuming Work or decision nor authorizes it.
-
-A minimal floor frame names the object version, one `QualityEvaluationUseDeclaration`, the exact selected characteristic space, applicable predicate and/or comparator, ClaimScope, result-consuming work or decision, purpose `floorEvaluation`, and the declared floor.
-
-The declaration may cite defaults supplied by the governing evaluation pattern for its quality-model descriptions, evidence basis, result form, and qualification window, but defaults do not replace the exact selected space, criterion, scope, or consumer.
-
-If the question depends on another edition, source state, comparison set, time window, or declared use, state that window explicitly. For one FPF pattern version under E.21, compactness never permits omitted coordinates, missing `ShortRationale`, absent `PrecisionRestorationProfile`, scope narrowing, or a blocker-only substitute result.
-
-**Connect the question, grounds and supported conclusion.** State what the evaluation must establish about the object for the declared consuming use. In the expected evidence basis, identify the judgement that connects the selected criterion to the relevant content. For example, ask whether a Method's conditions permit the proposed action, whether a computation yields the stated result, or whether a source supports the claim made from it. A direct presence or identity check suffices when the question asks about that property. For an independent floor judgement, establish the origin and adequacy of the question for the receiving decision under §4.0. An accepted rubric can supply the criteria directly. If it would pass a work on a different subject, its positive result establishes only what the criteria cover.
-
-When receiving the result, read its rationale and observations for that connection. Determine whether they support the requested conclusion under the declared criterion, scope and qualification. Retain supported findings. Identify which judgement or inference is missing before claiming more. Obtain that answer through the applicable evaluation, reusing current supported parts and keeping the answer in its existing result. Apply the same connection to an already-scoped direct evaluation. It needs no new `QualityEvaluationQuestionFrame`.
-
-These instructions use the frame's existing `claimGraph`, the declaration's `expectedEvaluationEvidenceBasisRef` and the declared consuming use. The expected evidence basis describes what must be answered; the obtained grounds belong in the evaluation result.
-
-For landing-input, corpus-facing, `Stable`, release, external-review or another stated use, evaluate the object under the scope for which the floor was requested. If another use is to be evaluated, open a new `QualityEvaluationQuestionFrame`. An easier scope cannot make the current request pass.
-
-The frame and declaration state the evaluation's intended use. Naming an intended evaluator or planned condition establishes neither a current assignment nor Work. When dated evaluation Work is asserted, establish the A.13 basis of the evaluator or evaluators at the scale asserted and use A.15.1 to admit the Work independently. Keep evidence use, typed result binding or direct result relation, and optional result episteme separate. Add F.6 only when the evaluation account expressly consumes precise assignment-bound attribution. An expected result-form description is not the result, and the consuming work or decision does not become current merely because the frame names it.
-
-#### E.22:4.4 - Finding and proposal rows
-
-An actionable finding identifies where an issue was observed, which exact entity would change, the affected evaluation characteristic or coordinate, the current evaluation result for that characteristic or coordinate when known, the proposed correction, and the closure test. A proposal adds a typed expected evaluation effect, protected trade-offs, and any outside claim. For each outside claim, include the subject-pattern locator needed for an independent check.
-
-```text
-CandidateImprovementProposalRow@Context <: U.Episteme:
-  entityOfConcernRef: U.EntityRef, referencing the exact object version under improvement
-  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that object version
-  claimGraph: NonemptyClaimContent by value
-  referenceScheme: EpistemeInterpretationScheme by value
-  editionId
-  qualityEvaluationQuestionFrameRef: U.EpistemeRef, referencing one QualityEvaluationQuestionFrame about the same object version
-  evaluationClaimScopeRef: U.EntityRef, referencing that frame's U.ClaimScope
-  reviewLocationDescriptionRef: U.EpistemeRef, referencing one description of the observed location in the reviewed object
-  correctionTargetRef: U.EntityRef, referencing the exact entity proposed to change
-  correctionTargetKindRef: U.KindRef, referencing the exact kind of the correction target
-  affectedEvaluationCharacteristicOrCoordinateRef: U.EntityRef, referencing one governed characteristic or evaluation coordinate
-  affectedEvaluationCharacteristicOrCoordinateKindRef: U.KindRef, referencing its exact kind
-  currentAffectedEvaluationResultRef?: U.EntityRef, referencing the current result value for that characteristic or coordinate
-  currentAffectedEvaluationResultKindRef?: U.KindRef, referencing the exact kind of that result value
-  expectedSubstantiveEvaluationEffect: ProposalEvaluationEffectValue
-  proposedCorrectionDescriptionRef: U.EpistemeRef, referencing one correction description
-  kindRestorationCheckDisposition: ProposalKindRestorationCheckDispositionValue
-  kindRestorationCheckRef?: U.EpistemeRef, referencing one KindRestorationCheck result
-  expectedTradeoffRefs[]: U.EpistemeRef, each referencing one expected-trade-off description
-  outsideClaimReferences[]?: CandidateImprovementOutsideClaimReference@Context by value
-  closureTestRef: U.EpistemeRef, referencing one closure-test description
-
-CandidateImprovementOutsideClaimReference@Context in CandidateImprovementProposalRow@Context.claimGraph:
-  outsideClaimOrBoundaryDescriptionRef: U.EpistemeRef, referencing one description of the outside claim or boundary
-  outsideValueRef?: U.EntityRef, referencing the exact outside governed value
-  outsideValueKindRef?: U.KindRef, referencing the exact kind of that outside value
-  outsideRelationSignatureRef?: U.EntityRef, referencing the exact RelationSignature declaration episteme when its reusable declaration is used
-  subjectPatternLocator: U.EntityRef, locating the exact FPF subject-pattern description; the evaluation claim separately cites the defining ClaimGraph
-  reconsiderationConditionDescriptionRef: U.EpistemeRef, referencing one description of the condition that activates renewed use of that subject pattern
-```
-
-```text
-ImprovementFollowUpHypothesis@Context <: U.Episteme:
-  entityOfConcernRef: U.EntityRef, referencing the exact object version expected to change
-  entityOfConcernKindRef: U.KindRef, referencing the exact kind of that object version
-  claimGraph: NonemptyClaimContent by value
-  referenceScheme: EpistemeInterpretationScheme by value
-  editionId
-  qualityEvaluationQuestionFrameRef: U.EpistemeRef, referencing one QualityEvaluationQuestionFrame about the same object version
-  evaluationClaimScopeRef: U.EntityRef, referencing that frame's U.ClaimScope
-  qualityReviewFindingDescriptionRef: U.EpistemeRef, referencing one episteme that describes the exact QualityReviewFindingRow
-  proposedNextOperationDescriptionRef?: U.EpistemeRef, referencing one operation description
-  proposedNextMethodRef?: U.MethodRef, referencing one U.Method
-  expectedEvaluationEffectDescriptionRef: U.EpistemeRef, referencing one expected-evaluation-effect description
-  testConditionDescriptionRef: U.EpistemeRef, referencing one test-condition description
-```
-
-Exactly one of `proposedNextOperationDescriptionRef` and `proposedNextMethodRef` is present. The question frame, proposal row, and follow-up hypothesis preserve the same object-version EntityOfConcern and ClaimScope unless a proposal explicitly opens a new frame for a different version or scope. `QualityEvaluationQuestionFrame` changes edition when the object version, use declaration, selected space, predicate/comparator binding, ClaimScope, consuming work or decision, purpose, floor or aim, trade-off set, qualification window, non-use boundary, claim graph, or reference scheme changes.
-
-A proposal row changes edition when its frame, ClaimScope, correction target, affected evaluation coordinate, current result reference, proposed correction, expected effect, trade-offs, outside-claim nodes, closure test, claim graph, or reference scheme changes.
-
-A follow-up hypothesis changes edition when its frame, ClaimScope, finding description, proposed operation or method, expected effect, test condition, claim graph, or reference scheme changes. Changing only a context label, carrier, viewpoint, grounding record or serialization leaves all three epistemes unchanged.
-
-`ProposalEvaluationEffectValue` is the closed local value set `repairFloor | raiseTowardExceptional | preventProtectedQualityLoss | classifyOutsideEvaluation | preserveCurrentValue`. It identifies the broad type of substantive effect the proposal is expected to have on the evaluation. E.23 gives a separate coordinate-qualified prediction in `ExpectedEvaluationResultChange@Context`. Neither prediction asserts that the result has changed.
-
-`ProposalKindRestorationCheckDispositionValue` is `triggered | notTriggered | ordinaryProse | alreadySatisfied | blocker`. The `triggered` and `blocker` states include `kindRestorationCheckRef`; the other values leave it absent.
-
-Current affected-evaluation result ref and kind are both present or both absent. When present, the exact result resolves through the direct evaluation pattern's typed result relation or A.6.1 application binding, and any durable result episteme remains separately governed. The proposal row neither produces nor reidentifies that result. The exact kind recovers whether the named evaluation returned a scale value, status, or another admitted result for that characteristic or coordinate.
-
-Outside value ref and kind are paired. When the outside value is a relation, recover its direct predicate, participants and applicability from the subject pattern. Add `outsideRelationSignatureRef` only when the proposal uses that reusable declaration. The relation occurrence and declaration remain distinct under A.6.REL.
-
-`CandidateImprovementOutsideClaimReference@Context` is a bounded local ClaimGraph node form, not a U-kind, episteme, relation, or relation-reference episteme. It is constructed inside one proposal row without a back-reference to that row. Its node identity is determined by the containing proposal edition and ClaimGraph position.
-
-`reviewLocationDescriptionRef` describes where the issue was observed in the reviewed object. `correctionTargetRef` identifies the exact entity that would change. Keep the observed location distinct from the correction target even when both concern the same object. The row is a faithful typed proposal form of `QualityReviewFindingRow` and one possible member of a `CandidateImprovementProposalPortfolio@Context` set. It describes a proposal. Selection, planning, performed Work, actual Transformation, result binding and proof of improvement each need their own grounds.
-
-For wording, naming, and precision-restoration proposals, `proposedCorrectionDescriptionRef` states the correction and its intended content effect. Apply `F.19` for the ordinary repair and local revalidation. When the changed FPF-governed expression can alter meaning, `KindRestorationCheck` states the live object, kind, relation, slot or use position, claim kind, admissible use, and scope before and after the change. If the proposed repair cannot preserve those values and no accepted decision justifies changing them, the proposal row remains blocking.
-
-#### E.22:4.5 - Absorption impact values
-
-| Absorption impact | Meaning |
-|---|---|
-| `coordinateImproved` | A named coordinate or status has stronger content evidence after the change. |
-| `floorOnlyClosure` | A below-floor defect was repaired enough for the floor but not exceptional expression. |
-| `unchangedBecauseAlreadySatisfied` | The suggestion was already satisfied. Name the review locations and the evaluation property they already satisfy. |
-| `tradeoffIntroduced` | A repair raised one property and damaged another. |
-| `qualityLossDetected` | The applied or proposed change lowers a value or protected quality. |
-| `outsideObjectUnderImprovementEvaluation` | The suggestion belongs under another exact evaluation or pattern. |
-| `notAdmissibleForDeclaredUse` | The suggestion is rejected for the declared purpose and boundary. |
-
-In the absorption result, state how the object’s quality changed or why it remained the same, using the evaluation of that object. Counting accepted rows does not establish that result.
-
-#### E.22:4.6 - OEE and NQD proposal portfolios
-
-When the object is a candidate, archive or front member, selected set, parity report, refresh report, or declared transformation result, use `E.22` to frame the quality question and return proposal rows. Use `C.17` for candidate characteristics, `C.18` for archive and front relations, `C.19` for pool policy, `G.5` for selected-set result declaration, `G.9` for parity, and `G.11` for currentness and refresh. When the question concerns availability to an audience, use `E.17` for the source-backed publication face and return to source. Use `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use and availability.
-
-### E.22:5 - Worked slices
-
-**Floor evaluation: from “review the studio method” to a usable request.** A studio practitioner needs to decide whether to use C.39 to develop the recording-preparation method in C.39:5.3. “Review the studio method” leaves three possible objects: the pattern's explanation, the conditional preparation it describes, and an actually prepared recording. Here the practitioner needs the first judgement: whether the complete pattern provides usable development guidance. Let M1 name the immutable complete C.39 edition supplied with this illustrative request.
-
-> Evaluate the attached C.39 edition M1 for my decision whether to use its guidance to develop the studio preparation in C.39:5.3. The intended user is a practitioner familiar with FPF and studio editing who can obtain the recording engineer's interval qualification. The pattern must explain how to construct and connect the needed operations, identify missing prerequisites and reconsider affected uses after a change.
->
-> Use the E.21 nineteen-coordinate characteristic space and its floor predicate: every required coordinate at least 4 for this declared use. Evaluate the complete pattern. Examine its instructions, conditions, worked reasoning and necessary direct suppliers; use the studio case to trace what the reader can actually obtain. Preserve the distinction between the engineer's premises and the pattern's contribution. A worked conditional calculation supports a claim about the explained construction; it does not establish performed editing, practitioner learning or a better movement judgement.
->
-> Return the complete E.21 result: coordinate values with adjacent-value rationales, the precision-restoration profile, evidence basis and supported status. For a failed coordinate, identify the smallest sufficient repair and how to check it. Protect the useful source contribution and independently valid viewing use. This request concerns M1, the stated reader and studio use with the case's supplied premises; it does not ask for a general release decision or exceptional-improvement proposals.
-
-Here the studio practitioner commissions an evaluation for their own decision and can settle its terms with the evaluator. For independent acceptance of someone else’s commission, the reviewer takes the terms from that commission and its authorized changes. The studio has commissioned a `floorEvaluation` of M1. The evaluator still needs to obtain the E.21 result for that use.
-
-Suppose the evaluator observes that M1 explains the justified interval [40,45] ms, qualified editing and the 42.5 ms correction with a 2.5 ms bound. With that qualified interval, a constant correction of 42.5 ms meets the 3 ms analysis and 8 ms viewing requirements. To judge M1 as guidance for developing the preparation, trace where a practitioner starting with those requirements can decide what to ask the engineer, choose a correction and establish its consequences for both uses. The worked arithmetic supplies one part of that judgement. Evaluate each remaining E.21 coordinate on its own grounds. If the interval qualification is unavailable in the receiving studio, obtain that missing basis. Three marker readings alone do not justify the edit.
-
-Tightening the analysis requirement to 2 ms changes the preparation's applicability: no constant correction can meet it for the given 5 ms offset span. The pattern's instruction to return that dependent use for development remains useful, and the unchanged 8 ms viewing use remains qualified. A request to assess an actually edited recording would need that recording version and evidence about it. Where the receiving question is already the limited calculation under the supplied interval, evaluate that calculation directly. A full E.21 pattern evaluation and another frame add no answer to that calculation.
-
-
-**A method recovered from a source.** A recipient needs a usable way to examine a proposal and decide how to continue. A draft faithfully summarizes a source's discussion of criticism and correctly names proposal, evidence and action, but never explains how the critique changes the next choice. A text-quality result can support the summary's fidelity; it cannot establish the missing explanation of how to obtain the result. The frame asks whether the candidate gives the intended reader that connection under the stated preparation and available grounds. C.39:5.4 develops this use.
-
-An adequate answer may instead return a proposal worth testing, with the exact condition that prevents immediate enactment and a justified attainable next inquiry. Whether that is sufficient depends on the recipient's requested result: it can identify the next inquiry and leave a request for completed enactment open. The evaluation must not reject every conditional answer as defective or silently lower the receiving requirement.
-
-Deleting the whole source proposal over one unsupported inference can remove its useful propose–criticize–revise construction. Ask the evaluation to inspect both the repaired connection and the contribution it must preserve.
-
-When the ground for one later application changes, retain the source-fidelity judgement and any unaffected use, and reopen the dependent application claim. If a proposed change to the evaluation itself was developed on these cases, use A.19.ECS:4.5 to compare it with adequate execution of the incumbent evaluation and examine an independently grounded new case before claiming broader improvement.
-
-**Exceptional improvement.** A pattern already passes the floor. The frame asks for substantive non-dominated improvements for named coordinates while protecting usability and related-pattern fit. The result gives proposal rows for content improvements such as missing worked cases, source-currentness carry-through, mature-comparator discharge, deletion of displaced apparatus, or relation cleanup, and gives checked no-candidate dispositions for coordinates where no non-dominated content move remains. A `5` on every coordinate is not the aim.
-
-**Absorption.** External review returns many suggestions. The frame asks for `absorptionEvaluation`. The result says which changes improved coordinates, which were already satisfied, which introduced trade-offs, and which belong
+| **Companion material retained by inertia** | A companion note, pr

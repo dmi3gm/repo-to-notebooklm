@@ -1,3 +1,130 @@
+## Foundational.Reference:7 - Sources and conceptual synthesis
+
+[Fong and Spivak's *Seven Sketches in Compositionality*](https://arxiv.org/abs/1803.05316) develops category-theoretic constructions through several applications. The available MATH bodies use particular constructions, including paths and interpretation; they retain direct finite calculation as an alternative when it suffices. The Suite uses composition across practices without requiring one mathematical foundation for every inquiry. The MATH Preface supplies further source comparisons for universal algebra, constructive proofs, symmetry and variation.
+
+[Sussman and Wisdom's *Structure and Interpretation of Classical Mechanics*, Preface](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/preface001.html), connects physical investigation, mathematical notation and executable procedures. Its functional notation exposes operations hidden by conventional expressions. This supports an important direction here: recover what each expression asks its interpreter to do. Mechanics and Scheme are the book's worked setting; they do not set the Suite's subject or language requirements.
+
+[Frigg and Hartmann's *Models in Science*](https://plato.stanford.edu/entries/models-science/) distinguishes questions about what models are, how they represent and how they support knowledge. The MMP Preface develops its adopted source comparisons further, including Nguyen and Frigg, SIMULA history and equation-based modeling. The Suite consequently asks which use of a model is intended and how its result is obtained and interpreted, instead of prescribing one carrier for every model.
+
+[Rodin's *Axiomatic Method and Category Theory*](https://link.springer.com/book/10.1007/978-3-319-00404-4) compares different ways of forming axiomatic theories, including constructive and categorical approaches. Its methodological question helps explain why this architecture includes operations as objects, comparison of interpretations and changes of axioms. A difference in permitted constructions or equality can itself be investigated. The selected methods let the reader examine such a difference while retaining the grounds specific to each mathematical account.
+
+[Dutilh Novaes's *Formal Languages in Logic*](https://research.rug.nl/en/publications/formal-languages-in-logic-a-philosophical-and-cognitive-analysis) studies formal languages as tools used in human reasoning, including their historical and cognitive effects. This contributes a different question from whether a string is well formed: which reasoning operations does the notation make accessible, difficult or implicit? Notational Engineering therefore includes interpretation and reader-use changes, alongside expression rules. Extending these methods to AI or embodied carriers is part of this Suite's synthesis; claims about human cognition retain their own scope.
+
+[Blackwell and Green's chapter on the cognitive dimensions of notations](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf) examines notations together with the activities and environments in which people use them, including musical notation. It makes the costs of particular reading or changing operations visible rather than treating one notation as uniformly better. This supports retaining notation design as a subject in its own right and comparing concrete trade-offs. Its account of human activities is not evidence that every AI interpreter or embodied carrier has the same cognitive properties.
+
+[Marletto, Deutsch and Vedral's *Tests of Constructor Theory*](https://arxiv.org/html/2606.07352v1), especially §§1.4 and 3.2, compares allowed evolution with repeatable performance of a transformation. This informs the separate attention to preparation, physical means, attainable transformations and their limits. Its new physical principles are proposals accompanied by tests. A physical method here must state the principles its consequence uses, so that a different physical account can be compared at the affected premise. This preserves the source's methodological contribution without making acceptance of its whole physical programme a prerequisite.
+
+[Risi, Tang, Ha and Miikkulainen's *Neuroevolution: Harnessing Creativity in AI Agent Design*](https://neuroevolutionbook.com/) develops complete constructions for obtaining, combining and continuing neural behavior. Section 3.10 connects those constructions to their receiving uses and the existing FPF, computational and modeling methods. The book provides the sustained applied explanation; particular primary accounts supply algorithm details and comparisons. The application retains corrections where they change the work, including the walking environment's observations and reward, the complete CMA-ES update, stochastic action, bounded retention and the salamander model's actual construction. Evolutionary search, gradient learning, direct design and their combinations are alternatives whose task, information and complete costs must be compared. The cited newer constructions change particular available choices; neither the book nor this synthesis establishes an exhaustive current ranking or a verified implementation of every method.
+
+The organization here is a conceptual synthesis: retaining each contribution's conditions, connecting knowledge with its application, and making the methods themselves available for criticism and change. These sources develop particular constructions and couplings; they do not provide a canonical five-branch taxonomy named Foundational Thinking that this Suite merely reproduces. The subject and whole account in Section 2 explain the architectural synthesis adopted here. The small cross-practice cases explain this construction; they do not establish a general learning effect. A changed source matters when it changes an operation, premise, cost, interpretation or useful result. Consult the affected framework's or pattern's source discussion when deciding whether and how to revise the contribution.
+
+
+
+
+### Foundational.Reference:7.1 - Investigate how results become obtainable and how their obtaining ways change
+
+Use this connection when a successful construction raises a further question about how it can be reproduced, changed or made available in a different situation. A robot may lift one object while its designers cannot explain the limits of the grip. A generator may produce one useful controller while failing to produce another from a fresh start. An account of adaptation may fit observed behavior while leaving its proposed mechanism untested. The useful result is a research programme whose questions distinguish these possibilities and whose proposed investigations can change an explanation or a way of working. A sufficient established method can answer the immediate practical question without resolving the wider programme.
+
+Such a programme can combine physical inquiry, mathematical construction, computation, engineering and inquiry into learning or organization. This Suite supplies the five contributions described in Section 2 and their connections. The subject practice supplies the phenomena, consequential distinctions and requirements of the intended use. Research practice supplies the further means of obtaining evidence. These contributions can support one programme while retaining their own subjects and grounds.
+
+The starting connection is between what happens and how it is obtained again under changed conditions. A state description can tell us what an object is like; a model of interaction can explain how it behaves. Reproducing that behavior also requires the preparation and means that realize it. When those means use a retained description, changing the description can change later realizations. Developing a better way to produce that description introduces another object of inquiry. Keeping these objects distinct makes the dependency useful:
+
+| Question | Object whose change matters | What the result must explain or supply |
+| --- | --- | --- |
+| How does this system produce the effect during use? | The system during operation, interacting with its surroundings | Relevant state, interaction and conditions of continued behavior |
+| How is a further instance or increment obtained? | The materials and existing system changed by a creating arrangement | The realized increment and the preparation, resources and means needed to obtain it again |
+| How does the design change across realizations? | The retained design from which instances or increments are obtained | An interpretable change, its realized consequences and the useful earlier properties that it preserves |
+| How can better designs or acting procedures be obtained? | The method used to construct, learn or select them | The changed obtaining operation, its application and the resulting performance under its stated starting conditions |
+
+The second and third questions explain a useful engineering difference. Replacing a gripper on an existing robot changes that robot. Altering the retained gripper design changes what can be built for later robots, provided their creators can interpret and realize the revision. Neither change alone develops a better design method. Conversely, a changed search procedure can produce a better design even while the current robot remains untouched. [Section 3.10.4](#foundationalreference3104---develop-the-way-that-learns-or-obtains-a-result) and [FPF C.40:4.7](../../FPF-Spec.md) develop the latter relation through applications of the candidate way.
+
+These are distinctions among changes, not a requirement for four stages or four fixed time scales. Operating adjustments, production and design work can overlap. Their characteristic times and information exchanges are questions for the chosen account. A retained description may reside in a creator's tools rather than in the resulting system; identify its carrier and interpretation when that difference determines what can be copied, changed or resumed.
+
+### Foundational.Reference:7.2 - Connect the questions through their consequences
+
+Build the programme around a consequential uncertainty: *which result becomes possible, reproducible or affordable when a particular construction, representation or obtaining operation changes?* Name the proposed change and the result that would make its investigation worthwhile. [FPF C.39:4.1–4.6](../../FPF-Spec.md) develops the missing way from the receiving result, connects available contributions and returns from failed conditions. The following connections explain how the foundational contributions enter that work; they can be pursued independently when the other needed results are already available.
+
+**Physical possibility constrains construction, and construction exposes omitted conditions.** Specify the transformation, permitted inputs, resources and what must remain usable afterward. [PHY.3:4.1–4.5](PHYSICAL-THINKING-DPF.md#phy3---derive-a-physical-limit-from-permitted-transformations) derives a restriction that covers the relevant class of mechanisms and distinguishes that restriction from realizing an admissible mechanism. A failed prototype can reveal an omitted resource or an incorrect model. Failure of one prototype leaves other mechanisms open unless the argument covers them. For repeated use, include the preparation and restoration that make the next performance attainable. These requirements let a programme ask both why a transformation is limited and how a useful construction approaches that limit.
+
+**Composition makes a larger result possible only through the right interpretation and interfaces.** A mathematical construction can supply an operation or a preservation theorem. The corresponding physical, computational or organizational composition needs its own identification of operands and interactions. Specify what the formal objects represent and which operation realizes the formal connection. Then derive the claimed consequence through that interpretation. A formal operation constructing a description of a group, for example, obtains that description; the group's ability to act together still depends on the participants' interactions. The mathematical work can remain valid when the proposed interpretation fails. The construction-and-interpretation connections in :2.2 and :3.1–3.2 retain this selective return.
+
+**A representation and its changing operations determine which developments can be attempted.** A parameter vector, a graph, executable code and a learned generator make different alterations available. Determine what is inherited, decoded, learned during an application and retained for the next one. Then compare what those alterations can produce and what they cost. Sections :3.10.3–:3.10.6 develop these operations. For example, changing an encoded network can change many interacting connections, while editing one symbolic instruction can identify a specific operation; either representation can make a needed change easy or obstruct it. Compare the relation between the edit and behavior.
+
+A proposed correspondence between symbolic expressions and learned representations must likewise identify the task, interpretation and operations it preserves. If the question is whether two representations support the same decisions, compare those decisions on the relevant inputs, including consequential changes. If it is whether the learner uses the same internal mechanism, behavioral agreement leaves a different question. NOT's interpretation and translation methods, MMP's subject correspondence and CMP's realization can supply their respective contributions. A general theory unifying these representations remains a research proposal wherever those correspondences have not been supplied.
+
+**Persistence and changes of organization connect local performance to longer development.** Identify the units that persist, the interactions that sustain them and the changes through which a later configuration is obtained. When local improvements conflict, derive the conflict from their shared conditions. Ask whether a changed interaction, boundary or organization makes a previously unavailable result attainable, and compare the added burden with a simpler adequate construction. Sections :3.10.5 and :3.10.8 show such questions for interacting and continuing behavior. A new level of organization, a simpler arrangement and ending an unproductive line are different possible outcomes. The result of this inquiry determines which continuation is justified.
+
+The connections also generate discriminating investigations. Two accounts can agree about one successful performance yet disagree about a fresh start, a disturbance, a changed input family or repeated operation. Derive the records each account predicts under a feasible comparison, including what the observation procedure retains. [MMP.16:4.1–4.6](MATHEMATICAL-MODELING-PRACTICE-DPF.md#mmp16---design-observations-to-separate-mathematical-model-alternatives) constructs that comparison. Return the obtained result to the uncertainty it can resolve: an interpretation, physical premise, changing operation or claimed scope. A result that leaves the practical choice unchanged may still advance a stated explanatory question; that value needs its own reason for the further work.
+
+### Foundational.Reference:7.3 - Keep the strength of each ground visible
+
+A programme can use several kinds of support together. Preserve the inference each supplies.
+
+| Ground | Supported consequence | What remains to establish for a stronger use |
+| --- | --- | --- |
+| A derivation from stated premises | The consequence holds if the premises and derivation hold | Whether the subject satisfies the premises; whether the required construction is available |
+| A model with specified inputs and operations | A construction from which a conditional behavior can be derived or computed | The derivation or computation giving the particular conclusion, and the correspondence to the subject if that conclusion is used there |
+| Output tied to an identified simulation run | What that implementation returned for those inputs and settings | Numerical accuracy, whether other runs meet the claim, and the physical conditions needed to use the result for the subject |
+| Evidence of a performed intervention | The action taken on the identified subject under the established conditions | What happened in response, including whether the response was measured or recorded |
+| An observation or a retained indication tied to the subject and procedure | A conclusion about the observed quantity within the instrument's coverage and uncertainty | Which further conditions, objects or explanations the observation can support |
+| A conjecture or analogy | A candidate account or connection worth developing | Its precise correspondence, distinct consequences and grounds for relying on them |
+
+The hypotheses can be substantial. [Constructor theory](https://arxiv.org/html/2606.07352v1) proposes physical principles about possible and impossible tasks, including repeatable performance. This suggests asking whether the means retain the ability to perform again and what makes an inverse transformation available. PHY.3 carries that useful distinction while retaining the particular physical premises of each argument. Accepting the complete proposed theory is a further physical question.
+
+[Fields, Glazebrook and Levin's minimal physicalism](https://chrisfieldsresearch.com/min-phys-NC-2021.pdf) proposes an information-based account extending cognition across physical scales. Its subject and assumptions matter: the proposed extension can guide questions about interaction, memory and persistence, but adopting those questions does not settle attribution of cognition or experience to every system. A programme investigating an adaptive machine can identify its observation, internal update and action without first resolving that broader attribution.
+
+[Vanchurin and colleagues' multilevel-learning account](https://arxiv.org/pdf/2110.14602), especially its stated principles and treatment of conflicting interactions, motivates questions about learning across different temporal scales and changes of organization. The account assumes a loss function, scale separation and further conditions on information flow and change. A proposed application must supply those counterparts or state the altered hypothesis. An engineering conflict alone does not establish an inevitable increase of complexity or an obligation to continue development indefinitely.
+
+These are productive lines of inquiry with different premises and targets. Similar equations can suggest a correspondence, but the correspondence must explain which quantities, operations and consequences are preserved. In particular, an objective called free energy needs its own definition and units before it can enter a physical energy account. Keep a successful conditional model or engineering method usable while a wider unification remains unresolved. A failure of use then reopens the implicated implementation, correspondence or premise; it does not identify the ontology as the unique cause.
+
+### Foundational.Reference:7.4 - Work a programme from a gripping problem
+
+A technician needs to decide whether changing the commanded force can keep a load in the gripper after the contact conditions change. The research team has a further job. It must use that answer to decide whether to investigate the contact, construct a new pad or change how future grips are designed. Start with the technician’s question in a simplified model. Two jaws hold a load of weight 8 N. Each jaw applies normal force F over contact area A. Assume equal forces, uniform contact pressure, quasistatic motion and Coulomb friction with coefficient mu. Let the allowable pressure be 0.5 N/mm² and the actuator permit up to 25 N per jaw. The model requires:
+
+- enough friction: 2 mu F >= 8 N;
+- acceptable pressure: F / A <= 0.5 N/mm²;
+- available actuation: F <= 25 N.
+
+With A = 20 mm² and mu = 0.5, the first two conditions give 8 N <= F <= 10 N. A command realizing F = 9 N is therefore admissible in this model. That is a conditional calculation. Its physical use requires the pressure distribution, friction and force realization to support the assumptions.
+
+Now suppose wet contact gives mu = 0.2. Holding the same load requires F >= 20 N, while the original contact area still permits only F <= 10 N. No force adjustment satisfies both constraints within this gripping model. Searching more controller parameters cannot remove that contradiction. Relevant continuations include a larger contact area, a different supported friction coefficient, a smaller load or another load-support mechanism.
+
+For one authorised redesign with known contact conditions, examine a change the design permits. If the force shortfall or the contact itself is in doubt and the answer would change the remedy, investigate that uncertainty. If the team is to supply future designs, compare a reusable construction with applying the inequalities to each order. Where priorities or permissions remain open, the force calculation can eliminate a setting while leaving the design choice to its owner. Suppose for this redesign the team can change pad area. At A = 50 mm², the pressure condition permits F <= 25 N. Choosing F = 22 N gives friction capacity 8.8 N and pressure 0.44 N/mm², within the stipulated limits. The calculation obtains a candidate region and design change; manufacturing a compatible pad and verifying its contact remain engineering contributions. A fixed force of 22 N already fits both stipulated friction cases with the new area. Developing an adaptive learner needs an additional benefit, such as a warranted reduction of damage or energy over a larger specified family.
+
+The distinctions in :7.1 now generate different investigations. Replacing the pad changes one robot. Retaining the dimensions, material specification and interpretation needed by a fabricator enables production of further pads. Developing a generator that chooses pad geometry and control settings changes the obtaining method. Compare that generator by the realized designs and their performance across the declared loads and contact conditions, including the cost of producing and trying them. The direct inequality calculation is a substantive alternative. Use :3.10.4 when evaluating a proposed learner or generator, preserving its initialization and inherited state.
+
+For an explanatory question, suppose wet trials fail and two accounts remain: lower friction or failure of the actuator to realize the commanded force. A slip record alone can fit both. Derive their predicted records when actual jaw force and load response are observed together. MMP.16 guides the design. Use paired observations of actual jaw force and load response with an uncertainty small enough to distinguish the predictions. An appropriate existing trace can answer the question. Obtain the missing measurement from a capable source when it matters. If adequate force is reached while the load slips, that result bears differently on the accounts than a force shortfall. A mixed result can require both contributions. The useful return is the implicated physical or realization condition, not merely a worse score.
+
+Repeated operation asks another question. A grip can work once while heating, wear or unavailable reset prevents the next lift. Specify the repetitions and disturbances the receiving use needs and include their effects in the model or trials. Retaining a successful trained state answers continuation from that state; reproducing performance from a new robot and fresh initialization requires the corresponding construction. These differences direct further inquiry while preserving the dry-contact calculation.
+
+### Foundational.Reference:7.5 - Carry a result back to the programme
+
+An obtained result should change a named question or continuation. A bound can eliminate a design family; an interpretation can make a formal construction applicable; a comparison can retain a simpler obtaining method; a failed prediction can expose a missing interaction. Preserve the conditions of that contribution and revisit only the uses that depend on what changed. This is how particular methods remain connected to the programme's reasons for using them.
+
+The wider programme remains open where its proposed explanation exceeds these results. A demonstrated engineering capability need not explain its biological origin. A model of changing organization need not establish a universal direction of evolution. Conversely, an unresolved broad explanation need not prevent a bounded construction supported by its own premises. Section :3.10.7 develops the engineering–mechanism distinction, and :8 supplies the return from a changed answer or condition.
+
+Place further work with the subject whose contribution is missing. A physical law, a mathematical operation and a theory of learning have different development needs. Engineering must obtain and support the resulting system; investigation of people or organizations must retain their practices and evidence. Their use of this Suite's models or notation does not make their full disciplines constituents of the Suite. The programme connects their results through explicit questions, interpretations and returns.
+
+
+
+## Foundational.Reference:8 - Using and revising an answer
+
+Before relying on a combination, ask what can change the answer:
+
+- Does each needed contribution exist and meet the next operation's conditions?
+- Do the observation, information timing, physical preparation and mathematical interpretation describe the same intended situation?
+- Does the simpler model preserve the consequence required here? Check whether it merges histories that give different answers, admits combinations the subject cannot realize, or excludes a case the promised answer must cover. Trace the subject, method and performed work only as far as that conclusion needs.
+- Can the result be obtained with the available means, or is a bound, reformulated question or different construction sufficient?
+- When a premise changes, which contribution must be revised and which can remain?
+
+These questions can be settled within the ordinary reasoning already needed for the work. Additional calculations, observations or records earn their place through the difference they can make; C.11.DUA helps when that trade-off is unresolved.
+
+The [Suite introduction](./) explains the composite discipline, its constituent DPFs and the available publications. Reconsider an entry when its supplying edition changes the relevant method, its source becomes unavailable, a use fails at a named connection, or a new contribution changes the useful choice. Historical publication versions remain accessible through the repository.
+
+Copyright © 2026 Anatoly Levenchuk. Licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), except separately attributed material; cited works retain their own licenses. Independent DPF and LPF authors choose their own licenses.
+
+**Citation:** Anatoly Levenchuk. *Foundational Thinking DPF Suite Architectural Reference*. [FPF Library repository](https://github.com/ailev/FPF). Include the date shown at the start of this file. Cite the supplying framework and PatternID when relying on its method.
+
 ## Foundational.Reference:End
 
 
@@ -436,6 +563,8 @@ MMP.10 represents one cycle by `x_next = A*x`, where the two components of x are
 
 MMP.9 derives a simpler relation for the total `S = x_1 + x_2`: `S_next = 0.8*S`. After two cycles the total is 6.4, so 6.4 units of free capacity suffice, including in a receiver with 7 units free. The unknown distribution does not need to be resolved for this answer.
 
+A modeller explaining the reduction can say, “Our **state description** is the pair of buffer amounts. My **reduced state** is their sum. For every permitted allocation, each incoming unit contributes the same 0.8 units to the next combined stock. That is what makes two allocations with the same total interchangeable for this receiver-capacity decision.” The 6.4 units is an amount of material. The sum function is the modelling operation that lets us infer that amount without locating the material. Whether it has moved to the receiver is a claim about the transfer itself.
+
 Now transfer only from the first buffer. One admissible model, `A = 0.8*I`, leaves 6.4 there. Another, `A = 0.8*[[0,0],[1,1]]`, leaves none there. Both give the same total. Under the same holding requirement, 7 free units still suffice. The first model rules out a guarantee that capacity 4 suffices for the first buffer. Whether 4 suffices for the actual transfer is still open when either distribution is possible. If unloading during transfer is allowed, the receiver needs space for the peak jointly accumulated amount under the allowed transfers and withdrawals. Return to the retained model family to ask which differences can affect the local amount. A further observation is useful if resolving those differences can change the receiver choice enough to justify its cost; C.16.IR and C.11.DUA support that question. The revised use changes what the model must preserve while leaving the total calculation valid for its original question.
 
 Other bodies show different mathematical work: representing partial functions without distorting the requested count, deriving a bound after removing population detail, and constructing an unknown response while preserving its shape. Use their worked cases to learn the corresponding operations and their limits. The choice among those operations follows the difficulty, not the example's subject.
@@ -628,8 +757,6 @@ Suppose the storage format gives each request two bits: d says whether an option
 It does not preserve the count. The empty assignment has four records, each of the four assignments defined on exactly one request has two records, and each of the four total assignments has one record. Thus `4 + 4*2 + 4 = 16`. Uniform selection among records gives probability `4/16` to the empty assignment and `1/16` to each total assignment, rather than the `1/9` obtained by uniform selection among assignments.
 
 For a count or uniform assignment sample, one repair is the structural condition `d=0 implies q=0` for each request. There are now three admissible bit pairs per request and nine records, one per assignment. Another is a single variable with domain `{absent,0,1}` per request. If the sixteen-record storage representation must remain, group or weight its records using the multiplicities instead. To sample the nine assignments uniformly, give each record of an assignment with m records probability `1/(9*m)`. The probabilities of all m records then sum to `1/9` for that assignment. Thus each record of the empty assignment receives `1/36`, each record of a one-request assignment `1/18`, and each total-assignment record `1/9`. C.29.1 supplies the required correspondence; MMP.7 supplies a probability law when sampling is the intended operation.
-
-The sixteen-record representation still supports the original existence query. For a count or a uniform sample of the same nine assignments, account for their different numbers of records.
 
 #### MMP.10:5.3 - Keep quantities and domain restrictions together
 
@@ -4124,7 +4251,7 @@ E = (L1*j1^2+L2*j2^2+C1*v1^2+C2*v2^2)/2,
 E_dot = -R1*j1^2-R2*j2^2.
 ~~~
 
-One millisecond into the new mode gives V≈0.700967203954 V and j1+j2≈-0.240011099724 A; both diodes still conduct. The implementation below uses the closed form on each of these two segments and locates the event by a bracketed root. Its chosen bracket contains the first crossing for these initial data.
+One millisecond after the switch the closed form gives V≈0.700967203954 V and j1+j2≈-0.240011099724 A. Both diode currents are positive throughout that millisecond. In this mode each current equals its positive capacitance times `V_dot`. The derivative is positive at restart and at the reported endpoint. Between them it is a sum of two exponentials with distinct real exponents. Dividing by one exponential leaves a constant plus a monotone exponential term. It therefore stays positive between the endpoints. The implementation below uses the closed form on each segment and brackets the first crossing for these initial data.
 
 When the R/L ratios change, return to the joint equations for V,j1,j2 and choose a numerical solution or a new reduction. The displayed scalar closed form uses the equal ratios. The mode equations and continuity argument remain available. A changed connection that instantaneously ties unequal capacitor voltages can instead require a charge-transfer impulse or a model of the intervening resistance. Use the equations of that new connection to determine it.
 
@@ -5402,11 +5529,11 @@ The operations on the report select the construction. Project the two fields for
 
 #### MATH.16:5.3 - Two views of one quantity
 
-A model has candidate states A and B for two component descriptions. Each description specifies the value of a shared quantity in C. For example, the two ends of an ideal connection may be required to have equal potential.
+Let A and B be the sets of possible states of two component models. Each state supplies a value of the shared quantity through a map `u:A -> C` or `v:B -> C`. For two terminals joined by an ideal wire, these maps return terminal potentials measured from the same reference. Which pairs of component states meet the voltage condition?
 
-The product contains arbitrary state pairs. Requiring agreement selects the pullback of the two quantity maps. Its projections retain both component states, so a later calculation can still use their other quantities.
+The product `A × B` contains every pair. The pullback consists of the pairs `(a,b)` for which `u(a)=v(b)`. The projections return the complete states a and b, leaving their other quantities available to the next calculation.
 
-The physical account must justify the ideal connection and the meaning of that potential. If the connection has a relevant drop, the equality premise changes. A relation involving the drop and other quantities must be modeled before constructing its compatible states. Use the justified physical relation to construct the compatible states.
+If the connection imposes a 2 V drop from the first terminal to the second, a pair with readings 5 V and 3 V now meets the condition. Use the maps `a ↦ u(a)−2 V` and `b ↦ v(b)` to select the new pairs. A drop that varies with current calls for its own voltage–current relation.
 
 #### MATH.16:5.4 - Construct an object that can itself be applied
 
@@ -9343,8 +9470,6 @@ A different change works: over the rational numbers, define `inv(0)=0` and `inv(
 
 For a use involving the equation `x*y=x*z`, cancellation still requires `x!=0`. At `x=0`, all rational y,z satisfy the equation. A calculation using total reciprocal notation must retain that condition or inspect the zero case.
 
-The total reciprocal is consistent with rational arithmetic. Its inverse law still applies only at nonzero inputs.
-
 ### MATH.22:6 - Bias-Annotation
 
 Familiar structures can make their extra laws feel unavoidable. The permutation and partial-order cases expose assumptions that integers with addition or a single numerical scale can conceal.
@@ -10839,7 +10964,7 @@ nodes: A, B, C, D
 direct-input pairs (supplier, receiver): (A, B), (B, C)
 ```
 
-The reading rule selects the pair whose receiver is C and returns its supplier, B. Translating back draws one node per declared name and one arrow per pair. This recovers the named directed structure, including isolated D. It need not recover the original layout.
+The reading rule selects the pair whose receiver is C and returns its supplier, B. Translating back draws one node per declared name and one arrow per pair. This recovers the named directed structure, including isolated D. It need not recover the original layout. A reader can say, “Here B is the supplier whose result C needs directly. Moving B’s box above C would change the picture only.” If A, B and C represent planned manufacturing operations, the drawing can tell the planner which input to arrange for C. The receiving worker or a handover record can establish whether the input actually arrived.
 
 A list of node names alone fails. The second drawing with A→B and A→C would give the same list but a different answer for C. Retaining the pairs repairs that loss. Retaining only pairs would create a different loss: isolated D would disappear from a reconstructed drawing.
 
@@ -11055,7 +11180,6 @@ An accepted model revision changes B9's adopted length to 2.02 m while keeping t
 
 Suppose instead that 2.02 m is a new observation while the dimension note still describes a nominal 2.00 m design. Those values can coexist. Keep their different meanings and let the modeling work decide whether its adopted L changes. The correspondence does not itself turn an observation into a revised design.
 
-This example coordinates quantities and references. It establishes no claim that twenty segments are sufficient for a physical simulation; that is a separate modeling and computational question.
 
 ### NOT.6:6 - Bias-Annotation
 
@@ -11463,7 +11587,7 @@ A performer initially facing north reads `R; F(2)` as an eastward unit displacem
 
 Now the performer starts facing east. The same score yields one unit south and two units east, ending at (2, -1). Treating R as page-right would give a different route. If the intended task is to preserve the original ordered displacements in the grid frame regardless of orientation, choose a grid-relative notation or construct the appropriate body-relative instructions; keeping the marks unchanged does not meet that new task.
 
-The score leaves the speed and path within each displacement unspecified. It can guide a prepared person moving a token. Making a physical robot perform it additionally requires an applicable motion method and an account of its realization. Reading the endpoint establishes neither that method nor a performed movement.
+A player can use the score to move a token on the table. For a robot following the same score, its motion method supplies the speed and trajectory left open by each displacement.
 
 ### NOT.8:6 - Bias-Annotation
 
@@ -11953,13 +12077,13 @@ If n is fixed in the laboratory while only the body motion changes, retain that 
 
 #### PHY.4:5.3 - Exchange two participants
 
-Two identical chambers at the same temperature exchange one kind of particle through a symmetric passage. Let a and b be their current concentrations and let `J(a,b)` be the instantaneous mean transfer rate from the first chamber to the second. Assume the proposed regime needs no additional passage state, and the surroundings introduce no directional bias.
+Two identical chambers at the same temperature exchange one kind of particle through a symmetric passage. Let a and b be their concentrations. Let `J(a,b)` be the signed mean particle current. Count crossings from chamber 1 to chamber 2 positively and crossings from 2 to 1 negatively, then take the mean net rate. Assume this current depends on the two concentrations at that instant, with no additional passage state or directional bias from the surroundings.
 
 Keep the chamber labels and the positive counting direction fixed, and exchange the concentrations in the two preparations. Because the chambers and passage are symmetric and the surroundings supply no bias, this physical exchange predicts a reversed measured transfer rate:
 
 `J(b,a)=-J(a,b)`.
 
-At equal concentrations, `J(a,a)=0`. A proposed law `J(a,b)=k*(a-b)^2` with k>0 fails the interchange condition: it gives a positive rate in the same counted direction after the preparations are exchanged.
+At equal concentrations `J(a,a)=0`. Particles can continue crossing both ways at equal mean rates. A proposed net-current law `J(a,b)=k*(a-b)^2` with k>0 fails the interchange condition. At unequal concentrations it predicts a positive net current in the same counted direction after the exchange.
 
 Both `J(a,b)=k1*(a-b)` and `J(a,b)=k3*(a-b)^3` satisfy the interchange condition when their constants have the corresponding units. Symmetry has not chosen between them or determined their coefficients. Directional thermodynamic claims would additionally use the physical driving potentials and the applicable dissipation law.
 
@@ -13411,23 +13535,9 @@ Build a simple source in thought: independently driven shuttles on a line move a
 
 The motion supplies a useful qualitative consequence. Starting at x=0, a shuttle travels path length `u*t` in elapsed time t; reversals can only reduce its distance from the start. Thus `abs(x(t)) <= u*t`. Reaching a point at distance d requires at least time `d/u`. An ideal diffusion law with positive diffusivity instead assigns positive probability beyond every finite distance at every positive time. These are different predictions even when their long-time spreading agrees. An arrival before `d/u` would contradict the proposed bounded-speed target mechanism under its stated speed and preparation. Whether an earliest-arrival observation would discriminate the mechanisms also depends on its resolution and on the probability predicted for such arrivals. The bound follows from the source motion. Its application to the particles depends on the proposed target mechanism.
 
-For a small interval dt, reversal has probability `lambda*dt` to first order. If p_plus and p_minus are the position densities of right-moving and left-moving shuttles, transport and exchange between the two states give:
+Release all the shuttles at the origin on an unbounded line, equally likely to start in either direction. The mean position stays zero. Let X be a shuttle’s position, S its direction (+1 or −1), and M(t) its mean squared displacement. Between reversals the shuttle moves at `dX/dt=u*S`. Thus `M′=2*u*E[X*S]`: spreading depends on how far the shuttles have gone and which way they now travel.
 
-~~~text
-partial_t p_plus  = -u*partial_x p_plus  - lambda*p_plus + lambda*p_minus
-partial_t p_minus = +u*partial_x p_minus + lambda*p_plus - lambda*p_minus.
-~~~
-
-The total density is `p=p_plus+p_minus` and the flux is `j=u*(p_plus-p_minus)`. Adding and subtracting the equations yields:
-
-~~~text
-partial_t p = -partial_x j
-partial_t j = -u^2*partial_x p - 2*lambda*j.
-~~~
-
-Direction is the additional state that lets the source retain motion between changes. Omitting it too early would erase the short-time effect under investigation.
-
-Release all shuttles at x=0 with equal probabilities of the two directions, on an unbounded line. The mean position stays zero. Multiplying the equations by x and `x^2` and integrating, with vanishing boundary terms, gives for the mean-square displacement M(t):
+Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the density and current from the same motion.
 
 ~~~text
 M''(t) + 2*lambda*M'(t) = 2*u^2
@@ -14281,6 +14391,8 @@ You can ask an assisting agent to explain or apply these methods in the language
 
 **Start with:** [HCD.28 - Construct and Revise a Whole Learning Product for a Future Audience](#hcd28---construct-and-revise-a-whole-learning-product-for-a-future-audience). Its solution explains how to join the contributions; the links below locate the suppliers.
 
+For a lesson on reasoning across fields, [show how a general category directs a professional question](#hcd61421---make-a-relation-in-the-next-explanation-noticeable). Give learners a chance to decide what to ask in their own project. When assessing independent recognition, [look at what the learner selected before a cue](#hcd1243---observe-the-first-attempt-under-its-declared-conditions).
+
 **Stop or return:** Stop with the construction needed for the design or offer decision. Use an applicable subject method. If a required criterion has yet to be established, return that question to the practice responsible for it. For a material defect, use HCD.19. Use HCD.7 to arrange available help or HCD.8 to obtain or build a missing contribution. For a named learner, use a suitable activity directly when its entry conditions and support fit the work. If the person needs a programme designed or compared, take the relevant options and requirements to HCD.2.
 
 Future diagnosticians may calculate an indicator correctly while choosing the wrong model. HCD.28 first checks whether the subject selection criterion is available, implicit in expert action or unresolved. With an adequate subject basis, HCD.5 and HCD.6 construct the learning mechanism and task; HCD.7 establishes available assistance, with HCD.8 used for a contribution that must be obtained or built. HCD.20 compares individual and group options, and HCD.22 constructs the selected shared task. An individual arrangement remains an option when it provides the needed practice. The [constructed whole-product application](#hcdapplication5---app-hcd-04---constructed-whole-learning-product-and-shared-task) shows how the complete load can change the design.
@@ -14383,6 +14495,8 @@ Use HCD when a person, manager or development practitioner needs to establish wh
 The recurring difficulty is connecting a development activity to the contribution it should change. A curriculum may cover every topic while leaving whole tasks out of reach. A good assisted answer may conceal the action the person still cannot supply. A once useful arrangement may become unsuitable after a tool, task or provider changes. Identify the contribution required and what available evidence establishes. If a development change is needed, compare candidate ways to make it and their feasibility. For a selected change, use or arrange the support it needs and assess what the subsequent observations establish.
 
 Begin with the question or decision at hand. Identify whose contribution matters, the later Work and its conditions, what is already known, and the finding or decision still needed. Then enter the relevant body through the [Practical entries](#practical-entries). The first useful result can be small: a demand hypothesis, two comparable task fragments, a corrected practice attempt, one qualified performance claim, or an exact missing contribution to obtain. Use what is already known about a person when it settles whether an activity fits. Use HCD.2 if choosing or designing a personal programme is the task. An author developing a product for a future audience can proceed directly to [HCD.28](#hcd28---construct-and-revise-a-whole-learning-product-for-a-future-audience).
+
+For a learner who understands familiar cases yet cannot decide what to look for in a new project, use HCD.6.1:4.2.1 to show how a general category directs a practical question. Design the explanation together with an opportunity to use it in the learner’s own work (HCD.6:4.2). Use HCD.12:4.2 when the intended judgement concerns their independent recognition.
 
 The main choices concern complete-task attainability, preservation of useful existing contributions, and the effort displaced by development. More practice, realism, independence, assessment or provider preparation can improve one condition while making the whole arrangement too burdensome or changing the task being judged. Select these contributions for the live question and compare their combined demands. The [programme and instrument application](#hcdapplication6---application-return-to-a-programme-and-instrument-designer) makes that whole-arrangement constraint concrete.
 
@@ -14737,6 +14851,8 @@ Ask “What must this person contribute in which later Work, under which conditi
 
 #### HCD.1:5.1 - Constructed Positive Case: ImpactReview-17
 
+Start with the later pump-controller review to decide what the engineer must be able to establish: which proposed impact follows from the current configuration, and which calls for specialist help.
+
 `ImpactReview-17` is a constructed case. Its answer key, `ImpactReview-17-Domain-Oracle-v1`, supplies the engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The review events and evidence below are stipulated case data.
 
 The human holder is Engineer-P14. The later-Work family is independent review of AI-proposed change-impact claims for mixed physical/software pump-controller changes before separate integration, assurance, and release decisions. The constructed 2026-Q4 conditions include the named configuration and AI assistant, current source access, a forty-five-minute case limit, recoverable audit records, and bounded safety and maintenance specialist returns. Final integration, safety, release, and employment authority remain with their direct owners.
@@ -14986,6 +15102,8 @@ Ask which explanation affects the warranted conclusion or the next Work, which e
 ### HCD.3:5 - Archetypal Grounding
 
 #### HCD.3:5.1 - Constructed Positive Case: ImpactReview-17
+
+The engineer sometimes accepts an unsupported impact claim. Compare the baseline review with neutral probes to distinguish a missing skill from a mistaken inference or a difficulty acting under these conditions.
 
 `ImpactReview-17` is a constructed case. `ImpactReview-17-Domain-Oracle-v1` supplies engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The baseline observations and neutral-probe results below are stipulated case data.
 
@@ -15285,6 +15403,8 @@ Ask which contributions are supported under the stated conditions, which must be
 ### HCD.4:5 - Archetypal Grounding
 
 #### HCD.4:5.1 - Constructed Positive Case: ImpactReview-17
+
+Use the same pump-controller review to decide which abilities the engineer must exercise together. A reminder can prompt a counter-hypothesis while the engineer still has to construct and test it against this configuration.
 
 `ImpactReview-17` is a constructed case. `ImpactReview-17-Domain-Oracle-v1` supplies engineering correctness and criticality criteria for `PumpWorks-Config-Baseline-42` and `AI-Assist-M4`. The observations and decision conditions below are stipulated case data.
 
@@ -16175,6 +16295,8 @@ Start from the explanation's subject relation. Use cases that expose the relatio
 
 Retain the learner's attempt, including a useful partial solution. In the later explanation, ask the learner to locate what their attempt captured, what another case exposed, and how the explained relation handles that case. A correct early solution can also be extended and connected to the explanation. Then give a fresh task that needs the relation, with assistance suited to the claim being observed.
 
+When teaching a way of thinking across domains, model the judgement in the language of the work. Put the object, its general type or role, and the local reason for the next action in one inference. Then show how to put the resulting question to a colleague in terms they use. HCD.6.1:4.2.1 works this move through a flight test. After the explanation, invite the learner to use it on an open question in their own project. Their field can supply different objects, names and evidence.
+
 For a learner who can follow a worked solution, an alternative is to supply its reasoning and ask the learner to explain why each consequential step is needed, test it against the contrasts and identify where a simpler rule fails. Both preparations lead into the later explanation and practice. Compare the whole arrangements, including material preparation, learner effort, available guidance and feedback. Select from the learner's entry evidence and available support; a harder preliminary task has no inherent advantage.
 
 If neither preparation is accessible, restore the limiting prerequisite or support. If the relation is already reliably used, address the remaining execution or coordination difficulty without repeating this preparation. Bound exploration so that time and help remain for explanation and correction. If the changed route exceeds the remaining allowance, revise the plan or obtain a new allocation.
@@ -16260,6 +16382,8 @@ Identify the relation the person must notice and act on, which help is legitimat
 
 #### HCD.6:5.1 - Pump Explanation and a Pressure Change
 
+The pump measurements supply material for designing a learning sequence. Compare what the teacher demonstrates about energy per unit volume with the choice of a discriminating observation the learner must make.
+
 The stipulated demonstration begins with a pump delivering 100 m³/h at 400 kPa and 20 kW. After a controller change, measured flow remains 100 m³/h and power becomes 22.4 kW, while comparable pressure data are absent. The worked explanation calculates the 12% rise in energy per volume and keeps resistance, regulation efficiency, and measurement error as rivals.
 
 The task supplies the domain comparison: at the same flow and previous efficiency, increased pressure requires greater power; reduced regulation efficiency can also increase electrical demand. A pressure value near 448 kPa would support increased resistance under those conditions, while a value near 400 kPa would direct attention toward regulation efficiency. Neither value establishes a unique cause by itself.
@@ -16284,7 +16408,7 @@ These cases distinguish a changed unit, a sufficient bound and a receiving use t
 
 #### HCD.6:5.3 - FW7 Refusal and FW8 Continuation
 
-The first engineering case supplies a vendor report for FW7 while the intended release configuration requires HW3/FW8/SCHED2. The correct action is to identify the mismatch and withhold that use. A correct financial calculation does not make the FW7 report applicable to FW8.
+The first engineering case supplies a vendor report for FW7 while the intended release configuration requires HW3/FW8/SCHED2. The correct action is to identify the mismatch and withhold that use.
 
 The varied case supplies a report for HW3/FW8/SCHED2, confirms mandatory checks, and leaves 24 test hours. Ten changes in three homogeneous batches require 23 hours. The person can propose ten of the twelve requested changes. If ten are accepted and the other two stay open, identify the work that carries over. Repeating the earlier refusal is now wrong because compatible evidence is present. When available time falls to 22 hours, promising ten changes becomes unsupported again.
 
@@ -16528,6 +16652,14 @@ In HCD.6:5.7, keeping two batch times fixed while changing their request counts 
 
 When the contrast prepares an explanation, use the attempted solution in that explanation and a fresh application through HCD.6. A learner may notice the difference without yet knowing how to calculate with it; another may calculate correctly after help without having noticed it independently. Preserve that distinction when choosing the next action.
 
+To teach someone what to notice in a new field, use the general category to direct a search and let local evidence settle the answer. An instructor reasons aloud: “As a transport system on this route, the aircraft must carry the operator’s specified payload over the required distance. The service requirement gives me the pair the test must represent. I ask the pilot, ‘What load are we carrying today, and how far are we flying?’ I compare the conditions of this flight with that pair before using its result.” A pilot can give an accurate answer about an empty ferry flight. It answers the question about today’s flight and leaves the loaded service untested. A professional can keep those categories in mind while speaking to a colleague in that colleague’s own terms.
+
+Let the learner try this in the work they have actually been asked to do. A resident preparing a handover might say, “Our return-to-service rule requires a valid calibration of the fitted probe. This signed sheet records a calibration of probe P4. We fitted P9, so the sheet establishes P4’s calibration and I still need applicable evidence for P9 before releasing the instrument.” They can ask the technician, “Which probe did you calibrate, and which one did we fit?” Here *evidence* directs attention to what the record is evidence about. The resident supplies the project fact on which the decision turns. A classmate can use a different category if it serves their own open question. In a demonstration the instructor can supply the type and the mapping; for an independent choice, leave that choice to the learner.
+
+If the guide develops this way of thinking over time, use it again inside the main account when another decision calls for it. Let a later chapter supply fresh objects, grounds and consequences in its own professional language. The original flight example helped identify an operating requirement. The calibration case helps decide which measurement record applies. Show both decisions to readers who use the explanations alone. HCD.10:4.4 helps arrange a later opportunity for learners to recover and use the distinction themselves.
+
+Introduce each example through the thinking it teaches and the learner’s field material: “In this repair plan, how should we combine the durations of the two operations to estimate the elapsed time?” The next sentences must work the relation for these operations and this repair arrangement. When teaching a general concept, give the learner language for identifying its relation in their own subject. A tutor can say, “To plan the elapsed time from the start of the first operation until both operations finish, I need a **law of composition of durations**. In this workshop the two operations use the same jig and the second starts as soon as the first ends. Our composition law for this schedule is **addition**, so we must allow the full twenty plus thirty minutes. At the other workshop, separate jigs and crews make a simultaneous start feasible. If both start at the beginning of the repair and run uninterrupted for the stated durations, the planned time until both finish is **the longer duration**, thirty minutes. To report yesterday’s elapsed time I would first establish the actual starts and finishes.” The learner can now dispute whether a jig is occupied throughout an operation or whether both starts are possible. The tutor has demonstrated what the general term denotes, which field condition warrants it and what difference it makes. If an earlier example gave the formula, return in a later explanation to the choice of law or the sufficiency of its evidence, before asking the learner to do that work on a project. Use E.7:4.1 to inspect the actual wording.
+
 
 ##### HCD.6.1:4.2.2 - Learn a family of regularities without forcing a single rule
 
@@ -16594,7 +16726,7 @@ A learner has recognized a shared dependency only when a diagram uses one color 
 
 The learner identifies which intermediate result both later steps need and explains what would become unavailable if it were removed. A drawing that changes both color and layout can reveal reliance on its presentation. To test dependence on color specifically, hold the layout fixed as color changes. Keeping familiar colors while changing the dependency tests whether the learner follows the relation.
 
-This task teaches noticing a relation already supplied by the subject account. Proving a new property of the construction remains another contribution.
+A learner reading a review diagram might explain, “This box stands for the test report. Because the report is a required input to both sign-offs under our procedure, neither reviewer can sign off while it is missing. Moving the box on the page leaves that requirement in place.” To determine whether either reviewer actually waited, use evidence from the reviews. This task teaches noticing a relation already supplied by the subject account. Proving a new property of the construction remains another contribution.
 
 #### HCD.6.1:5.4 - Reading what changed in a claim across projects
 
@@ -16605,8 +16737,6 @@ The learner then inspects two reports from another project. Both use different w
 A changed pair reverses which excerpt is longer and makes the cautious-sounding version overstate the evidence. Another pair contains genuinely separate observations under the stated independence conditions. The learner must identify what the evidence supports for each claim. Feedback can confirm a sound distinction or address one the learner missed. The learner then uses the grounds of their own case to preserve or narrow a claim, or return it for the support it needs.
 
 HCD.25 develops how to select and connect such permitted project cases; HCD.24 uses discernible differences in peer judgement. The contrast here prepares recognition. Neither identifying an overclaim nor reading the other project's report establishes competence to conduct its full investigation.
-
-These examples propose teaching tasks and illustrate possible responses. Claims about what a learner did or learned need observations of that learner.
 
 ### HCD.6.1:6 - Bias-Annotation
 
@@ -16826,6 +16956,8 @@ Identify which contribution must reach which learner or task, who can supply it 
 ### HCD.7:5 - Archetypal Grounding
 
 #### HCD.7:5.1 - Twelve Participants and the 240-Hour Teacher Account
+
+The programme’s 240 teacher-hours are a capacity budget. Work out what part goes to group teaching, checking and individual contact before interpreting a cost allocation per participant.
 
 The FoundationsProgramme class design has twelve participants, thirty-two ordinary weeks, and two final weeks. An ordinary week allocates 1.5 teacher hours to group review, 3 hours to checking twelve short results, 1 hour to case and source preparation, and 1 hour to individual difficulties and assessment calibration: 6.5 hours. Each final week requires 16 hours, including individual reading, conversations, subgroup review, calibration, repeat checks, and a small delay or disagreement reserve.
 
@@ -17664,6 +17796,10 @@ Identify the repeated action, later-use horizon, feasible practice windows and t
 
 A prior comparable delayed attempt can guide the initial gap. Check intervening use and conditions when interpreting what remained accessible. Without suitable prior evidence, choose a feasible separated return early enough to detect difficulty and permit repair before later use. Spread the remaining opportunities over the available period, retaining a later return if the horizon matters. An immediate successful retry shows performance on that retry. Estimating a personal forgetting curve requires evidence across delays.
 
+In a guide meant for use over several weeks, let the author demonstrate the recurring judgement in the main explanations as new decisions arise. In an early chapter, the engineer uses revision C of the drawing as the specification for the replacement because the order calls for revision C. In a later chapter, the inspection record identifies replacement unit 41. When the job record identifies unit 52 as the one installed, the engineer looks up its inspection result before accepting it. The record for unit 41 remains available for the job that uses unit 41. In each setting name the item and its role in the same inference, identify what entitles the engineer to use it that way, and carry the inference to the decision. Someone reading both chapters receives two worked explanations. A learner who chooses what to inspect in their own project before receiving the later example provides different evidence. Use HCD.6.1:4.2.1 to design the explanation and HCD.12 when the question concerns transfer.
+
+Return to a general distinction where its use changes. In a history course a tutor might explain, “Marta and Lee each copied the same identified printed page. Their cards are **two reports of what that edition prints**. When I trace the spelling back from either card, I reach that one page. The editor could have preserved the manuscript spelling or regularised it. Until I establish where this printed reading came from, the two cards leave the manuscript spelling open.” Later an archive marking and the surrounding passage identify a photograph as showing the relevant manuscript leaf and line. The final letter of the surname is clearly n there, where the edition prints m. The catalogue can record the manuscript reading and retain the printed variant with its own attribution. The evidence question recurs while the available evidence and the decision change. The learner can read that whole argument in the guide before trying it in their own work.
+
 When using a return to judge access after the interval, preserve the learner’s first response before new feedback or answer-bearing help. Keep the sources and tools permitted for the target task. Record relevant omissions and errors, response time if the criterion requires it, intervening practice, help received and its use where that can be established. Use the evidence to plan another opportunity when that decision is needed.
 
 | Observed response under comparable conditions | Next practice decision |
@@ -17770,7 +17906,7 @@ Normal pattern and AI access remains permitted for the programme’s main task. 
 
 #### HCD.10:5.3 - Vary the Release Case instead of Rewarding Refusal
 
-One episode supplies a report about FW7 when the release requires FW8. Refuse reliance on that report for this release. A later case supplies compatible HW3/FW8/SCHED2 evidence and 24 test hours. Ten changes in three homogeneous batches need 23 hours. The available testing time supports proposing ten changes in this release. If twelve enter the queue per week and ten leave, its size increases by two that week. Releasing the ten changes requires the release manager’s authorization. With only 22 hours the promise of ten changes becomes unsupported again.
+In [HCD.6:5.3](https://fpf.tools/HCD.6:5.3) the first task calls for setting aside a report for the wrong firmware. The next task supplies a compatible report and 24 hours for 23 hours of testing. Proposing ten changes now fits the window. With only 22 hours, that proposal needs revision. The release manager decides whether to authorize the release.
 
 The learner needs to recognize the configuration covered by the evidence and apply the capacity bound separately. Under the current conditions, either refusal, continuation or revision of the constraint can be warranted.
 
@@ -18103,6 +18239,8 @@ Preserve the target requirement or state how it has changed. If the new task req
 #### HCD.12:4.2 - Design a discriminating unfamiliar task
 
 Choose a task the person has not rehearsed in the aspect being tested, or use evidence from a suitable unfamiliar task already performed. Identify the changed condition, which response it should alter or preserve, the criterion and the permitted means. Check whether copying the old answer, refusing indiscriminately or guessing could satisfy the criterion.
+
+When testing the ability to bring a transdisciplinary distinction into unfamiliar work, record who chose the object and its type. “Treat the instrument as a measuring system” supplies a classification the learner can then use well. To observe whether they choose a useful classification themselves, give them a genuine unresolved question and the information normally accessible on the project. Look at what they identify, where they seek grounds, and which practical answer follows. An alternative defensible classification can support the same decision. If the brief itself specifies the distinction, credit its application and keep independent choice open.
 
 Where the work requires both action and restraint, include sufficient-evidence and insufficient-evidence cases. A useful small comparison may be one condition that supports action and another that changes its limit. For a broader claim, establish coverage of the material variation it includes.
 
@@ -18817,6 +18955,8 @@ Distinguish the proposed arrangement, its authorization, development work perfor
 
 #### HCD.15:5.1 - A constructed continuation arrangement for Engineer-E27
 
+Follow Engineer E27 from one supported release review to the conditions under which independent review can continue when assistance or the configuration changes.
+
 Engineer-E27, `CapabilityDevelopmentTeam-E27`, `ReleaseWork-R9` and the observations in this example are constructed. For operational reliance, use the applicable engineering, safety, release, employment or specialist findings and decisions.
 
 The intended later-Work family is independent review of AI-assisted mixed physical/software release claims. The work may require configuration-impact reasoning, challenge of plausible wrong AI output, auditable evidence return, justified action or refusal, and bounded safety and maintenance specialist use. The constructed 2026-Q4 window preserves the current configuration, permitted AI conditions, current sources, critical-error criteria, and specialist-return boundary.
@@ -19123,6 +19263,8 @@ When several exact already grounded members must be declared for one selector-fa
 
 #### HCD.16:5.1 - A constructed E27 repertoire decision
 
+Use E27’s review exercises to decide which development method the team can already rely on and which proposed change still needs a trial.
+
 The E27 repertoire, its stipulated Method and candidate statuses, and the observations in this case are constructed.
 
 For the bounded 2026-Q4 development use, stipulate one admitted `Trace-and-Specialist-Return Method-E27` for developing source/configuration tracing and appropriate specialist return. Its learner attempts a representative review task, traces the claims to the supplied sources/configuration and returns a question to a qualified specialist when the case crosses the stated boundary. A provider gives criterion-bearing feedback; the learner corrects or justifies the response and retries the affected contribution on a changed case. These practice and feedback operations constitute the stipulated development Method; the review operation is the target being practised. Preserve it as admitted only inside the example. Also stipulate two status-preserved candidate accounts: `Cue-Led-Correction Candidate-E27` and `Counter-Hypothesis-First Candidate-E27`. Their names and derivation do not admit Methods or establish variants.
@@ -19360,6 +19502,8 @@ If a needed status, work occurrence, relation, participant, observation, authori
 ### HCD.17:5 - Archetypal Grounding
 
 #### HCD.17:5.1 - A constructed E27 cultural-continuation branch
+
+E27 may learn to challenge a plausible impact claim. To find out whether the teaching practice continues across the provider group, trace what the other trainers take up.
 
 This hypothetical example concerns CapabilityDevelopmentTeam-E27, its trainers and Engineer-E27. The participants, records and decisions are stipulated.
 
@@ -19631,7 +19775,7 @@ The subject criteria are stipulated before an attempt: active effort sums the na
 | Concurrent people | A works on X 09:00–10:00; B works on Y 09:00–11:00; both are available 09:00–11:00. Return consumed effort 3 person-hours, available effort 4 person-hours, and elapsed window 2 hours. Compare 3 with 4, not 3 with 2. |
 | Correction and continuation | Preserve the first report answer, then ask which intervals contain report work and which belong to the incident. Ask the reader to correct or defend the answer and apply the distinction to the concurrent-people task. A repeated answer without a reason does not show that feedback enabled correction. |
 
-The interruption separates report effort from turnaround. The concurrent case separates person-time from elapsed duration. Both distinctions are required by the handout’s stated promise.
+After an attempt, the teacher might explain, “The incident from 09:30 to 11:30 falls inside the report’s turnaround. Because those 120 minutes were incident work, I count them against the incident when I total this person’s effort.” For the concurrent case the teacher can ask, “Whose work are you counting from 09:00 to 10:00?” A’s hour on X and B’s hour on Y together contribute two person-hours during the same clock hour. The handout promises to teach both distinctions.
 
 Time-use S1 selects six characteristics on the profile’s ordinal repair/use scale, with higher values better for this use. Its local rule requires evidence of at least 4 on every selected property for a supported-use conclusion. A high value elsewhere cannot offset a failed requirement. Missing evidence leaves supported use unestablished. Identify the supported results and the missing evidence. An existing observation or an attainable, worthwhile controlled probe may supply it. An established failure of one necessary property already rules out this use if none of the permitted sources or help supplies the missing contribution. A commission to evaluate all six properties still requires a disposition for each.
 
@@ -19658,7 +19802,7 @@ One adequate **constructed** arrangement combines M1 with a worked concurrent co
 
 The claim “this reader will retain the distinction independently next month” concerns a person. S1 returns an outside-use finding. Assess retention under HCD.13 if it is the question.
 
-Inspection identifies the defective rule in M0. The corrected definition in M1 resolves that defect. Explanatory and feedback adequacy under S1 need evidence of a reader working under the stated conditions. A claim that a person learned the distinction needs evidence about that person’s change.
+[HCD.19:5](https://fpf.tools/HCD.19:5) applies this specification to the actual answers and the help the reader received.
 
 ### HCD.18:6 - Bias-Annotation
 
@@ -19886,7 +20030,7 @@ For one person's interrupted report, the first response was:
 
 The reader explained that it brought the active/elapsed distinction and person-time meaning from prior knowledge. M0 supplied the intervals and start-to-handoff wording; its uninterrupted example could not distinguish the two quantities.
 
-The supported diagnosis is a material defect despite reader success. The central instruction assigns elapsed turnaround to a question about consumed effort. The subject criterion identifies the defect directly; the observed response shows expert correction of it. Neither observation establishes how a less-prepared human would perform.
+The criterion asks how much of the person’s time the report consumed. Following M0’s instruction would charge the whole 180 minutes to the report, including the two hours spent on the incident. The prepared reader supplied the missing distinction. The evaluator can return the instruction for repair.
 
 The repair M1 states that active effort sums the intervals in which the named person works on the task, while elapsed turnaround runs from first start to handoff. It distinguishes person, task, active intervals, person-time, first start and handoff in the record. It works the interrupted example and gives the rule for comparing available and consumed person-time across people. A worked concurrent-person comparison is still missing.
 
@@ -19894,15 +20038,15 @@ The repair M1 states that active effort sums the intervals in which the named pe
 
 After the first answer had been preserved, the reader received a teacher’s question about which intervals contained the person’s active work and whether two assigned tasks could consume the same minute of that person’s effort. The reader then received M1 with the numerical answer to the interrupted example.
 
-Its answer remained correct. It identified what M1 now supplied and declined to claim a learning gain: the distinction was already present in its first response, and the worked example supplied the same case's numbers. The result is a supported walkthrough of the repair.
+With M1 the reader could point to the rule for adding active intervals. Its first response had already distinguished active work from elapsed time. The teacher then drew attention to the intervals, and M1 gave the numbers for the same case. This pass established what the repair put into the handout.
 
 The later task changed the population. A worked on X from 09:00 to 10:00; B worked on Y from 09:00 to 11:00. Both were available from 09:00 to 11:00, and A did no other work in the remaining hour. The material and calculator remained available; no additional teacher cue was supplied.
 
 The reader returned 1 person-hour for X, 2 for Y, 3 consumed person-hours in total, 4 available person-hours, and a 2-hour clock window. It compared 3 with 4 and identified M1’s rule for the population denominator. The reader applied that rule to numbers the worked example had not supplied.
 
-The changed case distinguishes adding person-hours across two people from limiting the total to one elapsed interval. It supplies bounded evidence that this prepared reader used the repaired rule on a new population condition. It does not show novice learning, delayed retention, experienced burden, or a causal advantage over another explanation.
+Here the choice of denominator matters. The two people together had four person-hours available during two clock hours. The prepared reader used M1 to compare three person-hours of work with those four available. This calculation shows how the rule supplied by M1 applies to a different group.
 
-C.2.8 makes the structural interpretation precise. M0's correct first answer does not show that M0 expressed the active-effort distinction: the prepared reader supplied the correction. M1 makes corrected relations available, but the teacher cue and same-case answer intervene before its use. The later population task supports recovery with M1 at that changed condition; it does not increase an amount at the initial condition. These facts qualify the structural question without replacing the profile's material-use and repair values or establishing new learning.
+For the C.2.8 comparison, keep the conditions of each result with it. On the first task the reader drew on prior knowledge. On the repeated task the teacher had supplied a cue and M1 included the answer. On the two-person task the reader used M1 with fresh numbers and no further cue. The observation extends the range of situations in which this reader used the rule. The evaluation profile retains its separate judgements about the handout and its repair. Claims about novice learning, delayed retention, reader burden or the advantage of one explanation over another would require evidence of those outcomes.
 
 #### HCD.19:5.3 - Return a complete disposition without inventing a complete success
 
@@ -21132,7 +21276,7 @@ Three adults in a distributed programme compare permitted fragments from their p
 | A: release capacity | A checked rule of two active hours per change plus one hour per batch of at most four, ten changes that can share preparation in groups of four, four and two, 24 available hours and unchanged inputs | For another review of the same plan, reuse the checked 23-hour calculation on its stated conditions. Recalculating from those same inputs supplies no independent observation of capacity. |
 | B: instrument installation | A qualified measurement from the previous installation and an available measurement procedure. A relevant installation condition has changed. | To judge the new installation, use applicable current evidence. If a new observation is needed, reuse the qualified measurement procedure where it applies. The old measurement still supports a question about the earlier installation. |
 
-The learners notice that both projects have an earlier successful report. In A the rule and inputs for the capacity calculation still apply. B needs evidence of the present installation; the old measurement covers the former one. For another project, establish whether the conditions for using the earlier result still hold and what further evidence the receiving question requires.
+Both projects have an earlier successful report. A learner could explain the difference this way: “For our release review, the 23 hours are a calculated requirement. The same work and batching rule still apply, so I can reuse that estimate today. As a measurement of the instrument in its earlier installation, that reading can tell me what was observed there. What lets me carry it over to this installation after the change?” A qualified account of the change together with the earlier observation might bound the present reading closely enough for the new question. If it does not, identify the current evidence the decision still needs. For an independent comparison, leave the choice of this correspondence to the learner before showing the worked answer.
 
 Available specialist time in A falls to 22 hours. Ten changes still need 23 hours, so the plan no longer fits. Nine need three batches and 21 hours, so at most nine fit. This calculation uses the supplied rate; estimating a worker’s actual productivity would require observations of their work. If B asks only whether an earlier measurement was transcribed correctly, its original record can settle that use without a new installation observation.
 
@@ -22969,7 +23113,7 @@ For a claim about the whole movement, use evidence under its required conditions
 
 With the forearm in a familiar writing position, the writer can distinguish a small release of the pen hold. The writer tries a smaller release step and makes a short mark, checking whether the pen remains secure. If reducing the holding effort makes guidance unreliable, the writer returns to the preceding usable hold. Report the holds or changes the writer could control while making this mark. If the next decision needs only one secure hold, the preceding usable one can suffice. To prescribe a whole range, establish which intermediate changes also remain discernible and preserve guidance under these conditions.
 
-Suppose a learner keeps measured force near its target while watching a display. With the display hidden, force drifts although the learner reports unchanged effort. For a task with a force tolerance, compare each trace with the permitted band over the required interval. Drift can remain inside it, and a nearly constant reading can lie outside. The report of unchanged effort can stand in either case. If the task permits feedback, the teacher can retain it. If it requires unaided control, compare the reading with that requirement and consider another contrast or practice if control is missing. A conclusion about which muscle caused the drift needs other evidence.
+Suppose a learner keeps measured force near its target while watching a display. With the display hidden, force drifts although the learner reports unchanged effort. For a task with a force tolerance, compare each trace with the permitted band over the required interval. Drift can remain inside it, and a nearly constant reading can lie outside. The report of unchanged effort can stand in either case. If the task permits feedback, the teacher can retain it. If it requires unaided control, compare the reading with that requirement and consider another contrast or practice if control is missing.
 
 A dancer might regulate an adjustment in a familiar preparation and lose it in a turn. Report the regulation under the preparation conditions. To assess the turn, use observations in motion. To learn a missing combination, choose an attempt that retains the relevant turning action.
 
@@ -23066,7 +23210,7 @@ When familiar recall yields an unsuitable result, locate the discrepancy. The mi
 
 ### SOM.4:5 - Archetypal Grounding
 
-A writer can hold a pen securely and guide a stroke but pauses to check grip, wrist and forearm in turn. The writer starts with a familiar short mark in which hold and guidance work together, attends to how the combination develops and tries to recall it for another mark. Across attempts the writer and an observer can examine different details. The finished mark shows whether the ink line is unbroken. The writer could have paused with the pen on the paper and resumed from the same point. To judge whether this stroke kept moving, use an observation of its progress through the interval where the pause could occur.
+A writer can hold a pen securely and guide a stroke but pauses to check grip, wrist and forearm in turn. The writer starts with a familiar short mark in which hold and guidance work together, attends to how the combination develops and tries to recall it for another mark. Across attempts the writer and an observer can examine different details. The writer can explain, “This unbroken mark shows that I left no gap, so it meets the line requirement. I could still have paused with the pen on the paper. To tell whether I kept it moving, watch the pen tip while I draw through this part.” An observation of the movement through that interval or a suitable recording can answer the question about the stroke.
 
 If the stroke requires a transition in forearm support, successful short marks under fixed support leave that transition untested. Use SOM.5 to construct it when learning the transition is the task. Shortening the movement helps only if the reduced task retains the relation that matters.
 
@@ -24154,7 +24298,7 @@ The following constructed case illustrates transfer under a four-week notice per
 
 Harbor Design has introduced source-revision comparison. Four analysts already perform the ordinary comparison adequately. Two are still learning it. A temporary specialist has been resolving unusual references while the technical lead receives release recommendations. The specialist's contract ends in four weeks.
 
-The first proposal is to close support after a final webinar. Following actual use changes the decision: analysts do not know how to resolve an inaccessible superseded source, and the specialist has answered three such questions privately. The ordinary practice therefore depends on source recovery as well as comparison capability.
+The first proposal is to close support after a final webinar. Following actual use changes the decision: analysts do not know how to resolve an inaccessible superseded source, and the specialist has answered three such questions privately. The ordinary practice therefore depends on source recovery as well as comparison capability. The facilitator asks, “Which source edition did the analyst need, and who could obtain it?” For the handover, that edition is a required input to the analyst’s comparison. A correct comparison after the specialist supplies it can establish comparison skill under that support. To retire the specialist’s role, the team still needs a way to obtain the input on a later job.
 
 The source owner can maintain access. A specialist is available for unusual source interpretation on named days. The technical lead agrees to hold affected release recommendations until a qualified response arrives. Urgent work needs a separately qualified route. The plan assigns particular contributions now supplied by the outgoing specialist. The permitted hold lets the lead make a timely decision on an ordinary case before the specialist replies. For an urgent promise, inspect when the specialist and the lead would need to act, including any allowed coincidence of urgent requests. Separate reviews compete for time. A reusable interpretation can cover several cases if each case meets its conditions and the teams can use it by their deadlines.
 
@@ -24475,300 +24619,3 @@ Use C.40.JD for related changes to the way, holder and provision, IS.3 for suppo
 Use IS.1–3 and IS.5 for agreement, diagnosis, strategy and continuation as required. A.3.1.MI supports introduction and interpretation of later use. Use IS.6 if unequal influence prevents a needed contribution from reaching practice. C.40.JD addresses joint development, C.32.MWA.PP and A.15.8.MS address provision, and HCD and OCE support their respective human and organizational changes. Use IS.8 when recipients need to learn to facilitate a later change.
 
 ### IS.7:End
-
-## IS.8 - Develop Recipients' Ability to Facilitate Further Practice Changes
-
-**Type:** Method pattern
-**Status:** Stable
-
-### IS.8:1 - Problem frame
-
-Use this Method to develop or assess the recipient’s ability to conduct a later practice change. Identify the contribution expected of the recipient. It might involve recognizing a difficulty, involving an affected party, obtaining help, interpreting a result or adapting the response. A person can perform such work, a team can divide it, and an organization can maintain the capacity to provide it.
-
-Begin with the facilitation work the recipient needs under the promised conditions. Establish what the intended holder can already do and which contribution still needs development. If the task requires a continuing specialist service, use IS.5 to arrange or assess it.
-
-### IS.8:2 - Problem
-
-A team can complete a change with an expert who recognizes the difficulty, asks the decisive question or obtains permission. Which operations can the team carry out next time? Handing over the slides or ending the contract leaves that question open. Establish which operations the recipients need to learn and which a qualified specialist can continue to supply.
-
-### IS.8:3 - Forces
-
-| Force | Practical consequence |
-| --- | --- |
-| Current service and developmental work | Protect the learning attempt and distinguish its performance conditions from ordinary provision. |
-| Local ownership and specialist contribution | Recipients can own a change while retaining expert work they do not need to learn. |
-| Observable performance and self-report | Confidence can identify a question for discussion. To assess the claimed ability, use evidence of the holder’s contribution under the relevant conditions. |
-| Immediate success and next challenge | Repeating an already solved case can hide inability to recognize a different difficulty. |
-
-### IS.8:4 - Solution
-
-#### IS.8:4.1 - Specify the subsequent facilitation work and its holder
-
-Identify the later work, its holder and the support that will remain available. A person might recognize and refer a problem. A team might divide the entire facilitation job, or an organization might keep a combination of specialists available. For a performance assessment, select evidence in which the holder makes the decisions the claim entrusts to them. If the team is to design support for later changes, give it the recipients’ needs and the available evidence while its choice of approach is still open. Establish what the team must decide together and which choices it can divide. Earlier work may already show this.
-
-Use [HCD.1](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd1--derive-human-capability-demand-from-representative-later-work) to identify the human capability required and [HCD.3](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd3--diagnose-whether-a-capability-misconception-or-behaviour-limits-work) when the cause of a present difficulty is unclear. Use [OCE.9](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce9---realize-a-bounded-organization-capability-increment) for the capability of an organization. Establish how that organization can keep the qualified people and other needed contributions available together. Reuse the capability already established. Specify any specialist judgement, AI assistance or tools included in the claim.
-
-#### IS.8:4.2 - Expose the facilitation decisions within joint work
-
-Identify the operations the capability claim concerns. Use IS.6 for bringing excluded knowledge into practice, IS.7 for the interaction of a practice, its participants and its setting, or A.3.1.MI to interpret introduction and later use. If the recipient needs to learn an operation, establish what to teach and how the learner can obtain any professional contribution it requires.
-
-When a joint episode will help the recipient learn a decision, make the reasoning available while it can inform the attempt. The experienced performer can explain the observation, a plausible alternative interpretation, the chosen action and the stopping condition. Give the recipient a relevant operation to perform, such as reconstructing a lost referral, identifying who can resolve an external constraint, protecting a participant’s account or explaining what an unsuccessful result establishes. Understanding the demonstration can prepare the recipient for that work. Evidence of performing it comes from the recipient’s contribution.
-
-Assign the choice at the scope the undertaking promises. If the lead is learning to design support, the expert may supply a warranted diagnosis. The lead can still decide whose work should change, what help the service will offer and how to tell whether it is usable. If independent diagnosis is also commissioned, give the lead the available evidence. The lead may establish the cause from it. When alternatives remain consequential, let the lead formulate or select explanations and decide what further check would distinguish them before receiving the mentor’s result. Note which decisions the lead made with the permitted help.
-
-#### IS.8:4.3 - Arrange practice, feedback and real receiving conditions
-
-For a person learning the operation, use [HCD.9](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd9---perform-deliberate-practice-with-feedback) to arrange practice and feedback. Use programme or provider Methods if the work requires them. Give the qualified feedback provider the attempt and the criteria that matter in the receiving work. A useful correction identifies an operation the learner can change, such as including a missing participant, explaining an adaptation, revising an infeasible demand or limiting a conclusion to the observation.
-
-Use [OCE.18](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce18---arrange-capability-development-and-receiving-work-in-an-organizational-transition) to secure practice time and real receiving work in an organizational transition and [OCE.11](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md#oce11---coordinate-organization-change-work-with-continuing-service) to keep the service available alongside practice. Identify who can take over when an attempt exceeds its allowed risk. Obtain agreement if the fallback is still open. Preserve needed assistance and distinguish the recipient’s work from any operation a mentor takes over.
-
-Participants can learn different parts of the same undertaking. A local practitioner might investigate the episode, a colleague obtain authorization and an external specialist assess the technical adaptation. Establish the individual contribution for a personal claim and how the results reach one another for a claim about the combined arrangement.
-
-#### IS.8:4.4 - Qualify the promised scope before changing assistance
-
-Use [HCD.12](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd12--test-transfer-to-unfamiliar-work-or-learning-from-a-new-source) for a claim that the same person can transfer the operation to unfamiliar work. Use adequate existing evidence when it covers the claimed difference. If an additional attempt is needed, vary a condition that could affect the operation, such as the group affected, the authority for a rule, the target mechanism or the relation between the activity and its outcome.
-
-For an organizational claim, use a result from OCE.9:4.4–4.7 covering the intended configuration and subsequent use. Identify the participants or qualified substitutes, support retained, ways of handling failure and exceptions, observed limits and accepted consequences for service. Use existing observations. Exercise a changed connection if a consequential question about it remains and the exercise is warranted. Use HCD findings for the personal contributions and evidence of how the organization provides and combines them for the organizational claim.
-
-When an assessment needs a new attempt, have the recipient perform the promised operations under the intended support conditions. These may include recognizing the issue, choosing a response, obtaining a contribution and interpreting the result. If the mentor supplies the decisive diagnosis, report the joint performance and what this episode establishes about the recipient’s work. Use other relevant evidence to assess independent diagnosis. A recipient who recognizes the need for a specialist and obtains a usable answer may demonstrate the promised coordinating ability. Assess specialist judgement from evidence of that judgement.
-
-When deciding about future assistance, use the finding to keep it, make it conditional or change the contribution supplied. For a continuing dependence, identify where the recipient can obtain help with an exception. Use the contract’s terms and events to establish when it ended. Present performance under the agreed support can justify the next assignment. To establish acquisition, compare the holder’s earlier and later ability on the relevant work, taking differences in support into account. To attribute the change to the assistance, also examine other credible reasons for the change.
-
-#### IS.8:4.5 - Make further development possible in ordinary practice
-
-When further development is wanted, examine with the intended holder what the result makes possible and what difficulty remains. Include that holder in defining the next worthwhile problem. Use [FPF C.40.NP](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c40np---continue-from-a-result-to-new-attainable-problems) when a more demanding problem has become attainable, and [HCD.15](https://github.com/ailev/FPF/blob/main/DPFs/Human%20Capability%20Engineering%20DPF%20Suite/HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md#hcd15--sustain-continuing-human-capability-development) for continuing human development. If the facilitation Method itself needs to change, use [FPF C.39](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c39---find-and-develop-a-way-to-obtain-a-result) with the subject practice to develop it.
-
-For continuing development, keep the participants’ access to evidence, specialist help and occasions to improve practice available. Use [CB.7](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb7---prepare-and-sustain-distributed-organising) when preparing the next community organizer and [CB.14](https://github.com/ailev/FPF/blob/main/DPFs/Management%20DPF%20Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md#cb14---develop-and-maintain-a-shared-repertoire-of-practice) when a community needs to maintain a shared repertoire.
-
-Report the capability supported by the evidence, its conditions and any unresolved question. The local holder may coordinate a change with continuing specialist help or may carry out a wider range of facilitation work. If the claim exceeds the evidence, revise it while protecting any useful current service.
-
-### IS.8:5 - Archetypal Grounding
-
-#### IS.8:5.1 - From a jointly solved case to a locally led change
-
-Suppose an external facilitator and a service team repair a referral process. The expert notices that the incomplete requests contain a field that only the receiving agency can fill. The team supplies examples. This case establishes a joint repair and identifies the expert’s diagnosis. It leaves open whether the team can diagnose a later problem independently.
-
-The parties agree that the local lead should reconstruct a failed referral, identify the missing contribution and obtain a response from whoever can supply it. The mentor demonstrates the earlier reasoning. In a new case the lead first interprets a need for clarification of an eligibility rule as an employee’s knowledge gap. Following feedback under HCD.9, the lead revises the inquiry and obtains an interpretable answer from the rule owner. A later unfamiliar case tests recognition without the mentor’s prompt. If the commission is to design help using a confirmed finding about a missing field, supply that finding. The lead can independently decide between changing the intake, providing access or arranging expert response and justify the choice to the agency. For independent diagnosis, look for the lead’s own use of sufficient evidence or their choice of a further inquiry when it was needed. For independent research design, establish which explanations and comparisons the lead developed before receiving an answer.
-
-If the lead performs that coordinating operation and a specialist must still assess a proposed technical adaptation, the service can retain specialist assessment. The lead’s performance supports the bounded coordination claim. A claim about a wider capability requires evidence about its other operations.
-
-#### IS.8:5.2 - Useful AI assistance and the holder's own contribution
-
-Suppose a facilitator uses an authorized AI service to compare de-identified episode accounts. The service proposes three explanations. If the facilitator is learning to judge them, observe the facilitator’s judgement and its consequences. If the undertaking promises AI-assisted facilitation, assess the combined work under its access, competence and protection conditions. Reassess an affected conclusion if the model changes or the service becomes unavailable. For a claim that the AI gained a capability, identify the changed system and conditions, whether the change involved training, configuration or altered provision, and evidence of the relevant performance.
-
-### IS.8:6 - Bias-Annotation
-
-An expert may infer mastery when recipients repeat a new vocabulary. Recipients can understate reliance on help to gain local responsibility or overstate it to avoid an unsafe commitment. Check the operation, conditions and evidence for the claim. Assess the mentor’s interest in the contract separately.
-
-### IS.8:7 - Conformance Checklist
-
-- The intended holder, subsequent work and retained assistance define the capability claim.
-- A proposed learning arrangement supplies the facilitation operation to be taught and its necessary professional prerequisites.
-- Needed acquisition has a development or provision Method appropriate to the holder. Where learning is intended, identify the learner's necessary contribution and available feedback or other support. A performance claim identifies what the recipient did and under what conditions.
-- The evidence identifies the recipient’s own work, any coordination undertaken, what specialists supplied and what a mentor took over.
-- A decision about future help uses the supported scope of performance. If development is to continue, the holder can help identify a worthwhile next problem.
-
-### IS.8:8 - Common Anti-Patterns and How to Avoid Them
-
-| Misuse | Repair |
-| --- | --- |
-| Count transferred materials or self-confidence as implementation capability. | Obtain or reuse evidence of the named holder's relevant operation under the intended conditions. |
-| Teach an operation whose professional basis is missing. | Use IS.6, IS.7 or the relevant subject practice to obtain the operation or prerequisite the learner needs. Then design practice for it. |
-| Equate local ownership with doing every specialty unaided. | State which operations the holder performs and which qualified contributions it obtains. |
-| End external help to prove independence. | First qualify the promised performance and arrange any remaining dependency through IS.5. |
-
-### IS.8:9 - Consequences
-
-The recipients can acquire a specified part of the work needed for later change, with remaining dependence visible. Practice and feedback consume time and may initially reduce throughput. A sufficient supplied service can therefore remain the better choice for an undertaking that does not promise acquisition.
-
-### IS.8:10 - Architectural Rationale
-
-HCD addresses human development, and OCE addresses organizational capability. Here the intended work is facilitation. An experienced performer can show how a decision was made. The recipient can practise the operation. Evidence about performance under the promised conditions supports a conclusion about ability and can inform a later decision about help.
-
-### IS.8:11 - SoTA-Echoing
-
-[Albers, Metz and Burke (2020)](https://link.springer.com/article/10.1186/s12913-020-05145-1) include developing recipients’ implementation capacity in the work of a helper. The [ISP Practice Guide](https://implementation.fpg.unc.edu/wp-content/uploads/ISP-Practice-Guide.pdf) connects this aim with work alongside recipients. Use HCD or OCE for the human or organizational capability in question. Use IS.5 when continuing specialist provision meets the undertaking.
-
-The [Implementation Support Competencies Assessment study (2024)](https://link.springer.com/article/10.1186/s13012-024-01390-8) developed a self-report instrument that can inform reflection and identify questions for development. A claim about this holder’s performance or service outcome requires evidence of the corresponding work or outcome. [The working-alliance study (2025)](https://link.springer.com/article/10.1186/s43058-025-00705-0) examines facilitator–recipient relationships in its studied setting. To attribute a learning result to this sequence, use evidence supporting that causal claim. Reconsider the arrangement when a relevant operation, support condition or finding about capability development changes.
-
-### IS.8:12 - Relations
-
-Use IS.5 when transferring, continuing or ending help, and IS.6 or IS.7 for the facilitation operations being learned. Sections 4.1–4.5 identify the contributions of HCD.1/3/9/12/15, OCE.9/11/18 and C.40.NP. CB.7 and CB.14 concern community organizing and shared repertoire. Use E.23.CDI to follow the intended holder and its work when assessing capability development.
-
-### IS.8:End
-
-# A Connected Implementation-Support Application
-
-## IS.Application:1 - From a workshop request to ordinary provision
-
-The Harbor Design case connects a support agreement, a diagnosis, a choice of help and later observations. It uses the assumptions given in the Methods. Start with an existing diagnosis or arrangement when it answers the question, and return to an earlier condition if later work exposes a gap.
-
-### IS.Application:1.1 - Change the promise before changing the people
-
-At Harbor Design, six analysts prepare technical release recommendations. A sponsor requests a workshop on comparing source editions. Using IS.1, the parties establish the work that needs help. A change in the evidence supporting a release recommendation must reach the technical lead while the lead can still act on it.
-
-The parties agree to cover the next two eligible packages. The source owner will make the editions available and the manager will protect time for review. A consequential difference must reach the technical lead for a response. The helper can arrange and examine the work. The lead judges the technical consequence, and the manager decides about the time.
-
-The contrasting episodes in IS.2:5.1 show an inaccessible source and an adverse response to a justified challenge. Those difficulties need work on access and on the organization’s treatment of challenges. Two analysts also need to learn the comparison operation. Restoring access lets them attempt that operation. Their need for practice has its own evidence.
-
-### IS.Application:1.2 - Choose the help and supply its conditions
-
-The parties extend the undertaking to eight checks in the first week and an initial learning attempt for two analysts. In the comparison in IS.3:5.1, the workshop needs 5.5 hours of a specialist whose available time is three hours. Targeted rehearsal needs 2.5 specialist hours. Expert execution needs 1.6 specialist hours for the checks and gives the analysts no personal attempt.
-
-The parties choose a plan in which the four analysts who already compare the editions will cover the eight ordinary checks. Two learners will receive targeted rehearsal, and both groups will use the repaired route to the sources. If a wider choice arises between sharing a specialist and providing one in each branch, use an existing applicable comparison or C.32.MWA.PP to compare the arrangements.
-
-The qualified learning provider supplies representative contrasts and feedback using HCD. The technical lead decides how the findings affect ordinary release work. Under the assumptions of the example, the two agreed rehearsal periods and preparation time make the first-week arrangement feasible. A claim about the learners’ acquired ability needs evidence about their own later performance.
-
-### IS.Application:1.3 - Use A.3.1.MI to separate what happened from what is claimed
-
-Suppose the team restores access and conducts the rehearsal. An analyst later detects a consequential change and reports it to the technical lead, who withholds the affected release recommendation pending clarification. In another case, the historical edition is unavailable and the comparison cannot start. One learner completes a contrast after the helper identifies the decisive passage.
-
-Use A.3.1.MI to interpret the three observations under the stated conditions.
-
-| What was established or attempted | Later observation | Supported continuation |
-| --- | --- | --- |
-| Source access and a route for a consequential challenge | One supported check reached the technical lead and changed that case’s continuation. | The route worked in this case. To rely on it for other packages, establish that their source and receiving conditions are covered. |
-| Local instructions that require two recoverable editions | The historical edition was unavailable in one case. | Report the limit on this comparison. If the comparison is still needed, establish whether the edition or a suitable alternative can be obtained from the source or subject practice. The learner had no opportunity to perform this comparison. |
-| Rehearsal intended to develop comparison | The helper supplied the decisive recognition in one contrast. | Report the learner’s performance with that help. To assess independent recognition, use evidence from an attempt in which the learner made that judgement. If development is still needed, continue or revise the HCD arrangement. |
-
-Establish access from the repaired route, rehearsal from the work performed, later use from the analyst’s report and the lead’s response, and capability from the learner’s relevant performance. The comparison Method can remain suitable while local access or help changes. If the question is what caused an improvement, use A.3.1.MI:4.5 to distinguish explanations and assess which an attainable inquiry could resolve.
-
-If the historical edition cannot be recovered, a Method that requires it may be unsuitable for this source family. If further comparison is needed, seek a suitable variant or an authorized change of use when either is feasible. If neither is available, state which comparison remains open and retain the findings that have independent support.
-
-### IS.Application:1.4 - Continue the practice without preserving every temporary service
-
-Suppose the temporary specialist is due to leave after further qualified use. The team uses IS.5 to establish that unusual cases still require specialist recovery and interpretation of sources. As in IS.5:5.1, it secures a successor’s contribution and verifies that the receiving team can obtain it. The two learners continue their own development. When a source is missing on a nonurgent case, the technical lead can exercise the agreed hold. To promise urgent interpretation to two teams, the coordinator must show how each can obtain and use it by its own deadline if requests coincide. If the same conclusion serves both, confirm its applicability to both. If each commissioned a new examination, allocate time to each. A single settled case can close its own transfer.
-
-The coordinator can arrange the transition and later organize ordinary programmes or service. Identify what that person actually did, the project or service role in which they did it, and whether the people and means available can cover the combination of commitments at the times each falls due.
-
-**Try this with a local commission first.** Take an actual request to decide whether to keep, change or stop the support for a practice. Use the request and the work records available to the person who must decide. Give that person your recommendation and enough grounds to act on it. Make your first attempt before consulting the worked comparison below. If you are to design the enquiry yourself, start with the recipient's decision while the method of assessment is still open. What differences in how the work was done could change the action that person takes? Use the work itself to choose who or what to follow, how far back to look and which observations would distinguish those alternatives. A division, a job and a dated obligation can have different histories. If every history still possible supports the same action, explain why the recipient can decide now. If the distinction matters and a useful check is available in time, propose it. When reviewing the attempt, credit the choices you made with the help available. If a supplied form already chose the unit, interval and evidence, its correct use can finish that order. For a separate assignment to design an enquiry, use a commission that leaves those choices to you.
-
-**A comparison to use after the attempt.** Six design offices were eligible in October and November. Each had release work on which to compare the old and new editions. In October, North documented a comparison in one release. East, South and West confirmed that they had made none. Hill and Port sent no return. In November, Hill and Port each documented a comparison. East, South and West again confirmed none. North sent no return. Each submitted return covers that office's work for the month. The director can retain the support desk if at least two offices used the comparison in November. She has also been asked whether any office began because another showed it how. Hill used Port's form. Its analyst's signed work notes show that the comparison rule came from Hill's earlier instruction. One recipient used Hill's alert at 16:00 for a decision due at 17:00. A second recipient had commissioned the same alert for a decision that closed at 15:00. This recipient first received it at 16:00.
-
-The director can retain the desk under the stated condition. Two or three offices used the comparison in November. North's missing return prevents an exact count. North, Hill and Port could have used the method in both months. The records leave open whether Hill or Port began using it in November and what prompted that decision. Hill received Port's form and used a rule already set out in Hill's instruction. An office can learn a procedure from a colleague, or a colleague's demonstration can prompt it to use a procedure it knew already. To establish transfer of the rule, trace a specific operation from the source into the recipient's work. For a claim about a first use, specify how far back it reaches. A November use after a documented October gap can be a return to a practice last used in September. To establish first use since the office opened, the grounds must exclude any earlier use in that history. A meeting record can establish the reason the office gave for starting. A claim that the office would have acted differently without the demonstration requires grounds for that causal comparison. The first recipient used the alert in time. This delivery missed the second recipient's deadline. Both judgements can stand while the effect of keeping the desk on future releases remains open. If the original commission only asks about keeping the desk under the two-office condition, the two November records of use suffice.
-
-If a later question exceeds the comparison Method’s scope, determine what would answer it. It may require research or development of a new subject Method. When the existing result still meets the need, continue ordinary provision if that service is wanted.
-
-## IS.Application:End
-
-# Implementation Facilitation Principles Framework Sources and Edition Notes
-
-## IS.Sources:1 - Keep source contribution and evidence reach visible
-
-The [Implementation Support Practitioner Competencies](https://implementationpractice.org/resources/implementation-support-practitioner-competencies/) resource page gives access to the [Practice Guide to Supporting Implementation](https://cippro.wpengine.com/wp-content/uploads/2022/10/ISP-Practice-Guide-v1-10.27.22.pdf), dated December 2020. Its account of helping informs IS.1–3 and IS.5. When using these contributions outside human services, assess their relevance to the intended practice and conditions.
-
-A.3.1.MI:11 identifies sources on implementation, adaptation, process evaluation and causal comparison. The Methods that draw on them state the questions they contribute and the limits of transfer. To assess a local strategy, use grounds for its feasibility in that organization and, when claiming an effect, for the causal relationship under the conditions in question.
-
-Harbor Design, the translator and the independent repairers are constructed cases. Use their assumptions to work through the operations and comparisons. For a report about real practice, identify the work and evidence that support the requested claim under its conditions. For example, a record may establish that help was supplied. Establish a local outcome or a causal effect from evidence relevant to that further claim.
-
-## IS.Sources:2 - Follow the current source questions
-
-IS.6–IS.8 develop three aspects of implementation support. Their SoTA sections identify the contributions of i-PARIHS (2016) and the ISP account (2020), and later work on facilitation planning, competencies, working relationships and the organization of support. Use each source within its studied scope. For a claim about effectiveness in another setting, assess the evidence for that use.
-
-Use the [Architectural Reference](#implementation-facilitation-principles-framework-architectural-reference) to connect a question about support with the Method or source that can answer it.
-
-Use the [supplier-availability account](#isreference11---supplier-availability-and-independent-changes) to identify which conclusions depend on an unavailable or changed source and which remain supported.
-
-## IS.Sources:End
-
-# Edition and use
-
-## IS.Edition:1 - Edition and citation
-
-**Implementation Facilitation — edition of 22 November 2026.** Framework reference code: `IS`. This revision builds on the edition of 21 November 2026.
-
-This edition includes seven Methods, a Readme, an Architectural Reference, the Harbor Design application and an account of the sources and related frameworks. Use it when helping a recipient establish, restore, adapt or continue a practice under its working conditions. A practitioner introducing a Method independently can use A.3.1.MI. When the undertaking calls for a result supplied by a service, use a qualified service that can deliver it. When it calls for the recipient to learn an operation, establish what the recipient can do under the promised conditions.
-
-Use the framework code IS and a pattern number to cite a Method, for example IS.2. Cite Implementation Facilitation, the edition and, when the wording matters, the particular revision.
-
-Five sections keep their identifiers under revised titles. Use [IS.1:4.4](https://fpf.tools/IS.1:4.4), [IS.2:4.1](https://fpf.tools/IS.2:4.1), [IS.5:4.3](https://fpf.tools/IS.5:4.3), [IS.6:4.1](https://fpf.tools/IS.6:4.1), [IS.7:4.1](https://fpf.tools/IS.7:4.1) for the current wording. The [21 November edition](https://github.com/ailev/FPF/blob/be3c008f1b4e86b522eaa02ed2718a45e40341b3/DPFs/IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md) retains the earlier headings and their bookmarks.
-
-## IS.Edition:2 - Product-series rule
-
-The **Implementation Facilitation Principles Framework** product series covers editions for those who help recipients make evidence-informed changes usable or develop the capacity to conduct later changes. Admission to the series requires an effective constitution and an admission decision. This edition belongs to the continuing IS series.
-
-Select editions that connect agreement about the help, diagnosis of the difficulty, provision and adaptation of help, interpretation of later use through the Core introduction Method, and continuation or ending of support. They must also cover how knowledge from other parties can affect a change, how facilitation fits its participants and context, and how recipients can learn to facilitate later changes. For admission, establish that the complete edition can be used independently and that its source limits and required suppliers have been qualified. Distinguish the recipient’s practice, the help and its provision. Preserve direct use of adequate services, support across independent participants and A.3.1.MI’s use by an independent implementer. Use the responsible practices for new subject knowledge, development of the whole, organization design and human learning.
-
-Later editions may refine, add, split or redistribute Methods while preserving the support practice, independent bounded use and the limits of each source and supplier. To admit an edition, establish its relation to the source edition (`EpistemeEditionRelation`), its conformance to these rules and the effective admission decision. Apply the same rule to forks, translations and other derivatives. Changing the governed practice or these identity conditions requires another series. A change of title, publication home, Suite membership or maintenance arrangement alone preserves that identity.
-
-When a necessary use is lost, source grounds fail or a required contribution no longer reaches its recipient, review the affected qualification and decide whether to repair the offering, correct the admission claim or retire it. During the life of the series an admitted edition remains a historical member, including after it is superseded, withdrawn or becomes unavailable. Explicit retirement ends the series and current membership, while its history remains. A later active series requires a new constitution. Establish any ongoing maintenance, responsible party, future edition or continued availability from evidence for that claim.
-
-## IS.Edition:3 - Attribution and use
-
-Original framework content: Anatoly Levenchuk, with AI-assisted development and review. Original content is offered under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party contributions retain their own terms and the qualifications stated at their source returns. Preserve applicable attribution and source boundaries when copying or adapting this publication.
-
-## IS.Edition:End
-
-
-# SOURCE_FILE: DPFs/Management DPF Suite/COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md
----
-# Community Management Principles Framework
-
-**DocID:** `CB` within **FPF Library**.
-
-Edition: [Community Management — Participation and practice-support edition](#edition-and-use), 12 October 2026.
-
-# Table of Contents
-
-CB is this framework's reference code; its numeric local locators give CB.1–CB.16. The § column gives publication position. Choose a starting point by the contribution you need. Dependencies name contributions needed under the conditions stated in the bodies.
-
-| Unit | Reader use |
-| --- | --- |
-| [Community Management Readme](#community-management-readme) | Select a practical first entry. |
-| [Community Management Principles Framework Architectural Reference](#community-management-principles-framework-architectural-reference) | Understand and combine the methods. |
-| [CB.Reference:1](#cbreference1---useful-participation-and-its-wider-contributions) | Useful participation and its wider contributions |
-| [CB.Reference:2](#cbreference2---what-makes-the-choice-difficult) | What makes the choice difficult |
-| [CB.Reference:3](#cbreference3---connect-the-methods-through-the-contribution-needed-next) | Connect the methods through the contribution needed next |
-| [CB.Reference:4](#cbreference4---two-ways-to-carry-a-practice-and-why-the-distinction-matters) | Two ways to carry a practice, and why the distinction matters |
-| [CB.Reference:5](#cbreference5---the-work-being-performed-and-the-support-it-needs) | The work being performed, and the support it needs |
-| [CB.Reference:6](#cbreference6---recognise-the-problem-then-establish-the-result) | Recognise the problem, then establish the result |
-| [CB.Reference:7](#cbreference7---what-this-publication-preserves-and-where-to-return) | What this publication preserves and where to return |
-| [CB.Reference:8](#cbreference8---actual-supplier-returns) | Actual supplier returns |
-| [CB.Reference:9](#cbreference9---renew-the-affected-contribution) | Renew the affected contribution |
-| [CB.Sources:1](#cbsources1---source-use-and-limits) | Source use and limits |
-
-## Part A - Choose the contribution and make entry possible
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 1 | [CB.1 - Choose a Useful Cultural or Community Contribution](#cb1---choose-a-useful-cultural-or-community-contribution) | Stable | Who needs what? Community, resource, learning or service? | STR.5; C.36; learning provision when selected |
-| 2 | [CB.2 - Arrange the First Useful Exchanges](#cb2---arrange-the-first-useful-exchanges) | Stable | Joined, but no useful exchange; unanswered request | CB.1 when the offer remains uncertain |
-| 3 | [CB.3 - Make Entry and Changes of Participation Workable](#cb3---make-entry-and-changes-of-participation-workable) | Stable | First action; newcomer entry; return, reduce or leave | The actual participation opportunity and its support |
-
-## Part B - Make shared participation useful
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 4 | [CB.4 - Design a Space and Shared Activity for Its Purpose](#cb4---design-a-space-and-shared-activity-for-its-purpose) | Stable | Meeting, platform or shared space; activity and next use | The intended contribution; professional inputs when needed |
-| 5 | [CB.5 - Obtain and Return Useful Contributions from Participants](#cb5---obtain-and-return-useful-contributions-from-participants) | Stable | Case clinic, demonstration, joint work, project review | Prepared work and capable contributors; domain methods |
-| 6 | [CB.6 - Recognise a Contribution and Choose a Meaningful Response](#cb6---recognise-a-contribution-and-choose-a-meaningful-response) | Stable | Thanks, recognition, unwanted award; meaningful response | A contribution and what is known of its use |
-| 7 | [CB.7 - Prepare and Sustain Distributed Organising](#cb7---prepare-and-sustain-distributed-organising) | Stable | Founder overload; prepare hosts; shared attention; absence and backup | Willing performers, access and preparation |
-| 8 | [CB.8 - Make Participation Rules Usable and Resolve Incidents](#cb8---make-participation-rules-usable-and-resolve-incidents) | Stable | Rules, incident, reporting, correction and appeal | Actual authority; CB.13 when mandate is missing |
-
-## Part C - Provide, sustain and govern the arrangement
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 9 | [CB.9 - Provide for Community Work and Agree Its Terms](#cb9---provide-for-community-work-and-agree-its-terms) | Stable | Who does the work? Time, money, access and voluntary terms | OPS/MA for capacity or cost; the chosen promise |
-| 10 | [CB.10 - Understand the Value of Participation and Cultural Work](#cb10---understand-the-value-of-participation-and-cultural-work) | Stable | What value occurred? Stories, observations, failure and burden | Particular uses; C.28/RMP for stronger causal inquiry |
-| 11 | [CB.11 - Continue, Change, Transfer or End a Community Arrangement](#cb11---continue-change-transfer-or-end-a-community-arrangement) | Stable | Continue, reduce, transfer, split, pause or end | Receiving work, provision and a valid decision |
-| 12 | [CB.12 - Support a Useful Repeated Action of Participation](#cb12---support-a-useful-repeated-action-of-participation) | Stable | Useful repeat action; occasion, friction and return | A wanted action; HCD when capability is missing |
-| 13 | [CB.13 - Establish a Workable Mandate for Shared Decisions](#cb13---establish-a-workable-mandate-for-shared-decisions) | Stable | Who may decide? Common mandate, delegation and challenge | The affected people, common subject and permissions |
-
-## Part D - Develop practice and connect its contributions
-
-| § | ID & Title | Status | Keywords & Search Queries | Dependencies |
-| :--- | :--- | :--- | :--- | :--- |
-| 14 | [CB.14 - Develop and Maintain a Shared Repertoire of Practice](#cb14---develop-and-maintain-a-shared-repertoire-of-practice) | Stable | Shared repertoire; documentation, benchmarking and renewal | Core Method-development patterns and RMP when the work requires method development |
-| 15 | [CB.15 - Connect Practices through a Useful Joint Contribution](#cb15---connect-practices-through-a-useful-joint-contribution) | Stable | Cross-community work; visits, translation and received use | Relevant practitioners, access and receiving conditions |
-| 16 | [CB.16 - Form and Carry a Collective Voice into a Decision](#cb16---form-and-carry-a-collective-voice-into-a-decision) | Stable | Joint response; collective voice, dissent and representation | CB.13 for mandate; the receiving decision |
-
-## Reference units
-
-| Unit | Reader use |
-| --- | --- |
-| [CB.Application - Applications](#applications) | Follow professional, voluntary, independent and customer uses. |
-| [Community Management Principles Framework Sources and Edition Notes](#community-management-principles-framework-sources-and-edition-notes) | Recover source limits, external contributions and changed-use returns. |
-| [CB.Edition - Edition and use](#edition-and-use) | Identify and cite this edition; find licensing terms. |
-
-# Community Management Readme

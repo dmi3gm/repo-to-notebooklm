@@ -16,7 +16,7 @@ Links to fpf.tools open the readable edition. **Markdown** links open the reposi
 
 ## Keep the project reasoning together
 
-The **[system-thinking long mantra (FPF A.1.STM)](https://fpf.tools/A.1.STM)** starts with receiving use at the operating time, then examines the larger functioning whole and the contribution the system must make with the other parts of that whole. That account grounds construction, ways of obtaining the system, capable creators and their cooperation. The system-of-interest (SoI) is the product System that an extended enterprise is organized through agreements to create, change, sustain in use or retire. The participating organizations' agents agree the objectives and commitments; the creators and their means receive full engineering treatment. An independent supplier's product can be a means for another producer; a separate contract to improve the same creator keeps the existing product reference. Local work has its own scope and acceptance conditions. The mantra can expose a consequential gap before anyone complains, while its developed explanation connects a noticed difficulty to the same project reasoning.
+The **[system-thinking long mantra (FPF A.1.STM)](https://fpf.tools/A.1.STM)** starts with what the product must enable in use and under which operating conditions. When the result depends on the product being a subsystem, establish how it must work with the other parts of the larger System. An agreed exchange with an external System can already settle an interface question. Use the relevant grounds to examine construction, ways of obtaining the product, capable creators and their cooperation. The system-of-interest (SoI) is the product System that an extended enterprise is organized through agreements to create, change, sustain in use or retire. The participating organizations' agents agree the objectives and commitments; the creators and their means receive full engineering treatment. An independent supplier's product can be a means for another producer; a separate contract to improve the same creator keeps the existing product reference. Local work has its own scope and acceptance conditions. The mantra can expose a consequential gap before anyone complains, while its developed explanation connects a noticed difficulty to the same project reasoning.
 
 Use the [connected explanation in Engineering.Reference:0.5](ENGINEERING-DPF-SUITE-REFERENCE.md#engineeringreference05---the-system-thinking-long-mantra-across-engineering-contributions) to work out which engineering contributions the recipient needs, what each must supply, and how a change in one can alter conclusions drawn from the others. The mantra's order helps explain and remember the reasoning; work can begin at any consequential question and return as answers change. The full Methods supply the knowledge needed to answer those questions.
 
@@ -44,11 +44,11 @@ The [Engineering Architectural Reference](ENGINEERING-DPF-SUITE-REFERENCE.md) he
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Systems Engineering (SYSE)](https://fpf.tools/SYSE) · [Markdown](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 1.956 |
+| [Systems Engineering (SYSE)](https://fpf.tools/SYSE) · [Markdown](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Define the system and intended use; compare designs and ways to obtain them; realize, integrate, qualify and change the result. | 54 | 1.958 |
 | [Maintenance Engineering and Management (MNT)](https://fpf.tools/MNT) · [Markdown](MAINTENANCE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Select maintenance policy from condition and failure knowledge; prepare interventions, restore functioning and qualify return to use. | 16 | 0.279 |
 | [Knowledge-Corpus Access Engineering (KCAE)](https://fpf.tools/KCAE) · [Markdown](KNOWLEDGE-CORPUS-ACCESS-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Engineer arrangements for finding, reading and using documentary knowledge, including links back to source passages, delivery and coherent updates. | 11 | 0.266 |
 | [Semantic Integration Engineering (SIE)](https://fpf.tools/SIE) · [Markdown](SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Make separately governed meanings usable together through models, mappings, interfaces, validation and response to change. | 13 | 0.341 |
-| [Control Architecture Design (CAD)](https://fpf.tools/CAD) · [Markdown](CONTROL-ARCHITECTURE-DESIGN-PRINCIPLES-FRAMEWORK.md) | Choose observations and memory; construct a planning-and-feedback arrangement when useful; connect information error, command limits and execution conditions. | 5 | 0.158 |
+| [Control Architecture Design (CAD)](https://fpf.tools/CAD) · [Markdown](CONTROL-ARCHITECTURE-DESIGN-PRINCIPLES-FRAMEWORK.md) | Choose observations and memory; construct a planning-and-feedback arrangement when useful; connect information error, command limits and execution conditions. | 5 | 0.159 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals.
 
@@ -120,8 +120,8 @@ The [Foundational Thinking Architectural Reference](FOUNDATIONAL-THINKING-DPF-SU
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Mathematical Thinking (MATH)](https://fpf.tools/MATH) · [Markdown](MATHEMATICAL-PRACTICE-DPF.md) | Construct mathematical objects, operations and alternatives; derive consequences and meet proof obligations. | 20 | 0.489 |
-| [Mathematical Modeling (MMP)](https://fpf.tools/MMP) · [Markdown](MATHEMATICAL-MODELING-PRACTICE-DPF.md) | Relate a subject question to mathematics; infer, predict, compare interventions, design observations and revise or combine models. | 17 | 0.590 |
+| [Mathematical Thinking (MATH)](https://fpf.tools/MATH) · [Markdown](MATHEMATICAL-PRACTICE-DPF.md) | Construct mathematical objects, operations and alternatives; derive consequences and meet proof obligations. | 20 | 0.488 |
+| [Mathematical Modeling (MMP)](https://fpf.tools/MMP) · [Markdown](MATHEMATICAL-MODELING-PRACTICE-DPF.md) | Relate a subject question to mathematics; infer, predict, compare interventions, design observations and revise or combine models. | 17 | 0.591 |
 | [Physical Thinking (PHY)](https://fpf.tools/PHY) · [Markdown](PHYSICAL-THINKING-DPF.md) | Construct and test physical accounts; select interactions and idealizations, derive consequences and distinguish them by observation. | 10 | 0.311 |
 | [Computational Thinking (CMP)](https://fpf.tools/CMP) · [Markdown](COMPUTATIONAL-THINKING-DPF.md) | Construct algorithms that obtain the required answer within correctness, resource and interaction conditions. | 16 | 0.453 |
 | [Notational Engineering (NOT)](https://fpf.tools/NOT) · [Markdown](NOTATIONAL-ENGINEERING-DPF.md) | Design expressions, interpretations and transformations that make operations usable and changes recoverable. | 8 | 0.227 |
@@ -177,6 +177,7 @@ Framework and method links open readable text on fpf.tools; **Markdown** links o
 | Your question | Open |
 | --- | --- |
 | Does a person's difficulty require a capability change? | [Diagnose whether capability, misconception or behaviour limits work (HCD.3)](https://fpf.tools/HCD.3). The needed result may instead be a tool, condition, explanation or specialist contribution. |
+| How can I teach someone to use a general idea in their own project? | [Show how the idea directs a question in the language of the work (HCD.6.1:4.2.1)](https://fpf.tools/HCD.6.1:4.2.1). To assess their own choice, [distinguish what they selected from what a cue supplied (HCD.12:4.3)](https://fpf.tools/HCD.12:4.3). |
 | How do explanation, varied experience and participation combine in learning? | [Connected learning cases (HCD.Application:10)](https://fpf.tools/HCD.Application:10), covering language, partnered movement, a clerk's work and an engineering team. |
 | Why does a familiar movement fail when bodily experience and voluntary regulation do not connect to the action? | [Model the bodily contribution to a movement (SOM.1)](https://fpf.tools/SOM.1). Suitable technique and physical conditions remain necessary. |
 
@@ -188,7 +189,7 @@ Read the full conditions and cases, including the competence needed to provide t
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.225 |
+| [Human Capability Development (HCD)](https://fpf.tools/HCD) · [Markdown](HUMAN-CAPABILITY-DEVELOPMENT-PRINCIPLES-FRAMEWORK.md) | Connect later work to capability demand, personal programmes, learning products, individual and shared practice, feedback, assessment, transfer and retention. | 29 | 1.235 |
 | [Somatic Movement Modeling (SOM)](https://fpf.tools/SOM) · [Markdown](SOMATIC-MOVEMENT-MODELING-PRINCIPLES-FRAMEWORK.md) | Connect bodily experience, regulated effort and coordinated movement; adapt within a familiar movement practice as support or load changes. | 5 | 0.081 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
@@ -265,7 +266,7 @@ The **[operational mantra (OPS.23)](https://fpf.tools/OPS.23)** connects local w
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Strategy (STR)](https://fpf.tools/STR) · [Markdown](STRATEGY-PRINCIPLES-FRAMEWORK.md) | Find a worthwhile direction; compare options, capabilities, investments and business models; revise commitments when conditions change. | 18 | 0.558 |
+| [Strategy (STR)](https://fpf.tools/STR) · [Markdown](STRATEGY-PRINCIPLES-FRAMEWORK.md) | Find a worthwhile direction; compare options, capabilities, investments and business models; revise commitments when conditions change. | 18 | 0.559 |
 | [Goal Construction and Regulation (GOALS)](GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md) | Construct worthwhile goals and achievement evidence, coordinate their pursuit and revise the practice; complete OKR/CFR and human and AI applications. | 9 | 0.165 |
 | [Operations Management (OPS)](https://fpf.tools/OPS) · [Markdown](OPERATIONS-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Understand, construct and revise operating arrangements; manage work, provision, service and improvement under the undertaking's conditions. | 29 | 1.018 |
 | [Organization Administration (ADM)](https://fpf.tools/ADM) · [Markdown](ORGANIZATION-ADMINISTRATION-PRINCIPLES-FRAMEWORK.md) | Make requests, permissions, obligations, provision, records and provider coordination effective without unnecessary burden. | 15 | 0.315 |
@@ -273,11 +274,11 @@ The **[operational mantra (OPS.23)](https://fpf.tools/OPS.23)** connects local w
 | [Management Accounting (MA)](https://fpf.tools/MA) · [Markdown](MANAGEMENT-ACCOUNTING-PRINCIPLES-FRAMEWORK.md) | Explain costs, capacity and economic consequences; forecast outcomes; develop activity designs from economic requirements and arrange how accounting information is used. | 10 | 0.223 |
 | [Corporate Finance (FIN)](https://fpf.tools/FIN) · [Markdown](CORPORATE-FINANCE-PRINCIPLES-FRAMEWORK.md) | Understand financial relations, construct financing terms and group arrangements, and compare value, liquidity, capital uses and exposure. | 23 | 0.659 |
 | [Marketing (MKT)](https://fpf.tools/MKT) · [Markdown](MARKETING-PRINCIPLES-FRAMEWORK.md) | Connect customer inquiry, offers, advertising, acquisition, distribution and use; construct workable provision and revise it from experience. | 14 | 0.437 |
-| [Customization and Productization Management (CUST)](https://fpf.tools/CUST) · [Markdown](CUSTOMIZATION-AND-PRODUCTIZATION-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Handle client differences while developing repeatable offerings, delivery and compatible transitions for existing clients. | 8 | 0.189 |
+| [Customization and Productization Management (CUST)](https://fpf.tools/CUST) · [Markdown](CUSTOMIZATION-AND-PRODUCTIZATION-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Handle client differences while developing repeatable offerings, delivery and compatible transitions for existing clients. | 8 | 0.190 |
 | [Engineering Asset Management (EAM)](https://fpf.tools/EAM) · [Markdown](ENGINEERING-ASSET-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Compare use, renewal, replacement and other asset changes over time, including shared risk, cost and capacity. | 16 | 0.270 |
 | [Leadership (LDR)](https://fpf.tools/LDR) · [Markdown](LEADERSHIP-PRINCIPLES-FRAMEWORK.md) | Direct personal action; develop joint direction, participation and responsibility; obtain feasible contributions and first useful work. | 4 | 0.200 |
 | [Community Management (CB)](https://fpf.tools/CB) · [Markdown](COMMUNITY-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Develop useful participation, relationships, shared practices and contributions in organizations or voluntary communities. | 16 | 0.551 |
-| [Organization Change Engineering (OCE)](https://fpf.tools/OCE) · [Markdown](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Construct and qualify organizational changes to contributions, roles, authority, interfaces, capabilities and culture. | 17 | 0.782 |
+| [Organization Change Engineering (OCE)](https://fpf.tools/OCE) · [Markdown](ORGANIZATION-CHANGE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Construct and qualify organizational changes to contributions, roles, authority, interfaces, capabilities and culture. | 17 | 0.783 |
 | [Human Resource Management (HRM)](HUMAN-RESOURCE-MANAGEMENT-PRINCIPLES-FRAMEWORK.md) | Construct and revise workforce conditions, assessment and selection, reward, voice, protection and continuing participation. | 5 | 0.145 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. These are scope indicators.
@@ -336,10 +337,10 @@ A Suite brings together constituent disciplines and explains how their knowledge
 
 | Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 2.999 |
-| [Management](Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 201 | 5.799 |
-| [Foundational Thinking](Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.070 |
-| [Human Capability Engineering](Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.307 |
+| [Engineering](Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.003 |
+| [Management](Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities, workforce participation and organizational change. | 14 | 201 | 5.801 |
+| [Foundational Thinking](Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.071 |
+| [Human Capability Engineering](Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.316 |
 
 For a goal or OKR question, open [GOALS](Management%20DPF%20Suite/GOAL-CONSTRUCTION-AND-REGULATION-PRINCIPLES-FRAMEWORK.md) directly within Management. Its complete language includes organizational OKR/CFR, human professional goals and AI work.
 
@@ -349,15 +350,15 @@ These ten standalone frameworks have their own files here. A shared folder group
 
 | Framework | What you can work on | Patterns | Text, M characters |
 | --- | --- | ---: | ---: |
-| [Decision Design (PSDA)](https://fpf.tools/PSDA) · [Markdown](DECISION-DESIGN-PRINCIPLES-FRAMEWORK.md) | Frame a decision problem, construct alternatives and compare their consequences under uncertainty. Combine the evidence for a recommendation the decision holder can use. | 19 | 0.847 |
-| [Research Method Practice (RMP)](https://fpf.tools/RMP) · [Markdown](RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md) | Frame and design research, obtain and criticize evidence, synthesize sources and return a warranted knowledge claim. Choose units and comparisons to suit the question. | 11 | 0.572 |
-| [Explanation Design (EXD)](https://fpf.tools/EXD) · [Markdown](EXPLANATION-DESIGN-PRINCIPLES-FRAMEWORK.md) | Build a grounded explanation for the recipient’s question. Choose a form, example or dialogue when it helps, and determine which reasoning the reader can recover and use. | 6 | 0.170 |
-| [Narrativization and Narrative Studies (NSTD)](https://fpf.tools/NSTD) · [Markdown](Narrativization-and-Narrative-Studies-Principles-Framework.md) | Develop and interpret factual, hypothetical or fictional narratives. For a commissioned explanation, connect the subject grounds to what readers can infer or decide as the narrative unfolds. | 10 | 0.416 |
+| [Decision Design (PSDA)](https://fpf.tools/PSDA) · [Markdown](DECISION-DESIGN-PRINCIPLES-FRAMEWORK.md) | Frame a decision problem, construct alternatives and compare their consequences under uncertainty. Combine the evidence for a recommendation the decision holder can use. | 19 | 0.848 |
+| [Research Method Practice (RMP)](https://fpf.tools/RMP) · [Markdown](RESEARCH-METHOD-PRACTICE-PRINCIPLES-FRAMEWORK.md) | Frame and design research, obtain and criticize evidence, synthesize sources and return a warranted knowledge claim. Choose units and comparisons to suit the question. | 11 | 0.573 |
+| [Explanation Design (EXD)](https://fpf.tools/EXD) · [Markdown](EXPLANATION-DESIGN-PRINCIPLES-FRAMEWORK.md) | Build a grounded explanation for the recipient’s question. Choose a form, example or dialogue when it helps, and determine which reasoning the reader can recover and use. | 6 | 0.174 |
+| [Narrativization and Narrative Studies (NSTD)](https://fpf.tools/NSTD) · [Markdown](Narrativization-and-Narrative-Studies-Principles-Framework.md) | Develop and interpret factual, hypothetical or fictional narratives. For a commissioned explanation, connect the subject grounds to what readers can infer or decide as the narrative unfolds. | 10 | 0.418 |
 | [Implementation Facilitation (IS)](https://fpf.tools/IS) · [Markdown](IMPLEMENTATION-FACILITATION-PRINCIPLES-FRAMEWORK.md) | Help participants introduce, adapt or continue a practice under local conditions. Arrange support they can use and help them develop their capacity to lead future changes when that is their aim. | 7 | 0.213 |
 | [Economic Reasoning and Coordination (ECO)](https://fpf.tools/ECO) · [Markdown](ECONOMIC-REASONING-AND-COORDINATION-PRINCIPLES-FRAMEWORK.md) | Compare exchange, incentives and commitments. Establish whose resource use can change, which claims can be met together and when a unit saving changes total demand. | 10 | 0.156 |
 | [Financial Domain Modeling (FDM)](https://fpf.tools/FDM) · [Markdown](FINANCIAL-DOMAIN-MODELING-PRINCIPLES-FRAMEWORK.md) | Model financial positions, rights and obligations. Derive conditional contract flows, assess funds available by a due date, and establish what occurred or what incomplete records still determine. | 5 | 0.122 |
-| [Defense and Transmission Modeling (DTM)](https://fpf.tools/DTM) · [Markdown](DEFENSE-AND-TRANSMISSION-MODELING-DPF.md) | Explain how practices persist and spread, how they help or impair work, and how protective action changes those outcomes. | 9 | 0.163 |
-| [Embodied Rhythmics (RHY)](https://fpf.tools/RHY) · [Markdown](EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md) | Recognize, represent, alter and perform rhythmic relations. Relate the actions of one or several performers to each other and to any reference the passage requires. | 14 | 0.306 |
+| [Defense and Transmission Modeling (DTM)](https://fpf.tools/DTM) · [Markdown](DEFENSE-AND-TRANSMISSION-MODELING-DPF.md) | Explain how practices persist and spread, how they help or impair work, and how protective action changes those outcomes. | 9 | 0.164 |
+| [Embodied Rhythmics (RHY)](https://fpf.tools/RHY) · [Markdown](EMBODIED-RHYTHMICS-PRINCIPLES-FRAMEWORK.md) | Recognize, represent, alter and perform rhythmic relations. Relate the actions of one or several performers to each other and to any reference the passage requires. | 14 | 0.305 |
 | [Music and Dance Practice Engineering (MDPE)](https://fpf.tools/MDPE) · [Markdown](MUSIC-AND-DANCE-PRACTICE-ENGINEERING-PRINCIPLES-FRAMEWORK.md) | Create, configure, perform, learn and transmit music and dance practices, including changes in tools, environments and styles. | 28 | 1.131 |
 
 **Patterns** counts full pattern bodies. **Text, M characters** measures each complete Markdown framework, including its embedded Architectural Reference, in millions of Unicode characters with spaces and original line breaks, rounded to three decimals. Suite totals sum their constituent frameworks and exclude the separate Suite Reference.
@@ -412,6 +413,8 @@ Bring a situation and a decision, result or opportunity worth exploring. You can
 | Diagnose why an AI agent repeatedly fails and choose what to change | [AI capability and execution (Library.Reference:9.3.4)](https://fpf.tools/Library.Reference:9.3.4). Start with the work the agent was asked to do and the result it actually delivered. Ask what would explain the recurrence and distinguish the repairs that follow. The instructions, information available at the time or conditions of execution may supply the relevant evidence. |
 | Find a way to obtain a result when the familiar answer is insufficient | [Find and develop a way to obtain a result (FPF C.39)](https://fpf.tools/C.39). It connects existing answers, missing constructions and the use that needs the result. |
 | Work out what question to answer, bring a finding back to it, or explain how a whole works | [Return results to the original question (C.39.QR)](https://fpf.tools/C.39.QR) helps you choose the work before your first reply. Ask what could have the property or undergo the change the recipient wants to understand, and how the material in front of you bears on it. [Develop an account of the whole subject (C.39.WA)](https://fpf.tools/C.39.WA) shows how to explain its organization and the contributions of its parts. |
+| Choose words that carry an engineering explanation from a general principle to a real decision | [The naming mantra and a worked decision (F.18:4.3.1)](FPF-Spec.md#f18431---try-the-names-in-the-reasoning-they-must-carry). Try a sentence in which the reader needs the general relation, a subject they know and a local condition together. |
+| Teach someone to use a general category in their own field | [Explain the practitioner’s inference (E.7:5)](FPF-Spec.md#e75---archetypal-grounding-for-e7) and [design an opportunity to notice and use the distinction (HCD.6.1:4.2.1)](https://fpf.tools/HCD.6.1:4.2.1). The flight-test example shows what to ask a pilot and why an empty flight leaves the loaded route untested. |
 | Develop your own, a team's or an organization's ability to continue beyond its present limits | [Construct and continue open-ended development (FPF C.40.OD)](https://fpf.tools/C.40.OD), together with the domain methods needed for the change. |
 | Design, acquire, integrate or maintain a functioning system | [Engineering](DPFs/Engineering%20DPF%20Suite/). |
 | Make direction, promises, resources and collective work fit together | [Management](DPFs/Management%20DPF%20Suite/). |
@@ -444,22 +447,48 @@ A person working with an AI, several collaborating teams and a company with a de
 
 ## Check whether it helps your work
 
+A shared method can earn its place in a handover. A colleague or AI agent may use it to understand why a decision was made and what to reconsider when conditions change. After a successful project, the team may recognize a problem it can now tackle, or colleagues may adapt the method to a different job. Experiences like these can guide what you keep using. A deliberate comparison is worth the effort when its outcome could change that choice.
+
 Choose a task for which you can judge whether the answer lets someone do the work they asked for. Compare your usual workflow with and without the selected FPF methods. Keep the agent, tools, starting information and task conditions comparable and account for what the first attempt could teach the second. Before reading the answers, decide which mistakes would prevent the recipient from doing the commissioned work or change the decision. Count those still present and record your time spent selecting, reading, supplying and applying the methods, checking the answers and making corrections. When judging the team’s total effort, include the other participants’ work.
 
 To judge the effect on the same tasks, compare results under conditions that matter and account for how often those tasks occur and what their errors and corrections cost. To decide whether to adopt the workflow, include the work each arrangement would create or remove, such as review, training or repeated corrections. A result on one task may already expose a defect or settle that task. To make a claim across the workload, use evidence or justified bounds covering the differences that could change the decision. [Design a comparison for its intended use](https://fpf.tools/G.9:4.2).
 
+## What changed on 7 December 2026
+
+An engineer can ask the pilot what load the aircraft must carry and how far it must fly. The flight-test engineer needs both answers. Treating the aircraft as a transport system brings payload and distance into the same question about the proposed flight. The naming method now helps authors connect the familiar item, its role and the decision in one argument. For a guide that develops this way of thinking over time, the learning framework shows how to return to it in later explanations with new objects and evidence. It also distinguishes reading another worked example from making a choice in one’s own project. [Try the naming mantra](https://fpf.tools/F.18:4.3.1) · [A flight-test explanation](https://fpf.tools/E.7:5) · [Use the idea in another project](https://fpf.tools/HCD.6.1:4.2.1) · [Return to it after an interval](https://fpf.tools/HCD.10:4.4) · [Previous edition](https://github.com/ailev/FPF/commit/0a13b46a0f800947fd95a75eddc1ef61aa4c6947)
+
+Can the operator turn on just one of two heaters? Seeing both on together leaves that question open. The engineer traces how each heater is switched and which commands the controller allows. With a single shared contact and no local switches, the heaters switch together. An author teaching design can now show which part of the inference carries over to another installation. [Worked grounding](https://fpf.tools/E.7:4.1) · [The architecture of the heating controls](https://fpf.tools/C.39.SA:4.3.1)
+
+A staircase with two landings is a physical part of the passage through the museum. The visitor’s path runs up the staircase, and the map depicts that path. A correction to the map can repair the directions while the staircase still bars the way. An archivist assessing a name in two transcriptions traces where each copyist got that particular reading. When the second took it from the first, the editor can attribute the spelling to the first transcription. [Museum passage and path](https://fpf.tools/A.1.STM:5.6) · [Tracing a reading to its source](https://fpf.tools/E.7:4.1)
+
+When editing a worked case, try the intended practitioner’s question with the facts already given. A reader who has enough to answer may need only a short example of notation. Before giving a proposed method its own pattern, try the same job with the closest existing account and see what the practitioner still has to work out. The example of a local rename now points straight to the table that tells readers where the other name can be used. The worked analogy shows how to judge which inferences carry across. [Deciding what merits a separate treatment](https://fpf.tools/E.8:4.1.3) · [Explaining a limited analogy](https://fpf.tools/F.9.1:5.4)
+
+A reviewer who checks a multiplication has established one fact about an illustration. To assess a survey, the reviewer follows the questions, constructions and proofs its readers need. In the learning framework an experienced reader gave the right answer by correcting a handout’s timing rule. Comparing the reader’s reasoning with the instruction revealed what the author needed to repair. [Review an account of a whole subject](https://fpf.tools/C.39.WA:5.1) · [Examine the instruction behind a correct answer](https://fpf.tools/HCD.19:5.1)
+
+## What changed on 6 December 2026
+
+An architecture note can now say which system contains a controller, which functional layer calls for a correction, where that function runs, and what a finer model of the same controller establishes. Moving the function to another machine can leave the layer intact while changing the timing argument. The general naming method distinguishes the structure, a range, a position and what occupies it. The application to holons shows how to write about the whole method and its submethods or a whole job and the actions actually performed. [Name positions and their occupants across ordered structures](https://fpf.tools/C.29.PO:4.3.1) · [Follow a design through several orders](https://fpf.tools/C.29.PO:4.3.2) · [Write the typed holon claim](https://fpf.tools/C.39.SA:4.3) · [English names and citations](https://fpf.tools/Library.Reference:6.2.2)
+
+## What changed on 5 December 2026
+
+A pump can be examined on its own or as part of the whole station. Engineers can also compare two models of that same pump at different **levels of abstraction**. When both questions arise, use *at the scale of the pump* and *at the scale of the station as a whole*. Identify which assembly incorporates the pump. Showing a single exchanger on the sheets for two systems can describe a shared part. Adding an exchanger to the installation changes the equipment. The rationale explains why *scale*, *layer* and the *model’s level of abstraction* cue different questions. [Why these names](https://fpf.tools/C.29.PO:10) The technical term **holon scale** applies to parts and wholes of the stated kind, including a procedure and its constituent methods or a job and its actual performances. C.39.SA now shows how to derive the range of uses from a design brief and when a conclusion also needs grounds covering alternative designs. C.29.PO explains how to test a partial order and read incomparable branches. A method family can be admitted using the evidence required for the particular task. An organization need not be placed on a maturity ladder. The term sheet publishes the names and their stable citations. [Test what the architecture covers](https://fpf.tools/C.39.SA:4.2) · [Term sheet](https://fpf.tools/Library.Reference:6.2.2) · [Orders and scales](https://fpf.tools/C.29.PO) · [Previous edition](https://github.com/ailev/FPF/commit/4868a81c653438ecbd1b81262cf2aeeb8b6e5932)
+
+A strict refinement for a question rules out an answer an earlier model allowed. The same measurement scale can still be used for both a part and its whole. Architecture records use `declaredHolonScaleRefs` for the affected parts or wholes. When migrating records, read the previous `declaredCompositionScaleRefs` as the same references; update their declarations, examples and split or merge operations. The ethics entry and conflict description identify the affected parties even when they are peers. [Earlier edition](https://github.com/ailev/FPF/commit/63f7f9dbbc803c002bfa5f2439f07671affae735) · [Choosing a name](https://fpf.tools/F.18:4.5)
+
+The preceding edition connected advice to the control mantra. The return from advice now explicitly covers the choice to take up new work as well as action on an existing commitment. A sufficient explanation can still complete the request. In the archive migration example, evidence from another source may establish compatibility. If the agreement also requires a named test, that test remains due unless a substitute or exception is authorized. [Previous edition](https://github.com/ailev/FPF/commit/ad8a67906d48ebaa3923b2fe67365784dca92c99) · [Advice and evidence, §§4.2–4.4](https://fpf.tools/C.11.DUA#C.11.DUA:4.2) · [Archive migration, §5.6](https://fpf.tools/C.43#C.43:5.6)
+
 ## What is available
 
-**FPF Core** contains 408 patterns in 19.338 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
+**FPF Core** contains 409 patterns in 19.508 million characters. It supplies transdisciplinary concepts and methods, including methodological work, architecture construction and comparison, and open-ended development. **36 Domain Principle Frameworks (DPFs)** supply subject-specific methods: 26 belong to four Suites, and ten have their own files directly in the DPF catalogue.
 
 A DPF describes one field through a connected pattern language. A **Suite** describes a composite discipline through its constituent fields and their relations. An **Architectural Reference** explains how the relevant language is arranged and why: within a framework, across a Suite, or across the Library.
 
 | DPF Suite | Working subject | DPFs | Patterns | Text, M characters |
 | --- | --- | ---: | ---: | ---: |
-| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 2.999 |
-| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.799 |
-| [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.070 |
-| [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.307 |
+| [Engineering](DPFs/Engineering%20DPF%20Suite/) | Designing, realizing, changing and maintaining systems; knowledge access, semantic integration and control architecture design. | 5 | 99 | 3.003 |
+| [Management](DPFs/Management%20DPF%20Suite/) | Direction, goals, commitments, operations, resources, markets, communities and organizational change. | 14 | 201 | 5.801 |
+| [Foundational Thinking](DPFs/Foundational%20Thinking%20DPF%20Suite/) | Mathematical and physical accounts, models, algorithms and usable notation. | 5 | 71 | 2.071 |
+| [Human Capability Engineering](DPFs/Human%20Capability%20Engineering%20DPF%20Suite/) | Human learning and somatic change, connected to capability in later work. | 2 | 34 | 1.316 |
 
 The [DPF catalogue](DPFs/) lists the ten further frameworks and opens each Suite's files. Suite totals sum their constituent framework texts; separate Suite References and README pages are excluded. Character counts include spaces and original line breaks.
 
@@ -1096,7 +1125,7 @@ The four accounts lead to different boundaries, evidence, models, alternatives a
 
 #### PSDA.1:5.2 - Development-direction advice
 
-For an AI-assisted incident-response arrangement, “model accuracy is inadequate”, “operator coordination is fragile”, and “authority escalation is unclear” imply different holders, evidence, intervention families, and safety questions. PSDA.1 retains all three when each can change the two-quarter recommendation or its grounds. Generic slogans such as “improve AI capability” and “make the system better” fail the material-difference test.
+A service must choose what to improve over the next two quarters. Suppose its incident records identify missed events and long delays after correct alerts. Compare the detector’s flags with the events the service needed it to identify. For a delayed response to a correct flag, trace who received it, who could act and who could authorize escalation. In one incident both desks received the flag promptly and each waited for the other to authorize the response. Find out what instructions the two desks were following before choosing between a change in handover and a change in escalation authority. Improving detection remains a separate possibility for the missed events.
 
 #### PSDA.1:5.3 - Cheap non-use
 
@@ -1316,7 +1345,7 @@ A laboratory test claim already has a declared `U.ClaimScope` with population, c
 
 An analyst and a maintenance lead already share the formulation “why are the authorized pump checks late?” Their immediate clarification is whether to examine this week's check queue or expand into redesigning the whole maintenance organization. The available queue and assignment facts support the first cut. The analyst describes the scope as “this week's authorized checks, their staffing and access dependencies, and the late returns.” This scope answers the local question.
 
-A later board asks whether the same result establishes readiness for the flood season. Now the exclusion of uncompleted seasonal checks can change its decision. The returned scope must retain that those checks were outside the weekly lateness inquiry and that their readiness remains unestablished. The board needs the seasonal check result before relying on a readiness claim. The weekly scope remains suitable for the lateness inquiry. Establish seasonal readiness and authority to operate from their respective grounds.
+The board later asks whether the district is ready for flood season. Apply its readiness rule to the seasonal checks left outside the weekly inquiry. If all checks were due yesterday and one was still undone, the completion condition failed. For a future deadline, use the outstanding work and the time available if the board wants a forecast. If readiness depends on the outcome of a completed check, use its recorded outcome. The weekly inquiry can still explain the delays it covered. Authority to operate comes from the applicable authorization rule.
 
 ### PSDA.2:6 - Bias-Annotation
 
@@ -1502,7 +1531,7 @@ The team builds the following account from the assumptions of the example.
 | Can mobile units reach and serve the district? An access-and-deployment scenario model. | With the main road unavailable, the mobile branch has no supported arrival-time claim. A second route is a hypothesis requiring an operations result. | Keep the mobile branch conditional; arrival time remains unsupported. A route/deployment request is selected only if its obtainable contribution warrants acquisition for this decision. |
 | What counts as adequate service, and for whom? An attributed concern map. | The residents' association emphasizes property protection. A separately heard group of mobility-constrained residents requires reachable assistance. Neither statement represents all residents. | Preserve the two service meanings; the hydraulic output does not settle their relation or priority. |
 
-The capacity calculation supports both branches under its assumptions. The mobile branch still depends on access. Property protection and reachable assistance remain distinct service requirements. The account identifies these limits and leaves the investment ranking open.
+The capacity calculation supports both branches under its assumptions. The mobile branch still depends on access. Property protection and reachable assistance remain distinct service requirements. The account identifies these limits and leaves the investment ranking open. In the board discussion an engineer can put both models to work in one judgement: “In our hydraulic model this trailer pump is a source of discharge. I can include its rated flow in the capacity estimate under the assumed operating conditions. For East District to receive that flow during the flood, the pump must also reach its operating site in time to be set up and run. Which route can the crew still use, and when can pumping start?” Operations can supply the deployment facts. The engineer can then compare the available flow and start time with the district’s protection requirement.
 
 If verified access evidence closes the transport gap, only the affected model claim and its dependent uses reopen. If no feasible pump branch supports the service concern, the problem boundary reopens. Repeated use of the same inflow dataset by both technical models supplies one evidence dependency, not two confirmations.
 
@@ -1518,7 +1547,7 @@ For Team B, retain the plausible training direction with its unknown demand and 
 
 #### PSDA.3:5.3 - Cheap non-use
 
-A technician needs one conversion under an already-qualified formula, with agreed units and no material uncertainty about applicability. Use that calculation directly. A rich picture, scenario set, and second model would add no discriminating result.
+For the choice between one suitable model and several, see [PSDA.3:1](https://fpf.tools/PSDA.3:1).
 
 ### PSDA.3:6 - Bias-Annotation
 
@@ -1718,7 +1747,7 @@ If numerical weights are needed, use weights already fixed by an applicable rule
 
 #### PSDA.4:5.3 - Cheap non-use
 
-An operations team has an agreed question, a current qualified calculation Method, sufficient evidence, and no material participation or interpretation conflict. Use that Method. A new multimethod arrangement adds cost without changing the required result.
+See [PSDA.4:1](https://fpf.tools/PSDA.4:1) for when to assess the fit of an existing method.
 
 ### PSDA.4:6 - Bias-Annotation
 
@@ -2405,11 +2434,7 @@ A later qualified deployment result can narrow the arrival range and change the 
 
 #### PSDA.7:5.2 - Development evidence with three different limits
 
-For a ninety-day organization recommendation, suppose the adviser has an immediate human assessment, a queue model for the current team, and an offline AI benchmark. Each can inform a different bounded claim.
-
-The human assessment does not establish retention or transfer to later service Work. The queue model does not establish the performance of a reallocated or mixed arrangement without its staffing and interaction premises. The benchmark does not establish current-version service reliability under the operating distribution and oversight arrangement.
-
-Identify the separate questions about representative later work, service in the changed staffing arrangement and the version used under operating conditions. Seek a missing result if its attainable contribution to the recommendation or its grounds warrants the burden. Keep the three evidence limits separate.
+Suppose a service is considering moving one of its two responders to oversight of a new detector for ninety days. A skills assessment records which incidents each responder diagnosed with the handbook. A queue model estimates waits with both responders on calls. An offline benchmark records which alerts the tested detector missed. Use the queue estimate as the baseline. To estimate waits on the proposed rota, account for the calls that still need a person and the time the responder would spend checking alerts. If the existing model and observations cover that workload, compare the two waits. Otherwise report the baseline and identify the missing arrival or handling-time estimate. If the recommendation also relies on unaided diagnosis later in service or on a different detector version, check the evidence for that skill or version.
 
 #### PSDA.7:5.3 - A bounded input to SensorCo's strategic commitment
 
@@ -2654,7 +2679,7 @@ Evaluate B on the same four-week basis. Unscheduled access is supported, while p
 
 There is no supported overall winner. The manager cannot substitute one aggregate satisfaction label for these differences. The return identifies a discriminating question: can the shift-worker group obtain help through A when its schedule changes, and under what continuation?
 
-Work backward from the manager's proposed joint requirement: preserve preparation and provide a route usable after a schedule change. A's telephone booking cannot by itself meet the second condition. B meets that access condition but does not preserve uninterrupted preparation. A possible combination is a booked service with a staffed same-day rescheduling route and protected preparation time. That is a new candidate, not a conclusion that A already meets both conditions. Its staffing interaction and ability to retain preparation must be checked before comparison.
+Work backward from the manager's joint requirement to preserve preparation and offer help after a shift change. For A, ask whether a reader can move a booked appointment in time. For B, compare the hours available to the reader after the change with the hours the desk is staffed. A reader who can reach the open desk can request help without rebooking, but the librarian still lacks protected preparation time. A possible combination is a booked service with staffed same-day rescheduling and protected preparation. Check whether the readers could use the available new slots and whether staff could handle the changes while protecting preparation.
 
 Suppose a bounded trial shows that changed shifts overlap the booked appointments, preventing those readers from attending; reminders arrive after the changes, and appointments cannot be moved during the four-week service. This new ground settles one relationship: reminders do not restore access for the observed shift-worker situations. Rerun A's access branch and the joint-requirement test. Retain A's independently supported preparation advantage and B's existing profile. If access after a schedule change was declared a protected condition, A now fails that condition for this scope; if it was a negotiable value, the result is a clearer trade-off, not automatic exclusion. The trial supports neither a claim about all readers nor the untested combined candidate.
 
@@ -3306,7 +3331,7 @@ The returned account names inaccessible evening meetings and missing mobility-se
 
 #### PSDA.12:5.2 - Affected System without a speaking participant
 
-A service redesign may change response time for a machine-supported monitoring arrangement and for patients who cannot participate directly. The arrangement and patients can enter the affected-System account through supported paths even when no direct participant is available. A clinician, advocate, or family member contributes only under the stated evidence or representation basis. Identify the evidence that supports each possible effect. Report a representation gap if answering the question requires someone to speak for absent parties and that basis is missing.
+Suppose a monitoring desk gives overnight alerts their first scheduled review at 08:00 and the proposed design moves that review to 09:00. For a patient’s alert logged at 07:50, the scheduled wait rises from ten minutes to seventy. The alert and the two schedules give this result even if the patient cannot attend the meeting. Use the service roster and routing instructions to identify which other patients’ alerts follow that route. A clinician can explain how the route works. To report a patient’s preference, use their account or identify the basis on which someone speaks for them. A question about this alert’s waiting time can be answered directly.
 
 #### PSDA.12:5.3 - Cheap non-use
 
@@ -3716,7 +3741,7 @@ A material provider interest requires disclosure and treatment under the applica
 
 #### PSDA.14:5.3 - Unlike holders and ordinary non-use
 
-For a person asking a separate adviser about four months of engineering-management development, suppose qualified accounts of current work show useful cross-discipline coordination experience, while an additional individual transfer study would consume much of the available horizon. The adviser can recommend considering a coordination direction within the person's accessible work and support, with uncertainty about the four-month capability gain. This is a substantive direction for consideration, not proof of intervention effect or independent transfer. A course attendance record alone would not support that advice. When current premises support two directions without ordering them, return that retained set and its distinguishing limit; the person's later choice remains theirs.
+An engineer asks how to develop the ability to coordinate design decisions across teams over the next four months. Their current work shows that they already bring two disciplines together to resolve interface questions. A forthcoming design review gives them responsibility for reconciling three teams’ constraints, with an experienced reviewer available. The adviser can recommend taking that assignment and asking the reviewer for feedback on the proposed resolution. These grounds concern the person’s goal, starting experience and available work. The capability gained in four months remains open. Where two directions have equally good grounds and no agreed priority separates them, return both to the person for a choice.
 
 For an authorized team considering an AI scaffold or human–AI allocation, name the exact changed object, version, environment, evaluation validity, oversight and protected conditions. Use applicable evidence about the AI configuration, security and any organization or allocation question that bears on it. A human learning study or a ranked recommender-system output does not establish those premises. If a known inadmissible configuration cannot meet the protected boundary, block that recommendation; if the evidence is merely absent, name the gap rather than claiming failure.
 
@@ -4350,7 +4375,7 @@ The practice question is **how to develop a usable professional repertoire under
 
 ### PSDA.17:1 - Problem frame
 
-**Use this when** you need to establish whether or how activities in one decision-support engagement interfere, or to change their arrangement. An analyst needs stable assumptions while participants are correcting the question. A facilitator cannot address a consequential objection and rebuild the displayed model at the same moment. The evidence team qualifies one configuration while the service changes the configuration under consideration.
+**Use this when** you need to establish whether or how activities in one decision-support engagement interfere, or to change their arrangement. An analyst needs stable assumptions while participants are correcting the question. The only available facilitator has five minutes before the decision. Hearing the objection and rebuilding the model each require five minutes of that person’s undivided attention, so completing both in that window needs a change of timing or allocation. The evidence team qualifies one configuration while the service changes the configuration under consideration.
 
 Start with the result and the interaction that could affect it. If a comparison closes before a material correction arrives, what conclusion does it still support? Identify the relationships that determine the answer. If a change is requested, assess feasible arrangements and act within the relevant remit.
 
@@ -4498,7 +4523,7 @@ A committee asks a separate advisory team for a ninety-day service-development c
 
 During preparation, the system owner changes the proposed AI configuration from A to B. The evaluation already supplied concerns A. Meanwhile, the allocation analysis can still answer an independent question about internal development. The original plan waits for one whole “evidence package” and then issues one complete comparison. Its all-or-nothing join either delays useful work or tempts the adviser to pass A's result into B's claim.
 
-The team considers keeping a historical-A comparison, waiting for every B premise before any return, and separating the returns by which premises each result needs. The first does not answer the committee's now-B question. The second remains possible but withholds the independent allocation result. Within its agreed control of analysis and delivery, the team retains the qualified internal-development contribution and keeps the cross-candidate comparison open wherever B is material. It considers a B qualification only if an obtainable result could improve the recommendation or its grounds within the receiving window and warrants the acquisition burden. Otherwise it returns the useful internal-development result and the unresolved B limitation.
+The team can return the independent allocation result now. A comparison for A answers a historical question, while a comparison for B needs grounds that apply to B. If obtaining that qualification belongs to the agreed work, establish who can supply it by the committee’s decision date. If the result cannot arrive in time, tell the committee what can still be delivered and agree how to handle the outstanding work. When the additional assessment is discretionary, compare its likely contribution with its cost and delay. The committee can use the independent finding now, with the B-dependent comparison open until suitable evidence becomes available.
 
 The arrangement names the configuration owner who reports a further change, the specialist result each claim can consume, the person assembling the comparison and the condition for closing it. It does not freeze the operating system, prevent its owner from changing B, or turn the available internal-development result into the recommended direction.
 
@@ -4823,7 +4848,7 @@ A review finds few published PSM applications in a region. The corpus can help l
 
 If the only task is to correct a source locator, use the direct source or publication guidance. If the only question is which available Method fits tomorrow's engagement, use `PSDA.4`. Neither requires a cultural intervention.
 
-A non-cultural population or lineage does not become a deciding Agent because it changes over time. Return that subject question to its direct practice. A researcher may separately choose an authorized intervention with its own scientific and governance basis; that does not turn the observed population into the recipient or chooser of advice.
+
 
 #### PSDA.18:5.4 - Continue a supported practice
 
@@ -5299,7 +5324,7 @@ The car-park trial records that timely guidance and desk coverage were both supp
 
 #### PSDA.20:5.2 - A sufficient direct answer
 
-The archive already has a current, qualified answer covering the exact approved excerpts, languages, access route and opening period. The remaining task is to apply the settled publication instruction. Use that answer and the responsible publishing practice. The existing answer supplies the necessary basis for that action.
+The editor’s immediate task is to post the ten existing bilingual excerpts. Their permissions and the archive’s publication instruction cover those versions on the website during the opening period. The editor can publish that batch directly.
 
 ### PSDA.20:6 - Bias-Annotation
 
@@ -5733,7 +5758,7 @@ The board needs to know which evidence could reach it before renewed considerati
 
 In a separate hypothetical continuation, the board authorizes the access study. The qualified result establishes that the specified mobile deployment is unavailable during the required flood period. This changes the feasibility premise of the earlier comparison.
 
-The fixed-pump performance claim still applies to its original conditions. The earlier F/M comparison can explain the earlier advice. For a present investment recommendation, revisit the mobile deployment and its consequences. Assistance, staging and other unresolved questions retain their status. A newly identified affected group could change the service under consideration and require the team to reopen the boundary.
+Set aside this mobile deployment for the required flood period. Its unavailability rules it out on that schedule. The earlier F/M calculation can still explain the advice given under the earlier access assumption, and the fixed-pump result remains usable for its stated conditions. A differently located or timed mobile deployment would be a revised option. Before recommending an investment, the board still needs to deal with reachable assistance and the staged option. A newly identified affected group could also change the service under consideration.
 
 The follow-up identifies the consequence for the board’s decision. If the planned observation had been missed, the team could report what remained unknown about access during the flood window.
 
@@ -5792,7 +5817,7 @@ In this case, statements of demand explain why both contributions might matter. 
 
 If the person asks a separate adviser for a recommendation, the return is:
 
-> Retain evidence review and coordination as conditional directions. The present evidence does not establish independent review capability or transfer, and access to coordination practice and feedback is unconfirmed. Neither a course prescription nor a four-month transition follows.
+> Evidence review is an opportunity you can explore now. There is a stated need and you have permission to use the evidence set. If you want to assess your fit, take a claim from it, trace it to the relevant records and compare your judgement with the review the intended user needs. Coordination also answers a stated need. Find out whether the relevant people can involve you in an actual coordination task and offer feedback. Those answers could determine which opportunity you can pursue in the four months available.
 
 The engineer can make their own choice. Their employer holds its assignment decision. Use the appropriate sources for the work demand, personal assessment, intervention and transfer. Career information can help compare opportunities. Evidence about learning must concern the relevant intervention and learner. If practice time changes, reassess the intervention or route that depended on it.
 
@@ -5965,7 +5990,7 @@ A first problem aid for this use can have four sections:
 
 | Section and instruction | Filled report example |
 | --- | --- |
-| **What receiving work is obstructed?** Identify the work, affected people, occasion and requirement. State the undesirable condition without naming a preferred remedy. | The planner cannot assign four reported items without clarification before this week's planning meeting. Sending by the deadline is insufficient: the agreed input must identify the work to be assigned. |
+| **What receiving work is obstructed?** Identify the work, affected people, occasion and requirement. State the difficulty at the strength its source supports. | The planner reports needing clarification on four items before this week’s planning meeting. The agreed input must identify the work to be assigned. Inspect what reached the planner and how the four items were handled to establish which assignments were held up. |
 | **What supports that account?** Distinguish testimony, inspected material and conclusions. Identify the cases, their sources and any missing or contrary evidence. | In twenty rows selected for diagnosis, the planner requested clarification for four. The sent and received material is available for inspection. Whether the identifiers existed before submission remains unknown. The selection does not establish an organization-wide failure rate. |
 | **What else could explain or change the difficulty?** Keep alternatives that affect the requested explanation, its grounds, the next inquiry or the response. Describe an observed obstruction even when its cause is open. | Available information may have been omitted, the identifiers may differ, or the information may have arrived too late. A recording defect remains possible until the receipt is checked. |
 | **What would count as useful improvement, and what is needed next?** State the receiving result and constraints; name the next consequential question, not every unknown. | The planner can identify and assign the required work in time without unbounded clarification work elsewhere. Inspect one affected handoff's actual information and availability time before attributing the delay to the reporting rule. |
@@ -5986,7 +6011,7 @@ For this report, the intervention aid can distinguish the following responses.
 
 Keeping the current arrangement remains an option when its consequences meet the applicable criteria. A combination needs its own feasibility assessment. Temporary clarification can accompany a correspondence repair if the helper’s available time covers the combined demand and the other relevant conditions hold.
 
-When follow-up is needed, specify **what will be examined, by whom and for which use**. Before the planning decision, for example, the assigned observer can check the received identifiers, clarification time and assignment delay for the agreed cycle. Establish what work occurred under which conditions. A failure may concern measurement, implementation, mechanism or value. Use the preceding table to locate the affected conclusion. Before-and-after observations can describe change. Attribution to the intervention needs suitable causal grounds.
+When follow-up is needed, specify **what will be examined, by whom and for which use**. Before the planning decision, the assigned observer can check which identifiers reached the planner, when they arrived and how much clarification time has already elapsed. Once an assignment is made, its timestamp and the agreed start of the interval give its actual delay. An outstanding item can be reported as still waiting at the observation time. Use the preceding table to decide whether the finding changes a measurement, the account of execution, a proposed mechanism or the value comparison. Before-and-after observations describe change. Attribution to the intervention needs suitable causal grounds.
 
 **Apply the aid to a constraint question.** Two promised Friday sessions require three and two hours of the same room. The exercise gives a four-hour window, no preparation time and no option to overlap or shorten the sessions. Since 3 + 2 > 4, the two commitments cannot be met as stated. That calculation answers the feasibility question.
 
@@ -6076,7 +6101,7 @@ For Mira’s selected programme, the author uses Learning Product practice to pr
 
 A unit shows a completed bounded request and why one existing report applies. The practice case changes the receiving configuration. Mira must decide whether to reuse a result, narrow it or request another, produce the supported answer and check the relevant conditions. An unfamiliar case must make applicability matter to the answer. This specifies Guide content. Programme performance and learning require evidence of what happened.
 
-In a later constructed observation, Mira uses the allowed reference and qualifies all five familiar tasks. In one unfamiliar configuration she still makes an unsupported transfer. Report the familiar-task result under the observed conditions. Use HCD for diagnosis and transfer, C.40.RQ for the stronger unfamiliar-work claim and any dependent path, and PSDA.15 for advice relying on that claim. A claim about reduced cognitive load needs its own evidence.
+In a later observation Mira uses the allowed reference and correctly qualifies all five familiar handovers. On an unfamiliar configuration she transfers a specialist finding without establishing that it applies. Retain her familiar-task result under the observed conditions. For a live handover with the same unresolved transfer, send the claim for qualified review or return it within the older configuration’s limits. The release owner needs grounds applicable to the changed configuration before accepting the stronger claim. In Mira’s next practice, examine which condition she missed and what support would help her check it. Use HCD for that learning question, C.40.RQ for the affected unfamiliar-work claim and PSDA.15 for advice that relied on it.
 
 The following sequence traces the results used in Mira’s branch.
 
@@ -6133,14 +6158,12 @@ Each branch can start with the contribution its inquiry still needs. The shared 
 
 A professional maintenance community wants participating groups to share incident experience more reliably. Its coordination circle receives the inquiry within a limited remit. Consider changes in examples, contributor support, review or communications. Use cultural and governance evidence for participation, transmission, retention of variants and proposed intervention, with FPF C.36 for a question about professional culture.
 
-A workshop record can establish what happened in that session. To claim a change in community practice, follow the relevant later uses. An opportunity hypothesis with its untested effect can answer the first inquiry. Seek more evidence or coordination when its attainable contribution warrants the full burden. If no entitled recipient is established for community-wide advice, report that limit. Give the supported recommendation to its intended recipient. If carrying it out requires a decision or permission, state who holds that authority when known and whether it has been exercised. Attendance by itself leaves consent open.
+Suppose the workshop record identifies two groups that proposed adding the component identifier to incident reports so that a receiving crew can locate the equipment. If the circle was asked for proposals, it can return that suggestion with its source. To answer whether crews actually used it, inspect a later report and the receiving crew’s account of locating the equipment. That can establish a particular use. Attributing a change in community practice to the workshop would also require evidence about other crews, the relevant period and what led to the change. Its remit determines whether the circle can recommend that change for the participating groups or pass on their proposal for someone else to decide.
 
 
 ### PSDA.Application:6.2 - AI/model or composite arrangement
 
-A service team receives the inquiry about an AI-assisted review configuration. Specify the model, data, scaffold, tools, code, oversight and operating arrangements that matter to the use. With the Core opportunity methods, consider changes to parameters, data, tools, evaluation or oversight alongside support that does not use AI.
-
-The team can return a proposed configuration and its possible contribution, a qualified result or a precise evaluation gap. Use engineering and AI evidence for performance, safety, security, data access and operation. To transfer a result from A to B, establish applicability to the relevant differences. A shared provider or model family alone leaves that question open. Claims about a human learner require their own subject and evidence.
+The service team wants to know whether to keep its existing reviewer or offer a changed AI-assisted configuration. In the [configuration-change case](#psdaapplication25---an-ai-configuration-changes-while-independent-advice-survives), the operating observation comes from B and the evaluation used for the earlier advice covers A. The adviser can return the finding for A immediately. For B, trace the change in tools or oversight to the review work covered by the evaluation. Reuse the result if it still applies or identify the claim that needs evidence for B. Keep a feasible human review arrangement in the comparison when it answers the service need.
 
 The designated holder has authority over deployment or a trial. If the adviser uses AI to draft advice, apply the service’s information-use and review obligations. Evaluation of the proposed configuration remains a separate contribution.
 
@@ -6149,21 +6172,19 @@ The designated holder has authority over deployment or a trial. If the adviser u
 
 A laboratory-platform owner asks which change could improve access to a shared instrument while preserving calibration and safety. With C.40.OI, specify the facility configuration, receiving experiments, users, horizon, downtime, resources and protected conditions. Consider changes to scheduling, support, interfaces, a component or a provider.
 
-A qualified support opportunity or conditional transition may answer the inquiry. Use systems or platform engineering for architecture and realization, and operating, measurement and safety evidence for their corresponding claims. A changed interface can make an existing measurement capability accessible. Establish any claimed new capability for the measurement and conditions in question. Fewer support calls alone leave calibration open. Other independently supported improvements can still proceed within their authority.
+Suppose the new scheduling screen exposes a two-hour instrument slot that the old screen hid. The reservation ledger shows the slot is free. A researcher who has access to the facility successfully books it for an experiment covered by the instrument’s current calibration. The researcher can now reserve that slot through this screen. To claim a shorter wait, compare it with the booking route the researcher could previously use. To claim a wider measurement range or smaller uncertainty, consult the instrument’s measurement and calibration evidence for the proposed conditions. The booking result is already enough to answer the access question.
 
 
 ### PSDA.Application:6.4 - Research programme or body of knowledge
 
 A research lead receives a question about the next contribution to a reproducibility programme. Identify the research arrangement or body of knowledge and the contribution sought, such as a replicated result, a corrected claim, a discriminating experiment or a reusable analysis.
 
-Use the Core opportunity methods to construct and retain worthwhile possibilities under the stated horizon and burden. Use the relevant research methods and evidence for criticism, reproducibility, formalization and empirical inference. A proposed research sequence can guide work. To report a finding, establish what the work and evidence support. If a source claim changes materially, use C.40.RQ to examine dependent conclusions. Use A.10.1 when affected uses must be discovered or several known uses need coordinated revalidation. For a known, explicit reliance, reassess it directly where the grounds suffice. Return the supported finding or precise open question.
+Suppose the archive contains three waiting times of 1, 1 and 7 days and a result labelled “median, 3 days”. Rerunning the notebook reproduces 3 because it computes the mean. The median of the archived observations is 1 day. A downstream calculation that uses the mean can retain 3. For these three cases the criterion “median at most 2 days” is satisfied. Applying that conclusion to a wider service requires knowing which cases the archive covers. The research lead can commission the correction and the affected interpretation on this evidence. Review a known dependent use directly. Where other uses must be found, A.10.1 helps trace them and C.40.RQ helps reconsider the conclusions. A request to replicate the result on new observations would call for different work.
 
 
 ### PSDA.Application:6.5 - Non-cultural population or lineage
 
-In this evolutionary example the population has no recipient or chooser for advice. Use the scientific account for variation, reproduction, selection, persistence and lineage. Under PSDA.19, a recommendation to the population would require a service relation absent here.
-
-If a researcher asks whether to change an experiment or conservation intervention, the researcher or designated organization receives that answer. The population remains the affected subject. Establish the scientific evidence, welfare and protection conditions, applicable governance and authority relevant to the proposed intervention.
+In the [population and researcher case](#psdaapplication26---a-population-without-a-recipient-and-a-separate-research-question), a scientific account explains change in a population. If an entitled research team asks for advice about its own intervention, the team receives that advice and the population is the affected subject. The proposed intervention determines the scientific and protection questions the team must answer.
 
 
 ### PSDA.Application:6.6 - What the contrast preserves
@@ -6643,9 +6664,9 @@ If the supplier benefits from continued use, that fact also does not settle para
 
 #### DTM.1:5.2 - The same spread permits opposite evaluations
 
-Suppose a conditional population model gives fractions 0.30, 0.25 and 0.45 in three modes of tool use. Scores of 1, 0.5 and 0.1 for a separately specified task give a mean of 0.47. Scores of 1, 1.4 and 0.9 for another justified assessment give 1.055.
+Suppose 30%, 25% and 45% of a team use three different ways of working. The manager wants to know how the team’s output compares with the previous arrangement on two tasks. In this comparison every participant spends the same time on each task, so the population shares also give the shares of working time. For each task, take the old number of accepted results per hour as its own baseline of 1. On the first task the three modes deliver 1, 0.5 and 0.1 times that baseline. Weighting those rates by the shares of hours gives 0.47 of the old rate. On the second task, with the same shares of hours, rates of 1, 1.4 and 0.9 times its baseline give 1.055 of its old rate.
 
-The arithmetic is a constructed example, not measurements of users. Its purpose is to expose the missing premise: state fractions do not determine task performance. The practitioner must supply the task, capability criterion and evidence for the scores. A model of spread cannot supply them merely by naming one state “dependent.”
+Under these assumptions the team loses output on the first task and gains on the second. To use this comparison for the team’s actual work, the manager needs to know which task the order concerns and how many acceptable results each mode delivers per hour on that task.
 
 #### DTM.1:5.3 - A remembered movement is not the promised capability
 
@@ -8457,13 +8478,13 @@ The 40 credits can still be used for their scheduling purpose. Use euro terms fo
 
 #### ECO.1:5.2 - A choice without a market quotation
 
-Suppose a community can repair either of two paths with the same available volunteer time but has no defensible money value for the two improvements. It can compare access needs and the repairs each path allows. That comparison can support a choice. A financial-return claim would require a basis for valuing the outcomes in money.
+For a choice based on access, use the comparison of consequences in [ECO.1:4.3](https://fpf.tools/ECO.1:4.3). If the community has two workable repairs and no agreed preference between their effects, take the access consequences to the people entitled to choose.
 
 #### ECO.1:5.3 - A useful marginal value inside a model
 
 A workshop has ten usable machine-hours and demand for up to twelve identical one-hour jobs. Each completed job contributes €30 after the other relevant variable costs; the remaining inputs and commitments permit any of these jobs. The model's best contribution rises from €300 at ten hours to €330 at eleven and €360 at twelve. A thirteenth hour adds nothing under that demand limit.
 
-Each of the next two usable hours adds €30 in this model. If a matching hour is available at €20, the added job contributes €10 after that purchase. The model does not supply an hour or an operator. Keep the conditional comparison where that answers the question. Recalculate the affected margin if demand, job mix or a required complement changes.
+Each of the next two usable hours adds €30 in this model. If the workshop can buy a matching hour for €20 and staff it, the extra job contributes €10 after the purchase. Recalculate that margin if demand, the job mix or the available inputs change.
 
 ### ECO.1:6 - Bias-Annotation
 
@@ -8738,7 +8759,7 @@ In another case, each of two sponsors authorizes the release of €500 provided 
 
 #### ECO.4:5.2 - An AI service can explain but cannot commit
 
-Suppose an AI service prepares a clear investment proposal but has no authority to reserve funds. This can satisfy a request to prepare the proposal. Funding still requires a commitment by a party authorized to make it. Improving the explanation would not itself reserve the money.
+An AI service authorized to prepare an investment proposal can complete that commission by delivering it. To reserve the funds, take the proposal to whoever can commit the money for this account.
 
 ### ECO.4:6 - Bias-Annotation
 
@@ -9151,7 +9172,7 @@ If a volunteer is also the contractor, the two relations still differ. The perso
 
 #### ECO.8:5.2 - Local water agreements share a wider constraint
 
-Two canal groups allocate within their areas. Each local rule can be feasible while their combined withdrawals exceed the common supply. That joint limit can answer a question about present feasibility. If a workable arrangement is required, connect the allocations through the physical limit and a decision the parties can carry out.
+Two canal groups each have a local limit of 60 m³ for the morning. They draw from the same 100 m³, and water supplied to one group is unavailable to the other that morning. Can the agreements be honoured together? If each group has been promised its full allowance on request, two requests for 60 would require 120 m³. If 60 is a ceiling and a joint dispatcher can allocate the shared water, 60 and 40 satisfy both local limits. To judge the agreements, establish what delivery each group can claim and who can decide the split when both request 60.
 
 ### ECO.8:6 - Bias-Annotation
 
@@ -9247,7 +9268,7 @@ If the old arrangement also favours friends and excludes newcomers in the same c
 
 #### ECO.9:5.2 - Copying a rule without its supporting capability
 
-A neighboring cash-only shop copies the credit software but lacks anyone who can interpret exceptions and maintain limits. It can continue the cash service. Credit remains unavailable unless it can obtain a capable performer, suitable simpler terms or another provider. The software copy establishes none of those contributions.
+A neighbouring cash-only shop copies the credit software. To offer the same credit terms it also needs someone who can interpret exceptions and maintain the limits. It can continue its cash service while it secures that capability or chooses terms its staff can support.
 
 ### ECO.9:6 - Bias-Annotation
 
@@ -11556,13 +11577,7 @@ The following teaching cases stipulate observations to illustrate practice choic
 
 #### RHY.12:5.1 - Phrase and gesture keep different groupings
 
-A learner maintains a three-beat gesture cycle and can speak “ta-ki-ta” evenly. At two syllables per beat, however, the learner restarts the phrase at each gesture and loses the three-syllable grouping.
-
-The teacher marks beats at 0, 1 and 2 and returns to the beginning at 3. The six syllables occur at 0, 0.5, 1, 1.5, 2 and 2.5. In ta–ki–ta, ta–ki–ta the phrases begin at 0 and 1.5. The gesture at 1 coincides with the last syllable of the first phrase. The next phrase starts between gestures. The syllable “ta” occurs at more than one place within a phrase.
-
-The teacher demonstrates the overlap and the learner combines the gesture cycle with the spoken sequence. In the stipulated corrected attempt the gesture period stays fixed and the phrase restarts at 1.5. Both cycles return to their beginning at 3. The teacher then asks the learner to carry this relation through the next cycle.
-
-This attempt establishes phrase and reference coordination with the demonstration and gesture available at this rate. Another tempo or unaided entry requires evidence for that use. Nelson’s solkattu exercise supplies the construction, and the stated positions show where the two groupings meet. The teacher supplied the grouping and showed its overlap with the gesture. This attempt can establish enactment of that grouping. If the learner is to choose a grouping for another passage, give its musical aim and hear the learner's choice before showing one.
+In Nelson’s solkattu exercise in RHY.11:5.2, the learner resets a three-syllable phrase at each beat gesture. The last syllable of the first group, “ta”, starts on beat 1. Halfway to beat 2, another “ta” starts the next group. The teacher demonstrates that change of place and asks the learner to keep the grouping through the following cycle. A successful repetition shows that the learner can perform the grouping with that support. When the next passage calls for the learner to choose the grouping, give its musical aim and hear the choice before demonstrating one.
 
 #### RHY.12:5.2 - The missing information was duration
 
@@ -11912,7 +11927,7 @@ Recording A contains attacks at 0.02, 0.52, 1.20, 1.52 and 2.02 seconds. Inspect
 
 All five attacks in recording B match. Their signed deviations are −0.04, 0.03, −0.02, 0.04 and −0.01 seconds, giving a mean absolute deviation of 0.028 seconds. A’s mean of 0.02 seconds covers four matched attacks. B meets the complete-sequence criterion. A misses it.
 
-Under this rule, B satisfies the five-attack requirement and A does not. If selecting a recording for that requirement, retain B. If repair of A is wanted, examine the attack observed at 1.20 seconds. A task permitting that displacement as an ornament would need matching and success conditions that reflect it.
+Select B for this five-attack passage. If repair of A is wanted, examine the attack observed at 1.20 seconds. A task permitting that displacement as an ornament would need matching and success conditions that reflect it.
 
 **An ambiguous correspondence.** Another fragment requires attacks at 0 and 0.12 seconds and allows a deviation of 0.10 seconds. The recording contains one confirmed attack at 0.06 seconds. It falls inside both windows and can satisfy only one expectation. The fragment fails the two-attack requirement. For a repeat of the whole fragment, that is sufficient. If the correction depends on which action was omitted, inspect an identifiable sound or movement in the recording. Where it gives no distinction, report the unresolved match.
 
@@ -12099,6 +12114,8 @@ The plant, sensors, actuators and controller computers are systems. A dynamical 
 In CAD.5, a *channel* is a realizable observation alternative with a measurement meaning, uncertainty, sample times, arrival conditions and resource demands. An *information state* retains what is needed to update the compatible possibilities and choose the next action. It can be a history, a sufficient recursive state or a conservative set representation; it is not necessarily another sensor or a physical control layer. The estimate $\hat x$, the true model state $x$, estimation error $\eta=x-\hat x$, nominal state $z$ and tracking error $e=x-Pz$ have different meanings.
 
 In CAD.1–CAD.4, *planner*, *tracker* and *layer* name functional contributions in a control organization. To decide how far to follow one, start with the behavior due at the plant. Which decisions supply it, which control laws implement them and which physical controllers perform them in time? Several functions may share a processor or one function may use several processors. To identify a constituent of the design Method, establish which operation its construction requires. An engineer may instead use the result of an earlier supplier test. To claim that a particular controller executed a command, use evidence of that execution. These relations let the designer change an allocation while retaining the parts of the model on which the required behavior still depends.
+
+When the issue is timing, specify the measured quantity. A sensor may deliver a sample every 100 ms. A requirement that a valve begin opening within 300 ms of a pressure drop concerns an event and a physical response. It also depends on when the observation becomes usable, how and when the controller chooses, and when the actuator starts moving. A plotting convention that puts a slower trace above a faster trace establishes their display order. To claim a planning and a tracking layer in service, identify which implementation supplies the target and which uses it to correct deviations. For a proposed design, state that allocation as a design choice and test it against the timing requirement.
 
 Choose the detail of each model for the control question. If two plant states have the same planning description, could they require incompatible commands or give different answers about admissibility? Keep the distinction, establish a bound that settles the question for both, or identify the information needed before acting. When the decisions interact, check whether distinctions removed from their separate models determine which states, commands and delays are possible together. This gives the engineer grounds for using a reduced model at a particular layer. Control layers can use models of comparable detail or models that preserve different distinctions.
 
@@ -13041,6 +13058,8 @@ For a design, determine the effect of boundary events admitted by the interface 
 
 #### CAD.2:5.1 - A held reference
 
+A planner updates the actuator’s reference less often than its feedback loop runs. Use the jump between two held references to derive how much tracking error the interface must allow.
+
 For the constructed plant $x_{k+1}=x_k+u_k$, choose
 
 $$
@@ -13053,13 +13072,13 @@ $$
 e_{j+1,0}=a^Ne_{j,0}-\Delta r_j.
 $$
 
-For $|\Delta r_j|\leq\delta$, the interval $|e|\leq E$ is invariant at block starts if
+To check a proposed tracking tolerance $E$ for every reference jump $|\Delta r_j|\leq\delta$, start with an error of at most $E$ at the current block start. At the next block start the old error contributes at most $a^N E$ and the new jump contributes at most $\delta$. The interval is therefore invariant if
 
 $$
-E\geq a^NE+\delta,\quad\text{hence}\quad E=\frac{\delta}{1-a^N}.
+a^N E+\delta\leq E,\qquad\text{equivalently}\qquad E\geq E_{\min}=\frac{\delta}{1-a^N}.
 $$
 
-It also bounds intermediate fast instants because $|a|\leq1$. The initialization condition is $|e_{0,0}|\leq E$. With $N=4,\delta=0.1$, $E=8/75$. The reference jump, not instability of the fast law, determines this worst-case envelope.
+Here $a=1/2$. The fast steps between jumps contract the error, so this check covers them too, provided $|e_{0,0}|\leq E$. With $N=4$ and $\delta=0.1$, the least radius meeting the inequality is $8/75$. A tolerance of $0.12$ also passes with an initial error within that tolerance.
 
 #### CAD.2:5.2 - A continuous reference segment
 
@@ -13809,7 +13828,7 @@ MDPE and RHY retain complete independent descriptions in the Library. Engineerin
 
 ### Engineering.Reference:0.5 - The system-thinking long mantra across engineering contributions
 
-A project can contain sound answers about a design, a production method, maintenance and information access yet still lack a workable whole. Each answer may rely on conditions that another answer removes. The **system-thinking long mantra** starts with intended receiving use at the operating time. From the system-of-interest's boundary, it examines the larger whole and how its parts function together to make that use possible. This account grounds the system's contribution. Those grounds come before inward reasoning about construction and backward reasoning about obtaining Methods, capable creators and their cooperation. When that whole or its composition is unknown, investigate the missing account and leave the dependent judgement open. Several projects can serve one product SoI of an extended enterprise organized through agreements to create, change, sustain in use or retire it. Agents acting for the participating organizations establish or accept the objectives and commitments. Work on an organization as a creator retains the product or products and their intended uses as its grounds, while fully engineering the organization and accepting its bounded contribution. A new contract or external consultant does not by itself change that SoI. An independently supplied tool or component can be its maker's SoI and a means or part in the receiving undertaking; retain the use, decision and acceptance boundaries that justify the distinction. FPF A.1.STM:4.1–4.3.1 explains why those questions belong together and how partial answers can be revised. [SYSE.Reference:1.1](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sysereference11---the-system-thinking-long-mantra-in-engineering) develops the connections inside Systems Engineering.
+A project can contain sound answers about a design, a production method, maintenance and information access yet still lack a workable whole. Each answer may rely on conditions that another answer removes. The **system-thinking long mantra** starts with intended receiving use at the operating time. If the required use depends on the product being part of a particular System, establish how its contribution combines with those of the other parts. In the instrument case in §6.1, the required direct fastening and the two modules’ incompatible dimensions rule out the proposed assembly. A question about the instrument’s external interface can have a shorter answer. If the laboratory reports temperature in degrees Celsius and the receiving program expects degrees Celsius, the team can settle the unit-conversion question before knowing the instrument’s eventual installation. Use the established conditions to reason inward about construction and back to obtaining Methods, capable creators and their cooperation. Investigate missing composition where it can change the judgement. Several projects can serve one product SoI of an extended enterprise organized through agreements to create, change, sustain in use or retire it. Agents acting for the participating organizations establish or accept the objectives and commitments. Work on an organization as a creator retains the product or products and their intended uses as its grounds, while fully engineering the organization and accepting its bounded contribution. A new contract or external consultant does not by itself change that SoI. An independently supplied tool or component can be its maker's SoI and a means or part in the receiving undertaking; retain the use, decision and acceptance boundaries that justify the distinction. FPF A.1.STM:4.1–4.3.1 explains why those questions belong together and how partial answers can be revised. [SYSE.Reference:1.1](SYSTEMS-ENGINEERING-PRINCIPLES-FRAMEWORK.md#sysereference11---the-system-thinking-long-mantra-in-engineering) develops the connections inside Systems Engineering.
 
 Choose the subjects of the engineering account from what the recipient must decide or explain. A claim about a product can depend on how its parts function together. A claim about changing its provision can instead turn on the organization of a Method, the Work performed by several parties, or which evidence justifies a decision. Give each its own boundary.
 
@@ -13819,7 +13838,7 @@ For example, to delegate recurring changes to several parties, establish which c
 
 Across this Suite, the maintenance answer constrains more than a later service schedule. Access, detection, replacement and qualified return to functioning can change the construction that should be chosen. Conversely, a changed construction or operating condition can invalidate a failure model or intervention policy. MNT supplies the maintenance reasoning; the engineer applies the resulting conditions when choosing the design.
 
-Semantic integration similarly constrains what the system can do: compatible message formats do not establish that two participants use the same referent, unit or interpretation. SIE develops the meanings, mappings and validation needed by the receiving operation. A revised interpretation can change an interface or invalidate an earlier system-level conclusion. KCAE supplies access to the documentary knowledge needed for these decisions. Establish which source conditions matter to the engineering decision. If every edition that could govern permits the same action in the stated conditions, the action can be justified while the edition remains open. Recover the governing edition when it changes the decision or the commission calls for that particular source. A design argument also needs its evidence to apply to the case at hand. The operation that uses these results connects the contributions.
+Semantic integration similarly constrains what the system can do: compatible message formats do not establish that two participants use the same referent, unit or interpretation. SIE develops the meanings, mappings and validation needed by the receiving operation. A corrected interpretation can invalidate an earlier conclusion about what the whole system will deliver. Revising the agreed meaning of a message changes the interface specification. To establish a change in live operation, find which mapping the actual sender and recipient used. KCAE supplies access to the documentary knowledge needed for these decisions. Establish which source conditions matter to the engineering decision. If every edition that could govern permits the same action in the stated conditions, the action can be justified while the edition remains open. Recover the governing edition when it changes the decision or the commission calls for that particular source. A design argument also needs its evidence to apply to the case at hand. The operation that uses these results connects the contributions.
 
 The creators' cooperation can require organizational or human-capability contributions from the specialized Suites described above. Those results bring their own conditions: an acquired ability does not itself grant authority, and an organizational assignment does not establish technical capability. A changed division of work can alter the feasible design; a changed design can require different cooperation. The project account has to accommodate both directions.
 
@@ -16248,7 +16267,7 @@ Use [FPF D.1](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d1---clarify-an
 
 Distinguish the decisions and who may make each one. Permission to retrieve records can differ from permission to disclose them or use them in an employment decision. A purchaser's agreement to a trial does not establish the data owner's contribution, another person's consent or authority over a decision outside the purchaser's remit. Apparent assent under pressure and the absence of an objection leave those questions open.
 
-When claims conflict, [FPF D.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d3---describe-an-ethical-conflict-across-levels-or-scopes) makes the sides and tension inspectable. State the incompatibility, trade-off or unresolved value tension among the concerns that could change the action. Then use [FPF D.4](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d4---ethical-mediation-and-decision-use) to compare means that could meet the receiving need: for example, a narrower disclosure, a different provider or retaining the existing arrangement. Compare the same alternatives under each side's attributed values, constraints and uncertainty. Include the work displaced and the burden of obtaining further information. Keep disagreement about consequences separate from disagreement about which consequences or duties should govern.
+When claims conflict, [FPF D.3](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d3---describe-the-claims-and-grounds-of-an-ethical-conflict) makes the sides and tension inspectable. State the incompatibility, trade-off or unresolved value tension among the concerns that could change the action. Then use [FPF D.4](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d4---ethical-mediation-and-decision-use) to compare means that could meet the receiving need: for example, a narrower disclosure, a different provider or retaining the existing arrangement. Compare the same alternatives under each side's attributed values, constraints and uncertainty. Include the work displaced and the burden of obtaining further information. Keep disagreement about consequences separate from disagreement about which consequences or duties should govern.
 
 For this decision, an available option that is no worse under each retained value account and better under at least one can remove the need to trade those values. That supports a recommendation for those concerns and conditions. When different value accounts favour different options, state the proposed priority or compromise and the residual concern. Missing permission or an unresolved value premise may instead require inquiry, a narrower proposal, deferral or refusal. A recommendation still needs the named decision and the contributions that make it possible.
 
@@ -16256,7 +16275,7 @@ Before extending a trial recommendation to another site, check the receiving wor
 
 State what is being declined and which obligations remain. A buyer can decline a proposed purchase. An employee's reasoned objection can reveal a defect in an assigned task or its means; it does not itself cancel every reporting obligation. Identify who can revise the task, permission or work allocation and what arrangement applies meanwhile. An organization's authority to assign work does not establish voluntary agreement or resolve the objection to its means.
 
-Use this reasoning for the conflict that can change the action. An ordinary requested explanation or an adequately supported permissible action can proceed directly. [FPF D.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d2---recognize-ethical-concerns-across-levels-and-scopes-multilevel-ethics) helps recognise a concern when that is the missing question; [FPF D.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d5---bias-audit-and-ethical-assurance) addresses a separate ethical-assurance claim. Recognising a concern, judging a proposed use and obtaining permission are different results.
+Use this reasoning for the conflict that can change the action. An ordinary requested explanation or an adequately supported permissible action can proceed directly. [FPF D.2](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d2---identify-who-may-benefit-or-bear-harm) helps recognise a concern when that is the missing question; [FPF D.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#d5---bias-audit-and-ethical-assurance) addresses a separate ethical-assurance claim. Recognising a concern, judging a proposed use and obtaining permission are different results.
 
 
 ### Engineering.Reference:21.3 - Examine a disputed basis for requiring work
@@ -18735,6 +18754,8 @@ The result identifies the chosen or proposed arrangement, first usable result, a
 
 ### KCAE.USE:5 - Archetypal Grounding
 
+To choose a way of searching CedarBench’s support material, compare the kinds of questions each arrangement can answer with the rules on where its records may be processed.
+
 CedarBench receives repeated unfamiliar-language support requests over a large corpus. Persistent full-body semantic retrieval is selected for comparison from that workload, alongside lexical and exact routes. The installed protocol remains local; only public text and an authorized abstract query may leave the organization. In a second use, an analyst asks which of three known documents was available during an earlier incident. A dated release register that covers the analyst's access conditions can settle which editions were available. Read the relevant edition to establish what it said. To determine which edition the analyst actually used, look for evidence of that use. The same source collection supports two different access choices because the receiving operation changed.
 
 ### KCAE.USE:6 - Bias-Annotation
@@ -20572,7 +20593,7 @@ To examine improvement of the estimating rule, take two equally common condition
 
 B has the larger prediction error. With B’s estimates, the common rule selects the more useful response in the second group. Comparing the consequences therefore favours B for this use; it does not establish B as the better probability model for other uses. The probabilities supplying this examination are stipulated model inputs, not information assumed available during a real intervention.
 
-If the added cost of the early arrangement rises from 10 to 25, its total becomes 45. At `p = 0.20`, the day-5 arrangement's 36 now wins. Reopen the response and forecast comparison with that changed support cost, or construct another obtainable arrangement. Under the changed costs, the common rule selects day 5 in both groups with either forecast. Both arrangements now have a mean model cost of 32. These costs are calculated for the stated service conditions.
+If the added cost of the early arrangement rises from 10 to 25, its total becomes 45. At `p = 0.20`, the day-5 arrangement's 36 now wins. Reopen the response and forecast comparison with that changed support cost, or construct another obtainable arrangement. Under the changed costs, the common rule selects day 5 in both groups with either forecast. Both forecasting variants now lead to a mean cost of 32, while replacing on day 1 would cost 45 in either group. These costs are calculated for the stated service conditions.
 
 ### MNT.2:6 - Bias-Annotation
 
@@ -21917,86 +21938,3 @@ In the constructed packaging-plant case each job requires its own four hours of 
 Preparation that can overlap production remains useful but does not resolve a shared-person overload. An unplanned extension also changes the capability and fatigue conditions. The team revises allocation or timing rather than treating greater attention as additional capacity.
 
 When a shared fallback or isolation dependency joins the conflict, the comparison expands to those actual System and protection relations. A work-breakdown diagram's hierarchy does not establish them.
-
-## MNT.Application:End
-
-
-# Maintenance Engineering and Management Principles Framework Sources and Edition Notes
-
-## MNT.Sources:1 - Source roles and scope of reliance
-
-This framework combines selected source contributions into its own account of maintenance decisions. For complete procedures, derivations and jurisdictional provisions, consult the cited works.
-
-| Source return | Contribution used here | Limit that changes reliance |
-| --- | --- | --- |
-| [NASA, Reliability-Centered Maintenance Guide, 2008](https://www.nasa.gov/wp-content/uploads/2023/06/nasa-rcmguide.pdf), task-selection discussion | Historical task-applicability and effectiveness reasoning in MNT.2. | This is not a current universal standard or a universal interval source. |
-| [Arts, Boute, Loeys and van Staden, Fifty years of maintenance optimization, 2025](https://orbilu.uni.lu/bitstream/10993/61558/1/1-s2.0-S0377221724005241-main.pdf), EJOR 322(3), 725–739, DOI 10.1016/j.ejor.2024.07.002 | Coupled physical-failure and decision reasoning in [MNT.2](#mnt2---select-and-reopen-the-maintenance-policy) and MNT.3; support remains part of feasible response. | Models and the source's data-oriented maturity account do not rank every maintenance practice. |
-| [Dadfarnia, Sharp and Herrmann, Comprehensive evaluations of condition monitoring-based technologies in industrial maintenance, 2025](https://www.nist.gov/publications/comprehensive-evaluations-condition-monitoring-based-technologies-industrial), JMS 82, 449–477 | Receiving-use consequences in [MNT.4](#mnt4---monitor-and-interpret-system-condition-for-maintenance), MNT.13 and MNT.14. | Heterogeneous study evidence does not supply a universal effectiveness estimate. |
-| [Orošnjak, Saretzky and Kedziora, Prescriptive Maintenance, 2025](https://orbilu.uni.lu/handle/10993/65591), Applied Sciences 15(15), 8507 | The condition-to-action question used in MNT.6. | The inspected abstract and synthesis do not warrant adopting a particular deployed algorithm. |
-| [Gan and colleagues, preparation-aware scheduling](https://journals.sagepub.com/doi/abs/10.1177/09544054251350538), 2026 issue, first online July 2025 | Preparation overlap as a candidate choice in [MNT.5](#mnt5---prepare-maintenance-service-capability-spares-tools-and-authority), MNT.7 and MNT.15. | The inspected abstract's scheduling model supplies neither plant-wide proof nor these case times. |
-| [Kasuya and Jin, flexible decision timing, 2026](https://www.sciencedirect.com/science/article/abs/pii/S095183202600342X), DOI 10.1016/j.ress.2026.112528 | Operating-rate and maintenance-timing alternatives in [MNT.7](#mnt7---coordinate-maintenance-intervention-and-continuing-operation) and MNT.14. | The inspected abstract/introduction concerns modeled systems, not universal field transfer. |
-| [GFMAM, The Maintenance Framework, second edition, 2021](https://www.gfmam.org/sites/default/files/2021-02/GFMAM%20Maintenance%20Framework%20-%202nd%20Edition%20Final.pdf), §6 | Breadth of task, support, information and programme concerns. | Its subject inventory is not copied as a compulsory Method sequence. |
-| [IAM, An Anatomy of Asset Management, version 4, 2024](https://theiam.org/media/5615/iam-anatomy-version-4-final.pdf), §§7.5.9 and 7.7.5 | Maintained function and the relation to value-oriented decisions about an individual asset, an asset System or a portfolio. | Comparing continued use, renewal, replacement, repurposing or withdrawal by value, costs, risks and service effects is broader than MNT's maintained-functioning result; portfolio scale is not compulsory. |
-| [OSHA, 29 CFR 1910.147](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147) | A bounded example of operative energy-control, verification and restoration requirements. | Actual use requires the applicable current rules, scope and equipment procedure. |
-| [EASA, September 2025 Part-145 guidance](https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-continuing-airworthiness?erules-id=ERULES-1963177438-272), 145.A.50 and GM1 145.A.50(a) | Distinguishing specified maintenance certification from a broader use claim in MNT.11. | This is a dated illustration; the [edition notice](https://www.easa.europa.eu/en/document-library/easy-access-rules/easy-access-rules-continuing-airworthiness) identifies missing later requirements. |
-| [CASA, maintenance-activities risk profile: Fatigue, 24 April 2026](https://www.casa.gov.au/operations-safety-and-travel/safety-management-systems/sector-safety-risk-profiles/maintenance-activities-sector-safety-risk-profile/fatigue) | A human-performance counterexample to attention-only responses in [MNT.9](#mnt9---perform-and-record-the-maintenance-intervention) and MNT.16. | An aviation account does not supply a universal threshold or quantified causal effect. |
-
-The [Architectural Reference](#maintenance-engineering-and-management-principles-framework-architectural-reference) explains the connected language and the consequences of these sources for its use.
-
-## MNT.Sources:End
-
-
-# SOURCE_FILE: DPFs/Engineering DPF Suite/SEMANTIC-INTEGRATION-ENGINEERING-PRINCIPLES-FRAMEWORK.md
----
-# Semantic Integration Engineering Principles Framework
-
-**DocID:** `SIE` within **FPF Library**.
-
-> A domain pattern language for making separately governed meanings and representations usable together for a named receiving use.
-
-- **Author:** Anatoly Levenchuk, with AI-assisted development and review
-- **Version:** 22 November 2026
-- **Status:** Eternal alpha, open to correction as methods, sources, and applications change. The thirteen Methods support construction of a receiving-use integration, model reuse or development, semantic interfaces, affected-use revalidation, and modular semantic commons.
-- **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content; third-party material retains its own terms.
-- **Publication:** [FPF Library repository](https://github.com/ailev/FPF)
-
-Use the Readme to enter from a working difficulty, or the Table of Contents to open one available pattern. The Architectural Reference explains how the contributions work together and the scope of their use. For references to this version, use the [Citation](#citation).
-
-# Table of Contents
-
-Use the Readme to follow several methods through a receiving-use problem. Use this Table of Contents when you know the result you need.
-
-`SIE.*` is the PatternID namespace. Numbers are stable addresses, not a Work sequence.
-
-## Public units
-
-| Unit | Reader use |
-| :--- | :--- |
-| [Semantic Integration Engineering Principles Framework Readme](#semantic-integration-engineering-principles-framework-readme) | Follow connected inspection, provider and semantic-commons uses, including changed premises and partial results. |
-| [Citation](#citation) | Cite this edition or one pattern with its PatternID and date. |
-| [Semantic Integration Engineering Principles Framework Architectural Reference](#semantic-integration-engineering-principles-framework-architectural-reference) | Understand how the contributions connect, why their boundaries matter, and which combined results the repertoire can support. |
-| [SIE.Reference:1](#siereference1---meanings-identifiers-claims-carriers-and-world-side-referents-remain-distinct) | Meanings, identifiers, claims, carriers, and world-side referents remain distinct |
-| [SIE.Reference:2](#siereference2---source-authority-and-receiving-authority-remain-separate) | Source authority and receiving authority remain separate |
-| [SIE.Reference:3](#siereference3---pattern-relations-do-not-prescribe-a-lifecycle) | Pattern relations do not prescribe a lifecycle |
-| [SIE.Reference:4](#siereference4---the-first-whole-result) | The first whole result |
-| [SIE.Reference:5](#siereference5---use-the-repertoire-at-the-scale-of-the-missing-result) | Use the repertoire at the scale of the missing result |
-| [SIE.Reference:6](#siereference6---qualify-the-combined-arrangement) | Qualify the combined arrangement |
-| [SIE.Reference:6.1](#siereference61---a-shared-request-limit-changes-the-provider-result) | A shared request limit changes the provider result |
-| [SIE.Reference:7](#siereference7---architectural-rationale) | Architectural Rationale |
-| [SIE.Reference:7.1](#siereference71---source-contributions-behind-the-arrangement) | Source contributions behind the arrangement |
-| [SIE.Reference:8](#siereference8---costs-perspectives-and-correction) | Costs, perspectives, and correction |
-| [SIE.Reference:9](#siereference9---before-relying-on-the-whole-result) | Before relying on the whole result |
-| [SIE.Reference:10](#siereference10---intended-use-and-ordinary-non-use) | Intended use and ordinary non-use |
-| [SIE.Reference:11](#siereference11---patternid-and-reader-order) | PatternID and reader order |
-| [SIE.Reference:12](#siereference12---supplied-pattern-repertoire) | Supplied pattern repertoire |
-| [SIE.Reference:13](#siereference13---package-anatomy-and-direct-result-relations) | Package anatomy and direct result relations |
-| [SIE.Reference:14](#siereference14---pattern-selection-and-first-returned-result) | Pattern selection and first returned result |
-| [SIE.Reference:15](#siereference15---related-modeling-and-engineering-work) | Related modeling and engineering work |
-| [SIE.Reference:16](#siereference16---fpf-neighboring-practice-and-authority-boundaries) | FPF, neighboring practice, and authority boundaries |
-| [SIE.Reference:17](#siereference17---representative-case-coverage) | Representative case coverage |
-| [SIE.Reference:18](#siereference18---publication-boundary) | Publication boundary |
-| [SIE.Sources:1](#siesources1---source-use-and-currentness) | Source use and currentness |
-| [SIE.Sources:2](#siesources2---edition-return) | Edition return |
-| [Authoritative Pattern Bodies](#sie1---bound-the-receiving-use-and-semantic-contract) | Use the thirteen SIE bodies under their own entry conditions. |
-| [SIE.Application - Cross-Pattern Application](#cross-pattern-application) | Inspect AP242/QIF, semiconductor identity, quality/provenance, high-change-provider, and semantic-commons cases. |
-| [Semantic Integration Engineering Principles Framework Sources and Edition Notes](#semantic-integration-engineering-principles-framework-sources-and-edition-notes) | Check package anatomy, availability, sources, neighboring modeling work, owners, and edition limits. |
